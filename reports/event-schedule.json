@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:45:37.640831+00:00",
+  "generated_at": "2026-11-28T19:05:10.448042+00:00",
   "today_match_count": 12,
   "upcoming_count": 39,
   "today_missing_logo": [],
@@ -597,7 +597,7 @@
   "direct_channel_unusable": 0,
   "provider_rejected_fixtures_truncated": 120,
   "streams_attached": 0,
-  "fixtures_with_stream": 2,
+  "fixtures_with_stream": 3,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
@@ -671,7 +671,7 @@
       },
       {
         "name": "BOS vs NY",
-        "source": "sm-fancode, sportlive-fancode-backup, vk1817-fancode-mirror,",
+        "source": "sm-fancode, drmlive-fancode-mirror, sportlive-fancode-backup",
         "competition": "WTGL 2026",
         "sport_type": "",
         "reason": "golf gazetteer",
@@ -695,7 +695,7 @@
       },
       {
         "name": "DET vs ATL",
-        "source": "sm-fancode, sportlive-fancode-backup, drmlive-fancode-mirror",
+        "source": "sm-fancode, drmlive-fancode-mirror, sportlive-fancode-backup",
         "competition": "WTGL 2026",
         "sport_type": "",
         "reason": "golf gazetteer",
@@ -775,7 +775,7 @@
       },
       {
         "name": "Race Day vs Cheste (2026)",
-        "source": "sm-fancode, sportlive-fancode-backup, vk1817-fancode-mirror,",
+        "source": "sm-fancode, drmlive-fancode-mirror, sportlive-fancode-backup",
         "competition": "MOTUL GRAND PRIX OF VALENCIA 2026",
         "sport_type": "",
         "reason": "league map: motorsport",
@@ -783,7 +783,7 @@
       },
       {
         "name": "Race vs Lusail International Circuit (2026)",
-        "source": "sm-fancode, sportlive-fancode-backup, vk1817-fancode-mirror,",
+        "source": "sm-fancode, drmlive-fancode-mirror, sportlive-fancode-backup",
         "competition": "F1 QATAR AIRWAYS QATAR GRAND PRIX 2026",
         "sport_type": "",
         "reason": "league map: motorsport",
@@ -1110,42 +1110,26 @@
     "conflicts": []
   },
   "authority_status_carried": {
-    "applied": 2,
+    "applied": 1,
     "pending_confirmation": 0,
-    "live": 4,
+    "live": 3,
     "recorded": 0,
     "conflict": 1,
-    "unmatched": 7,
+    "unmatched": 6,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "FINISHED": 2,
-      "LIVE": 4
+      "FINISHED": 1,
+      "LIVE": 3
     },
     "by_confidence": {
+      "HIGH": 1,
       "CONFLICT": 1,
-      "LOW": 5,
-      "HIGH": 1
+      "LOW": 3
     },
     "applied_fixtures": [
-      {
-        "name": "Queens Park Rangers Vs Sheffield United",
-        "fixture_id": "provider:queens-park-rangers-vs-sheffield-united|championship|2026-11-28",
-        "status": "FINISHED",
-        "confidence": "LOW",
-        "upstream_families": [
-          "ESPN"
-        ],
-        "evidence": [
-          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401880130)"
-        ],
-        "authority_finished_seen_at": "2026-11-28T18:04:45.353520+00:00",
-        "remove_after": "2026-11-28T18:24:45.353520+00:00",
-        "was_playable": true,
-        "lifecycle_state_before": "END_PENDING"
-      },
       {
         "name": "Angers Vs RC Lens",
         "fixture_id": "provider:angers-vs-rc-lens|ligue 1|2026-11-28",
@@ -1162,29 +1146,10 @@
         "authority_finished_seen_at": "2026-11-28T18:44:47.690540+00:00",
         "remove_after": "2026-11-28T19:04:47.690540+00:00",
         "was_playable": true,
-        "lifecycle_state_before": "LIVE"
+        "lifecycle_state_before": "END_PENDING"
       }
     ],
     "conflicts": [
-      {
-        "name": "Gulf Giants vs Dubai Capitals",
-        "reason": "independent authorities disagree: ESPN espn-header=Live (Live, event 1557452); LiveScore livescore=FT (6, event 1903928)",
-        "status": "",
-        "confidence": "CONFLICT",
-        "upstream_families": [
-          "ESPN",
-          "LiveScore"
-        ]
-      },
-      {
-        "name": "Queens Park Rangers Vs Sheffield United",
-        "reason": "authority says FINISHED while the card still carries a route",
-        "status": "FINISHED",
-        "confidence": "LOW",
-        "upstream_families": [
-          "ESPN"
-        ]
-      },
       {
         "name": "Angers Vs RC Lens",
         "reason": "authority says FINISHED while the card still carries a route",
@@ -1194,58 +1159,52 @@
           "ESPN",
           "LiveScore"
         ]
+      },
+      {
+        "name": "Torino Vs Lazio",
+        "reason": "independent authorities disagree: ESPN espn-header=70' (STATUS_SECOND_HALF, event 401874826); LiveScore livescore=FT (6, event 1785425)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
       }
     ]
   },
   "fixture_status_api": {
-    "asked": 10,
+    "asked": 9,
     "finished": 1,
     "unplayable": 0,
-    "cache_hits": 1,
-    "no_verdict": 10
+    "cache_hits": 0,
+    "no_verdict": 8
   },
   "live_protection": {
-    "carried_forward": 10,
-    "released_ended": 1,
-    "released_ended_ids": [
-      "queens-park-rangers-vs-sheffield-united"
-    ],
-    "retired_terminal": [
-      {
-        "id": "sohar-smashers-women-vs-ghubra-giants-women",
-        "name": "Sohar Smashers Women vs Ghubra Giants Women",
-        "provenance": "multi_signal_confirmed",
-        "reason": "multi-signal confirmation: estimated end passed, every link dead, and 18 consecutive scans with no live signal"
-      },
-      {
-        "id": "queens-park-rangers-vs-sheffield-united",
-        "name": "Queens Park Rangers Vs Sheffield United",
-        "provenance": "authority_finished",
-        "reason": "authoritative finished status"
-      }
-    ],
+    "carried_forward": 9,
+    "released_ended": 0,
+    "released_ended_ids": [],
+    "retired_terminal": [],
     "released_listing_expired": 0,
     "released_dead_link": 0,
-    "released_stale": 1,
+    "released_stale": 0,
     "released_unscheduled_expired": 0,
     "released_exhausted": 0,
-    "probe_alive": 7,
-    "probe_dead": 3,
+    "probe_alive": 6,
+    "probe_dead": 2,
     "probe_inconclusive": 0,
-    "end_pending": 3,
-    "released_confirmed": 1,
+    "end_pending": 4,
+    "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
-      "ENDED": 2,
-      "LIVE": 7,
-      "END_PENDING": 3
+      "LIVE": 5,
+      "END_PENDING": 4
     },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
     "reconciled_playing_kept_separate": 0
   },
   "event_archive": {
-    "added": 2,
+    "added": 0,
     "total": 2101,
     "refused": 0,
     "refused_names": [],
@@ -1253,7 +1212,7 @@
     "absence_only_names": [],
     "absence_only_refused": 0,
     "never_archived_statuses": [],
-    "decided_this_scan": 2
+    "decided_this_scan": 0
   },
   "source_outage": {
     "sources_in_outage": [],
@@ -1287,19 +1246,19 @@
     "unmatched": 0
   },
   "sports_poster_enrichment": {
-    "attempted": 45,
+    "attempted": 44,
     "poster_filled": 2,
     "badge_filled": 28,
     "badge_used_as_logo": 1,
-    "cache_hits": 15,
+    "cache_hits": 14,
     "cached_entries": 1938,
     "provider": {
-      "requests": 2,
-      "hits": 0,
+      "requests": 3,
+      "hits": 1,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 42,
+      "skipped_rate_limited": 41,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -1315,15 +1274,7 @@
       "now": "Women's Big Bash League, 2026"
     }
   ],
-  "duplicate_fixtures_folded": [
-    {
-      "kept": "Gulf Giants vs Dubai Capitals",
-      "folded": "Dubai Capitals vs Gulf Giants",
-      "kickoff": "2026-11-28T14:30:00+00:00",
-      "home_away_corrected": "",
-      "rule": "timeless card, one candidate for 10 match"
-    }
-  ],
+  "duplicate_fixtures_folded": [],
   "home_away_corrected": [],
   "competition_labels_clarified": [
     {
@@ -1366,14 +1317,6 @@
           "rejected": 0,
           "published": 12
         },
-        "sportlive-fancode-backup": {
-          "total": 14,
-          "cricket": 7,
-          "football": 7,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 14
-        },
         "sm-fancode": {
           "total": 14,
           "cricket": 7,
@@ -1383,6 +1326,14 @@
           "published": 14
         },
         "drmlive-fancode-mirror": {
+          "total": 14,
+          "cricket": 7,
+          "football": 7,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 14
+        },
+        "sportlive-fancode-backup": {
           "total": 14,
           "cricket": 7,
           "football": 7,
@@ -1469,26 +1420,10 @@
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_football": 10,
-        "confirmed_cricket": 2
+        "confirmed_cricket": 2,
+        "confirmed_football": 10
       },
       "by_source": {
-        "vk1817-fancode-mirror": {
-          "total": 4,
-          "cricket": 2,
-          "football": 2,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 4
-        },
-        "sm-fancode": {
-          "total": 2,
-          "cricket": 1,
-          "football": 1,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 2
-        },
         "srhady-primevideo-sports": {
           "total": 3,
           "cricket": 1,
@@ -1505,6 +1440,14 @@
           "rejected": 0,
           "published": 1
         },
+        "vk1817-fancode-mirror": {
+          "total": 3,
+          "cricket": 1,
+          "football": 2,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 3
+        },
         "sm-sports-data": {
           "total": 7,
           "cricket": 0,
@@ -1512,6 +1455,14 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 7
+        },
+        "sm-fancode": {
+          "total": 1,
+          "cricket": 0,
+          "football": 1,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 1
         },
         "sportlive-fancode-backup": {
           "total": 1,
@@ -1552,14 +1503,6 @@
           "rejected": 0,
           "published": 10
         },
-        "sportlive-fancode-backup": {
-          "total": 14,
-          "cricket": 7,
-          "football": 7,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 14
-        },
         "sm-fancode": {
           "total": 14,
           "cricket": 7,
@@ -1569,6 +1512,14 @@
           "published": 14
         },
         "drmlive-fancode-mirror": {
+          "total": 14,
+          "cricket": 7,
+          "football": 7,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 14
+        },
+        "sportlive-fancode-backup": {
           "total": 14,
           "cricket": 7,
           "football": 7,
@@ -1614,8 +1565,8 @@
     "today_final": 12,
     "upcoming_final": 39,
     "published_states": {
-      "confirmed_football": 31,
-      "confirmed_cricket": 20
+      "confirmed_cricket": 20,
+      "confirmed_football": 31
     },
     "other_sport_leak": 0,
     "ball_sport_wrongly_refused": 0
@@ -1641,9 +1592,9 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 3,
+      "provider_or_authority": 4,
       "estimate": 0,
-      "none": 9
+      "none": 8
     }
   },
   "fixture_stream_health": {
@@ -1651,16 +1602,16 @@
     "published_fixtures": 51,
     "fixtures_with_verified_stream": 15,
     "fixtures_with_zero_verified": 47,
-    "published_without_stream": 43,
+    "published_without_stream": 42,
     "fallback_available": 5,
     "targeted_fixtures": 8,
     "targeted_attempts": 31,
     "fixtures_with_a_first_link_time": 3,
     "candidate_routes": 96,
-    "verified_routes": 51,
-    "failed_routes": 45,
+    "verified_routes": 50,
+    "failed_routes": 46,
     "fixtures_touched_by_a_route_failure": 17,
-    "fixtures_left_with_nothing": 7,
+    "fixtures_left_with_nothing": 8,
     "distinct_failure_codes": 4,
     "unrecognised_candidate_groups": 63,
     "unrecognised_failed_routes": 149
@@ -1669,31 +1620,29 @@
     "shadow_only": true,
     "fixtures": 51,
     "verified": 21,
-    "partial_authority": 5,
-    "unverified": 23,
+    "partial_authority": 4,
+    "unverified": 24,
     "conflict": 2,
-    "matched_by_two_independent_authorities": 23,
+    "matched_by_two_independent_authorities": 22,
     "authority_agreements": 18,
     "authority_disagreements": 1,
     "card_status_conflicts": 1,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 4
+    "not_published": 1
   },
   "stream_health": {
     "sources_in_outage": [],
     "published_fixtures": 51,
-    "fixtures_with_stream": 2,
+    "fixtures_with_stream": 3,
     "fixtures_playable_via_catalogue": 6,
-    "fixtures_with_fresh_stream": 0,
+    "fixtures_with_fresh_stream": 1,
     "fixtures_with_carried_stream": 2,
-    "today_with_stream": 2,
+    "today_with_stream": 3,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
-    "state": "degraded",
-    "warnings": [
-      "every playable route was carried from an earlier scan: 2 card(s), 0 found by this scan"
-    ]
+    "state": "ok",
+    "warnings": []
   },
   "fixtures_with_attached_stream": 0
 }
