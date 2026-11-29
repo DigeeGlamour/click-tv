@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-11-29T13:41:58.848831+00:00",
+  "updated_at": "2026-11-29T13:44:30.862115+00:00",
   "count": 17,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -69,14 +69,14 @@
       "sport_class_evidence": "cricket",
       "previous_event_id": "australia-vs-england-2",
       "promoted_card": true,
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Live (Live, event 1528709)",
+        "ESPN espn-header=Result (Result, event 1528709)",
         "LiveScore livescore=FT (6, event 1757844)"
       ],
       "allow_without_stream": true,
@@ -84,13 +84,22 @@
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
       "lifecycle_state": "END_PENDING",
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Live (Live, event 1528709); LiveScore livescore=FT (6, event 1757844)",
-      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "lifecycle_reason": "finished, holding for the post-match grace",
       "end_pending": true,
-      "end_pending_confirmations": 1,
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
-      "carried_forward_first_missed_at": "2026-11-29T13:24:56.414410+00:00"
+      "end_pending_confirmations": 0,
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-11-29T13:24:56.414410+00:00",
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "1528709",
+        "livescore": "1757844"
+      },
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-11-29T13:44:02.493460+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-11-29T14:04:02.493460+00:00",
+      "ended_seen_at": "2026-11-29T13:44:27.621420+00:00"
     },
     {
       "id": "sri-lanka-a-vs-pakistan-a",
@@ -121,35 +130,6 @@
       "backups": [
         {
           "name": "Backup-1",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "dash-ott.bia-cf.live.pv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_2981388c091c08d51674c8ad4a74103f",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -178,8 +158,8 @@
           }
         },
         {
-          "name": "Backup-3",
-          "header_profile": "android_chrome",
+          "name": "Backup-2",
+          "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
           "requires_headers": false,
@@ -189,15 +169,15 @@
           "verification_badge": "Verified",
           "verified": true,
           "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "otte.cache.aiv-cdn.net",
+          "source_id": "sm-sports-data",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_df0bffde7aea2c4de3a2be782b0c87c5",
+          "playback_id": "ctv_2981388c091c08d51674c8ad4a74103f",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -207,7 +187,7 @@
           }
         },
         {
-          "name": "Backup-4",
+          "name": "Backup-3",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -227,6 +207,35 @@
           "resolution": "FHD",
           "resolution_height": 1080,
           "playback_id": "ctv_3cbe5a9598bc1bf72dcad156dbd1bad2",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-4",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_df0bffde7aea2c4de3a2be782b0c87c5",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -303,6 +312,82 @@
           ]
         },
         {
+          "id": "sri-lanka-a-vs-pakistan-a--willow",
+          "name": "WILLOW",
+          "normalized_name": "willow",
+          "logo": "https://img.sofascore.com/api/v1/team/187756/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data",
+            "srhady-willow-event"
+          ],
+          "primary_stream_id": "sri-lanka-a-vs-pakistan-a--willow--1",
+          "stream_count": 4,
+          "backup_count": 3,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "sri-lanka-a-vs-pakistan-a--willow--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_683d27b59e7df49c77b9fb39",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_12927783a1eb9cac730a4139390c71ca",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "sri-lanka-a-vs-pakistan-a--willow--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_60287686a1f5d31dbf1e8ba6",
+              "provider": "srhady-willow-event",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_8735e1370a79e47fb8801134075b37cc",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "sri-lanka-a-vs-pakistan-a--willow--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_c8241aa5b3e760465eee85d8",
+              "provider": "srhady-willow-event",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_c3ee6466549f77faa4a29595eb9eec17",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "sri-lanka-a-vs-pakistan-a--willow--4",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_aad15535ef34affecc6292ac",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_2981388c091c08d51674c8ad4a74103f",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
           "id": "sri-lanka-a-vs-pakistan-a--prime-video",
           "name": "Prime Video",
           "normalized_name": "prime-video",
@@ -327,19 +412,6 @@
               "id": "sri-lanka-a-vs-pakistan-a--prime-video--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_af09f82b599e9225a5cddce9",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_df0bffde7aea2c4de3a2be782b0c87c5",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "sri-lanka-a-vs-pakistan-a--prime-video--2",
-              "role": "backup",
-              "playback_type": "native",
               "variant_key": "sv_e683cecf86d27bbfaba45aea",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
@@ -348,79 +420,16 @@
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
-            }
-          ]
-        },
-        {
-          "id": "sri-lanka-a-vs-pakistan-a--willow",
-          "name": "WILLOW",
-          "normalized_name": "willow",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.210b0c4e-4917-46c7-8a3a-d57c7aceeae1/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "srhady-willow-event",
-          "source_ids": [
-            "sm-sports-data",
-            "srhady-willow-event"
-          ],
-          "primary_stream_id": "sri-lanka-a-vs-pakistan-a--willow--1",
-          "stream_count": 4,
-          "backup_count": 3,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "sri-lanka-a-vs-pakistan-a--willow--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_60287686a1f5d31dbf1e8ba6",
-              "provider": "srhady-willow-event",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_8735e1370a79e47fb8801134075b37cc",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
             },
             {
-              "id": "sri-lanka-a-vs-pakistan-a--willow--2",
+              "id": "sri-lanka-a-vs-pakistan-a--prime-video--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_aad15535ef34affecc6292ac",
-              "provider": "sm-sports-data",
+              "variant_key": "sv_af09f82b599e9225a5cddce9",
+              "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_2981388c091c08d51674c8ad4a74103f",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "sri-lanka-a-vs-pakistan-a--willow--3",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_683d27b59e7df49c77b9fb39",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_12927783a1eb9cac730a4139390c71ca",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "sri-lanka-a-vs-pakistan-a--willow--4",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_c8241aa5b3e760465eee85d8",
-              "provider": "srhady-willow-event",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_c3ee6466549f77faa4a29595eb9eec17",
+              "playback_id": "ctv_df0bffde7aea2c4de3a2be782b0c87c5",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -584,7 +593,7 @@
       "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_d3db77d4731aed5d105acd5a6d14dad7"
+      "playback_id": "ctv_9e307b3ea9b22bcc7796be0716ef58b3"
     },
     {
       "id": "ilt-t20",
@@ -691,7 +700,7 @@
       "resolution_height": 1080,
       "start_time": "2026-11-29T10:00:00+00:00",
       "start_at": "2026-11-29T10:00:00+00:00",
-      "end_time": "2026-11-29T14:24:36+00:00",
+      "end_time": "2026-11-29T14:44:02+00:00",
       "end_time_source": "assumed",
       "competition": "International League T20",
       "fixture_id": "provider:ilt-t20|international league t20|2026-11-29",
@@ -828,14 +837,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "host": "hls-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_cb3bf12e9a054027d009333904112e28",
+          "playback_id": "ctv_4319bdc0bbebc5ef370e81cded9ff6f1",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -857,14 +866,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "hls-ott.bia-cf.live.pv-cdn.net",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_4319bdc0bbebc5ef370e81cded9ff6f1",
+          "playback_id": "ctv_cb3bf12e9a054027d009333904112e28",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -971,11 +980,11 @@
               "id": "abu-dhabi-knight-riders-vs-sharjah-warriorz--prime-video--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_932edb09967c73c173cfd7cd",
+              "variant_key": "sv_76b4bff3f43704a78acd8484",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_cb3bf12e9a054027d009333904112e28",
+              "playback_id": "ctv_4319bdc0bbebc5ef370e81cded9ff6f1",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -984,11 +993,11 @@
               "id": "abu-dhabi-knight-riders-vs-sharjah-warriorz--prime-video--3",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_76b4bff3f43704a78acd8484",
+              "variant_key": "sv_932edb09967c73c173cfd7cd",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_4319bdc0bbebc5ef370e81cded9ff6f1",
+              "playback_id": "ctv_cb3bf12e9a054027d009333904112e28",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1078,9 +1087,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-11-29T13:24:36+00:00",
-      "start_at": "2026-11-29T13:24:36+00:00",
-      "end_time": "2026-11-29T17:24:36+00:00",
+      "start_time": "2026-11-29T13:44:02+00:00",
+      "start_at": "2026-11-29T13:44:02+00:00",
+      "end_time": "2026-11-29T17:44:02+00:00",
       "end_time_source": "sport",
       "competition": "International League T20 2026 - 11th Match",
       "fixture_id": "provider:abu-dhabi-knight-riders-vs-sharjah-warriorz|international league t20 2026 11th|2026-11-29",
@@ -1102,7 +1111,7 @@
           "name": "Abu Dhabi Knight Riders vs Sharjah Warriorz",
           "competition": "International League T20",
           "kickoff": "2026-11-29T10:00:00+00:00",
-          "kickoff_delta_minutes": -204.6,
+          "kickoff_delta_minutes": -224.0,
           "status": "LIVE"
         }
       ],
@@ -1165,7 +1174,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_873425cb13ff47ab9176b932277cb961",
+          "playback_id": "ctv_6ce2315364dc06ab1150f51aa794f1ab",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1194,7 +1203,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_6ce2315364dc06ab1150f51aa794f1ab",
+          "playback_id": "ctv_873425cb13ff47ab9176b932277cb961",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1242,42 +1251,6 @@
           ]
         },
         {
-          "id": "sailgp--tsn-sports",
-          "name": "TSN SPORTS",
-          "normalized_name": "tsn-sports",
-          "logo": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "sailgp--tsn-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "sailgp--tsn-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_82fb07d3fadd4d149b8371e4",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_873425cb13ff47ab9176b932277cb961",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
           "id": "sailgp--tnt-sports",
           "name": "TNT SPORTS",
           "normalized_name": "tnt-sports",
@@ -1307,6 +1280,42 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_6ce2315364dc06ab1150f51aa794f1ab",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "sailgp--tsn-sports",
+          "name": "TSN SPORTS",
+          "normalized_name": "tsn-sports",
+          "logo": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "sailgp--tsn-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "sailgp--tsn-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_82fb07d3fadd4d149b8371e4",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_873425cb13ff47ab9176b932277cb961",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1343,7 +1352,7 @@
       "resolution_height": 1080,
       "start_time": "2026-11-29T10:00:00+00:00",
       "start_at": "2026-11-29T10:00:00+00:00",
-      "end_time": "2026-11-29T14:24:36+00:00",
+      "end_time": "2026-11-29T14:44:02+00:00",
       "end_time_source": "assumed",
       "competition": "Rolex SailGP Championship",
       "fixture_id": "provider:sailgp|rolex sailgp championship|2026-11-29",
@@ -1462,7 +1471,7 @@
       "resolution_height": 1080,
       "start_time": "2026-11-29T11:30:00+00:00",
       "start_at": "2026-11-29T11:30:00+00:00",
-      "end_time": "2026-11-29T14:24:36+00:00",
+      "end_time": "2026-11-29T14:44:02+00:00",
       "end_time_source": "assumed",
       "competition": "Indian Super League",
       "fixture_id": "provider:fc-goa-vs-kerala-blasters|indian super league|2026-11-29",
@@ -1484,10 +1493,10 @@
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401925405)",
+        "ESPN espn-header=67' (STATUS_SECOND_HALF, event 401925405)",
         "LiveScore livescore=FT (6, event 1900703)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=HT (STATUS_HALFTIME, event 401925405); LiveScore livescore=FT (6, event 1900703)",
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=67' (STATUS_SECOND_HALF, event 401925405); LiveScore livescore=FT (6, event 1900703)",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/7z8ueq1583254723.png",
@@ -1504,7 +1513,7 @@
     {
       "id": "udinese-vs-fiorentina",
       "name": "Udinese Vs Fiorentina",
-      "primary_stream_key": "92a26acf53c290d5950c8575469909551a387b5c39bf2cf1483a439325963295",
+      "primary_stream_key": "5403c872d5436770262c0a50bbbb65a492000bb93efa16a6b0726eb026e0b004",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://img.sofascore.com/api/v1/team/2695/image",
@@ -1547,7 +1556,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_6b1628c73bf0e9cb27891e6f9ba50834",
+          "playback_id": "ctv_6b159d14210fa143e1324413208f97ef",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1576,7 +1585,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_6b159d14210fa143e1324413208f97ef",
+          "playback_id": "ctv_be43acc71f01823a65198b8bb3da52dd",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1646,42 +1655,6 @@
       ],
       "channels": [
         {
-          "id": "udinese-vs-fiorentina--dazn-sports",
-          "name": "DAZN SPORTS",
-          "normalized_name": "dazn-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/2695/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "udinese-vs-fiorentina--dazn-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "udinese-vs-fiorentina--dazn-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_53cfecf3e09be8ef0e6fddd9",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_be43acc71f01823a65198b8bb3da52dd",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
           "id": "udinese-vs-fiorentina--paramount",
           "name": "PARAMOUNT+",
           "normalized_name": "paramount",
@@ -1747,6 +1720,42 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_6b159d14210fa143e1324413208f97ef",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "udinese-vs-fiorentina--dazn-sports",
+          "name": "DAZN SPORTS",
+          "normalized_name": "dazn-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/2695/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "udinese-vs-fiorentina--dazn-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "udinese-vs-fiorentina--dazn-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_53cfecf3e09be8ef0e6fddd9",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_be43acc71f01823a65198b8bb3da52dd",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1827,7 +1836,7 @@
         }
       ],
       "channel_count": 5,
-      "default_channel_id": "udinese-vs-fiorentina--dazn-sports",
+      "default_channel_id": "udinese-vs-fiorentina--paramount",
       "channel_stats": {
         "streams_in": 5,
         "unresolved_channel_streams": 0,
@@ -1855,7 +1864,7 @@
       "resolution_height": 1080,
       "start_time": "2026-11-29T11:30:00+00:00",
       "start_at": "2026-11-29T11:30:00+00:00",
-      "end_time": "2026-11-29T14:24:36+00:00",
+      "end_time": "2026-11-29T14:44:02+00:00",
       "end_time_source": "assumed",
       "competition": "Italian Serie A",
       "fixture_id": "provider:udinese-vs-fiorentina|serie a|2026-11-29",
@@ -1870,25 +1879,23 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401875031)"
+        "ESPN espn-header=65' (STATUS_SECOND_HALF, event 401875031)",
+        "LiveScore livescore=FT (6, event 1785429)"
       ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401875031"
-      },
-      "authority_status": "LIVE",
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=65' (STATUS_SECOND_HALF, event 401875031); LiveScore livescore=FT (6, event 1785429)",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vwvstr1448806811.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/hc8nhu1656098030.png",
       "competition_from_source": "Serie A",
-      "playback_id": "ctv_be43acc71f01823a65198b8bb3da52dd",
+      "playback_id": "ctv_6b1628c73bf0e9cb27891e6f9ba50834",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
@@ -1925,35 +1932,6 @@
       "backups": [
         {
           "name": "Backup-1",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "dash-ott.bia-cf.live.pv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -1973,6 +1951,35 @@
           "resolution": "FHD",
           "resolution_height": 1080,
           "playback_id": "ctv_bf3b78725f4f61359e1922ef278f7e75",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -2102,32 +2109,6 @@
               "id": "swansea-city-vs-cardiff-city--prime-video--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_b9a4754dd8779c45821c460d",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "swansea-city-vs-cardiff-city--prime-video--2",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_c2976ef28b75526dffdfcc0a",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "swansea-city-vs-cardiff-city--prime-video--3",
-              "role": "backup",
-              "playback_type": "native",
               "variant_key": "sv_0e638de706138f746f0f4bb0",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
@@ -2138,7 +2119,20 @@
               "stream_type": "dash"
             },
             {
-              "id": "swansea-city-vs-cardiff-city--prime-video--4",
+              "id": "swansea-city-vs-cardiff-city--prime-video--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_b9a4754dd8779c45821c460d",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "swansea-city-vs-cardiff-city--prime-video--3",
               "role": "backup",
               "playback_type": "native",
               "variant_key": "sv_5458cc437e60a57ab38df02d",
@@ -2146,6 +2140,19 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_ac3792e29cacb02687085875e0fd2294",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "swansea-city-vs-cardiff-city--prime-video--4",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_c2976ef28b75526dffdfcc0a",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -2182,8 +2189,8 @@
       "resolution_height": 1080,
       "start_time": "2026-11-29T12:00:00+00:00",
       "start_at": "2026-11-29T12:00:00+00:00",
-      "end_time": "2026-11-29T14:30:00+00:00",
-      "end_time_source": "sport",
+      "end_time": "2026-11-29T14:44:02+00:00",
+      "end_time_source": "assumed",
       "competition": "EFL Championship",
       "fixture_id": "provider:swansea-city-vs-cardiff-city|championship|2026-11-29",
       "status": "LIVE_NOW",
@@ -2203,7 +2210,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=24' (STATUS_FIRST_HALF, event 401880128)"
+        "ESPN espn-header=HT (STATUS_HALFTIME, event 401880128)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -2448,8 +2455,8 @@
       ],
       "start_time": "2026-11-29T12:00:00+00:00",
       "start_at": "2026-11-29T12:00:00+00:00",
-      "end_time": "2026-11-29T14:30:00+00:00",
-      "end_time_source": "sport",
+      "end_time": "2026-11-29T14:44:02+00:00",
+      "end_time_source": "assumed",
       "competition": "English Premier League",
       "fixture_id": "provider:everton-vs-liverpool-fc|premier league|2026-11-29",
       "status": "LIVE_NOW",
@@ -2469,7 +2476,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=24' (STATUS_FIRST_HALF, event 401879229)"
+        "ESPN espn-header=HT (STATUS_HALFTIME, event 401879229)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -2481,7 +2488,7 @@
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png",
       "competition_from_source": "Premier League",
-      "playback_id": "ctv_b83a41f7bfe3b9301c3ef8e9ad5eaeb1"
+      "playback_id": "ctv_1ea9ada7778b10e62921085618e2f9ef"
     },
     {
       "id": "1-fc-magdeburg-vs-energie-cottbus",
@@ -2591,18 +2598,19 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401885042)"
+        "ESPN espn-header=24' (STATUS_FIRST_HALF, event 401885042)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
         "espn-header": "401885042"
       },
+      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "playback_id": "ctv_b5e8d9b715d948ccd47478d578646b50",
@@ -2722,18 +2730,19 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401885041)"
+        "ESPN espn-header=24' (STATUS_FIRST_HALF, event 401885041)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
         "espn-header": "401885041"
       },
+      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/lrrq0z1599820707.png",
@@ -2855,18 +2864,19 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401885040)"
+        "ESPN espn-header=24' (STATUS_FIRST_HALF, event 401885040)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
         "espn-header": "401885040"
       },
+      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "playback_id": "ctv_cfc5df3802e9ab5f00acd4c45faa7e48",
@@ -3065,7 +3075,7 @@
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/rvspvt1473502960.png",
-      "playback_id": "ctv_418b9263b81b8057878795e6876f6478"
+      "playback_id": "ctv_1b62d3e6d20433f2138f4c4c75f77e0e"
     },
     {
       "id": "feyenoord-vs-afc-ajax",
@@ -3164,9 +3174,9 @@
       "end_time_source": "sport",
       "competition": "VriendenLoterij Eredivisie",
       "fixture_id": "provider:feyenoord-vs-afc-ajax|vriendenloterij eredivisie|2026-11-29",
-      "status": "STARTING_SOON",
+      "status": "LIVE_NOW",
       "original_status": "LIVE",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "schedule_verified": true,
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "source_start_time": "2026-11-29T13:30:00+00:00",
@@ -3175,20 +3185,6 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
-      "authority_end_confidence": "LOW",
-      "authority_end_families": [
-        "LiveScore"
-      ],
-      "authority_end_evidence": [
-        "LiveScore livescore=NS (1, event 1790277)"
-      ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "livescore": "1790277"
-      },
-      "start_window_claimed": "LIVE_NOW",
-      "authority_start_conflict": "a source called this LIVE_NOW while LiveScore and our own schedule both put kickoff 5 minute(s) away",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/uturtx1473534803.png",
@@ -3306,6 +3302,21 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
+      "authority_end_status": "UPCOMING",
+      "authority_end_confidence": "HIGH",
+      "authority_end_families": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401879231)",
+        "LiveScore livescore=NS (1, event 1793670)"
+      ],
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "401879231",
+        "livescore": "1793670"
+      },
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
       "lifecycle_state": "STARTING",
