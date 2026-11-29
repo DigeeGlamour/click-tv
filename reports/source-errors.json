@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-29T05:04:43.021152+00:00",
-  "count": 167,
+  "timestamp": "2026-11-29T05:24:45.200875+00:00",
+  "count": 170,
   "errors": [
     {
       "type": "source_fetch_error",
@@ -11,7 +11,7 @@
       "http_status": 404,
       "attempts": 1,
       "error": "HTTP Error 404: Not Found",
-      "timestamp": "2026-11-29T05:03:46.106281+00:00"
+      "timestamp": "2026-11-29T05:23:46.408401+00:00"
     },
     {
       "type": "source_fetch_error",
@@ -22,7 +22,7 @@
       "http_status": 404,
       "attempts": 1,
       "error": "HTTP Error 404: Not Found",
-      "timestamp": "2026-11-29T05:03:46.133667+00:00"
+      "timestamp": "2026-11-29T05:23:46.426152+00:00"
     },
     {
       "type": "source_fetch_error",
@@ -33,7 +33,7 @@
       "http_status": 404,
       "attempts": 1,
       "error": "HTTP Error 404: Not Found",
-      "timestamp": "2026-11-29T05:03:45.979457+00:00"
+      "timestamp": "2026-11-29T05:23:46.201695+00:00"
     },
     {
       "id": "2026-ballon-dor",
@@ -85,9 +85,11 @@
       "source_pipeline": "today_match",
       "category": "today_match",
       "verification_status": "failed",
-      "verification_mode": "same_run_cloud_second_pass",
-      "verification_error": "Stream URL is empty",
-      "failure_class": "unplayable_body",
+      "verification_mode": "global",
+      "http_status": 403,
+      "verification_error": "HTTP 403: Forbidden",
+      "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+      "failure_class": "vantage_shaped",
       "type": "stream_verification_error"
     },
     {
@@ -218,10 +220,10 @@
       "category": "today_match",
       "verification_status": "failed",
       "verification_mode": "global",
-      "http_status": 404,
-      "verification_error": "HTTP 404: Not Found",
+      "http_status": 403,
+      "verification_error": "HTTP 403: Forbidden",
       "url": "https://r.e.blueonline.tv/l/tvsmart/live/eds/Eleven_Sport_1/DHD/Manifest.mpd",
-      "failure_class": "permanent",
+      "failure_class": "vantage_shaped",
       "type": "stream_verification_error"
     },
     {
@@ -788,18 +790,6 @@
       "type": "stream_verification_error"
     },
     {
-      "id": "adelaide-strikers-women-vs-hobart-hurricanes-women",
-      "name": "Adelaide Strikers Women Vs Hobart Hurricanes Women",
-      "source_id": "sayanpal-fancode-mirror",
-      "source_pipeline": "today_match",
-      "category": "today_match",
-      "verification_status": "failed",
-      "verification_mode": "same_run_cloud_second_pass",
-      "verification_error": "Stream URL is empty",
-      "failure_class": "unplayable_body",
-      "type": "stream_verification_error"
-    },
-    {
       "id": "asian-games",
       "name": "ASIAN GAMES",
       "source_id": "sm-sports-data",
@@ -1178,7 +1168,7 @@
       "verification_mode": "global",
       "http_status": 403,
       "verification_error": "HTTP 403: Forbidden",
-      "url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
+      "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
       "failure_class": "vantage_shaped",
       "type": "stream_verification_error"
     },
@@ -1569,6 +1559,20 @@
       "type": "stream_verification_error"
     },
     {
+      "id": "australia-vs-england",
+      "name": "Australia Vs England",
+      "source_id": "sm-sports-data",
+      "source_pipeline": "upcoming",
+      "category": "upcoming",
+      "verification_status": "failed",
+      "verification_mode": "global",
+      "http_status": 403,
+      "verification_error": "HTTP 403: Forbidden",
+      "url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
+      "failure_class": "vantage_shaped",
+      "type": "stream_verification_error"
+    },
+    {
       "id": "bkfc",
       "name": "BKFC",
       "source_id": "sm-sports-data",
@@ -1626,6 +1630,21 @@
       "type": "stream_verification_error"
     },
     {
+      "id": "adelaide-strikers-women-vs-hobart-hurricanes-women",
+      "name": "Adelaide Strikers Women Vs Hobart Hurricanes Women",
+      "source_id": "sm-sports-data",
+      "source_pipeline": "today_match",
+      "category": "today_match",
+      "verification_status": "failed",
+      "verification_mode": "same_run_player_gate",
+      "verification_note": "Retained in verification reports but hidden from Click TV: neither the browser-style direct retry nor the configured proxy proved playable media in this run.",
+      "http_status": 403,
+      "verification_error": "HTTP 403: Forbidden",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4250426_english_hls_755ab186bb6096_1ta-di_h264/index.m3u8",
+      "failure_class": "vantage_shaped",
+      "type": "stream_verification_error"
+    },
+    {
       "id": "asian-games",
       "name": "ASIAN GAMES",
       "source_id": "sm-sports-data",
@@ -1646,13 +1665,12 @@
       "source_pipeline": "today_match",
       "category": "today_match",
       "verification_status": "failed",
-      "verification_mode": "global",
-      "http_status": 260,
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "verification_error": "Stream verification failed",
+      "verification_mode": "same_run_player_gate",
+      "verification_note": "Retained in verification reports but hidden from Click TV: neither the browser-style direct retry nor the configured proxy proved playable media in this run.",
+      "http_status": 403,
+      "verification_error": "HTTP 403: Forbidden",
       "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csoafsmhaj/out/v1/5871a11b7dc04e48851c91b007c4cca0/cenc.mpd",
-      "failure_class": "unknown",
+      "failure_class": "vantage_shaped",
       "type": "stream_verification_error"
     },
     {
@@ -1899,21 +1917,6 @@
       "type": "stream_verification_error"
     },
     {
-      "id": "australia-vs-england",
-      "name": "Australia Vs England",
-      "source_id": "sm-sports-data",
-      "source_pipeline": "upcoming",
-      "category": "upcoming",
-      "verification_status": "failed",
-      "verification_mode": "same_run_player_gate",
-      "verification_note": "Retained in verification reports but hidden from Click TV: neither the browser-style direct retry nor the configured proxy proved playable media in this run.",
-      "http_status": 403,
-      "verification_error": "HTTP 403: Forbidden",
-      "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/u2edccnzno/out/v1/cd3ccce21dcf49b386b83b4ec4d4be78/cenc.mpd",
-      "failure_class": "vantage_shaped",
-      "type": "stream_verification_error"
-    },
-    {
       "id": "smackdown",
       "name": "SmackDown",
       "source_id": "sm-sports-data",
@@ -1935,10 +1938,22 @@
       "category": "upcoming",
       "verification_status": "failed",
       "verification_mode": "global",
-      "http_status": 404,
-      "verification_error": "HTTP 404: Not Found",
+      "http_status": 403,
+      "verification_error": "HTTP 403: Forbidden",
       "url": "https://dai.google.com/linear/hls/event/yaROyE-bScOVYZWWXQoBdQ/master.m3u8",
-      "failure_class": "permanent",
+      "failure_class": "vantage_shaped",
+      "type": "stream_verification_error"
+    },
+    {
+      "id": "adelaide-strikers-women-vs-hobart-hurricanes-women",
+      "name": "Adelaide Strikers Women vs Hobart Hurricanes Women",
+      "source_id": "srhady-willow-event",
+      "source_pipeline": "today_match",
+      "category": "today_match",
+      "verification_status": "failed",
+      "verification_mode": "same_run_cloud_second_pass",
+      "verification_error": "Stream URL is empty",
+      "failure_class": "unplayable_body",
       "type": "stream_verification_error"
     },
     {
@@ -2042,6 +2057,21 @@
       "type": "stream_verification_error"
     },
     {
+      "id": "australia-vs-england",
+      "name": "Australia Vs England",
+      "source_id": "sm-sports-data",
+      "source_pipeline": "upcoming",
+      "category": "upcoming",
+      "verification_status": "failed",
+      "verification_mode": "same_run_player_gate",
+      "verification_note": "Retained in verification reports but hidden from Click TV: neither the browser-style direct retry nor the configured proxy proved playable media in this run.",
+      "http_status": 403,
+      "verification_error": "HTTP 403: Forbidden",
+      "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/u2edccnzno/out/v1/cd3ccce21dcf49b386b83b4ec4d4be78/cenc.mpd",
+      "failure_class": "vantage_shaped",
+      "type": "stream_verification_error"
+    },
+    {
       "id": "dynamite",
       "name": "DYNAMITE",
       "source_id": "sm-sports-data",
@@ -2067,6 +2097,18 @@
       "verification_error": "Request timed out",
       "url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
       "failure_class": "transient",
+      "type": "stream_verification_error"
+    },
+    {
+      "id": "adelaide-strikers-women-vs-hobart-hurricanes-women",
+      "name": "Adelaide Strikers Women Vs Hobart Hurricanes Women",
+      "source_id": "sayanpal-fancode-mirror",
+      "source_pipeline": "today_match",
+      "category": "today_match",
+      "verification_status": "failed",
+      "verification_mode": "same_run_cloud_second_pass",
+      "verification_error": "Stream URL is empty",
+      "failure_class": "unplayable_body",
       "type": "stream_verification_error"
     },
     {
