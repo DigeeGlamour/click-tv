@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:44:24.988951+00:00",
+  "generated_at": "2026-11-29T10:04:26.732940+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,12 +12,15 @@
       "requests_ok": 6,
       "fixtures": 1511,
       "unknown_statuses": [
+        "10|HT",
         "133|Stumps - day 2",
         "134|Stumps - day 3",
-        "2|13'",
-        "2|29'",
+        "2|1'",
+        "2|33'",
+        "2|4'",
+        "2|5'",
         "3|54'",
-        "3|55'"
+        "3|76'"
       ],
       "attempts": [
         {
@@ -65,7 +68,7 @@
       "state": "ok",
       "requests": 6,
       "requests_ok": 6,
-      "fixtures": 499,
+      "fixtures": 493,
       "unknown_statuses": [],
       "attempts": [
         {
@@ -96,7 +99,7 @@
           "sport": "football",
           "date": "2026-11-29",
           "result": "ok",
-          "fixtures": 151
+          "fixtures": 145
         },
         {
           "sport": "football",
@@ -113,8 +116,8 @@
     "upcoming": 45,
     "fixtures": 51,
     "verdicts": {
-      "CONFLICT": 2,
       "VERIFIED": 24,
+      "CONFLICT": 2,
       "UNVERIFIED": 25
     },
     "verified": 24,
@@ -132,12 +135,11 @@
       }
     },
     "matched_by_two_independent_authorities": 22,
-    "authority_agreements": 21,
-    "authority_disagreements": 1,
-    "card_status_conflicts": 1,
+    "authority_agreements": 22,
+    "authority_disagreements": 0,
+    "card_status_conflicts": 2,
     "conflict_reason_counts": {
-      "authorities disagree": 1,
-      "card says LIVE, authority says UPCOMING": 1
+      "card says LIVE, authority says UPCOMING": 2
     },
     "identity_near_misses": 8,
     "independent_authority_count_distribution": {
@@ -147,12 +149,15 @@
     },
     "unknown_authority_statuses": {
       "livescore": [
+        "10|HT",
         "133|Stumps - day 2",
         "134|Stumps - day 3",
-        "2|13'",
-        "2|29'",
+        "2|1'",
+        "2|33'",
+        "2|4'",
+        "2|5'",
         "3|54'",
-        "3|55'"
+        "3|76'"
       ],
       "espn-header": []
     }
@@ -259,17 +264,17 @@
           "competition_id": "24273",
           "kickoff": "2026-11-29T08:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
+          "status_raw": "Live",
+          "status_code": "Live",
+          "status": "LIVE",
           "sport": "cricket",
           "round": "4th T20I (D/N)",
           "format": "T20",
           "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "Live",
+          "espn_status_description": "Live",
           "espn_completed": null,
           "espn_end_date_raw": "2026-11-30T23:59:00Z",
           "authority_uid": "s:200~e:1528709~c:1528709"
@@ -289,8 +294,8 @@
           "competition_id": "24880",
           "kickoff": "2026-11-29T08:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Play in progress",
-          "status_code": "33",
+          "status_raw": "Between innings",
+          "status_code": "157",
           "status": "LIVE",
           "sport": "cricket",
           "round": "4th T20I",
@@ -305,12 +310,10 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [
-        "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
-      ],
-      "authority_agreement": "DISAGREE",
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
       "card_status_conflict": false,
-      "verdict": "CONFLICT",
+      "verdict": "VERIFIED",
       "tab": "today_match"
     },
     {
@@ -319,9 +322,9 @@
       "name": "Sri Lanka A Vs Pakistan A",
       "competition": "Asia Cup Rising Stars",
       "kickoff": "2026-11-29T10:00:00+00:00",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
+      "card_status_normalized": "LIVE",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
@@ -373,10 +376,12 @@
       "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -384,7 +389,7 @@
       "card_id": "abu-dhabi-knight-riders-vs-sharjah-warriorz",
       "name": "Abu Dhabi Knight Riders vs Sharjah Warriorz",
       "competition": "International League T20 2026 - 11th Match",
-      "kickoff": "2026-11-29T09:44:24+00:00",
+      "kickoff": "2026-11-29T10:04:26+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -415,7 +420,7 @@
           "competition": "International League T20",
           "competition_id": "20921",
           "kickoff": "2026-11-29T10:00:00+00:00",
-          "kickoff_delta_minutes": 15.6,
+          "kickoff_delta_minutes": -4.4,
           "status_raw": "Scheduled",
           "status_code": "Scheduled",
           "status": "UPCOMING",
