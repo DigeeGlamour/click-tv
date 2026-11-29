@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:05:16.494367+00:00",
+  "generated_at": "2026-11-29T08:24:48.009214+00:00",
   "today_match_count": 5,
   "upcoming_count": 45,
   "today_missing_logo": [],
@@ -15,7 +15,7 @@
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 221,
+  "provider_fixture": 223,
   "provider_rejected": 175,
   "provider_rejected_reasons": {
     "provider_dead_status": 147,
@@ -595,8 +595,8 @@
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 221,
-    "discarded": 77,
+    "total": 223,
+    "discarded": 78,
     "examples": [
       {
         "name": "LIVE BMW Australian PGA Championship Day 4",
@@ -605,6 +605,14 @@
         "sport_type": "",
         "reason": "golf gazetteer",
         "evidence": "pga"
+      },
+      {
+        "name": "Nov 29 PTT Barcelona",
+        "source": "srhady-primevideo-sports",
+        "competition": "",
+        "sport_type": "",
+        "reason": "table tennis / pickleball gazetteer",
+        "evidence": "ptt"
       },
       {
         "name": "Nov 29 PTT Gyor",
@@ -1069,14 +1077,6 @@
         "sport_type": "",
         "reason": "league map: motorsport",
         "evidence": "MotoGP"
-      },
-      {
-        "name": "SmackDown",
-        "source": "sm-sports-data",
-        "competition": "Friday Night SmackDown",
-        "sport_type": "",
-        "reason": "wrestling / mma / boxing gazetteer",
-        "evidence": "wwe"
       }
     ]
   },
@@ -1086,30 +1086,18 @@
     "pending_confirmation": 0,
     "live": 0,
     "recorded": 24,
-    "conflict": 1,
+    "conflict": 2,
     "unmatched": 22,
-    "start_window": 1,
-    "start_window_fixtures": [
-      {
-        "id": "australia-vs-england",
-        "name": "Australia Vs England",
-        "claimed": "LIVE_NOW",
-        "now_says": "STARTING_SOON",
-        "conflict": "a source called this LIVE_NOW while ESPN/LiveScore and our own schedule both put kickoff 10 minute(s) away",
-        "upstream_families": [
-          "ESPN",
-          "LiveScore"
-        ]
-      }
-    ],
+    "start_window": 0,
+    "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "UPCOMING": 25
+      "UPCOMING": 24
     },
     "by_confidence": {
-      "CONFLICT": 1,
-      "HIGH": 22,
+      "CONFLICT": 2,
+      "HIGH": 21,
       "LOW": 3
     },
     "applied_fixtures": [],
@@ -1123,6 +1111,16 @@
           "ESPN",
           "LiveScore"
         ]
+      },
+      {
+        "name": "Australia Vs England",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1528709); LiveScore livescore=Play in progress (33, event 1757844)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
       }
     ]
   },
@@ -1130,25 +1128,32 @@
     "applied": 0,
     "pending_confirmation": 0,
     "live": 0,
-    "recorded": 1,
-    "conflict": 1,
+    "recorded": 0,
+    "conflict": 2,
     "unmatched": 2,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
-    "by_status": {
-      "UPCOMING": 1
-    },
+    "by_status": {},
     "by_confidence": {
-      "CONFLICT": 1,
-      "HIGH": 1
+      "CONFLICT": 2
     },
     "applied_fixtures": [],
     "conflicts": [
       {
         "name": "Adelaide Strikers Women Vs Hobart Hurricanes Women",
         "reason": "independent authorities disagree: ESPN espn-header=Live (Live, event 1543983); LiveScore livescore=FT (6, event 1813038)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      },
+      {
+        "name": "Australia Vs England",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1528709); LiveScore livescore=Play in progress (33, event 1757844)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -1175,14 +1180,15 @@
     "released_stale": 0,
     "released_unscheduled_expired": 0,
     "released_exhausted": 0,
-    "probe_alive": 2,
-    "probe_dead": 0,
+    "probe_alive": 1,
+    "probe_dead": 1,
     "probe_inconclusive": 0,
-    "end_pending": 0,
+    "end_pending": 1,
     "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
-      "LIVE": 2
+      "END_PENDING": 1,
+      "LIVE": 1
     },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
@@ -1235,7 +1241,7 @@
     "poster_filled": 1,
     "badge_filled": 64,
     "badge_used_as_logo": 1,
-    "cache_hits": 31,
+    "cache_hits": 32,
     "cached_entries": 1971,
     "provider": {
       "requests": 12,
@@ -1243,7 +1249,7 @@
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 7,
+      "skipped_rate_limited": 5,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -1517,10 +1523,10 @@
     "wrongly_refused": []
   },
   "sport_pipeline": {
-    "raw_events": 396,
+    "raw_events": 398,
     "cricket_kept": 19,
     "football_kept": 29,
-    "other_discarded": 77,
+    "other_discarded": 78,
     "unresolved": 5,
     "today_final": 5,
     "upcoming_final": 45,
@@ -1552,40 +1558,40 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 0,
+      "provider_or_authority": 1,
       "estimate": 0,
-      "none": 5
+      "none": 4
     }
   },
   "fixture_stream_health": {
     "fixtures": 59,
     "published_fixtures": 50,
-    "fixtures_with_verified_stream": 9,
-    "fixtures_with_zero_verified": 50,
+    "fixtures_with_verified_stream": 8,
+    "fixtures_with_zero_verified": 51,
     "published_without_stream": 45,
     "fallback_available": 3,
     "targeted_fixtures": 3,
     "targeted_attempts": 9,
     "fixtures_with_a_first_link_time": 2,
-    "candidate_routes": 89,
+    "candidate_routes": 90,
     "verified_routes": 54,
-    "failed_routes": 35,
+    "failed_routes": 36,
     "fixtures_touched_by_a_route_failure": 11,
-    "fixtures_left_with_nothing": 4,
+    "fixtures_left_with_nothing": 5,
     "distinct_failure_codes": 4,
-    "unrecognised_candidate_groups": 54,
-    "unrecognised_failed_routes": 124
+    "unrecognised_candidate_groups": 55,
+    "unrecognised_failed_routes": 126
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
     "fixtures": 50,
-    "verified": 25,
+    "verified": 24,
     "partial_authority": 0,
     "unverified": 24,
-    "conflict": 1,
+    "conflict": 2,
     "matched_by_two_independent_authorities": 23,
-    "authority_agreements": 22,
-    "authority_disagreements": 1,
+    "authority_agreements": 21,
+    "authority_disagreements": 2,
     "card_status_conflicts": 0,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
