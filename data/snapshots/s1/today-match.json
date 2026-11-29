@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-11-29T21:28:08.313532+00:00",
+  "updated_at": "2026-11-29T21:44:58.523826+00:00",
   "count": 15,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -259,7 +259,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 4,
+      "carried_forward_misses": 5,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-11-29T20:44:59.463415+00:00"
     },
@@ -332,7 +332,7 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 11,
+      "carried_forward_misses": 12,
       "carried_forward_reason": "still live: authority_live",
       "carried_forward_first_missed_at": "2026-11-29T18:24:45.482876+00:00"
     },
@@ -551,7 +551,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 8,
+      "carried_forward_misses": 9,
       "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-11-29T19:24:47.108336+00:00",
       "authority_near_misses": [
@@ -685,16 +685,20 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_5c574e9a0a7a212abf75048699732608",
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 8,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-11-29T19:24:47.108336+00:00"
+      "carried_forward_misses": 9,
+      "carried_forward_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-11-29T19:24:47.108336+00:00",
+      "end_pending": true,
+      "end_pending_confirmations": 9,
+      "ended_seen_at": "2026-11-29T21:44:53.489353+00:00",
+      "lifecycle_end_basis": "estimate"
     },
     {
       "id": "bayer-04-leverkusen-vs-borussia-dortmund",
@@ -1029,7 +1033,15 @@
         "headers": [],
         "query_parameters": [],
         "drm": true
-      }
+      },
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-11-29T21:44:53.489353+00:00"
     },
     {
       "id": "usm-alger-vs-as-real-bamako",
@@ -1136,22 +1148,38 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=63' (STATUS_SECOND_HALF, event 401932107)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401932107)",
         "LiveScore livescore=FT (6, event 1912809)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=63' (STATUS_SECOND_HALF, event 401932107); LiveScore livescore=FT (6, event 1912809)",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/1183km1791908482.png",
-      "playback_id": "ctv_e3220aa600fc9fc926c5ab6c7303bf1f"
+      "playback_id": "ctv_ddb1271e190253c5ec138389309708cf",
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "401932107",
+        "livescore": "1912809"
+      },
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-11-29T21:44:22.078786+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-11-29T22:04:22.078786+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-11-29T21:44:53.489353+00:00",
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-11-29T21:44:53.489353+00:00"
     },
     {
       "id": "coritiba-vs-flamengo",
@@ -1258,34 +1286,41 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=57' (STATUS_SECOND_HALF, event 401841333)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401841333)",
         "LiveScore livescore=FT (6, event 1708778)"
       ],
-      "authority_independent_count": 1,
+      "authority_independent_count": 2,
       "authority_event_ids": {
-        "espn-header": "401841333"
+        "espn-header": "401841333",
+        "livescore": "1708778"
       },
-      "authority_status": "LIVE",
+      "authority_status": "FINISHED",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ywwsyu1473538050.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/syptwx1473538074.png",
       "playback_id": "ctv_7d9a1fd132ec0886ae6c70f05728b3ac",
-      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_reason": "finished, holding for the post-match grace",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 4,
-      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_misses": 5,
+      "carried_forward_reason": "finished, holding for the post-match grace",
       "carried_forward_first_missed_at": "2026-11-29T20:44:59.463415+00:00",
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=57' (STATUS_SECOND_HALF, event 401841333); LiveScore livescore=FT (6, event 1708778)"
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-11-29T21:44:22.078786+00:00",
+      "authority_remove_after": "2026-11-29T22:04:22.078786+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-11-29T21:44:53.489353+00:00"
     },
     {
       "id": "vitória-vs-santos",
@@ -1461,19 +1496,18 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=60' (STATUS_SECOND_HALF, event 401841332)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401841332)",
         "LiveScore livescore=FT (6, event 1708783)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=60' (STATUS_SECOND_HALF, event 401841332); LiveScore livescore=FT (6, event 1708783)",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/tysrrx1473538156.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/j8xk9g1679447486.png",
       "playback_id": "ctv_1b649454a2f2b917d435b367fe3a1901",
@@ -1483,7 +1517,24 @@
         "headers": [],
         "query_parameters": [],
         "drm": true
-      }
+      },
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "401841332",
+        "livescore": "1708783"
+      },
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-11-29T21:44:22.078786+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-11-29T22:04:22.078786+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-11-29T21:44:53.489353+00:00",
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-11-29T21:44:53.489353+00:00"
     },
     {
       "id": "como-vs-juventus",
@@ -1582,14 +1633,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "host": "hls-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
+          "playback_id": "ctv_ac3792e29cacb02687085875e0fd2294",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1611,14 +1662,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "hls-ott.bia-cf.live.pv-cdn.net",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_ac3792e29cacb02687085875e0fd2294",
+          "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1719,19 +1770,6 @@
               "id": "como-vs-juventus--prime-video--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_c2976ef28b75526dffdfcc0a",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "como-vs-juventus--prime-video--2",
-              "role": "backup",
-              "playback_type": "native",
               "variant_key": "sv_0e638de706138f746f0f4bb0",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
@@ -1742,14 +1780,27 @@
               "stream_type": "dash"
             },
             {
-              "id": "como-vs-juventus--prime-video--3",
+              "id": "como-vs-juventus--prime-video--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_b9a4754dd8779c45821c460d",
+              "variant_key": "sv_5458cc437e60a57ab38df02d",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
+              "playback_id": "ctv_ac3792e29cacb02687085875e0fd2294",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "como-vs-juventus--prime-video--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_c2976ef28b75526dffdfcc0a",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1758,11 +1809,11 @@
               "id": "como-vs-juventus--prime-video--4",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_5458cc437e60a57ab38df02d",
+              "variant_key": "sv_b9a4754dd8779c45821c460d",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_ac3792e29cacb02687085875e0fd2294",
+              "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1835,7 +1886,7 @@
       "resolution_height": 1080,
       "start_time": "2026-11-29T19:45:00+00:00",
       "start_at": "2026-11-29T19:45:00+00:00",
-      "end_time": "2026-11-29T22:24:17+00:00",
+      "end_time": "2026-11-29T22:44:22+00:00",
       "end_time_source": "assumed",
       "competition": "Italian Serie A",
       "fixture_id": "provider:como-vs-juventus|serie a|2026-11-29",
@@ -1850,19 +1901,17 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=37' (STATUS_FIRST_HALF, event 401874994)"
+        "ESPN espn-header=61' (STATUS_IN_PROGRESS, event 401874994)",
+        "LiveScore livescore=FT (6, event 1785415)"
       ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401874994"
-      },
-      "authority_status": "LIVE",
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=61' (STATUS_IN_PROGRESS, event 401874994); LiveScore livescore=FT (6, event 1785415)",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/02x81t1627405841.png",
@@ -1970,7 +2019,7 @@
       "resolution_height": 1080,
       "start_time": "2026-11-29T19:45:00+00:00",
       "start_at": "2026-11-29T19:45:00+00:00",
-      "end_time": "2026-11-29T22:24:17+00:00",
+      "end_time": "2026-11-29T22:44:22+00:00",
       "end_time_source": "assumed",
       "competition": "Ligue 1",
       "fixture_id": "provider:olympique-lyonnais-vs-as-monaco|ligue 1|2026-11-29",
@@ -1995,6 +2044,184 @@
         "query_parameters": [],
         "drm": true
       }
+    },
+    {
+      "id": "real-sociedad-vs-sevilla",
+      "name": "Real Sociedad Vs Sevilla",
+      "primary_stream_key": "6ec09404f45ca94d916108c1845bb5012e7391290f5b0b7fa58f85e7e6142d0a",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/2824/image",
+      "category": "today_match",
+      "url": "https://chatgpt.hereisman.net/playlist/61463/load-playlist",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "media",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 2,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "url": "https://www.rtmpcdn.com/live/8830adc6-de78-465b-8d6f-f9b675d22f6c.m3u8",
+          "header_profile": "android_tv",
+          "proxy_mode": "direct_first",
+          "stream_type": "hls",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "www.rtmpcdn.com",
+          "playback_id": "ctv_9a942ad1ee1ceb41c10704111efa3fc9"
+        }
+      ],
+      "channels": [
+        {
+          "id": "real-sociedad-vs-sevilla--server",
+          "name": "SERVER",
+          "normalized_name": "server",
+          "logo": "https://img.sofascore.com/api/v1/team/2824/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "real-sociedad-vs-sevilla--server--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "real-sociedad-vs-sevilla--server--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_4fa79767ea9f1a912b0ded98",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_3a06c93a23a6e28caae97ac6c008b19c",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "media"
+            }
+          ]
+        },
+        {
+          "id": "real-sociedad-vs-sevilla--stream",
+          "name": "STREAM",
+          "normalized_name": "stream",
+          "logo": "https://img.sofascore.com/api/v1/team/2824/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "real-sociedad-vs-sevilla--stream--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "real-sociedad-vs-sevilla--stream--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_49a15fd02b8a6bf381ae52fc",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_9a942ad1ee1ceb41c10704111efa3fc9",
+              "stream_type": "hls"
+            }
+          ]
+        }
+      ],
+      "channel_count": 2,
+      "default_channel_id": "real-sociedad-vs-sevilla--server",
+      "channel_stats": {
+        "streams_in": 2,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 2,
+        "variants": 2,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data",
+        "sm-fancode",
+        "vk1817-fancode-mirror"
+      ],
+      "resolution": "HD",
+      "resolution_height": 720,
+      "start_time": "2026-11-29T20:00:00+00:00",
+      "start_at": "2026-11-29T20:00:00+00:00",
+      "end_time": "2026-11-29T22:44:22+00:00",
+      "end_time_source": "assumed",
+      "competition": "LaLiga",
+      "fixture_id": "provider:real-sociedad-vs-sevilla|laliga|2026-11-29",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "source_start_time": "2026-11-29T20:00:00+00:00",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "league map",
+      "sport_class_evidence": "LaLiga",
+      "authority_end_status": "LIVE",
+      "authority_end_confidence": "LOW",
+      "authority_end_families": [
+        "ESPN"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=HT (STATUS_HALFTIME, event 401882788)"
+      ],
+      "authority_independent_count": 1,
+      "authority_event_ids": {
+        "espn-header": "401882788"
+      },
+      "authority_status": "LIVE",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vptvpr1473502986.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vpsqqx1473502977.png",
+      "playback_id": "ctv_3a06c93a23a6e28caae97ac6c008b19c"
     },
     {
       "id": "almería-vs-sporting-gijón",
@@ -2089,8 +2316,8 @@
       "resolution_height": 1080,
       "start_time": "2026-11-29T20:00:00+00:00",
       "start_at": "2026-11-29T20:00:00+00:00",
-      "end_time": "2026-11-29T22:30:00+00:00",
-      "end_time_source": "sport",
+      "end_time": "2026-11-29T22:44:22+00:00",
+      "end_time_source": "assumed",
       "competition": "LaLiga 2",
       "fixture_id": "provider:almería-vs-sporting-gijón|laliga 2|2026-11-29",
       "status": "LIVE_NOW",
@@ -2110,7 +2337,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=23' (STATUS_FIRST_HALF, event 401883106)"
+        "ESPN espn-header=46' (STATUS_SECOND_HALF, event 401883106)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -2127,94 +2354,6 @@
         "query_parameters": [],
         "drm": true
       }
-    },
-    {
-      "id": "real-sociedad-vs-sevilla-fc",
-      "name": "Real Sociedad vs Sevilla FC",
-      "primary_stream_key": "",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://r2.thesportsdb.com/images/media/event/poster/q8ybx41774792828.jpg",
-      "category": "today_match",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "media",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "none",
-      "verification_status": "metadata_only",
-      "verification_badge": "",
-      "verified": false,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "upcoming",
-      "content_kind": "event",
-      "routing_reason": "schedule_status_routing",
-      "source_id": "sm-fancode",
-      "metadata_only": true,
-      "available_link_count": 0,
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 0,
-        "variants": 0,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-fancode",
-          "source_name": "SM FanCode Auto Update",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json"
-        },
-        {
-          "source_id": "vk1817-fancode-mirror",
-          "source_name": "FanCode Auto Update (Vk1817)",
-          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
-        }
-      ],
-      "source_ids": [
-        "sm-fancode",
-        "vk1817-fancode-mirror"
-      ],
-      "start_time": "2026-11-29T20:00:00+00:00",
-      "start_at": "2026-11-29T20:00:00+00:00",
-      "end_time": "2026-11-29T22:30:00+00:00",
-      "end_time_source": "sport",
-      "competition": "LALIGA 2026-27",
-      "fixture_id": "provider:real-sociedad-vs-sevilla-fc|laliga 2026 27|2026-11-29",
-      "status": "LINK_UPDATING",
-      "original_status": "UPCOMING",
-      "schedule_status": "LINK_UPDATING",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
-      "source_start_time": "2026-11-29T20:00:00+00:00",
-      "time_verification": "provider_feed",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "league map",
-      "sport_class_evidence": "LALIGA",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
-      "authority_end_families": [
-        "ESPN"
-      ],
-      "authority_end_evidence": [
-        "ESPN espn-header=21' (STATUS_FIRST_HALF, event 401882788)"
-      ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401882788"
-      },
-      "authority_status": "LIVE",
-      "allow_without_stream": true,
-      "route_failed_while_live": true,
-      "event_type": "today_match",
-      "routing_changed_from": "upcoming",
-      "lifecycle_state": "LIVE",
-      "provider_poster_url": "https://r2.thesportsdb.com/images/media/event/poster/q8ybx41774792828.jpg",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vptvpr1473502986.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vpsqqx1473502977.png"
     },
     {
       "id": "corinthians-vs-grêmio",
@@ -2279,19 +2418,16 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
       "authority_end_status": "UPCOMING",
-      "authority_end_confidence": "HIGH",
+      "authority_end_confidence": "LOW",
       "authority_end_families": [
-        "ESPN",
-        "LiveScore"
+        "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401841334)",
-        "LiveScore livescore=NS (1, event 1708762)"
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401841334)"
       ],
-      "authority_independent_count": 2,
+      "authority_independent_count": 1,
       "authority_event_ids": {
-        "espn-header": "401841334",
-        "livescore": "1708762"
+        "espn-header": "401841334"
       },
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
@@ -2303,14 +2439,14 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 1,
+      "carried_forward_misses": 2,
       "carried_forward_reason": "still live: authority_live",
       "carried_forward_first_missed_at": "2026-11-29T21:24:47.330908+00:00"
     },
     {
       "id": "internacional-vs-red-bull-bragantino",
       "name": "Internacional Vs Red Bull Bragantino",
-      "primary_stream_key": "e238f787b0c9b1b34e3aed1d4a2e9111fdbed5772425ddf3938e9f18843d5c18",
+      "primary_stream_key": "cb610095e16ce7fff98fd1710539163892059cafac2a7c7c6e665af4c7d11187",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://img.sofascore.com/api/v1/team/1966/image",
@@ -2318,7 +2454,138 @@
       "header_profile": "android_chrome",
       "proxy_mode": "proxy_only",
       "stream_type": "dash",
-      "requires_headers": true,
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "internacional-vs-red-bull-bragantino--iptv",
+          "name": "IPTV",
+          "normalized_name": "iptv",
+          "logo": "https://img.sofascore.com/api/v1/team/1966/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "internacional-vs-red-bull-bragantino--iptv--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "internacional-vs-red-bull-bragantino--iptv--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_7f6ea82790e1ea833f18610e",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_f4f137f43fe4169b51be7adc1c09f300",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "internacional-vs-red-bull-bragantino--iptv",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-11-29T21:30:00+00:00",
+      "start_at": "2026-11-29T21:30:00+00:00",
+      "end_time": "2026-11-30T00:00:00+00:00",
+      "end_time_source": "sport",
+      "competition": "Campeonato Brasileiro Série A",
+      "fixture_id": "provider:internacional-vs-red-bull-bragantino|campeonato brasileiro s rie a|2026-11-29",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "source_start_time": "2026-11-29T21:30:00+00:00",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "authority_end_status": "UPCOMING",
+      "authority_end_confidence": "LOW",
+      "authority_end_families": [
+        "ESPN"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401841331)"
+      ],
+      "authority_independent_count": 1,
+      "authority_event_ids": {
+        "espn-header": "401841331"
+      },
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_f4f137f43fe4169b51be7adc1c09f300",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
+    },
+    {
+      "id": "mirassol-vs-athletico",
+      "name": "Mirassol Vs Athletico",
+      "primary_stream_key": "441d504074c8f30c6ff347a5f42aa72e1a53200287f1873032220976e5adbd32",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/21982/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
       "inherit_manifest_query": false,
       "verification_mode": "global",
       "verification_status": "verified_global",
@@ -2353,7 +2620,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_81f709fed523409856984e9fe5a73537",
+          "playback_id": "ctv_46a83b93dd267eaa1fa9896deaa48976",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -2365,17 +2632,17 @@
       ],
       "channels": [
         {
-          "id": "internacional-vs-red-bull-bragantino--premiere2",
-          "name": "PREMIERE2",
-          "normalized_name": "premiere2",
-          "logo": "https://img.sofascore.com/api/v1/team/1966/image",
+          "id": "mirassol-vs-athletico--iptv",
+          "name": "IPTV",
+          "normalized_name": "iptv",
+          "logo": "https://img.sofascore.com/api/v1/team/21982/image",
           "name_confidence": "explicit",
           "name_source": "channel_name",
           "provider": "sm-sports-data",
           "source_ids": [
             "sm-sports-data"
           ],
-          "primary_stream_id": "internacional-vs-red-bull-bragantino--premiere2--1",
+          "primary_stream_id": "mirassol-vs-athletico--iptv--1",
           "stream_count": 1,
           "backup_count": 0,
           "verified": true,
@@ -2386,153 +2653,20 @@
           "renderer": "native",
           "streams": [
             {
-              "id": "internacional-vs-red-bull-bragantino--premiere2--1",
+              "id": "mirassol-vs-athletico--iptv--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_24a2a419a4a73368cef75f4b",
+              "variant_key": "sv_9b757d431c6f11bc5d5dfb0b",
               "provider": "sm-sports-data",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_39cbda4c7e79a02e4f41308c09c15d68",
+              "playback_id": "ctv_105845ba53eec8e93ba331a8db9eff94",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
             }
           ]
         },
-        {
-          "id": "internacional-vs-red-bull-bragantino--iptv",
-          "name": "IPTV",
-          "normalized_name": "iptv",
-          "logo": "https://img.sofascore.com/api/v1/team/1966/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "internacional-vs-red-bull-bragantino--iptv--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "internacional-vs-red-bull-bragantino--iptv--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_fc6ce5a5784ee6bb29546c10",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_81f709fed523409856984e9fe5a73537",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 2,
-      "default_channel_id": "internacional-vs-red-bull-bragantino--premiere2",
-      "channel_stats": {
-        "streams_in": 2,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 2,
-        "variants": 2,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-11-29T21:30:00+00:00",
-      "start_at": "2026-11-29T21:30:00+00:00",
-      "end_time": "2026-11-30T00:00:00+00:00",
-      "end_time_source": "sport",
-      "competition": "Campeonato Brasileiro Série A",
-      "fixture_id": "provider:internacional-vs-red-bull-bragantino|campeonato brasileiro s rie a|2026-11-29",
-      "status": "STARTING_SOON",
-      "original_status": "LIVE",
-      "schedule_status": "STARTING_SOON",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "source_start_time": "2026-11-29T21:30:00+00:00",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
-      "authority_end_confidence": "LOW",
-      "authority_end_families": [
-        "ESPN"
-      ],
-      "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401841331)"
-      ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401841331"
-      },
-      "start_window_claimed": "LIVE_NOW",
-      "authority_start_conflict": "a source called this LIVE_NOW while ESPN and our own schedule both put kickoff 5 minute(s) away",
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_39cbda4c7e79a02e4f41308c09c15d68",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "mirassol-vs-athletico",
-      "name": "Mirassol Vs Athletico",
-      "primary_stream_key": "ff33b31dc6b7df18f79ff9ba421adff957a2e245a77896cbfc39efca2f6245a7",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/21982/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
         {
           "id": "mirassol-vs-athletico--premierer4",
           "name": "PREMIERER4",
@@ -2570,14 +2704,14 @@
           ]
         }
       ],
-      "channel_count": 1,
-      "default_channel_id": "mirassol-vs-athletico--premierer4",
+      "channel_count": 2,
+      "default_channel_id": "mirassol-vs-athletico--iptv",
       "channel_stats": {
-        "streams_in": 1,
+        "streams_in": 2,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
+        "channels": 2,
+        "variants": 2,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
@@ -2603,9 +2737,9 @@
       "end_time_source": "sport",
       "competition": "Campeonato Brasileiro Série A",
       "fixture_id": "provider:mirassol-vs-athletico|campeonato brasileiro s rie a|2026-11-29",
-      "status": "STARTING_SOON",
+      "status": "LIVE_NOW",
       "original_status": "LIVE",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "schedule_verified": true,
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "source_start_time": "2026-11-29T21:30:00+00:00",
@@ -2615,27 +2749,22 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
       "authority_end_status": "UPCOMING",
-      "authority_end_confidence": "HIGH",
+      "authority_end_confidence": "LOW",
       "authority_end_families": [
-        "ESPN",
-        "LiveScore"
+        "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401841330)",
-        "LiveScore livescore=NS (1, event 1708766)"
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401841330)"
       ],
-      "authority_independent_count": 2,
+      "authority_independent_count": 1,
       "authority_event_ids": {
-        "espn-header": "401841330",
-        "livescore": "1708766"
+        "espn-header": "401841330"
       },
-      "start_window_claimed": "LIVE_NOW",
-      "authority_start_conflict": "a source called this LIVE_NOW while ESPN/LiveScore and our own schedule both put kickoff 5 minute(s) away",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/pw8uo11765900737.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/irzu1u1554237406.png",
-      "playback_id": "ctv_46a83b93dd267eaa1fa9896deaa48976",
+      "playback_id": "ctv_105845ba53eec8e93ba331a8db9eff94",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
