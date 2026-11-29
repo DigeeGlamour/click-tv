@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:44:39.588674+00:00",
+  "generated_at": "2026-11-29T09:04:42.111844+00:00",
   "today_match_count": 4,
   "upcoming_count": 46,
   "today_missing_logo": [],
@@ -15,12 +15,12 @@
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 199,
-  "provider_rejected": 182,
+  "provider_fixture": 196,
+  "provider_rejected": 181,
   "provider_rejected_reasons": {
     "provider_dead_status": 152,
     "status_neither_live_nor_upcoming": 1,
-    "kickoff_missing_and_not_live": 2,
+    "kickoff_missing_and_not_live": 1,
     "upcoming_kickoff_already_passed": 27
   },
   "provider_rejected_by_source": {
@@ -41,9 +41,9 @@
       "total": 22,
       "status_neither_live_nor_upcoming": 1
     },
-    "srhady-primevideo-sports": {
-      "kickoff_missing_and_not_live": 2,
-      "total": 2
+    "srhady-willow-event": {
+      "kickoff_missing_and_not_live": 1,
+      "total": 1
     }
   },
   "provider_rejected_fixtures": [
@@ -592,15 +592,15 @@
   "unverified_suppressed": 0,
   "direct_channel_kept": 0,
   "direct_channel_unusable": 0,
-  "provider_rejected_fixtures_truncated": 41,
+  "provider_rejected_fixtures_truncated": 42,
   "streams_attached": 0,
   "fixtures_with_stream": 2,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 199,
-    "discarded": 71,
+    "total": 196,
+    "discarded": 72,
     "examples": [
       {
         "name": "MotoGP",
@@ -609,6 +609,14 @@
         "sport_type": "",
         "reason": "league map: motorsport",
         "evidence": "MotoGP"
+      },
+      {
+        "name": "MotoGP Valencia Grand Prix MotoGP Race",
+        "source": "srhady-primevideo-sports",
+        "competition": "",
+        "sport_type": "",
+        "reason": "governing body or race series",
+        "evidence": "motogp"
       },
       {
         "name": "Nov 29 PTT Barcelona",
@@ -636,7 +644,7 @@
       },
       {
         "name": "BOS vs NY",
-        "source": "sm-fancode, sportlive-fancode-backup, drmlive-fancode-mirror",
+        "source": "sm-fancode, sportlive-fancode-backup, vk1817-fancode-mirror,",
         "competition": "WTGL 2026",
         "sport_type": "",
         "reason": "golf gazetteer",
@@ -732,7 +740,7 @@
       },
       {
         "name": "NY vs DET",
-        "source": "sm-fancode, sportlive-fancode-backup, drmlive-fancode-mirror",
+        "source": "sm-fancode, sportlive-fancode-backup, vk1817-fancode-mirror,",
         "competition": "WTGL 2026",
         "sport_type": "",
         "reason": "golf gazetteer",
@@ -740,7 +748,7 @@
       },
       {
         "name": "Race Day vs Cheste (2026)",
-        "source": "sm-fancode, sportlive-fancode-backup, drmlive-fancode-mirror",
+        "source": "sm-fancode, vk1817-fancode-mirror",
         "competition": "MOTUL GRAND PRIX OF VALENCIA 2026",
         "sport_type": "",
         "reason": "league map: motorsport",
@@ -1020,7 +1028,7 @@
       },
       {
         "name": "SNOOKER",
-        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, drmliv",
+        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, vk1817",
         "competition": "UK Championship",
         "sport_type": "",
         "reason": "other gazetteer",
@@ -1073,44 +1081,66 @@
         "sport_type": "",
         "reason": "league map: motorsport",
         "evidence": "Formula 1"
-      },
-      {
-        "name": "SmackDown",
-        "source": "sm-sports-data",
-        "competition": "Friday Night SmackDown",
-        "sport_type": "",
-        "reason": "wrestling / mma / boxing gazetteer",
-        "evidence": "wwe"
       }
     ]
   },
   "reused_event_ids": 0,
   "authority_status": {
-    "applied": 0,
+    "applied": 1,
     "pending_confirmation": 0,
     "live": 0,
     "recorded": 24,
     "conflict": 1,
-    "unmatched": 23,
+    "unmatched": 22,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "UPCOMING": 24
+      "UPCOMING": 24,
+      "FINISHED": 1
     },
     "by_confidence": {
       "CONFLICT": 1,
-      "HIGH": 21,
+      "HIGH": 22,
       "LOW": 3
     },
-    "applied_fixtures": [],
+    "applied_fixtures": [
+      {
+        "name": "Adelaide Strikers Women vs Hobart Hurricanes Women",
+        "fixture_id": "provider:adelaide-strikers-vs-hobart-hurricanes-women|women big bash league 2026 40th|2026-11-29",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=Result (Result, event 1543983)",
+          "LiveScore livescore=FT (6, event 1813038)"
+        ],
+        "authority_finished_seen_at": "2026-11-29T09:04:15.859797+00:00",
+        "remove_after": "2026-11-29T09:24:15.859797+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": ""
+      }
+    ],
     "conflicts": [
       {
         "name": "Australia Vs England",
         "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1528709); LiveScore livescore=Play in progress (33, event 1757844)",
         "status": "",
         "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      },
+      {
+        "name": "Adelaide Strikers Women vs Hobart Hurricanes Women",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1123,7 +1153,7 @@
     "pending_confirmation": 0,
     "live": 0,
     "recorded": 0,
-    "conflict": 2,
+    "conflict": 1,
     "unmatched": 2,
     "start_window": 0,
     "start_window_fixtures": [],
@@ -1131,20 +1161,10 @@
     "kickoff_corrections": [],
     "by_status": {},
     "by_confidence": {
-      "CONFLICT": 2
+      "CONFLICT": 1
     },
     "applied_fixtures": [],
     "conflicts": [
-      {
-        "name": "Adelaide Strikers Women Vs Hobart Hurricanes Women",
-        "reason": "independent authorities disagree: ESPN espn-header=Live (Live, event 1543983); LiveScore livescore=FT (6, event 1813038)",
-        "status": "",
-        "confidence": "CONFLICT",
-        "upstream_families": [
-          "ESPN",
-          "LiveScore"
-        ]
-      },
       {
         "name": "Australia Vs England",
         "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1528709); LiveScore livescore=Play in progress (33, event 1757844)",
@@ -1299,14 +1319,14 @@
   ],
   "sport_filter": {
     "at_merge": {
-      "total": 52,
+      "total": 51,
       "published": 48,
       "rejected": 0,
-      "quarantined": 4,
+      "quarantined": 3,
       "states": {
         "confirmed_cricket": 19,
-        "unknown": 4,
-        "confirmed_football": 29
+        "confirmed_football": 29,
+        "unknown": 3
       },
       "by_source": {
         "sm-sports-data": {
@@ -1317,14 +1337,6 @@
           "rejected": 0,
           "published": 29
         },
-        "srhady-primevideo-sports": {
-          "total": 2,
-          "cricket": 1,
-          "football": 0,
-          "quarantined": 1,
-          "rejected": 0,
-          "published": 1
-        },
         "srhady-willow-event": {
           "total": 11,
           "cricket": 11,
@@ -1332,14 +1344,6 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 11
-        },
-        "sportlive-fancode-backup": {
-          "total": 18,
-          "cricket": 6,
-          "football": 12,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 18
         },
         "sm-fancode": {
           "total": 17,
@@ -1349,7 +1353,7 @@
           "rejected": 0,
           "published": 17
         },
-        "drmlive-fancode-mirror": {
+        "sportlive-fancode-backup": {
           "total": 18,
           "cricket": 6,
           "football": 12,
@@ -1364,17 +1368,18 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 16
+        },
+        "drmlive-fancode-mirror": {
+          "total": 18,
+          "cricket": 6,
+          "football": 12,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 18
         }
       },
       "rejected_examples": [],
       "quarantined_events": [
-        {
-          "name": "Indian Racing Festival Round 5",
-          "source": "srhady-primevideo-sports",
-          "competition": "",
-          "sport_type": "other",
-          "reason": "no sport evidence in the record"
-        },
         {
           "name": "ARAS Vs FLORES",
           "source": "sm-sports-data",
@@ -1417,14 +1422,6 @@
           "rejected": 0,
           "published": 1
         },
-        "srhady-primevideo-sports": {
-          "total": 3,
-          "cricket": 1,
-          "football": 2,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 3
-        },
         "srhady-willow-event": {
           "total": 1,
           "cricket": 1,
@@ -1432,6 +1429,14 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 1
+        },
+        "srhady-primevideo-sports": {
+          "total": 2,
+          "cricket": 0,
+          "football": 2,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 2
         }
       },
       "rejected_examples": [],
@@ -1464,14 +1469,6 @@
           "rejected": 0,
           "published": 10
         },
-        "sportlive-fancode-backup": {
-          "total": 18,
-          "cricket": 6,
-          "football": 12,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 18
-        },
         "sm-fancode": {
           "total": 17,
           "cricket": 6,
@@ -1480,7 +1477,7 @@
           "rejected": 0,
           "published": 17
         },
-        "drmlive-fancode-mirror": {
+        "sportlive-fancode-backup": {
           "total": 18,
           "cricket": 6,
           "football": 12,
@@ -1495,6 +1492,14 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 16
+        },
+        "drmlive-fancode-mirror": {
+          "total": 18,
+          "cricket": 6,
+          "football": 12,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 18
         }
       },
       "rejected_examples": [],
@@ -1510,11 +1515,11 @@
     "wrongly_refused": []
   },
   "sport_pipeline": {
-    "raw_events": 381,
+    "raw_events": 377,
     "cricket_kept": 19,
     "football_kept": 29,
-    "other_discarded": 71,
-    "unresolved": 4,
+    "other_discarded": 72,
+    "unresolved": 3,
     "today_final": 4,
     "upcoming_final": 46,
     "published_states": {
@@ -1545,23 +1550,23 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 1,
+      "provider_or_authority": 2,
       "estimate": 0,
-      "none": 3
+      "none": 2
     }
   },
   "fixture_stream_health": {
-    "fixtures": 58,
+    "fixtures": 57,
     "published_fixtures": 50,
-    "fixtures_with_verified_stream": 7,
+    "fixtures_with_verified_stream": 6,
     "fixtures_with_zero_verified": 51,
     "published_without_stream": 46,
     "fallback_available": 2,
     "targeted_fixtures": 3,
     "targeted_attempts": 9,
     "fixtures_with_a_first_link_time": 2,
-    "candidate_routes": 79,
-    "verified_routes": 42,
+    "candidate_routes": 75,
+    "verified_routes": 38,
     "failed_routes": 37,
     "fixtures_touched_by_a_route_failure": 11,
     "fixtures_left_with_nothing": 5,
@@ -1574,15 +1579,15 @@
     "fixtures": 50,
     "verified": 24,
     "partial_authority": 0,
-    "unverified": 25,
-    "conflict": 1,
-    "matched_by_two_independent_authorities": 22,
-    "authority_agreements": 21,
+    "unverified": 24,
+    "conflict": 2,
+    "matched_by_two_independent_authorities": 23,
+    "authority_agreements": 22,
     "authority_disagreements": 1,
-    "card_status_conflicts": 0,
+    "card_status_conflicts": 1,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 1
+    "not_published": 0
   },
   "stream_health": {
     "sources_in_outage": [],
