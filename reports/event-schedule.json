@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T15:45:04.981690+00:00",
-  "today_match_count": 11,
+  "generated_at": "2026-11-30T16:04:45.716654+00:00",
+  "today_match_count": 10,
   "upcoming_count": 60,
   "today_missing_logo": [],
   "upcoming_missing_logo": [
@@ -11,15 +11,13 @@
     "IAS Invincibles vs Muscat Thunderers",
     "Royal Oman Stallions vs Majees Titans",
     "Bayer 04 Leverkusen vs RB Leipzig",
-    "Lion City Sailors vs Tai Po FC",
-    "Kitchee SC vs Kuching City FC",
     "Al Hilal SFC vs Diriyah"
   ],
   "timezone": "Asia/Dhaka",
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 323,
+  "provider_fixture": 324,
   "provider_rejected": 172,
   "provider_rejected_reasons": {
     "provider_dead_status": 142,
@@ -47,15 +45,6 @@
     }
   },
   "provider_rejected_fixtures": [
-    {
-      "name": "Croatia U17 Vs Uruguay U17",
-      "competition": "U17 World Championship",
-      "sport": "football",
-      "source_id": "sm-sports-data",
-      "status": "ENDED",
-      "reason": "provider_dead_status",
-      "start_time": "2026-11-30T12:30:00+00:00"
-    },
     {
       "name": "FK Zemun Vs FK Radnički 1923",
       "competition": "Mozzart Bet Superliga",
@@ -109,6 +98,15 @@
       "status": "FINISHED",
       "reason": "provider_dead_status",
       "start_time": "2026-09-02T13:00:00+00:00"
+    },
+    {
+      "name": "Croatia U17 Vs Uruguay U17",
+      "competition": "U17 World Championship",
+      "sport": "football",
+      "source_id": "sm-sports-data",
+      "status": "ENDED",
+      "reason": "provider_dead_status",
+      "start_time": "2026-11-30T12:30:00+00:00"
     },
     {
       "name": "EPL Goals Rush",
@@ -594,12 +592,12 @@
   "direct_channel_unusable": 0,
   "provider_rejected_fixtures_truncated": 26,
   "streams_attached": 0,
-  "fixtures_with_stream": 11,
+  "fixtures_with_stream": 10,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 323,
+    "total": 324,
     "discarded": 132,
     "examples": [
       {
@@ -804,7 +802,7 @@
       },
       {
         "name": "NY vs DET",
-        "source": "sm-fancode, vk1817-fancode-mirror, sportlive-fancode-backup,",
+        "source": "sm-fancode, sportlive-fancode-backup, drmlive-fancode-mirror",
         "competition": "WTGL 2026",
         "sport_type": "",
         "reason": "golf gazetteer",
@@ -1086,31 +1084,70 @@
   },
   "reused_event_ids": 0,
   "authority_status": {
-    "applied": 0,
+    "applied": 2,
     "pending_confirmation": 0,
-    "live": 0,
-    "recorded": 25,
-    "conflict": 2,
+    "live": 3,
+    "recorded": 21,
+    "conflict": 1,
     "unmatched": 43,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "UPCOMING": 25
+      "FINISHED": 2,
+      "LIVE": 3,
+      "UPCOMING": 21
     },
     "by_confidence": {
-      "CONFLICT": 2,
-      "LOW": 9,
-      "HIGH": 16
+      "HIGH": 18,
+      "LOW": 8,
+      "CONFLICT": 1
     },
-    "applied_fixtures": [],
+    "applied_fixtures": [
+      {
+        "name": "Belgium U17 Vs Saudi Arabia U17",
+        "fixture_id": "provider:belgium-u17-vs-saudi-arabia-u17|u17 world championship|2026-11-30",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401937001)",
+          "LiveScore livescore=FT (6, event 1923244)"
+        ],
+        "authority_finished_seen_at": "2026-11-30T16:04:17.381802+00:00",
+        "remove_after": "2026-11-30T16:24:17.381802+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": ""
+      },
+      {
+        "name": "Brazil U17 Vs Mozambique U17",
+        "fixture_id": "provider:brazil-u17-vs-mozambique-u17|u17 world championship|2026-11-30",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401937027)",
+          "LiveScore livescore=FT (6, event 1923249)"
+        ],
+        "authority_finished_seen_at": "2026-11-30T15:04:24.555331+00:00",
+        "remove_after": "2026-11-30T15:24:24.555331+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": ""
+      }
+    ],
     "conflicts": [
       {
         "name": "Belgium U17 Vs Saudi Arabia U17",
-        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401937001); LiveScore livescore=FT (6, event 1923244)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1118,7 +1155,17 @@
       },
       {
         "name": "Brazil U17 Vs Mozambique U17",
-        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401937027); LiveScore livescore=FT (6, event 1923249)",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      },
+      {
+        "name": "NorthEast United FC Vs Punjab FC",
+        "reason": "independent authorities disagree: ESPN espn-header=89' (STATUS_SECOND_HALF, event 401925402); LiveScore livescore=FT (6, event 1900690)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -1129,23 +1176,24 @@
     ]
   },
   "authority_status_carried": {
-    "applied": 1,
+    "applied": 3,
     "pending_confirmation": 0,
-    "live": 0,
-    "recorded": 3,
-    "conflict": 4,
+    "live": 3,
+    "recorded": 0,
+    "conflict": 1,
     "unmatched": 3,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "FINISHED": 1,
-      "UPCOMING": 3
+      "FINISHED": 3,
+      "LIVE": 3
     },
     "by_confidence": {
-      "CONFLICT": 4,
-      "LOW": 4
+      "LOW": 4,
+      "HIGH": 2,
+      "CONFLICT": 1
     },
     "applied_fixtures": [
       {
@@ -1162,30 +1210,46 @@
         "authority_finished_seen_at": "2026-11-30T15:44:33.841865+00:00",
         "remove_after": "2026-11-30T16:04:33.841865+00:00",
         "was_playable": true,
+        "lifecycle_state_before": "END_PENDING"
+      },
+      {
+        "name": "Brazil U17 Vs Mozambique U17",
+        "fixture_id": "provider:brazil-u17-vs-mozambique-u17|u17 world championship|2026-11-30",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401937027)",
+          "LiveScore livescore=FT (6, event 1923249)"
+        ],
+        "authority_finished_seen_at": "2026-11-30T15:04:24.555331+00:00",
+        "remove_after": "2026-11-30T15:24:24.555331+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "LIVE"
+      },
+      {
+        "name": "Belgium U17 Vs Saudi Arabia U17",
+        "fixture_id": "provider:belgium-u17-vs-saudi-arabia-u17|u17 world championship|2026-11-30",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401937001)",
+          "LiveScore livescore=FT (6, event 1923244)"
+        ],
+        "authority_finished_seen_at": "2026-11-30T16:04:17.381802+00:00",
+        "remove_after": "2026-11-30T16:24:17.381802+00:00",
+        "was_playable": true,
         "lifecycle_state_before": "LIVE"
       }
     ],
     "conflicts": [
-      {
-        "name": "Croatia U17 Vs Uruguay U17",
-        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401937028); LiveScore livescore=AP (13, event 1923245)",
-        "status": "",
-        "confidence": "CONFLICT",
-        "upstream_families": [
-          "ESPN",
-          "LiveScore"
-        ]
-      },
-      {
-        "name": "Italy U17 Vs Tajikistan U17",
-        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401937003); LiveScore livescore=FT (6, event 1923248)",
-        "status": "",
-        "confidence": "CONFLICT",
-        "upstream_families": [
-          "ESPN",
-          "LiveScore"
-        ]
-      },
       {
         "name": "FK Zemun Vs FK Radnički 1923",
         "reason": "authority says FINISHED while the card still carries a route",
@@ -1197,9 +1261,9 @@
       },
       {
         "name": "Brazil U17 Vs Mozambique U17",
-        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401937027); LiveScore livescore=FT (6, event 1923249)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1207,7 +1271,17 @@
       },
       {
         "name": "Belgium U17 Vs Saudi Arabia U17",
-        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401937001); LiveScore livescore=FT (6, event 1923244)",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      },
+      {
+        "name": "NorthEast United FC Vs Punjab FC",
+        "reason": "independent authorities disagree: ESPN espn-header=89' (STATUS_SECOND_HALF, event 401925402); LiveScore livescore=FT (6, event 1900690)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -1218,33 +1292,17 @@
     ]
   },
   "fixture_status_api": {
-    "asked": 2,
+    "asked": 1,
     "finished": 0,
     "unplayable": 0,
     "cache_hits": 0,
-    "no_verdict": 2
+    "no_verdict": 1
   },
   "live_protection": {
-    "carried_forward": 1,
-    "released_ended": 2,
-    "released_ended_ids": [
-      "croatia-u17-vs-uruguay-u17",
-      "italy-u17-vs-tajikistan-u17"
-    ],
-    "retired_terminal": [
-      {
-        "id": "croatia-u17-vs-uruguay-u17",
-        "name": "Croatia U17 Vs Uruguay U17",
-        "provenance": "feed_strong_end",
-        "reason": "authoritative finished status"
-      },
-      {
-        "id": "italy-u17-vs-tajikistan-u17",
-        "name": "Italy U17 Vs Tajikistan U17",
-        "provenance": "feed_strong_end",
-        "reason": "authoritative finished status"
-      }
-    ],
+    "carried_forward": 2,
+    "released_ended": 0,
+    "released_ended_ids": [],
+    "retired_terminal": [],
     "released_listing_expired": 0,
     "released_dead_link": 0,
     "released_stale": 0,
@@ -1257,23 +1315,23 @@
     "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
-      "ENDED": 2,
-      "END_PENDING": 1
+      "END_PENDING": 1,
+      "LIVE": 1
     },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
     "reconciled_playing_kept_separate": 0
   },
   "event_archive": {
-    "added": 2,
-    "total": 2170,
+    "added": 1,
+    "total": 2171,
     "refused": 0,
     "refused_names": [],
     "absence_only": 0,
     "absence_only_names": [],
     "absence_only_refused": 0,
     "never_archived_statuses": [],
-    "decided_this_scan": 2
+    "decided_this_scan": 0
   },
   "source_outage": {
     "sources_in_outage": [],
@@ -1285,7 +1343,7 @@
   },
   "channel_names": {
     "stamped": 1,
-    "unresolved": 111,
+    "unresolved": 112,
     "names": {
       "USA": 1
     }
@@ -1309,26 +1367,28 @@
     "unmatched": 0
   },
   "sports_poster_enrichment": {
-    "attempted": 66,
-    "poster_filled": 2,
-    "badge_filled": 74,
+    "attempted": 65,
+    "poster_filled": 4,
+    "badge_filled": 76,
     "badge_used_as_logo": 1,
-    "cache_hits": 39,
-    "cached_entries": 2017,
+    "cache_hits": 38,
+    "cached_entries": 2019,
     "provider": {
-      "requests": 10,
-      "hits": 8,
+      "requests": 21,
+      "hits": 19,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 22,
+      "skipped_rate_limited": 11,
       "thesportsdb_key": "public_test_key"
     }
   },
   "resurrection_blocked": {
-    "today": 0,
+    "today": 1,
     "upcoming": 0,
-    "names": []
+    "names": [
+      "Brazil U17 Vs Mozambique U17"
+    ]
   },
   "fixture_titles_tidied": [],
   "duplicate_fixtures_folded": [],
@@ -1400,14 +1460,6 @@
           "rejected": 0,
           "published": 21
         },
-        "vk1817-fancode-mirror": {
-          "total": 21,
-          "cricket": 8,
-          "football": 13,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 21
-        },
         "sportlive-fancode-backup": {
           "total": 21,
           "cricket": 8,
@@ -1417,6 +1469,14 @@
           "published": 21
         },
         "drmlive-fancode-mirror": {
+          "total": 21,
+          "cricket": 8,
+          "football": 13,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 21
+        },
+        "vk1817-fancode-mirror": {
           "total": 21,
           "cricket": 8,
           "football": 13,
@@ -1491,22 +1551,22 @@
       "leaks": []
     },
     "today_match": {
-      "total": 11,
-      "published": 11,
+      "total": 10,
+      "published": 10,
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_football": 8,
+        "confirmed_football": 7,
         "confirmed_cricket": 3
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 10,
+          "total": 9,
           "cricket": 2,
-          "football": 8,
+          "football": 7,
           "quarantined": 0,
           "rejected": 0,
-          "published": 10
+          "published": 9
         },
         "srhady-primevideo-sports": {
           "total": 1,
@@ -1563,14 +1623,6 @@
           "rejected": 0,
           "published": 21
         },
-        "vk1817-fancode-mirror": {
-          "total": 21,
-          "cricket": 8,
-          "football": 13,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 21
-        },
         "sportlive-fancode-backup": {
           "total": 21,
           "cricket": 8,
@@ -1580,6 +1632,14 @@
           "published": 21
         },
         "drmlive-fancode-mirror": {
+          "total": 21,
+          "cricket": 8,
+          "football": 13,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 21
+        },
+        "vk1817-fancode-mirror": {
           "total": 21,
           "cricket": 8,
           "football": 13,
@@ -1601,15 +1661,15 @@
     "wrongly_refused": []
   },
   "sport_pipeline": {
-    "raw_events": 495,
+    "raw_events": 496,
     "cricket_kept": 25,
     "football_kept": 45,
     "other_discarded": 135,
     "unresolved": 5,
-    "today_final": 11,
+    "today_final": 10,
     "upcoming_final": 60,
     "published_states": {
-      "confirmed_football": 46,
+      "confirmed_football": 45,
       "confirmed_cricket": 25
     },
     "other_sport_leak": 0,
@@ -1629,60 +1689,74 @@
   "undeliverable_routes_dropped": 0,
   "early_links_held": 9,
   "end_decisions": {
-    "authority_finished": 0,
+    "authority_finished": 1,
     "estimate_expired": 0,
     "stale_or_aged": 0,
     "unplayable": 0,
-    "dropped_fixtures": [],
+    "dropped_fixtures": [
+      {
+        "id": "brazil-u17-vs-mozambique-u17",
+        "fixture_id": "provider:brazil-u17-vs-mozambique-u17|u17 world championship|2026-11-30",
+        "name": "Brazil U17 Vs Mozambique U17",
+        "reason": "authority_finished",
+        "source_ids": [
+          "sm-sports-data"
+        ],
+        "schedule_status": "LIVE_NOW",
+        "lifecycle_state": "",
+        "start_time": "2026-11-30T13:00:00+00:00",
+        "verification_status": "verified_global"
+      }
+    ],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 1,
+      "provider_or_authority": 2,
       "estimate": 0,
-      "none": 10
+      "none": 8
     }
   },
   "fixture_stream_health": {
-    "fixtures": 85,
-    "published_fixtures": 71,
-    "fixtures_with_verified_stream": 24,
+    "fixtures": 86,
+    "published_fixtures": 70,
+    "fixtures_with_verified_stream": 25,
     "fixtures_with_zero_verified": 61,
     "published_without_stream": 60,
-    "fallback_available": 7,
-    "targeted_fixtures": 8,
-    "targeted_attempts": 20,
+    "fallback_available": 6,
+    "targeted_fixtures": 9,
+    "targeted_attempts": 26,
     "fixtures_with_a_first_link_time": 6,
-    "candidate_routes": 126,
-    "verified_routes": 58,
+    "candidate_routes": 127,
+    "verified_routes": 59,
     "failed_routes": 68,
     "fixtures_touched_by_a_route_failure": 22,
-    "fixtures_left_with_nothing": 8,
+    "fixtures_left_with_nothing": 9,
     "distinct_failure_codes": 6,
     "unrecognised_candidate_groups": 62,
     "unrecognised_failed_routes": 157
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
-    "fixtures": 71,
+    "fixtures": 70,
     "verified": 21,
-    "partial_authority": 0,
+    "partial_authority": 3,
     "unverified": 43,
-    "conflict": 7,
-    "matched_by_two_independent_authorities": 22,
-    "authority_agreements": 16,
-    "authority_disagreements": 2,
-    "card_status_conflicts": 5,
+    "conflict": 3,
+    "matched_by_two_independent_authorities": 21,
+    "authority_agreements": 17,
+    "authority_disagreements": 1,
+    "card_status_conflicts": 2,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 2
+    "not_published": 1
   },
   "stream_health": {
     "sources_in_outage": [],
-    "published_fixtures": 71,
-    "fixtures_with_stream": 11,
+    "published_fixtures": 70,
+    "fixtures_with_stream": 10,
     "fixtures_playable_via_catalogue": 0,
-    "fixtures_with_fresh_stream": 10,
+    "fixtures_with_fresh_stream": 9,
     "fixtures_with_carried_stream": 1,
-    "today_with_stream": 11,
+    "today_with_stream": 10,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
     "state": "ok",
