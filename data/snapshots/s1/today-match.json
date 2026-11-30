@@ -1,7 +1,7 @@
 {
   "type": "today_match",
-  "updated_at": "2026-11-30T21:05:08.315860+00:00",
-  "count": 11,
+  "updated_at": "2026-11-30T21:44:38.465224+00:00",
+  "count": 10,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
   "items": [
@@ -287,7 +287,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_8a9c761e18a6ea7b03ea2b9f602272c4",
       "protected_source": true,
       "requires_credentials": true,
@@ -296,14 +296,18 @@
         "query_parameters": [],
         "drm": true
       },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-11-30T19:24:38.191371+00:00"
+      "carried_forward_misses": 8,
+      "carried_forward_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-11-30T19:24:38.191371+00:00",
+      "end_pending": true,
+      "end_pending_confirmations": 8,
+      "ended_seen_at": "2026-11-30T21:44:33.325779+00:00",
+      "lifecycle_end_basis": "estimate"
     },
     {
       "id": "abu-dhabi-knight-riders-vs-mi-emirates",
@@ -561,7 +565,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 7,
+      "carried_forward_misses": 9,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-11-30T19:04:28.806810+00:00",
       "authority_near_misses": [
@@ -574,7 +578,7 @@
           "competition": "International League T20",
           "kickoff": "2026-11-30T14:30:00+00:00",
           "kickoff_delta_minutes": -254.5,
-          "status": "LIVE"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -690,13 +694,13 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "LIVE",
+      "authority_end_status": "FINISHED",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=44' (STATUS_FIRST_HALF, event 401874578)"
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401874578)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -710,11 +714,12 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 4,
+      "carried_forward_misses": 6,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-11-30T20:04:34.724039+00:00",
       "end_pending": true,
-      "end_pending_confirmations": 4
+      "end_pending_confirmations": 6,
+      "authority_finished_confirmations": 2
     },
     {
       "id": "mks-korona-kielce-vs-ks-cracovia",
@@ -862,7 +867,7 @@
       "resolution_height": 1080,
       "start_time": "2026-11-30T18:00:00+00:00",
       "start_at": "2026-11-30T18:00:00+00:00",
-      "end_time": "2026-11-30T22:04:39+00:00",
+      "end_time": "2026-11-30T22:44:17+00:00",
       "end_time_source": "assumed",
       "competition": "Ekstraklasa",
       "fixture_id": "provider:mks-korona-kielce-vs-ks-cracovia|ekstraklasa|2026-11-30",
@@ -989,24 +994,23 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 4,
+      "carried_forward_misses": 6,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-11-30T20:04:34.724039+00:00",
       "end_pending": true,
-      "end_pending_confirmations": 4
+      "end_pending_confirmations": 6
     },
     {
-      "id": "beşiktaş-jk-vs-galatasaray",
-      "name": "Beşiktaş JK Vs Galatasaray",
-      "primary_stream_key": "f791c32ef8eec835665c10a8e4615952ce3e1a413ed71e4f16a215e631170347",
+      "id": "real-oviedo-vs-celta-fortuna",
+      "name": "Real Oviedo Vs Celta Fortuna",
+      "primary_stream_key": "c5955e7e788eea0cbf45558256ebcaf0a7fd25d7588a4df47b858f1cb876e0c4",
       "sport_type": "football",
       "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/3050/image",
+      "logo": "https://img.sofascore.com/api/v1/team/2851/image",
       "category": "today_match",
-      "url": "https://www.rtmpcdn.com/live/d50f4132-8393-4157-a3d8-34c3aaaa4fa7.m3u8",
       "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "hls",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
       "requires_headers": false,
       "inherit_manifest_query": false,
       "verification_mode": "global",
@@ -1020,172 +1024,10 @@
       "routing_reason": "configured_event_pipeline",
       "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "be-ikta-jk-vs-galatasaray--quality-4",
-          "name": "QUALITY 4",
-          "normalized_name": "quality-4",
-          "logo": "https://img.sofascore.com/api/v1/team/3050/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "be-ikta-jk-vs-galatasaray--quality-4--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "be-ikta-jk-vs-galatasaray--quality-4--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_ac03640083fa6da70afdbc01",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_ebc85f33c4b40821ed196f00de577532",
-              "stream_type": "hls"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "be-ikta-jk-vs-galatasaray--quality-4",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "start_time": "2026-11-30T18:00:00+00:00",
-      "start_at": "2026-11-30T18:00:00+00:00",
-      "end_time": "2026-11-30T20:44:22+00:00",
-      "end_time_source": "assumed",
-      "competition": "Trendyol Süper Lig",
-      "fixture_id": "provider:beşiktaş-jk-vs-galatasaray|trendyol s per lig|2026-11-30",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "source_start_time": "2026-11-30T18:00:00+00:00",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
-      "authority_end_families": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "authority_end_evidence": [
-        "ESPN espn-header=43' (STATUS_FIRST_HALF, event 401888237)",
-        "LiveScore livescore=FT (6, event 1821064)"
-      ],
-      "authority_independent_count": 2,
-      "authority_event_ids": {
-        "espn-header": "401888237",
-        "livescore": "1821064"
-      },
-      "authority_status": "FINISHED",
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_366b29818d9593ad3c4ebc149e414e0f",
-      "lifecycle_reason": "an end signal is disputed by a trusted authority still calling this live",
-      "lifecycle_protections": [
-        "authority_live"
-      ],
-      "carried_forward_misses": 4,
-      "carried_forward_reason": "an end signal is disputed by a trusted authority still calling this live",
-      "carried_forward_first_missed_at": "2026-11-30T20:04:34.724039+00:00",
-      "authority_finished_confirmations": 1,
-      "authority_finished_seen_at": "2026-11-30T20:44:22.205864+00:00",
-      "authority_remove_after": "2026-11-30T21:04:22.205864+00:00",
-      "contradicted_end_confirmations": 2,
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=43' (STATUS_FIRST_HALF, event 401888237); LiveScore livescore=FT (6, event 1821064)"
-    },
-    {
-      "id": "real-oviedo-vs-celta-fortuna",
-      "name": "Real Oviedo Vs Celta Fortuna",
-      "primary_stream_key": "f81c86d4c19bf28276b8c815270d8f4817589632008df8b1877527b037f8315b",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/2851/image",
-      "category": "today_match",
-      "url": "https://www.rtmpcdn.com/live/94dcdec7-4aca-4fc6-8ac2-3385c8fcfc50.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "proxy_first",
-      "stream_type": "hls",
-      "requires_headers": true,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 3,
+      "available_link_count": 2,
       "backups": [
         {
           "name": "Backup-1",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "cache4.zapitv.com",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_3f122fa14d1d6a59a60fbd6abaf85f47",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -1215,40 +1057,6 @@
         }
       ],
       "channels": [
-        {
-          "id": "real-oviedo-vs-celta-fortuna--quality",
-          "name": "QUALITY",
-          "normalized_name": "quality",
-          "logo": "https://img.sofascore.com/api/v1/team/2851/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "real-oviedo-vs-celta-fortuna--quality--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "real-oviedo-vs-celta-fortuna--quality--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_100ff0f8de5726907b182519",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_1708dfd7b0659b5e6c9a1dcfc78060fb",
-              "stream_type": "hls"
-            }
-          ]
-        },
         {
           "id": "real-oviedo-vs-celta-fortuna--laliga-hypemotion",
           "name": "LALIGA HYPEMOTION",
@@ -1322,14 +1130,14 @@
           ]
         }
       ],
-      "channel_count": 3,
-      "default_channel_id": "real-oviedo-vs-celta-fortuna--quality",
+      "channel_count": 2,
+      "default_channel_id": "real-oviedo-vs-celta-fortuna--laliga-hypemotion",
       "channel_stats": {
-        "streams_in": 3,
+        "streams_in": 2,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 3,
-        "variants": 3,
+        "channels": 2,
+        "variants": 2,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
@@ -1343,9 +1151,15 @@
       "source_ids": [
         "sm-sports-data"
       ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
       "start_time": "2026-11-30T19:30:00+00:00",
       "start_at": "2026-11-30T19:30:00+00:00",
-      "end_time": "2026-11-30T22:04:39+00:00",
+      "end_time": "2026-11-30T22:44:17+00:00",
       "end_time_source": "assumed",
       "competition": "LaLiga 2",
       "fixture_id": "provider:real-oviedo-vs-celta-fortuna|laliga 2|2026-11-30",
@@ -1360,23 +1174,31 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "league map",
       "sport_class_evidence": "LaLiga",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401883303)"
+        "ESPN espn-header=90' (STATUS_SECOND_HALF, event 401883303)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
         "espn-header": "401883303"
       },
+      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/yuwqus1447590681.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/t22qex1690436192.png",
-      "playback_id": "ctv_1708dfd7b0659b5e6c9a1dcfc78060fb"
+      "playback_id": "ctv_3f122fa14d1d6a59a60fbd6abaf85f47",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
     },
     {
       "id": "catanzaro-vs-us-avellino-1912",
@@ -1464,7 +1286,7 @@
       ],
       "start_time": "2026-11-30T19:30:00+00:00",
       "start_at": "2026-11-30T19:30:00+00:00",
-      "end_time": "2026-11-30T22:04:39+00:00",
+      "end_time": "2026-11-30T22:24:19+00:00",
       "end_time_source": "assumed",
       "competition": "Serie B",
       "fixture_id": "provider:catanzaro-vs-us-avellino-1912|serie b|2026-11-30",
@@ -1479,21 +1301,29 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "league map",
       "sport_class_evidence": "Serie B",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401899526)"
+        "ESPN espn-header=90' (STATUS_SECOND_HALF, event 401899526)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
         "espn-header": "401899526"
       },
+      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_ff80450afaf2d2c8b561f1a80e1ff5b6"
+      "playback_id": "ctv_29bfe24b1bc0dbe9406f5f2716d1f142",
+      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_first_missed_at": "2026-11-30T21:44:33.325779+00:00"
     },
     {
       "id": "cagliari-vs-ac-milan",
@@ -1719,6 +1549,42 @@
           ]
         },
         {
+          "id": "cagliari-vs-ac-milan--dazn-multi",
+          "name": "DAZN Multi",
+          "normalized_name": "dazn-multi",
+          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "cagliari-vs-ac-milan--dazn-multi--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "cagliari-vs-ac-milan--dazn-multi--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_90612aec2d53d2d0ffa8baab",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_a8c49abe55a5eae27de32848ec8ad8da",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
           "id": "cagliari-vs-ac-milan--peacock",
           "name": "PEACOCK",
           "normalized_name": "peacock",
@@ -1791,42 +1657,6 @@
           ]
         },
         {
-          "id": "cagliari-vs-ac-milan--dazn-multi",
-          "name": "DAZN Multi",
-          "normalized_name": "dazn-multi",
-          "logo": "https://img.sofascore.com/api/v1/team/2719/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "cagliari-vs-ac-milan--dazn-multi--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "cagliari-vs-ac-milan--dazn-multi--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_90612aec2d53d2d0ffa8baab",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_a8c49abe55a5eae27de32848ec8ad8da",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
           "id": "cagliari-vs-ac-milan--sport1",
           "name": "SPORT1",
           "normalized_name": "sport1",
@@ -1888,8 +1718,8 @@
       "resolution_height": 720,
       "start_time": "2026-11-30T19:45:00+00:00",
       "start_at": "2026-11-30T19:45:00+00:00",
-      "end_time": "2026-11-30T22:15:00+00:00",
-      "end_time_source": "sport",
+      "end_time": "2026-11-30T22:44:17+00:00",
+      "end_time_source": "assumed",
       "competition": "Italian Serie A",
       "fixture_id": "provider:cagliari-vs-ac-milan|serie a|2026-11-30",
       "status": "LIVE_NOW",
@@ -1903,18 +1733,17 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401875019)"
+        "ESPN espn-header=75' (STATUS_SECOND_HALF, event 401875019)",
+        "LiveScore livescore=FT (6, event 1785417)"
       ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401875019"
-      },
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=75' (STATUS_SECOND_HALF, event 401875019); LiveScore livescore=FT (6, event 1785417)",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wvsvxt1447534471.png",
@@ -2031,7 +1860,7 @@
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
-          "requires_headers": true,
+          "requires_headers": false,
           "inherit_manifest_query": false,
           "verification_mode": "global",
           "verification_status": "verified_global",
@@ -2039,14 +1868,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_c01c009fce66762771305cdbe3a7f263",
+          "playback_id": "ctv_57e46781deef92b22b46874de139c886",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -2075,7 +1904,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_46fc82632847801807a2490bece3ef8f",
+          "playback_id": "ctv_10d06ef1158fb74ed8b20993637ab692",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -2159,55 +1988,6 @@
           ]
         },
         {
-          "id": "espanyol-vs-getafe--premier-sports",
-          "name": "PREMIER SPORTS",
-          "normalized_name": "premier-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/2814/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "espanyol-vs-getafe--premier-sports--1",
-          "stream_count": 2,
-          "backup_count": 1,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "espanyol-vs-getafe--premier-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_2c6bf536b7cf9c87c8c4e0be",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_c01c009fce66762771305cdbe3a7f263",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "espanyol-vs-getafe--premier-sports--2",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_685f46a21b3f0d6e0d1e5328",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_57e46781deef92b22b46874de139c886",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
           "id": "espanyol-vs-getafe--dazn-multi",
           "name": "DAZN Multi",
           "normalized_name": "dazn-multi",
@@ -2237,6 +2017,55 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_b683c0901c23f17879d3c69d62505e84",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "espanyol-vs-getafe--premier-sports",
+          "name": "PREMIER SPORTS",
+          "normalized_name": "premier-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/2814/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "espanyol-vs-getafe--premier-sports--1",
+          "stream_count": 2,
+          "backup_count": 1,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "espanyol-vs-getafe--premier-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_685f46a21b3f0d6e0d1e5328",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_57e46781deef92b22b46874de139c886",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "espanyol-vs-getafe--premier-sports--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_2c6bf536b7cf9c87c8c4e0be",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_c01c009fce66762771305cdbe3a7f263",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -2373,7 +2202,7 @@
           },
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
-          "requires_headers": false,
+          "requires_headers": true,
           "verification_status": "verified_global",
           "verified": true,
           "source_id": "sm-sports-data",
@@ -2384,10 +2213,10 @@
               "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
             }
           ],
-          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "host": "otte.cache.aiv-cdn.net",
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_2555203938f019891e466bc28acb5dab",
+          "playback_id": "ctv_b40f18f248e955891d2e9ccc629f2057",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -2418,7 +2247,7 @@
           "host": "otte.cache.aiv-cdn.net",
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_bf4833fea3d48b4305784b9482fa9fe7",
+          "playback_id": "ctv_e0f8048cdf1bb43f18f5fd23dab2466e",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -2442,8 +2271,8 @@
       "resolution_height": 720,
       "start_time": "2026-11-30T20:00:00+00:00",
       "start_at": "2026-11-30T20:00:00+00:00",
-      "end_time": "2026-11-30T22:30:00+00:00",
-      "end_time_source": "sport",
+      "end_time": "2026-11-30T22:44:17+00:00",
+      "end_time_source": "assumed",
       "competition": "LaLiga",
       "fixture_id": "provider:espanyol-vs-getafe|laliga|2026-11-30",
       "status": "LIVE_NOW",
@@ -2457,18 +2286,19 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "league map",
       "sport_class_evidence": "LaLiga",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401882792)"
+        "ESPN espn-header=60' (STATUS_SECOND_HALF, event 401882792)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
         "espn-header": "401882792"
       },
+      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/867nzz1681703222.png",
@@ -2580,13 +2410,13 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401885391)"
+        "ESPN espn-header=HT (STATUS_HALFTIME, event 401885391)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -2599,9 +2429,10 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 1,
+      "carried_forward_misses": 3,
       "carried_forward_reason": "still live: authority_live",
-      "carried_forward_first_missed_at": "2026-11-30T21:05:00.833109+00:00"
+      "carried_forward_first_missed_at": "2026-11-30T21:05:00.833109+00:00",
+      "authority_status": "LIVE"
     }
   ]
 }

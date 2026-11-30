@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:24:19.568218+00:00",
+  "generated_at": "2026-11-30T21:44:17.748358+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,17 +12,13 @@
       "requests_ok": 6,
       "fixtures": 867,
       "unknown_statuses": [
-        "10|HT",
         "135|Stumps - day 4",
-        "2|17'",
-        "3|48'",
-        "3|51'",
-        "3|56'",
-        "3|66'",
-        "3|78'",
-        "3|81'",
-        "3|90+5'",
-        "3|90+6'"
+        "3|27'",
+        "3|55'",
+        "3|67'",
+        "3|71'",
+        "3|75'",
+        "3|85'"
       ],
       "attempts": [
         {
@@ -115,68 +111,57 @@
   "authority_unavailable": [],
   "totals": {
     "today_match": 11,
-    "upcoming": 51,
-    "fixtures": 62,
+    "upcoming": 50,
+    "fixtures": 61,
     "verdicts": {
-      "PARTIAL_AUTHORITY": 3,
-      "VERIFIED": 15,
+      "CONFLICT": 2,
+      "PARTIAL_AUTHORITY": 2,
       "UNVERIFIED": 42,
-      "CONFLICT": 2
+      "VERIFIED": 15
     },
     "verified": 15,
-    "partial_authority": 3,
+    "partial_authority": 2,
     "unverified": 42,
     "conflict": 2,
     "matched_by_authority": {
       "espn-header": {
-        "matched": 22,
+        "matched": 21,
         "unmatched": 40
       },
       "livescore": {
-        "matched": 16,
+        "matched": 15,
         "unmatched": 46
       }
     },
-    "matched_by_two_independent_authorities": 14,
-    "authority_agreements": 11,
-    "authority_disagreements": 0,
-    "card_status_conflicts": 2,
+    "matched_by_two_independent_authorities": 13,
+    "authority_agreements": 10,
+    "authority_disagreements": 1,
+    "card_status_conflicts": 1,
     "conflict_reason_counts": {
+      "authorities disagree": 1,
       "kickoff": 4,
-      "card says LIVE, authority says FINISHED": 2
+      "card says LIVE, authority says FINISHED": 1
     },
     "identity_near_misses": 11,
     "independent_authority_count_distribution": {
       "0": 42,
       "1": 6,
-      "2": 14
+      "2": 13
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "10|HT",
         "135|Stumps - day 4",
-        "2|17'",
-        "3|48'",
-        "3|51'",
-        "3|56'",
-        "3|66'",
-        "3|78'",
-        "3|81'",
-        "3|90+5'",
-        "3|90+6'"
+        "3|27'",
+        "3|55'",
+        "3|67'",
+        "3|71'",
+        "3|75'",
+        "3|85'"
       ],
       "espn-header": []
     }
   },
   "identity_near_misses": [
-    {
-      "fixture": "Catanzaro Vs US Avellino 1912",
-      "authority": "livescore",
-      "authority_name": "Catanzaro vs Avellino",
-      "agreed_side": "catanzaro",
-      "ours": "us avellino 1912",
-      "theirs": "avellino"
-    },
     {
       "fixture": "MKS Korona Kielce Vs KS Cracovia",
       "authority": "livescore",
@@ -192,6 +177,14 @@
       "agreed_side": "real oviedo",
       "ours": "celta fortuna",
       "theirs": "celta vigo b"
+    },
+    {
+      "fixture": "Catanzaro Vs US Avellino 1912",
+      "authority": "livescore",
+      "authority_name": "Catanzaro vs Avellino",
+      "agreed_side": "catanzaro",
+      "ours": "us avellino 1912",
+      "theirs": "avellino"
     },
     {
       "fixture": "Lillestrøm SK Vs HamKam",
@@ -294,7 +287,7 @@
           "competition_id": "730",
           "kickoff": "2026-11-30T19:45:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "73'",
+          "status_raw": "75'",
           "status_code": "STATUS_SECOND_HALF",
           "status": "LIVE",
           "sport": "football",
@@ -303,7 +296,7 @@
           "gender": "",
           "espn_state": "in",
           "espn_status": "in",
-          "espn_status_detail": "73'",
+          "espn_status_detail": "75'",
           "espn_status_description": "Second Half",
           "espn_completed": false,
           "espn_end_date_raw": "",
@@ -324,9 +317,9 @@
           "competition_id": "77",
           "kickoff": "2026-11-30T19:45:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "81'",
-          "status_code": "3",
-          "status": "UNKNOWN",
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
           "sport": "football",
           "round": "13",
           "format": "",
@@ -340,85 +333,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "PARTIAL_AUTHORITY",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:catanzaro-vs-us-avellino-1912|serie b|2026-11-30",
-      "card_id": "catanzaro-vs-us-avellino-1912",
-      "name": "Catanzaro Vs US Avellino 1912",
-      "competition": "Serie B",
-      "kickoff": "2026-11-30T19:30:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401899526",
-          "upstream_family": "ESPN",
-          "name": "Catanzaro vs US Avellino",
-          "home": "Catanzaro",
-          "away": "US Avellino",
-          "home_team_id": "3257",
-          "away_team_id": "4055",
-          "competition": "Italian Serie B",
-          "competition_id": "3931",
-          "kickoff": "2026-11-30T19:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "88'",
-          "status_code": "STATUS_SECOND_HALF",
-          "status": "LIVE",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "88'",
-          "espn_status_description": "Second Half",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:3931~e:401899526~c:401899526"
-        },
-        "livescore": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Catanzaro vs Avellino",
-              "event_id": "1845224",
-              "agreed_side": "catanzaro",
-              "ours": "us avellino 1912",
-              "theirs": "avellino"
-            }
-          ]
-        }
-      },
-      "authority_upstreams": [
-        "ESPN"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -456,8 +376,8 @@
           "competition_id": "740",
           "kickoff": "2026-11-30T20:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "58'",
-          "status_code": "STATUS_IN_PROGRESS",
+          "status_raw": "60'",
+          "status_code": "STATUS_SECOND_HALF",
           "status": "LIVE",
           "sport": "football",
           "round": "",
@@ -465,8 +385,8 @@
           "gender": "",
           "espn_state": "in",
           "espn_status": "in",
-          "espn_status_detail": "58'",
-          "espn_status_description": "In Progress",
+          "espn_status_detail": "60'",
+          "espn_status_description": "Second Half",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:740~e:401882792~c:401882792"
@@ -486,7 +406,7 @@
           "competition_id": "75",
           "kickoff": "2026-11-30T20:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "66'",
+          "status_raw": "85'",
           "status_code": "3",
           "status": "UNKNOWN",
           "sport": "football",
@@ -589,7 +509,7 @@
           "competition_id": "3921",
           "kickoff": "2026-11-30T19:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "88'",
+          "status_raw": "90'",
           "status_code": "STATUS_SECOND_HALF",
           "status": "LIVE",
           "sport": "football",
@@ -598,7 +518,7 @@
           "gender": "",
           "espn_state": "in",
           "espn_status": "in",
-          "espn_status_detail": "88'",
+          "espn_status_detail": "90'",
           "espn_status_description": "Second Half",
           "espn_completed": false,
           "espn_end_date_raw": "",
@@ -630,11 +550,11 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:ilt20|international league t20|2026-11-30",
-      "card_id": "ilt20",
-      "name": "ILT20",
-      "competition": "International League T20",
-      "kickoff": "2026-11-30T14:30:00+00:00",
+      "fixture_id": "provider:new-zealand-vs-india|international|2026-11-30",
+      "card_id": "new-zealand-vs-india",
+      "name": "New Zealand Vs India",
+      "competition": "International",
+      "kickoff": "2026-11-30T22:00:00+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -759,6 +679,81 @@
       "tab": "today_match"
     },
     {
+      "fixture_id": "provider:catanzaro-vs-us-avellino-1912|serie b|2026-11-30",
+      "card_id": "catanzaro-vs-us-avellino-1912",
+      "name": "Catanzaro Vs US Avellino 1912",
+      "competition": "Serie B",
+      "kickoff": "2026-11-30T19:30:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401899526",
+          "upstream_family": "ESPN",
+          "name": "Catanzaro vs US Avellino",
+          "home": "Catanzaro",
+          "away": "US Avellino",
+          "home_team_id": "3257",
+          "away_team_id": "4055",
+          "competition": "Italian Serie B",
+          "competition_id": "3931",
+          "kickoff": "2026-11-30T19:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "90'",
+          "status_code": "STATUS_SECOND_HALF",
+          "status": "LIVE",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "90'",
+          "espn_status_description": "Second Half",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3931~e:401899526~c:401899526"
+        },
+        "livescore": {
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Catanzaro vs Avellino",
+              "event_id": "1845224",
+              "agreed_side": "catanzaro",
+              "ours": "us avellino 1912",
+              "theirs": "avellino"
+            }
+          ]
+        }
+      },
+      "authority_upstreams": [
+        "ESPN"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "today_match"
+    },
+    {
       "fixture_id": "provider:casa-pia-vs-sporting-braga|liga portugal betclic|2026-11-30",
       "card_id": "casa-pia-vs-sporting-braga",
       "name": "Casa Pia Vs Sporting Braga",
@@ -823,7 +818,7 @@
           "competition_id": "79",
           "kickoff": "2026-11-30T20:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "48'",
+          "status_raw": "67'",
           "status_code": "3",
           "status": "UNKNOWN",
           "sport": "football",
@@ -843,6 +838,43 @@
       "authority_agreement": "SINGLE",
       "card_status_conflict": false,
       "verdict": "PARTIAL_AUTHORITY",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:ilt20|international league t20|2026-11-30",
+      "card_id": "ilt20",
+      "name": "ILT20",
+      "competition": "International League T20",
+      "kickoff": "2026-11-30T14:30:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "LIVE",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
       "tab": "today_match"
     },
     {
@@ -969,95 +1001,6 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:beşiktaş-jk-vs-galatasaray|trendyol s per lig|2026-11-30",
-      "card_id": "beşiktaş-jk-vs-galatasaray",
-      "name": "Beşiktaş JK Vs Galatasaray",
-      "competition": "Trendyol Süper Lig",
-      "kickoff": "2026-11-30T18:00:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401888237",
-          "upstream_family": "ESPN",
-          "name": "Besiktas vs Galatasaray",
-          "home": "Besiktas",
-          "away": "Galatasaray",
-          "home_team_id": "1895",
-          "away_team_id": "432",
-          "competition": "Turkish Super Lig",
-          "competition_id": "3946",
-          "kickoff": "2026-11-30T18:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:3946~e:401888237~c:401888237"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1821064",
-          "upstream_family": "LiveScore",
-          "name": "Beşiktaş vs Galatasaray",
-          "home": "Beşiktaş",
-          "away": "Galatasaray",
-          "home_team_id": "291",
-          "away_team_id": "189",
-          "competition": "Süper Lig",
-          "competition_id": "32",
-          "kickoff": "2026-11-30T18:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "13",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
-      ],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
-      "tab": "today_match"
-    },
-    {
       "fixture_id": "provider:south-africa-vs-bangladesh|odi|2026-12-01",
       "card_id": "south-africa-vs-bangladesh",
       "name": "South Africa Vs Bangladesh",
@@ -1148,43 +1091,6 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:new-zealand-vs-india|international|2026-11-30",
-      "card_id": "new-zealand-vs-india",
-      "name": "New Zealand Vs India",
-      "competition": "International",
-      "kickoff": "2026-11-30T22:00:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
-      "tab": "upcoming"
-    },
-    {
       "fixture_id": "provider:abu-dhabi-knight-riders-vs-gulf-giants|international league t20 2026 19th|2026-12-05",
       "card_id": "abu-dhabi-knight-riders-vs-gulf-giants",
       "name": "Abu Dhabi Knight Riders vs Gulf Giants",
@@ -1236,8 +1142,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1520,8 +1426,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1596,10 +1502,10 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "sportlive-fancode-backup",
         "sm-fancode",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1799,10 +1705,10 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "sm-fancode",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1954,8 +1860,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1993,10 +1899,10 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "sportlive-fancode-backup",
         "sm-fancode",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2110,10 +2016,10 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "sm-fancode",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2240,8 +2146,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2441,10 +2347,10 @@
       "source_ids": [
         "sm-sports-data",
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "sm-fancode",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2484,10 +2390,10 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "sportlive-fancode-backup",
         "sm-fancode",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2565,8 +2471,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2605,8 +2511,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2930,8 +2836,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2970,8 +2876,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3097,8 +3003,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3136,10 +3042,10 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "sportlive-fancode-backup",
         "sm-fancode",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -3179,8 +3085,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3417,8 +3323,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3598,10 +3504,10 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "sportlive-fancode-backup",
         "sm-fancode",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -3691,8 +3597,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3715,6 +3621,96 @@
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
       "tab": "upcoming"
+    }
+  ],
+  "retired_or_unpublished": [
+    {
+      "fixture_id": "provider:beşiktaş-jk-vs-galatasaray|trendyol s per lig|2026-11-30",
+      "card_id": "beşiktaş-jk-vs-galatasaray",
+      "name": "Beşiktaş JK Vs Galatasaray",
+      "competition": "Trendyol Süper Lig",
+      "kickoff": "2026-11-30T18:00:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401888237",
+          "upstream_family": "ESPN",
+          "name": "Besiktas vs Galatasaray",
+          "home": "Besiktas",
+          "away": "Galatasaray",
+          "home_team_id": "1895",
+          "away_team_id": "432",
+          "competition": "Turkish Super Lig",
+          "competition_id": "3946",
+          "kickoff": "2026-11-30T18:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3946~e:401888237~c:401888237"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1821064",
+          "upstream_family": "LiveScore",
+          "name": "Beşiktaş vs Galatasaray",
+          "home": "Beşiktaş",
+          "away": "Galatasaray",
+          "home_team_id": "291",
+          "away_team_id": "189",
+          "competition": "Süper Lig",
+          "competition_id": "32",
+          "kickoff": "2026-11-30T18:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "13",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
+        "card says LIVE, authority says FINISHED"
+      ],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT"
     }
   ]
 }
