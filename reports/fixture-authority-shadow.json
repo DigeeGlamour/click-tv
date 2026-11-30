@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:04:17.381802+00:00",
+  "generated_at": "2026-11-30T16:24:41.891122+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -10,14 +10,18 @@
       "state": "ok",
       "requests": 6,
       "requests_ok": 6,
-      "fixtures": 867,
+      "fixtures": 869,
       "unknown_statuses": [
         "10|HT",
         "135|Stumps - day 4",
-        "2|2'",
-        "2|33'",
-        "3|48'",
-        "3|74'"
+        "2|10'",
+        "2|21'",
+        "2|23'",
+        "3|61'",
+        "3|64'",
+        "3|65'",
+        "3|69'",
+        "3|90+5'"
       ],
       "attempts": [
         {
@@ -54,7 +58,7 @@
           "sport": "football",
           "date": "2026-12-01",
           "result": "ok",
-          "fixtures": 170
+          "fixtures": 172
         }
       ]
     },
@@ -109,52 +113,55 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 10,
+    "today_match": 9,
     "upcoming": 60,
-    "fixtures": 70,
+    "fixtures": 69,
     "verdicts": {
-      "CONFLICT": 3,
-      "PARTIAL_AUTHORITY": 3,
+      "CONFLICT": 5,
       "UNVERIFIED": 43,
       "VERIFIED": 21
     },
     "verified": 21,
-    "partial_authority": 3,
+    "partial_authority": 0,
     "unverified": 43,
-    "conflict": 3,
+    "conflict": 5,
     "matched_by_authority": {
       "espn-header": {
         "matched": 27,
-        "unmatched": 43
+        "unmatched": 42
       },
       "livescore": {
-        "matched": 25,
+        "matched": 24,
         "unmatched": 45
       }
     },
     "matched_by_two_independent_authorities": 21,
-    "authority_agreements": 17,
-    "authority_disagreements": 1,
-    "card_status_conflicts": 2,
+    "authority_agreements": 16,
+    "authority_disagreements": 2,
+    "card_status_conflicts": 3,
     "conflict_reason_counts": {
-      "card says LIVE, authority says FINISHED": 2,
-      "kickoff": 4,
-      "authorities disagree": 1
+      "authorities disagree": 2,
+      "card says LIVE, authority says UPCOMING": 3,
+      "kickoff": 4
     },
     "identity_near_misses": 9,
     "independent_authority_count_distribution": {
       "0": 43,
-      "1": 6,
+      "1": 5,
       "2": 21
     },
     "unknown_authority_statuses": {
       "livescore": [
         "10|HT",
         "135|Stumps - day 4",
-        "2|2'",
-        "2|33'",
-        "3|48'",
-        "3|74'"
+        "2|10'",
+        "2|21'",
+        "2|23'",
+        "3|61'",
+        "3|64'",
+        "3|65'",
+        "3|69'",
+        "3|90+5'"
       ],
       "espn-header": []
     }
@@ -241,7 +248,7 @@
       "competition": "U17 World Championship",
       "kickoff": "2026-11-30T13:30:00+00:00",
       "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
+      "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
@@ -269,18 +276,18 @@
           "competition_id": "5697",
           "kickoff": "2026-11-30T13:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Mon, November 30th at 8:30 AM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:5697~e:401937001~c:401937001"
         },
@@ -316,10 +323,10 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
+        "authorities disagree: espn-header=UPCOMING, livescore=FINISHED"
       ],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": true,
+      "authority_agreement": "DISAGREE",
+      "card_status_conflict": false,
       "verdict": "CONFLICT",
       "tab": "today_match"
     },
@@ -358,17 +365,17 @@
           "competition_id": "5697",
           "kickoff": "2026-11-30T15:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "18'",
-          "status_code": "STATUS_FIRST_HALF",
-          "status": "LIVE",
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "18'",
-          "espn_status_description": "First Half",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Mon, November 30th at 10:30 AM EST",
+          "espn_status_description": "Scheduled",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:5697~e:401937025~c:401937025"
@@ -388,8 +395,8 @@
           "competition_id": "26881",
           "kickoff": "2026-11-30T15:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "33'",
-          "status_code": "2",
+          "status_raw": "HT",
+          "status_code": "10",
           "status": "UNKNOWN",
           "sport": "football",
           "round": "1/16",
@@ -404,10 +411,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "PARTIAL_AUTHORITY",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -491,17 +500,17 @@
           "competition_id": "5697",
           "kickoff": "2026-11-30T15:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "45'+3'",
-          "status_code": "STATUS_FIRST_HALF",
-          "status": "LIVE",
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "45'+3'",
-          "espn_status_description": "First Half",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Mon, November 30th at 10:00 AM EST",
+          "espn_status_description": "Scheduled",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:5697~e:401937026~c:401937026"
@@ -521,8 +530,8 @@
           "competition_id": "26881",
           "kickoff": "2026-11-30T15:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "HT",
-          "status_code": "10",
+          "status_raw": "65'",
+          "status_code": "3",
           "status": "UNKNOWN",
           "sport": "football",
           "round": "1/16",
@@ -537,10 +546,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "PARTIAL_AUTHORITY",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -578,17 +589,17 @@
           "competition_id": "5697",
           "kickoff": "2026-11-30T15:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "18'",
-          "status_code": "STATUS_FIRST_HALF",
-          "status": "LIVE",
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "18'",
-          "espn_status_description": "First Half",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Mon, November 30th at 10:30 AM EST",
+          "espn_status_description": "Scheduled",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:5697~e:401937000~c:401937000"
@@ -608,8 +619,8 @@
           "competition_id": "26881",
           "kickoff": "2026-11-30T15:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "33'",
-          "status_code": "2",
+          "status_raw": "HT",
+          "status_code": "10",
           "status": "UNKNOWN",
           "sport": "football",
           "round": "1/16",
@@ -624,10 +635,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "PARTIAL_AUTHORITY",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -635,7 +648,7 @@
       "card_id": "abu-dhabi-knight-riders-vs-mi-emirates",
       "name": "Abu Dhabi Knight Riders vs Mi Emirates",
       "competition": "International League T20 2026 - 13th Match",
-      "kickoff": "2026-11-30T16:04:17+00:00",
+      "kickoff": "2026-11-30T16:24:41+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -666,18 +679,18 @@
           "competition": "International League T20",
           "competition_id": "20921",
           "kickoff": "2026-11-30T14:30:00+00:00",
-          "kickoff_delta_minutes": -94.3,
-          "status_raw": "Live",
-          "status_code": "Live",
-          "status": "LIVE",
+          "kickoff_delta_minutes": -114.7,
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
           "sport": "cricket",
           "round": "13th Match (D/N)",
           "format": "T20",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "Live",
-          "espn_status_description": "Live",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-01T23:59:00Z",
           "authority_uid": "s:200~e:1557455~c:1557455"
@@ -696,7 +709,7 @@
           "competition": "International League T20",
           "competition_id": "26586",
           "kickoff": "2026-11-30T14:30:00+00:00",
-          "kickoff_delta_minutes": -94.3,
+          "kickoff_delta_minutes": -114.7,
           "status_raw": "Play in progress",
           "status_code": "33",
           "status": "LIVE",
@@ -714,8 +727,8 @@
       ],
       "near_miss_count": 2,
       "conflict_reasons": [
-        "kickoff: ours 2026-11-30T16:04, espn-header 2026-11-30T14:30 (-94.3 min)",
-        "kickoff: ours 2026-11-30T16:04, livescore 2026-11-30T14:30 (-94.3 min)"
+        "kickoff: ours 2026-11-30T16:24, espn-header 2026-11-30T14:30 (-114.7 min)",
+        "kickoff: ours 2026-11-30T16:24, livescore 2026-11-30T14:30 (-114.7 min)"
       ],
       "authority_agreement": "NONE",
       "card_status_conflict": false,
@@ -831,17 +844,17 @@
           "competition_id": "8316",
           "kickoff": "2026-11-30T14:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "89'",
-          "status_code": "STATUS_SECOND_HALF",
-          "status": "LIVE",
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "89'",
-          "espn_status_description": "Second Half",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Mon, November 30th at 9:00 AM EST",
+          "espn_status_description": "Scheduled",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:8316~e:401925402~c:401925402"
@@ -878,71 +891,10 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
-        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
+        "authorities disagree: espn-header=UPCOMING, livescore=FINISHED"
       ],
       "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "CONFLICT",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:fk-zemun-vs-fk-radnički-1923|mozzart bet superliga|2026-11-30",
-      "card_id": "fk-zemun-vs-fk-radnički-1923",
-      "name": "FK Zemun Vs FK Radnički 1923",
-      "competition": "Mozzart Bet Superliga",
-      "kickoff": "2026-11-30T13:00:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1799217",
-          "upstream_family": "LiveScore",
-          "name": "FK Zemun vs FK Radnicki 1923",
-          "home": "FK Zemun",
-          "away": "FK Radnicki 1923",
-          "home_team_id": "7855",
-          "away_team_id": "7532",
-          "competition": "Super Liga",
-          "competition_id": "320",
-          "kickoff": "2026-11-30T13:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "17",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "LiveScore"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
-      ],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": true,
       "verdict": "CONFLICT",
       "tab": "today_match"
     },
@@ -1087,8 +1039,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -1408,8 +1360,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -1572,9 +1524,9 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "sportlive-fancode-backup",
         "sm-fancode",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -1949,9 +1901,9 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "sm-fancode",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -2103,8 +2055,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -2230,9 +2182,9 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "sportlive-fancode-backup",
         "sm-fancode",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -2348,9 +2300,9 @@
       "source_ids": [
         "sm-sports-data",
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "sm-fancode",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -2441,9 +2393,9 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "sm-fancode",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -2570,8 +2522,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -2735,9 +2687,9 @@
       "source_ids": [
         "sm-sports-data",
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "sm-fancode",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -2778,9 +2730,9 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "sportlive-fancode-backup",
         "sm-fancode",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -2858,8 +2810,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -2985,8 +2937,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -3356,8 +3308,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -3433,8 +3385,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -3560,8 +3512,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -3675,9 +3627,9 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "sportlive-fancode-backup",
         "sm-fancode",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -3717,8 +3669,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -3955,8 +3907,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -4196,9 +4148,9 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "sportlive-fancode-backup",
         "sm-fancode",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -4288,8 +4240,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -4351,18 +4303,18 @@
           "competition_id": "5697",
           "kickoff": "2026-11-30T13:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Mon, November 30th at 8:00 AM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:5697~e:401937027~c:401937027"
         },
@@ -4398,9 +4350,69 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
+        "authorities disagree: espn-header=UPCOMING, livescore=FINISHED"
+      ],
+      "authority_agreement": "DISAGREE",
+      "card_status_conflict": false,
+      "verdict": "CONFLICT"
+    },
+    {
+      "fixture_id": "provider:fk-zemun-vs-fk-radnički-1923|mozzart bet superliga|2026-11-30",
+      "card_id": "fk-zemun-vs-fk-radnički-1923",
+      "name": "FK Zemun Vs FK Radnički 1923",
+      "competition": "Mozzart Bet Superliga",
+      "kickoff": "2026-11-30T13:00:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1799217",
+          "upstream_family": "LiveScore",
+          "name": "FK Zemun vs FK Radnicki 1923",
+          "home": "FK Zemun",
+          "away": "FK Radnicki 1923",
+          "home_team_id": "7855",
+          "away_team_id": "7532",
+          "competition": "Super Liga",
+          "competition_id": "320",
+          "kickoff": "2026-11-30T13:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "17",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
         "card says LIVE, authority says FINISHED"
       ],
-      "authority_agreement": "AGREE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": true,
       "verdict": "CONFLICT"
     }
