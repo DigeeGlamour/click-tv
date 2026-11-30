@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T14:44:56.980885+00:00",
+  "generated_at": "2026-11-30T15:05:07.459377+00:00",
   "today_match_count": 11,
-  "upcoming_count": 61,
+  "upcoming_count": 62,
   "today_missing_logo": [],
   "upcoming_missing_logo": [
     "Wadi Kabir Royals Women vs Muscat Thunders Women",
@@ -594,7 +594,7 @@
   "direct_channel_unusable": 0,
   "provider_rejected_fixtures_truncated": 21,
   "streams_attached": 0,
-  "fixtures_with_stream": 9,
+  "fixtures_with_stream": 10,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
@@ -804,7 +804,7 @@
       },
       {
         "name": "NY vs DET",
-        "source": "sm-fancode, sportlive-fancode-backup, drmlive-fancode-mirror",
+        "source": "sm-fancode, sportlive-fancode-backup, vk1817-fancode-mirror,",
         "competition": "WTGL 2026",
         "sport_type": "",
         "reason": "golf gazetteer",
@@ -1086,39 +1086,57 @@
   },
   "reused_event_ids": 0,
   "authority_status": {
-    "applied": 0,
+    "applied": 1,
     "pending_confirmation": 0,
     "live": 3,
-    "recorded": 22,
+    "recorded": 23,
     "conflict": 1,
-    "unmatched": 42,
-    "start_window": 1,
-    "start_window_fixtures": [
-      {
-        "id": "mexico-u17-vs-argentina-u17",
-        "name": "Mexico U17 Vs Argentina U17",
-        "claimed": "LIVE_NOW",
-        "now_says": "STARTING_SOON",
-        "conflict": "a source called this LIVE_NOW while ESPN/LiveScore and our own schedule both put kickoff 15 minute(s) away",
-        "upstream_families": [
-          "ESPN",
-          "LiveScore"
-        ]
-      }
-    ],
+    "unmatched": 41,
+    "start_window": 0,
+    "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
       "LIVE": 3,
+      "FINISHED": 1,
       "UPCOMING": 23
     },
     "by_confidence": {
       "LOW": 8,
-      "HIGH": 18,
+      "HIGH": 19,
       "CONFLICT": 1
     },
-    "applied_fixtures": [],
+    "applied_fixtures": [
+      {
+        "name": "Brazil U17 Vs Mozambique U17",
+        "fixture_id": "provider:brazil-u17-vs-mozambique-u17|u17 world championship|2026-11-30",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401937027)",
+          "LiveScore livescore=FT (6, event 1923249)"
+        ],
+        "authority_finished_seen_at": "2026-11-30T15:04:24.555331+00:00",
+        "remove_after": "2026-11-30T15:24:24.555331+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": ""
+      }
+    ],
     "conflicts": [
+      {
+        "name": "Brazil U17 Vs Mozambique U17",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      },
       {
         "name": "Abu Dhabi Knight Riders vs Mi Emirates",
         "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1557455); LiveScore livescore=Play in progress (33, event 1903929)",
@@ -1132,25 +1150,23 @@
     ]
   },
   "authority_status_carried": {
-    "applied": 2,
-    "pending_confirmation": 0,
-    "live": 2,
-    "recorded": 1,
-    "conflict": 1,
+    "applied": 3,
+    "pending_confirmation": 1,
+    "live": 3,
+    "recorded": 0,
+    "conflict": 0,
     "unmatched": 3,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "FINISHED": 2,
-      "LIVE": 2,
-      "UPCOMING": 1
+      "FINISHED": 4,
+      "LIVE": 3
     },
     "by_confidence": {
-      "CONFLICT": 1,
       "HIGH": 3,
-      "LOW": 2
+      "LOW": 4
     },
     "applied_fixtures": [
       {
@@ -1188,19 +1204,27 @@
         "remove_after": "2026-11-30T15:04:20.404940+00:00",
         "was_playable": true,
         "lifecycle_state_before": "LIVE"
-      }
-    ],
-    "conflicts": [
+      },
       {
-        "name": "MI Emirates vs Abu Dhabi Knight Riders",
-        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1557455); LiveScore livescore=Play in progress (33, event 1903929)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "name": "Brazil U17 Vs Mozambique U17",
+        "fixture_id": "provider:brazil-u17-vs-mozambique-u17|u17 world championship|2026-11-30",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
-        ]
-      },
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401937027)",
+          "LiveScore livescore=FT (6, event 1923249)"
+        ],
+        "authority_finished_seen_at": "2026-11-30T15:04:24.555331+00:00",
+        "remove_after": "2026-11-30T15:24:24.555331+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "LIVE"
+      }
+    ],
+    "conflicts": [
       {
         "name": "Croatia U17 Vs Uruguay U17",
         "reason": "authority says FINISHED while the card still carries a route",
@@ -1213,6 +1237,16 @@
       },
       {
         "name": "Italy U17 Vs Tajikistan U17",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      },
+      {
+        "name": "Brazil U17 Vs Mozambique U17",
         "reason": "authority says FINISHED while the card still carries a route",
         "status": "FINISHED",
         "confidence": "HIGH",
@@ -1241,8 +1275,8 @@
     "released_unscheduled_expired": 0,
     "released_exhausted": 0,
     "probe_alive": 0,
-    "probe_dead": 2,
-    "probe_inconclusive": 0,
+    "probe_dead": 1,
+    "probe_inconclusive": 1,
     "end_pending": 0,
     "released_confirmed": 0,
     "protected_playing": 0,
@@ -1298,19 +1332,19 @@
     "unmatched": 0
   },
   "sports_poster_enrichment": {
-    "attempted": 67,
+    "attempted": 66,
     "poster_filled": 2,
     "badge_filled": 62,
     "badge_used_as_logo": 1,
     "cache_hits": 32,
-    "cached_entries": 2010,
+    "cached_entries": 2011,
     "provider": {
-      "requests": 17,
-      "hits": 15,
+      "requests": 14,
+      "hits": 12,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 25,
+      "skipped_rate_limited": 26,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -1320,15 +1354,7 @@
     "names": []
   },
   "fixture_titles_tidied": [],
-  "duplicate_fixtures_folded": [
-    {
-      "kept": "MI Emirates vs Abu Dhabi Knight Riders",
-      "folded": "Abu Dhabi Knight Riders vs Mi Emirates",
-      "kickoff": "2026-11-30T14:30:00+00:00",
-      "home_away_corrected": "",
-      "rule": "timeless card, one candidate for 13 match"
-    }
-  ],
+  "duplicate_fixtures_folded": [],
   "home_away_corrected": [],
   "competition_labels_clarified": [
     {
@@ -1405,7 +1431,7 @@
           "rejected": 0,
           "published": 21
         },
-        "drmlive-fancode-mirror": {
+        "vk1817-fancode-mirror": {
           "total": 21,
           "cricket": 8,
           "football": 13,
@@ -1413,7 +1439,7 @@
           "rejected": 0,
           "published": 21
         },
-        "vk1817-fancode-mirror": {
+        "drmlive-fancode-mirror": {
           "total": 21,
           "cricket": 8,
           "football": 13,
@@ -1505,22 +1531,6 @@
           "rejected": 0,
           "published": 10
         },
-        "sm-fancode": {
-          "total": 1,
-          "cricket": 1,
-          "football": 0,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 1
-        },
-        "vk1817-fancode-mirror": {
-          "total": 1,
-          "cricket": 1,
-          "football": 0,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 1
-        },
         "srhady-primevideo-sports": {
           "total": 1,
           "cricket": 1,
@@ -1543,22 +1553,22 @@
       "leaks": []
     },
     "upcoming": {
-      "total": 61,
-      "published": 61,
+      "total": 62,
+      "published": 62,
       "rejected": 0,
       "quarantined": 0,
       "states": {
         "confirmed_cricket": 22,
-        "confirmed_football": 39
+        "confirmed_football": 40
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 38,
+          "total": 39,
           "cricket": 5,
-          "football": 33,
+          "football": 34,
           "quarantined": 0,
           "rejected": 0,
-          "published": 38
+          "published": 39
         },
         "srhady-willow-event": {
           "total": 13,
@@ -1584,7 +1594,7 @@
           "rejected": 0,
           "published": 21
         },
-        "drmlive-fancode-mirror": {
+        "vk1817-fancode-mirror": {
           "total": 21,
           "cricket": 8,
           "football": 13,
@@ -1592,7 +1602,7 @@
           "rejected": 0,
           "published": 21
         },
-        "vk1817-fancode-mirror": {
+        "drmlive-fancode-mirror": {
           "total": 21,
           "cricket": 8,
           "football": 13,
@@ -1620,9 +1630,9 @@
     "other_discarded": 135,
     "unresolved": 5,
     "today_final": 11,
-    "upcoming_final": 61,
+    "upcoming_final": 62,
     "published_states": {
-      "confirmed_football": 47,
+      "confirmed_football": 48,
       "confirmed_cricket": 25
     },
     "other_sport_leak": 0,
@@ -1649,53 +1659,53 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 0,
+      "provider_or_authority": 1,
       "estimate": 0,
-      "none": 11
+      "none": 10
     }
   },
   "fixture_stream_health": {
-    "fixtures": 88,
-    "published_fixtures": 72,
-    "fixtures_with_verified_stream": 23,
+    "fixtures": 87,
+    "published_fixtures": 73,
+    "fixtures_with_verified_stream": 22,
     "fixtures_with_zero_verified": 65,
     "published_without_stream": 63,
     "fallback_available": 8,
-    "targeted_fixtures": 8,
-    "targeted_attempts": 25,
+    "targeted_fixtures": 7,
+    "targeted_attempts": 19,
     "fixtures_with_a_first_link_time": 5,
     "candidate_routes": 128,
-    "verified_routes": 58,
-    "failed_routes": 70,
-    "fixtures_touched_by_a_route_failure": 23,
-    "fixtures_left_with_nothing": 9,
-    "distinct_failure_codes": 7,
+    "verified_routes": 55,
+    "failed_routes": 73,
+    "fixtures_touched_by_a_route_failure": 25,
+    "fixtures_left_with_nothing": 8,
+    "distinct_failure_codes": 6,
     "unrecognised_candidate_groups": 60,
-    "unrecognised_failed_routes": 155
+    "unrecognised_failed_routes": 154
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
-    "fixtures": 72,
+    "fixtures": 73,
     "verified": 23,
-    "partial_authority": 4,
+    "partial_authority": 3,
     "unverified": 42,
-    "conflict": 3,
-    "matched_by_two_independent_authorities": 24,
-    "authority_agreements": 20,
+    "conflict": 5,
+    "matched_by_two_independent_authorities": 25,
+    "authority_agreements": 21,
     "authority_disagreements": 1,
-    "card_status_conflicts": 2,
+    "card_status_conflicts": 4,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 1
+    "not_published": 0
   },
   "stream_health": {
     "sources_in_outage": [],
-    "published_fixtures": 72,
-    "fixtures_with_stream": 9,
+    "published_fixtures": 73,
+    "fixtures_with_stream": 10,
     "fixtures_playable_via_catalogue": 0,
     "fixtures_with_fresh_stream": 7,
-    "fixtures_with_carried_stream": 2,
-    "today_with_stream": 9,
+    "fixtures_with_carried_stream": 3,
+    "today_with_stream": 10,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
     "state": "ok",
