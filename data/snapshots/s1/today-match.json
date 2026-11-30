@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-11-30T14:21:48.696953+00:00",
+  "updated_at": "2026-11-30T14:36:47.266653+00:00",
   "count": 9,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -146,9 +146,16 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
-      "lifecycle_state": "STARTING",
+      "lifecycle_state": "LIVE",
       "allow_without_stream": true,
-      "routing_changed_from": "upcoming"
+      "routing_changed_from": "upcoming",
+      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_first_missed_at": "2026-11-30T14:24:28.549621+00:00"
     },
     {
       "id": "ilt20",
@@ -313,9 +320,9 @@
       "end_time_source": "sport",
       "competition": "International League T20",
       "fixture_id": "provider:ilt20|international league t20|2026-11-30",
-      "status": "STARTING_SOON",
+      "status": "LIVE_NOW",
       "original_status": "LIVE",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "schedule_verified": true,
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "source_start_time": "2026-11-30T14:30:00+00:00",
@@ -473,7 +480,7 @@
       ],
       "start_time": "2026-11-30T12:30:00+00:00",
       "start_at": "2026-11-30T12:30:00+00:00",
-      "end_time": "2026-11-30T15:04:16+00:00",
+      "end_time": "2026-11-30T15:24:15+00:00",
       "end_time_source": "assumed",
       "competition": "U17 World Championship",
       "fixture_id": "provider:croatia-u17-vs-uruguay-u17|u17 world championship|2026-11-30",
@@ -494,7 +501,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=73' (STATUS_SECOND_HALF, event 401937028)"
+        "ESPN espn-header=90'+1' (STATUS_SECOND_HALF, event 401937028)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -645,7 +652,7 @@
       ],
       "start_time": "2026-11-30T12:30:00+00:00",
       "start_at": "2026-11-30T12:30:00+00:00",
-      "end_time": "2026-11-30T15:04:16+00:00",
+      "end_time": "2026-11-30T15:24:15+00:00",
       "end_time_source": "assumed",
       "competition": "U17 World Championship",
       "fixture_id": "provider:italy-u17-vs-tajikistan-u17|u17 world championship|2026-11-30",
@@ -660,19 +667,17 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=69' (STATUS_SECOND_HALF, event 401937003)"
+        "ESPN espn-header=87' (STATUS_SECOND_HALF, event 401937003)",
+        "LiveScore livescore=FT (6, event 1923248)"
       ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401937003"
-      },
-      "authority_status": "LIVE",
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=87' (STATUS_SECOND_HALF, event 401937003); LiveScore livescore=FT (6, event 1923248)",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/o7tny81731992143.png",
@@ -858,42 +863,6 @@
           ]
         },
         {
-          "id": "brazil-u17-vs-mozambique-u17--sportv2",
-          "name": "SPORTV2",
-          "normalized_name": "sportv2",
-          "logo": "https://img.sofascore.com/api/v1/team/22586/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "brazil-u17-vs-mozambique-u17--sportv2--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "brazil-u17-vs-mozambique-u17--sportv2--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_09babe015b86bcd74ed6231d",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_ab770fad073a9c85e0afcc251dc116a6",
-              "resolution": "SD",
-              "resolution_height": 576,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
           "id": "brazil-u17-vs-mozambique-u17--sportv",
           "name": "SPORTV",
           "normalized_name": "sportv",
@@ -923,6 +892,42 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_c86ca4fba27bb73e235a7cbd3eebe8d8",
+              "resolution": "SD",
+              "resolution_height": 576,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "brazil-u17-vs-mozambique-u17--sportv2",
+          "name": "SPORTV2",
+          "normalized_name": "sportv2",
+          "logo": "https://img.sofascore.com/api/v1/team/22586/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "brazil-u17-vs-mozambique-u17--sportv2--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "brazil-u17-vs-mozambique-u17--sportv2--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_09babe015b86bcd74ed6231d",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_ab770fad073a9c85e0afcc251dc116a6",
               "resolution": "SD",
               "resolution_height": 576,
               "stream_type": "dash"
@@ -1010,7 +1015,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401937027)"
+        "ESPN espn-header=59' (STATUS_SECOND_HALF, event 401937027)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -1130,7 +1135,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=29' (STATUS_FIRST_HALF, event 401937001)"
+        "ESPN espn-header=45'+1' (STATUS_FIRST_HALF, event 401937001)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -1142,94 +1147,6 @@
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/7eymck1731986767.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ejly3a1743996081.png",
       "playback_id": "ctv_b4d2ff6ad06519b4d31950e156fd06be"
-    },
-    {
-      "id": "northeast-united-fc-vs-punjab-fc",
-      "name": "NorthEast United FC Vs Punjab FC",
-      "primary_stream_key": "",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/174602/image",
-      "category": "today_match",
-      "url": "",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "media",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "none",
-      "verification_status": "metadata_only",
-      "verification_badge": "",
-      "verified": false,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "upcoming",
-      "content_kind": "event",
-      "routing_reason": "schedule_status_routing",
-      "source_id": "sm-sports-data",
-      "metadata_only": true,
-      "available_link_count": 0,
-      "backups": [],
-      "channel_stats": {
-        "streams_in": 3,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 0,
-        "variants": 0,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "start_time": "2026-11-30T14:00:00+00:00",
-      "start_at": "2026-11-30T14:00:00+00:00",
-      "end_time": "2026-11-30T16:30:00+00:00",
-      "end_time_source": "sport",
-      "competition": "Indian Super League",
-      "fixture_id": "provider:northeast-united-fc-vs-punjab-fc|indian super league|2026-11-30",
-      "status": "STARTING_SOON",
-      "original_status": "UPCOMING",
-      "schedule_status": "STARTING_SOON",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "source_start_time": "2026-11-30T14:00:00+00:00",
-      "time_verification": "provider_feed",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
-      "authority_end_confidence": "LOW",
-      "authority_end_families": [
-        "ESPN"
-      ],
-      "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401925402)"
-      ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401925402"
-      },
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "allow_without_stream": true,
-      "routing_changed_from": "upcoming",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/h86ghn1583254754.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/qwet071770822967.png",
-      "lifecycle_reason": "still live: authority_live",
-      "lifecycle_protections": [
-        "authority_live"
-      ],
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "still live: authority_live",
-      "carried_forward_first_missed_at": "2026-11-30T13:44:32.164571+00:00"
     },
     {
       "id": "ireland-u17-vs-côte-divoire-u17",
@@ -1373,9 +1290,9 @@
       "end_time_source": "sport",
       "competition": "U17 World Championship",
       "fixture_id": "provider:ireland-u17-vs-côte-d-ivoire-u17|u17 world championship|2026-11-30",
-      "status": "STARTING_SOON",
+      "status": "LIVE_NOW",
       "original_status": "LIVE",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "schedule_verified": true,
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "source_start_time": "2026-11-30T14:30:00+00:00",
@@ -1387,6 +1304,205 @@
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "playback_id": "ctv_871d170c308b911868313fb9c79ccda2"
+    },
+    {
+      "id": "mexico-u17-vs-argentina-u17",
+      "name": "Mexico U17 Vs Argentina U17",
+      "primary_stream_key": "28558f66898c503f875ce1309bacf1dddba61869258e20af4aff211f7d1a0b82",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/22629/image",
+      "category": "today_match",
+      "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "hls",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 3,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_44e7e982b73f15af1b73efee424f234b",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_first",
+          "stream_type": "hls",
+          "requires_headers": true,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "live3979.zundrixmediapipeline.com",
+          "playback_id": "ctv_65f0da1a73ffa8af8da4960b8b08b9ed"
+        }
+      ],
+      "channels": [
+        {
+          "id": "mexico-u17-vs-argentina-u17--stream",
+          "name": "STREAM",
+          "normalized_name": "stream",
+          "logo": "https://img.sofascore.com/api/v1/team/22629/image",
+          "name_confidence": "explicit",
+          "name_source": "lineage",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "mexico-u17-vs-argentina-u17--stream--1",
+          "stream_count": 2,
+          "backup_count": 1,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "mexico-u17-vs-argentina-u17--stream--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_f3c8ae8eabddf6f5cf82c6e8",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_7b698a020f5867651f8f9a50fe9b95e2",
+              "stream_type": "hls"
+            },
+            {
+              "id": "mexico-u17-vs-argentina-u17--stream--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_afacb645fe87426e28aec87b",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_65f0da1a73ffa8af8da4960b8b08b9ed",
+              "stream_type": "hls"
+            }
+          ]
+        },
+        {
+          "id": "mexico-u17-vs-argentina-u17--tudn",
+          "name": "TUDN",
+          "normalized_name": "tudn",
+          "logo": "https://img.sofascore.com/api/v1/team/22629/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "mexico-u17-vs-argentina-u17--tudn--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "mexico-u17-vs-argentina-u17--tudn--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_ca2ee7b94b6b5c71e111aac6",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_44e7e982b73f15af1b73efee424f234b",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 2,
+      "default_channel_id": "mexico-u17-vs-argentina-u17--stream",
+      "channel_stats": {
+        "streams_in": 3,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 2,
+        "variants": 3,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "start_time": "2026-11-30T15:00:00+00:00",
+      "start_at": "2026-11-30T15:00:00+00:00",
+      "end_time": "2026-11-30T17:30:00+00:00",
+      "end_time_source": "sport",
+      "competition": "U17 World Championship",
+      "fixture_id": "provider:mexico-u17-vs-argentina-u17|u17 world championship|2026-11-30",
+      "status": "STARTING_SOON",
+      "original_status": "LIVE",
+      "schedule_status": "STARTING_SOON",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "source_start_time": "2026-11-30T15:00:00+00:00",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_7b698a020f5867651f8f9a50fe9b95e2"
     }
   ]
 }
