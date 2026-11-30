@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:04:23.361148+00:00",
+  "generated_at": "2026-11-30T17:24:26.564243+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,12 +12,14 @@
       "requests_ok": 6,
       "fixtures": 869,
       "unknown_statuses": [
-        "10|HT",
         "135|Stumps - day 4",
-        "2|3'",
-        "2|4'",
-        "2|5'",
-        "3|74'"
+        "2|16'",
+        "2|23'",
+        "2|24'",
+        "2|25'",
+        "3|52'",
+        "3|59'",
+        "3|65'"
       ],
       "attempts": [
         {
@@ -109,52 +111,53 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 9,
+    "today_match": 10,
     "upcoming": 59,
-    "fixtures": 68,
+    "fixtures": 69,
     "verdicts": {
-      "PARTIAL_AUTHORITY": 2,
-      "UNVERIFIED": 43,
-      "CONFLICT": 2,
+      "CONFLICT": 3,
+      "UNVERIFIED": 44,
+      "PARTIAL_AUTHORITY": 1,
       "VERIFIED": 21
     },
     "verified": 21,
-    "partial_authority": 2,
-    "unverified": 43,
-    "conflict": 2,
+    "partial_authority": 1,
+    "unverified": 44,
+    "conflict": 3,
     "matched_by_authority": {
       "espn-header": {
         "matched": 26,
-        "unmatched": 42
+        "unmatched": 43
       },
       "livescore": {
         "matched": 23,
-        "unmatched": 45
+        "unmatched": 46
       }
     },
     "matched_by_two_independent_authorities": 20,
-    "authority_agreements": 17,
-    "authority_disagreements": 1,
-    "card_status_conflicts": 1,
+    "authority_agreements": 16,
+    "authority_disagreements": 3,
+    "card_status_conflicts": 0,
     "conflict_reason_counts": {
-      "authorities disagree": 1,
-      "kickoff": 4,
-      "card says LIVE, authority says FINISHED": 1
+      "authorities disagree": 3,
+      "kickoff": 4
     },
     "identity_near_misses": 9,
     "independent_authority_count_distribution": {
-      "0": 43,
+      "0": 44,
       "1": 5,
       "2": 20
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "10|HT",
         "135|Stumps - day 4",
-        "2|3'",
-        "2|4'",
-        "2|5'",
-        "3|74'"
+        "2|16'",
+        "2|23'",
+        "2|24'",
+        "2|25'",
+        "3|52'",
+        "3|59'",
+        "3|65'"
       ],
       "espn-header": []
     }
@@ -167,6 +170,14 @@
       "agreed_side": "ireland u17",
       "ours": "cote divoire u17",
       "theirs": "ivory coast"
+    },
+    {
+      "fixture": "MKS Korona Kielce Vs KS Cracovia",
+      "authority": "livescore",
+      "authority_name": "Korona Kielce vs Cracovia",
+      "agreed_side": "cracovia",
+      "ours": "mks korona kielce",
+      "theirs": "korona kielce"
     },
     {
       "fixture": "Al Taawoun Vs Al Wehda",
@@ -199,14 +210,6 @@
       "agreed_side": "johor darul takzim",
       "ours": "daejeon hana citizen",
       "theirs": "daejeon citizen"
-    },
-    {
-      "fixture": "MKS Korona Kielce Vs KS Cracovia",
-      "authority": "livescore",
-      "authority_name": "Korona Kielce vs Cracovia",
-      "agreed_side": "cracovia",
-      "ours": "mks korona kielce",
-      "theirs": "korona kielce"
     },
     {
       "fixture": "Real Oviedo Vs Celta Fortuna",
@@ -269,8 +272,8 @@
           "competition_id": "5697",
           "kickoff": "2026-11-30T15:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "51'",
-          "status_code": "STATUS_SECOND_HALF",
+          "status_raw": "HT",
+          "status_code": "STATUS_HALFTIME",
           "status": "LIVE",
           "sport": "football",
           "round": "",
@@ -278,8 +281,8 @@
           "gender": "",
           "espn_state": "in",
           "espn_status": "in",
-          "espn_status_detail": "51'",
-          "espn_status_description": "Second Half",
+          "espn_status_detail": "HT",
+          "espn_status_description": "Halftime",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:5697~e:401937025~c:401937025"
@@ -299,9 +302,9 @@
           "competition_id": "26881",
           "kickoff": "2026-11-30T15:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "74'",
-          "status_code": "3",
-          "status": "UNKNOWN",
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
           "sport": "football",
           "round": "1/16",
           "format": "",
@@ -315,10 +318,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "PARTIAL_AUTHORITY",
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -402,7 +407,7 @@
           "competition_id": "5697",
           "kickoff": "2026-11-30T15:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "81'",
+          "status_raw": "65'",
           "status_code": "STATUS_SECOND_HALF",
           "status": "LIVE",
           "sport": "football",
@@ -411,7 +416,7 @@
           "gender": "",
           "espn_state": "in",
           "espn_status": "in",
-          "espn_status_detail": "81'",
+          "espn_status_detail": "65'",
           "espn_status_description": "Second Half",
           "espn_completed": false,
           "espn_end_date_raw": "",
@@ -457,98 +462,11 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:spain-u17-vs-uzbekistan-u17|u17 world championship|2026-11-30",
-      "card_id": "spain-u17-vs-uzbekistan-u17",
-      "name": "Spain U17 Vs Uzbekistan U17",
-      "competition": "U17 World Championship",
-      "kickoff": "2026-11-30T15:30:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401937000",
-          "upstream_family": "ESPN",
-          "name": "Spain U17 vs Uzbekistan U17",
-          "home": "Spain U17",
-          "away": "Uzbekistan U17",
-          "home_team_id": "18767",
-          "away_team_id": "16301",
-          "competition": "FIFA Under-17 World Cup",
-          "competition_id": "5697",
-          "kickoff": "2026-11-30T15:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "51'",
-          "status_code": "STATUS_SECOND_HALF",
-          "status": "LIVE",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "51'",
-          "espn_status_description": "Second Half",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:5697~e:401937000~c:401937000"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1923250",
-          "upstream_family": "LiveScore",
-          "name": "Spain U17 vs Uzbekistan U17",
-          "home": "Spain U17",
-          "away": "Uzbekistan U17",
-          "home_team_id": "9648",
-          "away_team_id": "257946",
-          "competition": "Knockout Stages",
-          "competition_id": "26881",
-          "kickoff": "2026-11-30T15:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "74'",
-          "status_code": "3",
-          "status": "UNKNOWN",
-          "sport": "football",
-          "round": "1/16",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "PARTIAL_AUTHORITY",
-      "tab": "today_match"
-    },
-    {
       "fixture_id": "provider:abu-dhabi-knight-riders-vs-mi-emirates|international league t20 2026 13th|2026-11-30",
       "card_id": "abu-dhabi-knight-riders-vs-mi-emirates",
       "name": "Abu Dhabi Knight Riders vs Mi Emirates",
       "competition": "International League T20 2026 - 13th Match",
-      "kickoff": "2026-11-30T17:04:23+00:00",
+      "kickoff": "2026-11-30T17:24:26+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -579,18 +497,18 @@
           "competition": "International League T20",
           "competition_id": "20921",
           "kickoff": "2026-11-30T14:30:00+00:00",
-          "kickoff_delta_minutes": -154.4,
-          "status_raw": "Live",
-          "status_code": "Live",
-          "status": "LIVE",
+          "kickoff_delta_minutes": -174.4,
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
           "sport": "cricket",
           "round": "13th Match (D/N)",
           "format": "T20",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "Live",
-          "espn_status_description": "Live",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-01T23:59:00Z",
           "authority_uid": "s:200~e:1557455~c:1557455"
@@ -609,7 +527,7 @@
           "competition": "International League T20",
           "competition_id": "26586",
           "kickoff": "2026-11-30T14:30:00+00:00",
-          "kickoff_delta_minutes": -154.4,
+          "kickoff_delta_minutes": -174.4,
           "status_raw": "Play in progress",
           "status_code": "33",
           "status": "LIVE",
@@ -627,12 +545,99 @@
       ],
       "near_miss_count": 2,
       "conflict_reasons": [
-        "kickoff: ours 2026-11-30T17:04, espn-header 2026-11-30T14:30 (-154.4 min)",
-        "kickoff: ours 2026-11-30T17:04, livescore 2026-11-30T14:30 (-154.4 min)"
+        "kickoff: ours 2026-11-30T17:24, espn-header 2026-11-30T14:30 (-174.4 min)",
+        "kickoff: ours 2026-11-30T17:24, livescore 2026-11-30T14:30 (-174.4 min)"
       ],
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:göztepe-vs-trabzonspor|trendyol s per lig|2026-11-30",
+      "card_id": "göztepe-vs-trabzonspor",
+      "name": "Göztepe Vs Trabzonspor",
+      "competition": "Trendyol Süper Lig",
+      "kickoff": "2026-11-30T16:00:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401888239",
+          "upstream_family": "ESPN",
+          "name": "Goztepe vs Trabzonspor",
+          "home": "Goztepe",
+          "away": "Trabzonspor",
+          "home_team_id": "789",
+          "away_team_id": "997",
+          "competition": "Turkish Super Lig",
+          "competition_id": "3946",
+          "kickoff": "2026-11-30T16:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "22'",
+          "status_code": "STATUS_FIRST_HALF",
+          "status": "LIVE",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "22'",
+          "espn_status_description": "First Half",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3946~e:401888239~c:401888239"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1821060",
+          "upstream_family": "LiveScore",
+          "name": "Goztepe vs Trabzonspor",
+          "home": "Goztepe",
+          "away": "Trabzonspor",
+          "home_team_id": "248",
+          "away_team_id": "378",
+          "competition": "Süper Lig",
+          "competition_id": "32",
+          "kickoff": "2026-11-30T16:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "59'",
+          "status_code": "3",
+          "status": "UNKNOWN",
+          "sport": "football",
+          "round": "Regular Season",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": false,
+      "verdict": "PARTIAL_AUTHORITY",
       "tab": "today_match"
     },
     {
@@ -673,13 +678,100 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:northeast-united-fc-vs-punjab-fc|indian super league|2026-11-30",
-      "card_id": "northeast-united-fc-vs-punjab-fc",
-      "name": "NorthEast United FC Vs Punjab FC",
-      "competition": "Indian Super League",
-      "kickoff": "2026-11-30T14:00:00+00:00",
+      "fixture_id": "provider:lecce-vs-atalanta|serie a|2026-11-30",
+      "card_id": "lecce-vs-atalanta",
+      "name": "Lecce Vs Atalanta",
+      "competition": "Italian Serie A",
+      "kickoff": "2026-11-30T17:30:00+00:00",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401875095",
+          "upstream_family": "ESPN",
+          "name": "Lecce vs Atalanta",
+          "home": "Lecce",
+          "away": "Atalanta",
+          "home_team_id": "113",
+          "away_team_id": "105",
+          "competition": "Italian Serie A",
+          "competition_id": "730",
+          "kickoff": "2026-11-30T17:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Mon, November 30th at 12:30 PM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:730~e:401875095~c:401875095"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1785423",
+          "upstream_family": "LiveScore",
+          "name": "Lecce vs Atalanta",
+          "home": "Lecce",
+          "away": "Atalanta",
+          "home_team_id": "4411",
+          "away_team_id": "3416",
+          "competition": "Serie A",
+          "competition_id": "77",
+          "kickoff": "2026-11-30T17:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "13",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:spain-u17-vs-uzbekistan-u17|u17 world championship|2026-11-30",
+      "card_id": "spain-u17-vs-uzbekistan-u17",
+      "name": "Spain U17 Vs Uzbekistan U17",
+      "competition": "U17 World Championship",
+      "kickoff": "2026-11-30T15:30:00+00:00",
       "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
+      "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
@@ -696,52 +788,52 @@
           "result": "matched",
           "matched_by": "same_fixture",
           "verified": true,
-          "event_id": "401925402",
+          "event_id": "401937000",
           "upstream_family": "ESPN",
-          "name": "NorthEast United FC vs Punjab FC",
-          "home": "NorthEast United FC",
-          "away": "Punjab FC",
-          "home_team_id": "18004",
-          "away_team_id": "18894",
-          "competition": "Indian Super League",
-          "competition_id": "8316",
-          "kickoff": "2026-11-30T14:00:00+00:00",
+          "name": "Spain U17 vs Uzbekistan U17",
+          "home": "Spain U17",
+          "away": "Uzbekistan U17",
+          "home_team_id": "18767",
+          "away_team_id": "16301",
+          "competition": "FIFA Under-17 World Cup",
+          "competition_id": "5697",
+          "kickoff": "2026-11-30T15:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
+          "status_raw": "HT",
+          "status_code": "STATUS_HALFTIME",
+          "status": "LIVE",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "HT",
+          "espn_status_description": "Halftime",
+          "espn_completed": false,
           "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:8316~e:401925402~c:401925402"
+          "authority_uid": "s:600~l:5697~e:401937000~c:401937000"
         },
         "livescore": {
           "result": "matched",
           "matched_by": "same_fixture",
           "verified": true,
-          "event_id": "1900690",
+          "event_id": "1923250",
           "upstream_family": "LiveScore",
-          "name": "Northeast United FC vs Punjab FC",
-          "home": "Northeast United FC",
-          "away": "Punjab FC",
-          "home_team_id": "4216",
-          "away_team_id": "478",
-          "competition": "Super League",
-          "competition_id": "175",
-          "kickoff": "2026-11-30T14:00:00+00:00",
+          "name": "Spain U17 vs Uzbekistan U17",
+          "home": "Spain U17",
+          "away": "Uzbekistan U17",
+          "home_team_id": "9648",
+          "away_team_id": "257946",
+          "competition": "Knockout Stages",
+          "competition_id": "26881",
+          "kickoff": "2026-11-30T15:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
           "status_raw": "FT",
           "status_code": "6",
           "status": "FINISHED",
           "sport": "football",
-          "round": "1",
+          "round": "1/16",
           "format": "",
           "gender": ""
         }
@@ -754,10 +846,10 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
+        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
       ],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": true,
+      "authority_agreement": "DISAGREE",
+      "card_status_conflict": false,
       "verdict": "CONFLICT",
       "tab": "today_match"
     },
@@ -926,11 +1018,11 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:lecce-vs-atalanta|serie a|2026-11-30",
-      "card_id": "lecce-vs-atalanta",
-      "name": "Lecce Vs Atalanta",
-      "competition": "Italian Serie A",
-      "kickoff": "2026-11-30T17:30:00+00:00",
+      "fixture_id": "provider:mks-korona-kielce-vs-ks-cracovia|ekstraklasa|2026-11-30",
+      "card_id": "mks-korona-kielce-vs-ks-cracovia",
+      "name": "MKS Korona Kielce Vs KS Cracovia",
+      "competition": "Ekstraklasa",
+      "kickoff": "2026-11-30T18:00:00+00:00",
       "schedule_status": "STARTING_SOON",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "UPCOMING",
@@ -946,68 +1038,86 @@
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401875095",
-          "upstream_family": "ESPN",
-          "name": "Lecce vs Atalanta",
-          "home": "Lecce",
-          "away": "Atalanta",
-          "home_team_id": "113",
-          "away_team_id": "105",
-          "competition": "Italian Serie A",
-          "competition_id": "730",
-          "kickoff": "2026-11-30T17:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Mon, November 30th at 12:30 PM EST",
-          "espn_status_description": "Scheduled",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:730~e:401875095~c:401875095"
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Korona Kielce vs Cracovia",
+              "event_id": "1795391",
+              "agreed_side": "cracovia",
+              "ours": "mks korona kielce",
+              "theirs": "korona kielce"
+            }
+          ]
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:universitatea-craiova-vs-fc-dinamo-bucurești|superliga rom niei|2026-11-30",
+      "card_id": "universitatea-craiova-vs-fc-dinamo-bucurești",
+      "name": "Universitatea Craiova Vs FC Dinamo București",
+      "competition": "SuperLiga României",
+      "kickoff": "2026-11-30T18:00:00+00:00",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
         },
         "livescore": {
           "result": "matched",
           "matched_by": "same_fixture",
           "verified": true,
-          "event_id": "1785423",
+          "event_id": "1807364",
           "upstream_family": "LiveScore",
-          "name": "Lecce vs Atalanta",
-          "home": "Lecce",
-          "away": "Atalanta",
-          "home_team_id": "4411",
-          "away_team_id": "3416",
-          "competition": "Serie A",
-          "competition_id": "77",
-          "kickoff": "2026-11-30T17:30:00+00:00",
+          "name": "CS Universitatea Craiova vs Dinamo Bucuresti",
+          "home": "CS Universitatea Craiova",
+          "away": "Dinamo Bucuresti",
+          "home_team_id": "5269",
+          "away_team_id": "6140",
+          "competition": "Liga 1",
+          "competition_id": "436",
+          "kickoff": "2026-11-30T18:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
           "status_raw": "NS",
           "status_code": "1",
           "status": "UPCOMING",
           "sport": "football",
-          "round": "13",
+          "round": "17",
           "format": "",
           "gender": ""
         }
       },
       "authority_upstreams": [
-        "ESPN",
         "LiveScore"
       ],
-      "independent_authority_count": 2,
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
       "verdict": "VERIFIED",
       "tab": "upcoming"
@@ -1064,8 +1174,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1348,8 +1458,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1513,8 +1623,8 @@
         "sm-sports-data",
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1888,10 +1998,10 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "sm-fancode",
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2043,8 +2153,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2171,14 +2281,51 @@
         "sm-sports-data",
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
         "SM-Aggregate"
       ],
       "independent_witness_count": 2,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:fluminense-vs-flamengo|campeonato carioca feminino|2026-11-30",
+      "card_id": "fluminense-vs-flamengo",
+      "name": "Fluminense Vs Flamengo",
+      "competition": "Campeonato Carioca Feminino",
+      "kickoff": "2026-11-30T18:00:00+00:00",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "STARTING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
           "result": "unmatched"
@@ -2286,11 +2433,11 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "sm-fancode",
         "srhady-willow-event",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "sm-fancode",
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2380,10 +2527,10 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "sm-fancode",
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2510,8 +2657,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2673,11 +2820,11 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "sm-fancode",
         "srhady-willow-event",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "sm-fancode",
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2719,8 +2866,8 @@
         "sm-sports-data",
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2798,8 +2945,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2838,8 +2985,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3149,52 +3296,6 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:mks-korona-kielce-vs-ks-cracovia|ekstraklasa|2026-11-30",
-      "card_id": "mks-korona-kielce-vs-ks-cracovia",
-      "name": "MKS Korona Kielce Vs KS Cracovia",
-      "competition": "Ekstraklasa",
-      "kickoff": "2026-11-30T18:00:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Korona Kielce vs Cracovia",
-              "event_id": "1795391",
-              "agreed_side": "cracovia",
-              "ours": "mks korona kielce",
-              "theirs": "korona kielce"
-            }
-          ]
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
-      "tab": "upcoming"
-    },
-    {
       "fixture_id": "provider:new-south-wales-vs-western-australia|sheffield shield 2026 27|2026-12-02",
       "card_id": "new-south-wales-vs-western-australia",
       "name": "New South Wales vs Western Australia",
@@ -3209,8 +3310,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3286,8 +3387,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3413,8 +3514,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3529,8 +3630,8 @@
         "sm-sports-data",
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -3570,8 +3671,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3808,8 +3909,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3921,65 +4022,6 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:universitatea-craiova-vs-fc-dinamo-bucurești|superliga rom niei|2026-11-30",
-      "card_id": "universitatea-craiova-vs-fc-dinamo-bucurești",
-      "name": "Universitatea Craiova Vs FC Dinamo București",
-      "competition": "SuperLiga României",
-      "kickoff": "2026-11-30T18:00:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1807364",
-          "upstream_family": "LiveScore",
-          "name": "CS Universitatea Craiova vs Dinamo Bucuresti",
-          "home": "CS Universitatea Craiova",
-          "away": "Dinamo Bucuresti",
-          "home_team_id": "5269",
-          "away_team_id": "6140",
-          "competition": "Liga 1",
-          "competition_id": "436",
-          "kickoff": "2026-11-30T18:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "17",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "LiveScore"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "upcoming"
-    },
-    {
       "fixture_id": "provider:vfb-stuttgart-vs-sg-dynamo-dresden|dfb pokal|2026-12-01",
       "card_id": "vfb-stuttgart-vs-sg-dynamo-dresden",
       "name": "VfB Stuttgart Vs SG Dynamo Dresden",
@@ -4050,8 +4092,8 @@
         "sm-sports-data",
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -4141,8 +4183,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -4257,11 +4299,11 @@
       "verdict": "CONFLICT"
     },
     {
-      "fixture_id": "provider:brazil-u17-vs-mozambique-u17|u17 world championship|2026-11-30",
-      "card_id": "brazil-u17-vs-mozambique-u17",
-      "name": "Brazil U17 Vs Mozambique U17",
-      "competition": "U17 World Championship",
-      "kickoff": "2026-11-30T13:00:00+00:00",
+      "fixture_id": "provider:northeast-united-fc-vs-punjab-fc|indian super league|2026-11-30",
+      "card_id": "northeast-united-fc-vs-punjab-fc",
+      "name": "NorthEast United FC Vs Punjab FC",
+      "competition": "Indian Super League",
+      "kickoff": "2026-11-30T14:00:00+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "",
       "card_status_normalized": "LIVE",
@@ -4280,16 +4322,16 @@
           "result": "matched",
           "matched_by": "same_fixture",
           "verified": true,
-          "event_id": "401937027",
+          "event_id": "401925402",
           "upstream_family": "ESPN",
-          "name": "Brazil U17 vs Mozambique U17",
-          "home": "Brazil U17",
-          "away": "Mozambique U17",
-          "home_team_id": "5377",
-          "away_team_id": "131745",
-          "competition": "FIFA Under-17 World Cup",
-          "competition_id": "5697",
-          "kickoff": "2026-11-30T13:00:00+00:00",
+          "name": "NorthEast United FC vs Punjab FC",
+          "home": "NorthEast United FC",
+          "away": "Punjab FC",
+          "home_team_id": "18004",
+          "away_team_id": "18894",
+          "competition": "Indian Super League",
+          "competition_id": "8316",
+          "kickoff": "2026-11-30T14:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
           "status_raw": "FT",
           "status_code": "STATUS_FULL_TIME",
@@ -4304,28 +4346,28 @@
           "espn_status_description": "Full Time",
           "espn_completed": true,
           "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:5697~e:401937027~c:401937027"
+          "authority_uid": "s:600~l:8316~e:401925402~c:401925402"
         },
         "livescore": {
           "result": "matched",
           "matched_by": "same_fixture",
           "verified": true,
-          "event_id": "1923249",
+          "event_id": "1900690",
           "upstream_family": "LiveScore",
-          "name": "Brazil U17 vs Mozambique U17",
-          "home": "Brazil U17",
-          "away": "Mozambique U17",
-          "home_team_id": "9173",
-          "away_team_id": "413850",
-          "competition": "Knockout Stages",
-          "competition_id": "26881",
-          "kickoff": "2026-11-30T13:00:00+00:00",
+          "name": "Northeast United FC vs Punjab FC",
+          "home": "Northeast United FC",
+          "away": "Punjab FC",
+          "home_team_id": "4216",
+          "away_team_id": "478",
+          "competition": "Super League",
+          "competition_id": "175",
+          "kickoff": "2026-11-30T14:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
           "status_raw": "FT",
           "status_code": "6",
           "status": "FINISHED",
           "sport": "football",
-          "round": "1/16",
+          "round": "1",
           "format": "",
           "gender": ""
         }
