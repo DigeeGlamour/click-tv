@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T15:04:40.468671+00:00",
+  "generated_at": "2026-12-01T15:24:35.623484+00:00",
   "note": "One row per fixture. A route is not a match: a fixture carried by three feeds with backups is a dozen routes, and most of them can fail while the match plays. Route failures are counted here against the fixtures they belong to.",
   "totals": {
     "fixtures": 70,
     "published_fixtures": 57,
-    "fixtures_with_verified_stream": 16,
-    "fixtures_with_zero_verified": 54,
+    "fixtures_with_verified_stream": 15,
+    "fixtures_with_zero_verified": 55,
     "published_without_stream": 45,
     "fallback_available": 6,
     "targeted_fixtures": 8,
@@ -18,19 +18,20 @@
     "fixtures_left_with_nothing": 8,
     "distinct_failure_codes": 7,
     "unrecognised_candidate_groups": 62,
-    "unrecognised_failed_routes": 186
+    "unrecognised_failed_routes": 185
   },
   "failure_codes": {
-    "http_403": 113,
+    "http_403": 109,
     "http_404": 53,
     "browser_unreachable": 36,
-    "timeout": 11,
+    "timeout": 12,
     "http_452": 6,
     "http_400": 3,
     "dns": 2,
+    "connection": 2,
     "verification_failed": 2,
+    "http_500": 1,
     "http_503": 1,
-    "http_504": 1,
     "http_410": 1
   },
   "failure_code_fixtures": {
@@ -38,9 +39,9 @@
     "browser_unreachable": 8,
     "http_404": 5,
     "timeout": 4,
-    "http_400": 1,
+    "verification_failed": 1,
     "dns": 1,
-    "verification_failed": 1
+    "http_400": 1
   },
   "fixtures": [
     {
@@ -111,8 +112,10 @@
       "failed_stream_count": 13,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "http_403",
+        "http_500",
         "verification_failed",
+        "http_403",
+        "timeout",
         "http_404",
         "http_410",
         "browser_unreachable"
@@ -300,6 +303,7 @@
       "unchecked_stream_count": 0,
       "failure_codes": [
         "http_403",
+        "connection",
         "http_404",
         "browser_unreachable"
       ],
@@ -431,8 +435,8 @@
         "srhady-primevideo-sports",
         "srhady-willow-event"
       ],
-      "candidate_stream_count": 5,
-      "verified_stream_count": 1,
+      "candidate_stream_count": 4,
+      "verified_stream_count": 0,
       "failed_stream_count": 4,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -763,33 +767,6 @@
       "targeted": false
     },
     {
-      "fixture_id": "tour-de-france",
-      "fixture_key": "tour-de-france",
-      "fixture_name": "Tour De France",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 3,
-      "verified_stream_count": 0,
-      "failed_stream_count": 3,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "http_403",
-        "http_504",
-        "http_404"
-      ],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
       "fixture_id": "ucl-multicast",
       "fixture_key": "ucl-multicast",
       "fixture_name": "UCL Multicast",
@@ -1087,6 +1064,32 @@
       "failure_codes": [
         "http_404",
         "browser_unreachable"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "tour-de-france",
+      "fixture_key": "tour-de-france",
+      "fixture_name": "Tour De France",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 3,
+      "verified_stream_count": 1,
+      "failed_stream_count": 2,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_403",
+        "http_404"
       ],
       "fallback_available": false,
       "published": false,
@@ -1837,7 +1840,7 @@
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "http_403"
+        "connection"
       ],
       "fallback_available": false,
       "published": false,
@@ -1904,9 +1907,9 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -1999,9 +2002,9 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -2258,9 +2261,9 @@
       "source_ids": [
         "srhady-willow-event",
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -2353,9 +2356,9 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -2380,9 +2383,9 @@
       "source_ids": [
         "sm-sports-data",
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -2453,9 +2456,9 @@
       "source_ids": [
         "srhady-willow-event",
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -2502,9 +2505,9 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -2598,9 +2601,9 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -2647,9 +2650,9 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -2882,9 +2885,9 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -2977,9 +2980,9 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -3004,9 +3007,9 @@
       "source_ids": [
         "sm-sports-data",
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -3030,9 +3033,9 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -3127,8 +3130,8 @@
         "srhady-primevideo-sports",
         "srhady-willow-event"
       ],
-      "candidate_stream_count": 10,
-      "verified_stream_count": 10,
+      "candidate_stream_count": 11,
+      "verified_stream_count": 11,
       "failed_stream_count": 0,
       "unchecked_stream_count": 0,
       "failure_codes": [],
@@ -3172,9 +3175,9 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -3270,9 +3273,9 @@
         "sm-sports-data",
         "srhady-willow-event",
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -3296,9 +3299,9 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,

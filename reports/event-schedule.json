@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:05:23.093180+00:00",
+  "generated_at": "2026-12-01T15:25:09.566377+00:00",
   "today_match_count": 12,
   "upcoming_count": 45,
   "today_missing_logo": [
@@ -597,7 +597,7 @@
   "direct_channel_unusable": 0,
   "provider_rejected_fixtures_truncated": 48,
   "streams_attached": 0,
-  "fixtures_with_stream": 9,
+  "fixtures_with_stream": 8,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
@@ -711,7 +711,7 @@
       },
       {
         "name": "Edmonton Oilers Vs Buffalo Sabres",
-        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, drmliv",
+        "source": "sm-sports-data, sm-fancode, drmlive-fancode-mirror, vk1817-f",
         "competition": "NHL",
         "sport_type": "",
         "reason": "league map: hockey",
@@ -1039,7 +1039,7 @@
       },
       {
         "name": "AEW",
-        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, drmliv",
+        "source": "sm-sports-data, sm-fancode, drmlive-fancode-mirror, vk1817-f",
         "competition": "AEW DYNAMIC",
         "sport_type": "",
         "reason": "wrestling / mma / boxing gazetteer",
@@ -1089,31 +1089,51 @@
   },
   "reused_event_ids": 0,
   "authority_status": {
-    "applied": 0,
+    "applied": 1,
     "pending_confirmation": 0,
     "live": 0,
-    "recorded": 21,
-    "conflict": 2,
+    "recorded": 20,
+    "conflict": 1,
     "unmatched": 29,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "UPCOMING": 21
+      "FINISHED": 1,
+      "UPCOMING": 20
     },
     "by_confidence": {
-      "CONFLICT": 2,
-      "LOW": 6,
-      "HIGH": 15
+      "HIGH": 16,
+      "LOW": 5,
+      "CONFLICT": 1
     },
-    "applied_fixtures": [],
+    "applied_fixtures": [
+      {
+        "name": "Australia U17 Vs Senegal U17",
+        "fixture_id": "provider:australia-u17-vs-senegal-u17|u17 world championship|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401936999)",
+          "LiveScore livescore=FT (6, event 1923252)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T15:24:35.623484+00:00",
+        "remove_after": "2026-12-01T15:44:35.623484+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": ""
+      }
+    ],
     "conflicts": [
       {
         "name": "Australia U17 Vs Senegal U17",
-        "reason": "independent authorities disagree: ESPN espn-header=77' (STATUS_SECOND_HALF, event 401936999); LiveScore livescore=FT (6, event 1923252)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1132,25 +1152,63 @@
     ]
   },
   "authority_status_carried": {
-    "applied": 0,
-    "pending_confirmation": 0,
-    "live": 1,
+    "applied": 2,
+    "pending_confirmation": 1,
+    "live": 0,
     "recorded": 2,
-    "conflict": 5,
+    "conflict": 3,
     "unmatched": 3,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "LIVE": 1,
+      "FINISHED": 3,
       "UPCOMING": 2
     },
     "by_confidence": {
-      "CONFLICT": 5,
+      "CONFLICT": 3,
+      "HIGH": 2,
       "LOW": 3
     },
-    "applied_fixtures": [],
+    "applied_fixtures": [
+      {
+        "name": "Beijing Guoan Vs Ratchaburi",
+        "fixture_id": "provider:beijing-guoan-vs-ratchaburi|afc champions league elite|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401912593)",
+          "LiveScore livescore=FT (6, event 1873652)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T15:24:35.623484+00:00",
+        "remove_after": "2026-12-01T15:44:35.623484+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "LIVE"
+      },
+      {
+        "name": "Australia U17 Vs Senegal U17",
+        "fixture_id": "provider:australia-u17-vs-senegal-u17|u17 world championship|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401936999)",
+          "LiveScore livescore=FT (6, event 1923252)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T15:24:35.623484+00:00",
+        "remove_after": "2026-12-01T15:44:35.623484+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "LIVE"
+      }
+    ],
     "conflicts": [
       {
         "name": "South Africa Vs Bangladesh",
@@ -1164,9 +1222,9 @@
       },
       {
         "name": "Beijing Guoan Vs Ratchaburi",
-        "reason": "independent authorities disagree: ESPN espn-header=90' (STATUS_SECOND_HALF, event 401912593); LiveScore livescore=FT (6, event 1873652)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1174,9 +1232,9 @@
       },
       {
         "name": "Australia U17 Vs Senegal U17",
-        "reason": "independent authorities disagree: ESPN espn-header=77' (STATUS_SECOND_HALF, event 401936999); LiveScore livescore=FT (6, event 1923252)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1184,7 +1242,7 @@
       },
       {
         "name": "Mali U17 Vs Dominican Republic U17",
-        "reason": "independent authorities disagree: ESPN espn-header=73' (STATUS_SECOND_HALF, event 401937024); LiveScore livescore=FT (6, event 1923255)",
+        "reason": "independent authorities disagree: ESPN espn-header=90'+3' (STATUS_SECOND_HALF, event 401937024); LiveScore livescore=FT (6, event 1923255)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -1194,7 +1252,7 @@
       },
       {
         "name": "South Korea U17 Vs Japan U17",
-        "reason": "independent authorities disagree: ESPN espn-header=47' (STATUS_SECOND_HALF, event 401937023); LiveScore livescore=FT (6, event 1923254)",
+        "reason": "independent authorities disagree: ESPN espn-header=67' (STATUS_SECOND_HALF, event 401937023); LiveScore livescore=FT (6, event 1923254)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -1212,7 +1270,7 @@
     "no_verdict": 2
   },
   "live_protection": {
-    "carried_forward": 6,
+    "carried_forward": 7,
     "released_ended": 0,
     "released_ended_ids": [],
     "retired_terminal": [],
@@ -1221,14 +1279,14 @@
     "released_stale": 0,
     "released_unscheduled_expired": 0,
     "released_exhausted": 0,
-    "probe_alive": 2,
-    "probe_dead": 2,
+    "probe_alive": 3,
+    "probe_dead": 1,
     "probe_inconclusive": 2,
     "end_pending": 1,
     "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
-      "LIVE": 5,
+      "LIVE": 6,
       "END_PENDING": 1
     },
     "reconciled_into_canonical": 0,
@@ -1322,40 +1380,40 @@
   ],
   "sport_filter": {
     "at_merge": {
-      "total": 59,
-      "published": 52,
+      "total": 58,
+      "published": 51,
       "rejected": 2,
       "quarantined": 5,
       "states": {
         "confirmed_football": 23,
-        "confirmed_cricket": 29,
+        "confirmed_cricket": 28,
         "unknown": 5,
         "confirmed_other": 2
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 27,
-          "cricket": 5,
+          "total": 26,
+          "cricket": 4,
           "football": 17,
           "quarantined": 3,
           "rejected": 2,
-          "published": 22
+          "published": 21
         },
         "srhady-primevideo-sports": {
-          "total": 4,
-          "cricket": 2,
+          "total": 3,
+          "cricket": 1,
           "football": 0,
           "quarantined": 2,
           "rejected": 0,
-          "published": 2
+          "published": 1
         },
         "srhady-willow-event": {
-          "total": 16,
-          "cricket": 15,
+          "total": 15,
+          "cricket": 14,
           "football": 1,
           "quarantined": 0,
           "rejected": 0,
-          "published": 16
+          "published": 15
         },
         "sm-fancode": {
           "total": 16,
@@ -1364,14 +1422,6 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 16
-        },
-        "sportlive-fancode-backup": {
-          "total": 21,
-          "cricket": 12,
-          "football": 9,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 21
         },
         "drmlive-fancode-mirror": {
           "total": 21,
@@ -1388,6 +1438,14 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 16
+        },
+        "sportlive-fancode-backup": {
+          "total": 21,
+          "cricket": 12,
+          "football": 9,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 21
         }
       },
       "rejected_examples": [
@@ -1536,14 +1594,6 @@
           "rejected": 0,
           "published": 16
         },
-        "sportlive-fancode-backup": {
-          "total": 21,
-          "cricket": 12,
-          "football": 9,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 21
-        },
         "drmlive-fancode-mirror": {
           "total": 21,
           "cricket": 12,
@@ -1559,6 +1609,14 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 16
+        },
+        "sportlive-fancode-backup": {
+          "total": 21,
+          "cricket": 12,
+          "football": 9,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 21
         }
       },
       "rejected_examples": [],
@@ -1575,7 +1633,7 @@
   },
   "sport_pipeline": {
     "raw_events": 474,
-    "cricket_kept": 29,
+    "cricket_kept": 28,
     "football_kept": 23,
     "other_discarded": 115,
     "unresolved": 5,
@@ -1609,16 +1667,16 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 1,
+      "provider_or_authority": 2,
       "estimate": 0,
-      "none": 11
+      "none": 10
     }
   },
   "fixture_stream_health": {
     "fixtures": 70,
     "published_fixtures": 57,
-    "fixtures_with_verified_stream": 16,
-    "fixtures_with_zero_verified": 54,
+    "fixtures_with_verified_stream": 15,
+    "fixtures_with_zero_verified": 55,
     "published_without_stream": 45,
     "fallback_available": 6,
     "targeted_fixtures": 8,
@@ -1631,19 +1689,19 @@
     "fixtures_left_with_nothing": 8,
     "distinct_failure_codes": 7,
     "unrecognised_candidate_groups": 62,
-    "unrecognised_failed_routes": 186
+    "unrecognised_failed_routes": 185
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
     "fixtures": 57,
     "verified": 19,
     "partial_authority": 0,
-    "unverified": 30,
-    "conflict": 8,
+    "unverified": 31,
+    "conflict": 7,
     "matched_by_two_independent_authorities": 21,
-    "authority_agreements": 15,
-    "authority_disagreements": 5,
-    "card_status_conflicts": 3,
+    "authority_agreements": 17,
+    "authority_disagreements": 3,
+    "card_status_conflicts": 4,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
     "not_published": 1
@@ -1651,11 +1709,11 @@
   "stream_health": {
     "sources_in_outage": [],
     "published_fixtures": 57,
-    "fixtures_with_stream": 9,
-    "fixtures_playable_via_catalogue": 3,
-    "fixtures_with_fresh_stream": 6,
+    "fixtures_with_stream": 8,
+    "fixtures_playable_via_catalogue": 4,
+    "fixtures_with_fresh_stream": 5,
     "fixtures_with_carried_stream": 3,
-    "today_with_stream": 9,
+    "today_with_stream": 8,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
     "state": "ok",
