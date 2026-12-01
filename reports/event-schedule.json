@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T22:25:12.126990+00:00",
-  "today_match_count": 13,
+  "generated_at": "2026-12-01T22:44:37.778827+00:00",
+  "today_match_count": 10,
   "upcoming_count": 48,
   "today_missing_logo": [],
   "upcoming_missing_logo": [
@@ -14,18 +14,18 @@
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 265,
-  "provider_rejected": 258,
+  "provider_fixture": 259,
+  "provider_rejected": 260,
   "provider_rejected_reasons": {
-    "provider_dead_status": 223,
+    "provider_dead_status": 225,
     "status_neither_live_nor_upcoming": 1,
     "kickoff_missing_and_not_live": 1,
     "upcoming_kickoff_already_passed": 33
   },
   "provider_rejected_by_source": {
     "sm-sports-data": {
-      "provider_dead_status": 223,
-      "total": 223
+      "provider_dead_status": 225,
+      "total": 225
     },
     "srhady-crichd-footy-live": {
       "upcoming_kickoff_already_passed": 5,
@@ -207,6 +207,15 @@
       "status": "ENDED",
       "reason": "provider_dead_status",
       "start_time": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "name": "Huesca Vs Girona FC",
+      "competition": "Copa del Rey",
+      "sport": "football",
+      "source_id": "sm-sports-data",
+      "status": "ENDED",
+      "reason": "provider_dead_status",
+      "start_time": "2026-12-01T18:30:00+00:00"
     },
     {
       "name": "ILT20",
@@ -576,29 +585,20 @@
       "status": "UPCOMING",
       "reason": "upcoming_kickoff_already_passed",
       "start_time": "2026-10-29T04:40:00+00:00"
-    },
-    {
-      "name": "Melbourne Stars Women vs Hobart Hurricanes Women",
-      "competition": "Women's Big Bash League, 2026",
-      "sport": "cricket",
-      "source_id": "dartv-fancode-mirror",
-      "status": "UPCOMING",
-      "reason": "upcoming_kickoff_already_passed",
-      "start_time": "2026-10-29T08:10:00+00:00"
     }
   ],
   "ambiguous_suppressed": 0,
   "unverified_suppressed": 0,
   "direct_channel_kept": 0,
   "direct_channel_unusable": 0,
-  "provider_rejected_fixtures_truncated": 99,
+  "provider_rejected_fixtures_truncated": 101,
   "streams_attached": 0,
-  "fixtures_with_stream": 10,
+  "fixtures_with_stream": 6,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 265,
+    "total": 259,
     "discarded": 116,
     "examples": [
       {
@@ -664,6 +664,14 @@
         "sport_type": "",
         "reason": "other gazetteer",
         "evidence": "snooker"
+      },
+      {
+        "name": "St John's Red Storm Vs Columbia Lions",
+        "source": "sm-sports-data",
+        "competition": "NCAA Men's Division I",
+        "sport_type": "",
+        "reason": "basketball gazetteer",
+        "evidence": "basketball"
       },
       {
         "name": "TENNIS | EVENTO",
@@ -840,14 +848,6 @@
         "sport_type": "",
         "reason": "wrestling / mma / boxing gazetteer",
         "evidence": "boxing"
-      },
-      {
-        "name": "St John's Red Storm Vs Columbia Lions",
-        "source": "sm-sports-data",
-        "competition": "NCAA Men's Division I",
-        "sport_type": "",
-        "reason": "basketball gazetteer",
-        "evidence": "basketball"
       },
       {
         "name": "TNA iMPACT",
@@ -1085,27 +1085,63 @@
   },
   "reused_event_ids": 0,
   "authority_status": {
-    "applied": 1,
+    "applied": 5,
     "pending_confirmation": 0,
-    "live": 2,
+    "live": 1,
     "recorded": 16,
-    "conflict": 4,
-    "unmatched": 33,
+    "conflict": 1,
+    "unmatched": 32,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "LIVE": 2,
-      "UPCOMING": 16,
-      "FINISHED": 1
+      "LIVE": 1,
+      "FINISHED": 5,
+      "UPCOMING": 16
     },
     "by_confidence": {
-      "LOW": 9,
-      "CONFLICT": 4,
-      "HIGH": 10
+      "LOW": 8,
+      "HIGH": 14,
+      "CONFLICT": 1
     },
     "applied_fixtures": [
+      {
+        "name": "Coventry City Vs Ipswich Town",
+        "fixture_id": "provider:coventry-city-vs-ipswich-town|premier league|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401879221)",
+          "LiveScore livescore=FT (6, event 1793661)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T22:44:17.170052+00:00",
+        "remove_after": "2026-12-01T23:04:17.170052+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": ""
+      },
+      {
+        "name": "Ponferradina Vs FC Andorra",
+        "fixture_id": "provider:ponferradina-vs-fc-andorra|copa del rey|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=AET (STATUS_FINAL_AET, event 401936422)",
+          "LiveScore livescore=AET (11, event 1921003)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T22:04:35.975909+00:00",
+        "remove_after": "2026-12-01T22:24:35.975909+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": ""
+      },
       {
         "name": "Borussia M'gladbach Vs Darmstadt 98",
         "fixture_id": "provider:borussia-m-gladbach-vs-darmstadt-98|dfb pokal|2026-12-01",
@@ -1121,12 +1157,58 @@
         "remove_after": "2026-12-01T22:24:35.975909+00:00",
         "was_playable": true,
         "lifecycle_state_before": ""
+      },
+      {
+        "name": "FC Bayern München Vs Hertha BSC",
+        "fixture_id": "provider:fc-bayern-münchen-vs-hertha-bsc|dfb pokal|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401932935)",
+          "LiveScore livescore=FT (6, event 1914543)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T22:04:35.975909+00:00",
+        "remove_after": "2026-12-01T22:24:35.975909+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": ""
+      },
+      {
+        "name": "Inter Vs Genoa",
+        "fixture_id": "provider:inter-vs-genoa|coppa italia|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401912257)",
+          "LiveScore livescore=FT (6, event 1862503)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T22:44:17.170052+00:00",
+        "remove_after": "2026-12-01T23:04:17.170052+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": ""
       }
     ],
     "conflicts": [
       {
         "name": "Coventry City Vs Ipswich Town",
-        "reason": "independent authorities disagree: ESPN espn-header=66' (STATUS_SECOND_HALF, event 401879221); LiveScore livescore=FT (6, event 1793661)",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      },
+      {
+        "name": "FC Cartagena Vs Elche",
+        "reason": "independent authorities disagree: ESPN espn-header=97' (STATUS_OVERTIME, event 401936408); LiveScore livescore=AET (11, event 1920996)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -1136,9 +1218,9 @@
       },
       {
         "name": "Ponferradina Vs FC Andorra",
-        "reason": "independent authorities disagree: ESPN espn-header=116' (STATUS_OVERTIME, event 401936422); LiveScore livescore=AET (11, event 1921003)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1155,9 +1237,9 @@
       },
       {
         "name": "FC Bayern München Vs Hertha BSC",
-        "reason": "independent authorities disagree: ESPN espn-header=82' (STATUS_SECOND_HALF, event 401932935); LiveScore livescore=FT (6, event 1914543)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1165,9 +1247,9 @@
       },
       {
         "name": "Inter Vs Genoa",
-        "reason": "independent authorities disagree: ESPN espn-header=66' (STATUS_SECOND_HALF, event 401912257); LiveScore livescore=FT (6, event 1862503)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1176,25 +1258,44 @@
     ]
   },
   "authority_status_carried": {
-    "applied": 1,
+    "applied": 8,
     "pending_confirmation": 0,
-    "live": 2,
+    "live": 1,
     "recorded": 0,
-    "conflict": 7,
-    "unmatched": 4,
+    "conflict": 1,
+    "unmatched": 3,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "FINISHED": 1,
-      "LIVE": 2
+      "FINISHED": 8,
+      "LIVE": 1
     },
     "by_confidence": {
-      "CONFLICT": 7,
-      "LOW": 3
+      "HIGH": 7,
+      "LOW": 2,
+      "CONFLICT": 1
     },
     "applied_fixtures": [
+      {
+        "name": "Ponferradina Vs FC Andorra",
+        "fixture_id": "provider:ponferradina-vs-fc-andorra|copa del rey|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=AET (STATUS_FINAL_AET, event 401936422)",
+          "LiveScore livescore=AET (11, event 1921003)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T22:04:35.975909+00:00",
+        "remove_after": "2026-12-01T22:24:35.975909+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "LIVE"
+      },
       {
         "name": "Borussia M'gladbach Vs Darmstadt 98",
         "fixture_id": "provider:borussia-m-gladbach-vs-darmstadt-98|dfb pokal|2026-12-01",
@@ -1210,14 +1311,122 @@
         "remove_after": "2026-12-01T22:24:35.975909+00:00",
         "was_playable": true,
         "lifecycle_state_before": "END_PENDING"
+      },
+      {
+        "name": "FC Bayern München Vs Hertha BSC",
+        "fixture_id": "provider:fc-bayern-münchen-vs-hertha-bsc|dfb pokal|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401932935)",
+          "LiveScore livescore=FT (6, event 1914543)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T22:04:35.975909+00:00",
+        "remove_after": "2026-12-01T22:24:35.975909+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "LIVE"
+      },
+      {
+        "name": "Blackpool Vs Luton Town",
+        "fixture_id": "provider:blackpool-vs-luton-town|league one|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401880717)",
+          "LiveScore livescore=FT (6, event 1803080)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T22:04:35.975909+00:00",
+        "remove_after": "2026-12-01T22:24:35.975909+00:00",
+        "was_playable": false,
+        "lifecycle_state_before": "LIVE"
+      },
+      {
+        "name": "CD Extremadura Vs Real Betis",
+        "fixture_id": "provider:cd-extremadura-vs-real-betis|copa del rey|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401936406)",
+          "LiveScore livescore=FT (6, event 1920982)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T22:44:17.170052+00:00",
+        "remove_after": "2026-12-01T23:04:17.170052+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "LIVE"
+      },
+      {
+        "name": "Numancia Vs Athletic Club",
+        "fixture_id": "provider:numancia-vs-athletic-club|copa del rey|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401936399)",
+          "LiveScore livescore=FT (6, event 1920999)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T22:44:17.170052+00:00",
+        "remove_after": "2026-12-01T23:04:17.170052+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "LIVE"
+      },
+      {
+        "name": "Inter Vs Genoa",
+        "fixture_id": "provider:inter-vs-genoa|coppa italia|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401912257)",
+          "LiveScore livescore=FT (6, event 1862503)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T22:44:17.170052+00:00",
+        "remove_after": "2026-12-01T23:04:17.170052+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "LIVE"
+      },
+      {
+        "name": "Coventry City Vs Ipswich Town",
+        "fixture_id": "provider:coventry-city-vs-ipswich-town|premier league|2026-12-01",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401879221)",
+          "LiveScore livescore=FT (6, event 1793661)"
+        ],
+        "authority_finished_seen_at": "2026-12-01T22:44:17.170052+00:00",
+        "remove_after": "2026-12-01T23:04:17.170052+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "LIVE"
       }
     ],
     "conflicts": [
       {
         "name": "Ponferradina Vs FC Andorra",
-        "reason": "independent authorities disagree: ESPN espn-header=116' (STATUS_OVERTIME, event 401936422); LiveScore livescore=AET (11, event 1921003)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1234,19 +1443,9 @@
       },
       {
         "name": "FC Bayern München Vs Hertha BSC",
-        "reason": "independent authorities disagree: ESPN espn-header=82' (STATUS_SECOND_HALF, event 401932935); LiveScore livescore=FT (6, event 1914543)",
-        "status": "",
-        "confidence": "CONFLICT",
-        "upstream_families": [
-          "ESPN",
-          "LiveScore"
-        ]
-      },
-      {
-        "name": "Blackpool Vs Luton Town",
-        "reason": "independent authorities disagree: ESPN espn-header=83' (STATUS_SECOND_HALF, event 401880717); LiveScore livescore=FT (6, event 1803080)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1254,7 +1453,17 @@
       },
       {
         "name": "CD Extremadura Vs Real Betis",
-        "reason": "independent authorities disagree: ESPN espn-header=66' (STATUS_SECOND_HALF, event 401936406); LiveScore livescore=FT (6, event 1920982)",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      },
+      {
+        "name": "FC Cartagena Vs Elche",
+        "reason": "independent authorities disagree: ESPN espn-header=97' (STATUS_OVERTIME, event 401936408); LiveScore livescore=AET (11, event 1920996)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -1264,9 +1473,9 @@
       },
       {
         "name": "Numancia Vs Athletic Club",
-        "reason": "independent authorities disagree: ESPN espn-header=63' (STATUS_SECOND_HALF, event 401936399); LiveScore livescore=FT (6, event 1920999)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1274,9 +1483,9 @@
       },
       {
         "name": "Inter Vs Genoa",
-        "reason": "independent authorities disagree: ESPN espn-header=66' (STATUS_SECOND_HALF, event 401912257); LiveScore livescore=FT (6, event 1862503)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1284,9 +1493,9 @@
       },
       {
         "name": "Coventry City Vs Ipswich Town",
-        "reason": "independent authorities disagree: ESPN espn-header=66' (STATUS_SECOND_HALF, event 401879221); LiveScore livescore=FT (6, event 1793661)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1302,37 +1511,37 @@
     "no_verdict": 2
   },
   "live_protection": {
-    "carried_forward": 5,
+    "carried_forward": 9,
     "released_ended": 0,
     "released_ended_ids": [],
     "retired_terminal": [],
-    "released_listing_expired": 1,
+    "released_listing_expired": 0,
     "released_dead_link": 0,
-    "released_stale": 1,
+    "released_stale": 0,
     "released_unscheduled_expired": 0,
     "released_exhausted": 0,
     "probe_alive": 3,
     "probe_dead": 0,
-    "probe_inconclusive": 2,
-    "end_pending": 0,
-    "released_confirmed": 1,
+    "probe_inconclusive": 0,
+    "end_pending": 1,
+    "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
-      "LIVE": 5,
-      "ENDED": 1
+      "LIVE": 8,
+      "END_PENDING": 1
     },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
     "reconciled_playing_kept_separate": 0
   },
   "event_archive": {
-    "added": 0,
-    "total": 2208,
+    "added": 3,
+    "total": 2211,
     "refused": 0,
     "refused_names": [],
     "absence_only": 0,
     "absence_only_names": [],
-    "absence_only_refused": 1,
+    "absence_only_refused": 0,
     "never_archived_statuses": [],
     "decided_this_scan": 0
   },
@@ -1370,26 +1579,30 @@
     "unmatched": 0
   },
   "sports_poster_enrichment": {
-    "attempted": 54,
+    "attempted": 53,
     "poster_filled": 3,
-    "badge_filled": 58,
+    "badge_filled": 56,
     "badge_used_as_logo": 1,
-    "cache_hits": 33,
+    "cache_hits": 32,
     "cached_entries": 2045,
     "provider": {
-      "requests": 11,
-      "hits": 9,
+      "requests": 18,
+      "hits": 16,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 12,
+      "skipped_rate_limited": 5,
       "thesportsdb_key": "public_test_key"
     }
   },
   "resurrection_blocked": {
-    "today": 0,
+    "today": 3,
     "upcoming": 0,
-    "names": []
+    "names": [
+      "FC Bayern München Vs Hertha BSC",
+      "Borussia M'gladbach Vs Darmstadt 98",
+      "Ponferradina Vs FC Andorra"
+    ]
   },
   "fixture_titles_tidied": [],
   "duplicate_fixtures_folded": [],
@@ -1413,12 +1626,12 @@
   ],
   "sport_filter": {
     "at_merge": {
-      "total": 63,
-      "published": 56,
+      "total": 62,
+      "published": 55,
       "rejected": 2,
       "quarantined": 5,
       "states": {
-        "confirmed_football": 27,
+        "confirmed_football": 26,
         "confirmed_cricket": 29,
         "unknown": 5,
         "confirmed_other": 2
@@ -1433,12 +1646,12 @@
           "published": 27
         },
         "srhady-primevideo-sports": {
-          "total": 3,
+          "total": 2,
           "cricket": 0,
-          "football": 1,
+          "football": 0,
           "quarantined": 2,
           "rejected": 0,
-          "published": 1
+          "published": 0
         },
         "srhady-willow-event": {
           "total": 13,
@@ -1539,22 +1752,22 @@
       "leaks": []
     },
     "today_match": {
-      "total": 13,
-      "published": 13,
+      "total": 10,
+      "published": 10,
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_football": 11,
+        "confirmed_football": 8,
         "confirmed_cricket": 2
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 11,
+          "total": 8,
           "cricket": 1,
-          "football": 10,
+          "football": 7,
           "quarantined": 0,
           "rejected": 0,
-          "published": 11
+          "published": 8
         },
         "srhady-primevideo-sports": {
           "total": 2,
@@ -1673,15 +1886,15 @@
     "wrongly_refused": []
   },
   "sport_pipeline": {
-    "raw_events": 523,
+    "raw_events": 519,
     "cricket_kept": 29,
-    "football_kept": 27,
+    "football_kept": 26,
     "other_discarded": 118,
     "unresolved": 5,
-    "today_final": 13,
+    "today_final": 10,
     "upcoming_final": 48,
     "published_states": {
-      "confirmed_football": 30,
+      "confirmed_football": 27,
       "confirmed_cricket": 31
     },
     "other_sport_leak": 0,
@@ -1699,64 +1912,104 @@
     "schedulable_now": 0
   },
   "undeliverable_routes_dropped": 0,
-  "early_links_held": 3,
+  "early_links_held": 4,
   "end_decisions": {
-    "authority_finished": 0,
+    "authority_finished": 3,
     "estimate_expired": 0,
     "stale_or_aged": 0,
     "unplayable": 0,
-    "dropped_fixtures": [],
+    "dropped_fixtures": [
+      {
+        "id": "ponferradina-vs-fc-andorra",
+        "fixture_id": "provider:ponferradina-vs-fc-andorra|copa del rey|2026-12-01",
+        "name": "Ponferradina Vs FC Andorra",
+        "reason": "authority_finished",
+        "source_ids": [
+          "sm-sports-data"
+        ],
+        "schedule_status": "LIVE_NOW",
+        "lifecycle_state": "",
+        "start_time": "2026-12-01T19:00:00+00:00",
+        "verification_status": "verified_global"
+      },
+      {
+        "id": "borussia-mgladbach-vs-darmstadt-98",
+        "fixture_id": "provider:borussia-m-gladbach-vs-darmstadt-98|dfb pokal|2026-12-01",
+        "name": "Borussia M'gladbach Vs Darmstadt 98",
+        "reason": "authority_finished",
+        "source_ids": [
+          "sm-sports-data"
+        ],
+        "schedule_status": "LIVE_NOW",
+        "lifecycle_state": "",
+        "start_time": "2026-12-01T19:45:00+00:00",
+        "verification_status": "verified_global"
+      },
+      {
+        "id": "fc-bayern-münchen-vs-hertha-bsc",
+        "fixture_id": "provider:fc-bayern-münchen-vs-hertha-bsc|dfb pokal|2026-12-01",
+        "name": "FC Bayern München Vs Hertha BSC",
+        "reason": "authority_finished",
+        "source_ids": [
+          "sm-sports-data"
+        ],
+        "schedule_status": "LIVE_NOW",
+        "lifecycle_state": "",
+        "start_time": "2026-12-01T19:45:00+00:00",
+        "verification_status": "verified_global"
+      }
+    ],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 1,
+      "provider_or_authority": 3,
       "estimate": 0,
-      "none": 12
+      "none": 7
     }
   },
   "fixture_stream_health": {
-    "fixtures": 84,
-    "published_fixtures": 61,
-    "fixtures_with_verified_stream": 18,
-    "fixtures_with_zero_verified": 66,
+    "fixtures": 82,
+    "published_fixtures": 58,
+    "fixtures_with_verified_stream": 17,
+    "fixtures_with_zero_verified": 65,
     "published_without_stream": 49,
-    "fallback_available": 7,
-    "targeted_fixtures": 7,
-    "targeted_attempts": 35,
-    "fixtures_with_a_first_link_time": 4,
-    "candidate_routes": 110,
-    "verified_routes": 53,
-    "failed_routes": 57,
-    "fixtures_touched_by_a_route_failure": 31,
+    "fallback_available": 5,
+    "targeted_fixtures": 6,
+    "targeted_attempts": 28,
+    "fixtures_with_a_first_link_time": 3,
+    "candidate_routes": 104,
+    "verified_routes": 49,
+    "failed_routes": 55,
+    "fixtures_touched_by_a_route_failure": 30,
     "fixtures_left_with_nothing": 16,
     "distinct_failure_codes": 7,
-    "unrecognised_candidate_groups": 81,
-    "unrecognised_failed_routes": 204
+    "unrecognised_candidate_groups": 82,
+    "unrecognised_failed_routes": 207
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
-    "fixtures": 61,
-    "verified": 16,
-    "partial_authority": 2,
+    "fixtures": 58,
+    "verified": 17,
+    "partial_authority": 1,
     "unverified": 35,
-    "conflict": 8,
-    "matched_by_two_independent_authorities": 19,
-    "authority_agreements": 10,
-    "authority_disagreements": 7,
-    "card_status_conflicts": 1,
+    "conflict": 5,
+    "matched_by_two_independent_authorities": 17,
+    "authority_agreements": 15,
+    "authority_disagreements": 1,
+    "card_status_conflicts": 4,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 1
+    "not_published": 3
   },
   "stream_health": {
     "sources_in_outage": [
       "sayanpal-fancode-mirror"
     ],
-    "published_fixtures": 61,
-    "fixtures_with_stream": 10,
-    "fixtures_playable_via_catalogue": 2,
-    "fixtures_with_fresh_stream": 8,
+    "published_fixtures": 58,
+    "fixtures_with_stream": 6,
+    "fixtures_playable_via_catalogue": 3,
+    "fixtures_with_fresh_stream": 4,
     "fixtures_with_carried_stream": 2,
-    "today_with_stream": 10,
+    "today_with_stream": 6,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
     "state": "ok",
