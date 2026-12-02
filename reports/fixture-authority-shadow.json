@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:45:08.739426+00:00",
+  "generated_at": "2026-12-02T17:05:07.665402+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,15 +12,13 @@
       "requests_ok": 6,
       "fixtures": 469,
       "unknown_statuses": [
+        "10|HT",
         "12|Int.",
         "2|1'",
-        "2|40'",
-        "3|78'",
-        "3|81'",
-        "3|82'",
-        "3|84'",
-        "3|87'",
-        "3|90'"
+        "2|3'",
+        "2|4'",
+        "2|5'",
+        "3|46'"
       ],
       "attempts": [
         {
@@ -113,50 +111,50 @@
   "authority_unavailable": [],
   "totals": {
     "today_match": 11,
-    "upcoming": 47,
-    "fixtures": 58,
+    "upcoming": 46,
+    "fixtures": 57,
     "verdicts": {
-      "VERIFIED": 18,
-      "UNVERIFIED": 40
+      "CONFLICT": 1,
+      "UNVERIFIED": 39,
+      "VERIFIED": 17
     },
-    "verified": 18,
+    "verified": 17,
     "partial_authority": 0,
-    "unverified": 40,
-    "conflict": 0,
+    "unverified": 39,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
         "matched": 19,
-        "unmatched": 39
+        "unmatched": 38
       },
       "livescore": {
         "matched": 18,
-        "unmatched": 40
+        "unmatched": 39
       }
     },
     "matched_by_two_independent_authorities": 15,
-    "authority_agreements": 15,
+    "authority_agreements": 14,
     "authority_disagreements": 0,
-    "card_status_conflicts": 0,
+    "card_status_conflicts": 1,
     "conflict_reason_counts": {
+      "card says LIVE, authority says UPCOMING": 1,
       "kickoff": 4
     },
     "identity_near_misses": 9,
     "independent_authority_count_distribution": {
-      "0": 40,
+      "0": 39,
       "1": 3,
       "2": 15
     },
     "unknown_authority_statuses": {
       "livescore": [
+        "10|HT",
         "12|Int.",
         "2|1'",
-        "2|40'",
-        "3|78'",
-        "3|81'",
-        "3|82'",
-        "3|84'",
-        "3|87'",
-        "3|90'"
+        "2|3'",
+        "2|4'",
+        "2|5'",
+        "3|46'"
       ],
       "espn-header": []
     }
@@ -242,9 +240,9 @@
       "name": "1 FC Kaiserslautern Vs SC Freiburg",
       "competition": "DFB Pokal",
       "kickoff": "2026-12-02T17:00:00+00:00",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
+      "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
@@ -301,9 +299,9 @@
           "competition_id": "97",
           "kickoff": "2026-12-02T17:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "5'",
+          "status_code": "2",
+          "status": "UNKNOWN",
           "sport": "football",
           "round": "1/8",
           "format": "",
@@ -317,10 +315,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -328,7 +328,7 @@
       "card_id": "abu-dhabi-knight-riders-vs-desert-vipers",
       "name": "Abu Dhabi Knight Riders vs Desert Vipers",
       "competition": "International League T20 2026 - 15th Match",
-      "kickoff": "2026-12-02T16:45:08+00:00",
+      "kickoff": "2026-12-02T17:05:07+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -359,7 +359,7 @@
           "competition": "International League T20",
           "competition_id": "20921",
           "kickoff": "2026-12-02T10:00:00+00:00",
-          "kickoff_delta_minutes": -405.1,
+          "kickoff_delta_minutes": -425.1,
           "status_raw": "Result",
           "status_code": "Result",
           "status": "FINISHED",
@@ -389,7 +389,7 @@
           "competition": "International League T20",
           "competition_id": "26586",
           "kickoff": "2026-12-02T10:00:00+00:00",
-          "kickoff_delta_minutes": -405.1,
+          "kickoff_delta_minutes": -425.1,
           "status_raw": "FT",
           "status_code": "6",
           "status": "FINISHED",
@@ -407,9 +407,65 @@
       ],
       "near_miss_count": 2,
       "conflict_reasons": [
-        "kickoff: ours 2026-12-02T16:45, espn-header 2026-12-02T10:00 (-405.1 min)",
-        "kickoff: ours 2026-12-02T16:45, livescore 2026-12-02T10:00 (-405.1 min)"
+        "kickoff: ours 2026-12-02T17:05, espn-header 2026-12-02T10:00 (-425.1 min)",
+        "kickoff: ours 2026-12-02T17:05, livescore 2026-12-02T10:00 (-425.1 min)"
       ],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:bayer-04-leverkusen-vs-rb-leipzig|dfb pokal 2026 27|2026-12-02",
+      "card_id": "bayer-04-leverkusen-vs-rb-leipzig",
+      "name": "Bayer 04 Leverkusen vs RB Leipzig",
+      "competition": "DFB Pokal 2026-27",
+      "kickoff": "2026-12-02T17:00:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "STARTING",
+      "card_status_normalized": "AWAITING_LINK",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-fancode",
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Bayer Leverkusen vs RB Leipzig",
+              "event_id": "401932936",
+              "agreed_side": "rb leipzig",
+              "ours": "bayer 04 leverkusen",
+              "theirs": "bayer leverkusen"
+            }
+          ]
+        },
+        "livescore": {
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Bayer Leverkusen vs RB Leipzig",
+              "event_id": "1914547",
+              "agreed_side": "rb leipzig",
+              "ours": "bayer 04 leverkusen",
+              "theirs": "bayer leverkusen"
+            }
+          ]
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
@@ -420,7 +476,7 @@
       "card_id": "dubai-capitals-vs-mi-emirates",
       "name": "Dubai Capitals vs Mi Emirates",
       "competition": "International League T20 2026 - 16th Match",
-      "kickoff": "2026-12-02T16:45:08+00:00",
+      "kickoff": "2026-12-02T17:05:07+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -428,12 +484,14 @@
       "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
       "provider_identity": "",
       "source_ids": [
-        "srhady-primevideo-sports"
+        "srhady-primevideo-sports",
+        "srhady-willow-event"
       ],
       "upstream_families": [
-        "PrimeVideo"
+        "PrimeVideo",
+        "Willow"
       ],
-      "independent_witness_count": 1,
+      "independent_witness_count": 2,
       "authorities": {
         "espn-header": {
           "result": "matched",
@@ -449,7 +507,7 @@
           "competition": "International League T20",
           "competition_id": "20921",
           "kickoff": "2026-12-02T14:30:00+00:00",
-          "kickoff_delta_minutes": -135.1,
+          "kickoff_delta_minutes": -155.1,
           "status_raw": "Live",
           "status_code": "Live",
           "status": "LIVE",
@@ -479,7 +537,7 @@
           "competition": "International League T20",
           "competition_id": "26586",
           "kickoff": "2026-12-02T14:30:00+00:00",
-          "kickoff_delta_minutes": -135.1,
+          "kickoff_delta_minutes": -155.1,
           "status_raw": "Play in progress",
           "status_code": "33",
           "status": "LIVE",
@@ -497,8 +555,8 @@
       ],
       "near_miss_count": 2,
       "conflict_reasons": [
-        "kickoff: ours 2026-12-02T16:45, espn-header 2026-12-02T14:30 (-135.1 min)",
-        "kickoff: ours 2026-12-02T16:45, livescore 2026-12-02T14:30 (-135.1 min)"
+        "kickoff: ours 2026-12-02T17:05, espn-header 2026-12-02T14:30 (-155.1 min)",
+        "kickoff: ours 2026-12-02T17:05, livescore 2026-12-02T14:30 (-155.1 min)"
       ],
       "authority_agreement": "NONE",
       "card_status_conflict": false,
@@ -580,6 +638,93 @@
       "tab": "today_match"
     },
     {
+      "fixture_id": "provider:ad-ceuta-vs-cádiz|copa del rey|2026-12-02",
+      "card_id": "ad-ceuta-vs-cádiz",
+      "name": "AD Ceuta Vs Cádiz",
+      "competition": "Copa del Rey",
+      "kickoff": "2026-12-02T17:30:00+00:00",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "STARTING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401936412",
+          "upstream_family": "ESPN",
+          "name": "Ceuta vs Cádiz",
+          "home": "Ceuta",
+          "away": "Cádiz",
+          "home_team_id": "5404",
+          "away_team_id": "3842",
+          "competition": "Spanish Copa del Rey",
+          "competition_id": "3951",
+          "kickoff": "2026-12-02T17:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Wed, December 2nd at 12:30 PM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3951~e:401936412~c:401936412"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1920991",
+          "upstream_family": "LiveScore",
+          "name": "AD Ceuta FC vs Cadiz",
+          "home": "AD Ceuta FC",
+          "away": "Cadiz",
+          "home_team_id": "4168",
+          "away_team_id": "3434",
+          "competition": "Copa del Rey: Round 2",
+          "competition_id": "139",
+          "kickoff": "2026-12-02T17:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "2",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "today_match"
+    },
+    {
       "fixture_id": "provider:sohar-smashers-vs-danube-titans-women|oman women d20 2026|2026-12-02",
       "card_id": "sohar-smashers-women-vs-danube-titans-women",
       "name": "Sohar Smashers Women vs Danube Titans Women",
@@ -605,62 +750,6 @@
         },
         "livescore": {
           "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:bayer-04-leverkusen-vs-rb-leipzig|dfb pokal 2026 27|2026-12-02",
-      "card_id": "bayer-04-leverkusen-vs-rb-leipzig",
-      "name": "Bayer 04 Leverkusen vs RB Leipzig",
-      "competition": "DFB Pokal 2026-27",
-      "kickoff": "2026-12-02T17:00:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "AWAITING_LINK",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-fancode",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Bayer Leverkusen vs RB Leipzig",
-              "event_id": "401932936",
-              "agreed_side": "rb leipzig",
-              "ours": "bayer 04 leverkusen",
-              "theirs": "bayer leverkusen"
-            }
-          ]
-        },
-        "livescore": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Bayer Leverkusen vs RB Leipzig",
-              "event_id": "1914547",
-              "agreed_side": "rb leipzig",
-              "ours": "bayer 04 leverkusen",
-              "theirs": "bayer leverkusen"
-            }
-          ]
         }
       },
       "authority_upstreams": [],
@@ -789,44 +878,6 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:wadi-kabir-royals-vs-muscat-thunders-women|oman women d20 2026|2026-12-02",
-      "card_id": "wadi-kabir-royals-women-vs-muscat-thunders-women",
-      "name": "Wadi Kabir Royals Women vs Muscat Thunders Women",
-      "competition": "Oman Women's D20, 2026",
-      "kickoff": "2026-12-02T10:30:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "AWAITING_LINK",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-fancode",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
-      "tab": "today_match"
-    },
-    {
       "fixture_id": "provider:south-africa-vs-bangladesh|odi series|2026-12-04",
       "card_id": "south-africa-vs-bangladesh",
       "name": "South Africa Vs Bangladesh",
@@ -898,93 +949,6 @@
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
-      "tab": "upcoming"
-    },
-    {
-      "fixture_id": "provider:ad-ceuta-vs-cádiz|copa del rey|2026-12-02",
-      "card_id": "ad-ceuta-vs-cádiz",
-      "name": "AD Ceuta Vs Cádiz",
-      "competition": "Copa del Rey",
-      "kickoff": "2026-12-02T17:30:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401936412",
-          "upstream_family": "ESPN",
-          "name": "Ceuta vs Cádiz",
-          "home": "Ceuta",
-          "away": "Cádiz",
-          "home_team_id": "5404",
-          "away_team_id": "3842",
-          "competition": "Spanish Copa del Rey",
-          "competition_id": "3951",
-          "kickoff": "2026-12-02T17:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Wed, December 2nd at 12:30 PM EST",
-          "espn_status_description": "Scheduled",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:3951~e:401936412~c:401936412"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1920991",
-          "upstream_family": "LiveScore",
-          "name": "AD Ceuta FC vs Cadiz",
-          "home": "AD Ceuta FC",
-          "away": "Cadiz",
-          "home_team_id": "4168",
-          "away_team_id": "3434",
-          "competition": "Copa del Rey: Round 2",
-          "competition_id": "139",
-          "kickoff": "2026-12-02T17:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "2",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -2920,8 +2884,8 @@
       "name": "Real Madrid Vs Real Sociedad",
       "competition": "LaLiga",
       "kickoff": "2026-12-02T18:00:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "STARTING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
@@ -3432,48 +3396,31 @@
   ],
   "retired_or_unpublished": [
     {
-      "fixture_id": "provider:bayer-04-leverkusen-vs-rb-leipzig|dfb pokal|2026-12-02",
-      "card_id": "bayer-04-leverkusen-vs-rb-leipzig",
-      "name": "Bayer 04 Leverkusen Vs RB Leipzig",
-      "competition": "DFB Pokal",
-      "kickoff": "2026-12-02T17:00:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "fixture_id": "provider:wadi-kabir-royals-vs-muscat-thunders-women|oman women d20 2026|2026-12-02",
+      "card_id": "wadi-kabir-royals-women-vs-muscat-thunders-women",
+      "name": "Wadi Kabir Royals Women vs Muscat Thunders Women",
+      "competition": "Oman Women's D20, 2026",
+      "kickoff": "2026-12-02T10:30:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "AWAITING_LINK",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
       "provider_identity": "",
       "source_ids": [
-        "sm-sports-data"
+        "sm-fancode",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
-        "SM-Aggregate"
+        "FanCode"
       ],
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Bayer Leverkusen vs RB Leipzig",
-              "event_id": "401932936",
-              "agreed_side": "rb leipzig",
-              "ours": "bayer 04 leverkusen",
-              "theirs": "bayer leverkusen"
-            }
-          ]
+          "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Bayer Leverkusen vs RB Leipzig",
-              "event_id": "1914547",
-              "agreed_side": "rb leipzig",
-              "ours": "bayer 04 leverkusen",
-              "theirs": "bayer leverkusen"
-            }
-          ]
+          "result": "unmatched"
         }
       },
       "authority_upstreams": [],
