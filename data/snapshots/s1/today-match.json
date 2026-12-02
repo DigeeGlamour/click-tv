@@ -1,7 +1,7 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-02T14:07:04.693682+00:00",
-  "count": 7,
+  "updated_at": "2026-12-02T14:05:41.010682+00:00",
+  "count": 9,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
   "items": [
@@ -450,28 +450,40 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Live (Live, event 1528710)",
+        "ESPN espn-header=Result (Result, event 1528710)",
         "LiveScore livescore=FT (6, event 1757845)"
       ],
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_b33a4dbcf7c11877ddef7ef9685f87a2",
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Live (Live, event 1528710); LiveScore livescore=FT (6, event 1757845)",
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "finished, holding for the post-match grace",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-02T13:45:39.076779+00:00"
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-02T13:45:39.076779+00:00",
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "1528710",
+        "livescore": "1757845"
+      },
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-02T14:05:26.316620+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-12-02T14:25:26.316620+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-02T14:05:35.380622+00:00"
     },
     {
       "id": "ilt-t20",
@@ -597,20 +609,19 @@
         "query_parameters": [],
         "drm": true
       },
-      "lifecycle_reason": "still live: authority_live, primary_playable, backup_playable",
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
       "lifecycle_protections": [
-        "authority_live",
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-02T13:25:29.627928+00:00"
     },
     {
       "id": "ilt20",
       "name": "ILT20",
-      "primary_stream_key": "ccf7e04304fa3420d7598484a32d6913858019ac66654064f2e414f8318ba82b",
+      "primary_stream_key": "9f13dc13ebec83a1a67a504f93ef43a09afd0e863dc91d518590575d066a7e23",
       "sport_type": "cricket",
       "sport_type_derived": true,
       "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
@@ -618,7 +629,7 @@
       "header_profile": "android_chrome",
       "proxy_mode": "proxy_only",
       "stream_type": "dash",
-      "requires_headers": true,
+      "requires_headers": false,
       "inherit_manifest_query": false,
       "verification_mode": "global",
       "verification_status": "verified_global",
@@ -631,9 +642,75 @@
       "routing_reason": "configured_event_pipeline",
       "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
+      "available_link_count": 2,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": true,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_ef370a347f15b9c10a7f92107cc07471",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
       "channels": [
+        {
+          "id": "ilt20--willow",
+          "name": "WILLOW",
+          "normalized_name": "willow",
+          "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "ilt20--willow--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "ilt20--willow--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_f95324182342e65d9ab520f9",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_2b3000a6600fba0d6da9c7a040690768",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
         {
           "id": "ilt20--fancode",
           "name": "FANCODE",
@@ -671,14 +748,14 @@
           ]
         }
       ],
-      "channel_count": 1,
-      "default_channel_id": "ilt20--fancode",
+      "channel_count": 2,
+      "default_channel_id": "ilt20--willow",
       "channel_stats": {
-        "streams_in": 1,
+        "streams_in": 2,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
+        "channels": 2,
+        "variants": 2,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
@@ -700,7 +777,7 @@
       "resolution_height": 1080,
       "start_time": "2026-12-02T10:00:00+00:00",
       "start_at": "2026-12-02T10:00:00+00:00",
-      "end_time": "2026-12-02T14:45:27+00:00",
+      "end_time": "2026-12-02T15:05:26+00:00",
       "end_time_source": "assumed",
       "competition": "International League T20",
       "fixture_id": "provider:ilt20|international league t20|2026-12-02",
@@ -717,7 +794,7 @@
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_ef370a347f15b9c10a7f92107cc07471",
+      "playback_id": "ctv_2b3000a6600fba0d6da9c7a040690768",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
@@ -918,6 +995,563 @@
       }
     },
     {
+      "id": "icc-womens-champions-trophy-icc-womens-champions-trophy-schedule-launch-show",
+      "name": "ICC Women's Champions Trophy ICC Women's Champions Trophy Schedule Launch Show",
+      "primary_stream_key": "79738d5abdce730aa07095fc8369784ed3bb946b41d7d647e4763c2fb32f60e4",
+      "sport_type": "cricket",
+      "sport_type_derived": true,
+      "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5eb15da4-9104-492a-8f34-d6bff79dac0f/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "srhady-primevideo-sports",
+      "metadata_only": false,
+      "available_link_count": 6,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "hls-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_162dd893dcf96494b8d79652f4adbc93",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_2231ced3f16b1f63d4752af9318b4040",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-3",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_8934c5be7d05db2b54f7905a123806bd",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-4",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-willow-event",
+          "host": "ss-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_3383c2771053e681d1e1a3dd54439149",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-5",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-willow-event",
+          "host": "a96aivottlinear-a.akamaihd.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_f4b9626ab3aa21d24e65a1b93abd3bcf",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
+      "channels": [
+        {
+          "id": "icc-womens-champions-trophy-icc-womens-champions-trophy-schedule-launch-show--prime-video",
+          "name": "Prime Video",
+          "normalized_name": "prime-video",
+          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5eb15da4-9104-492a-8f34-d6bff79dac0f/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "srhady-primevideo-sports",
+          "source_ids": [
+            "srhady-primevideo-sports"
+          ],
+          "primary_stream_id": "icc-womens-champions-trophy-icc-womens-champions-trophy-schedule-launch-show--prime-video--1",
+          "stream_count": 4,
+          "backup_count": 3,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "icc-womens-champions-trophy-icc-womens-champions-trophy-schedule-launch-show--prime-video--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_295fa4d9b1b650d747f67ab8",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_dae0954394f69f20c312c8530156fc72",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "icc-womens-champions-trophy-icc-womens-champions-trophy-schedule-launch-show--prime-video--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_ea13b39b7d72437bcb96c486",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_162dd893dcf96494b8d79652f4adbc93",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "icc-womens-champions-trophy-icc-womens-champions-trophy-schedule-launch-show--prime-video--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_482fcd7acd0858e24ea8b3fd",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_2231ced3f16b1f63d4752af9318b4040",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "icc-womens-champions-trophy-icc-womens-champions-trophy-schedule-launch-show--prime-video--4",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_9ca45d957a0098fe85ef9511",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_8934c5be7d05db2b54f7905a123806bd",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "icc-womens-champions-trophy-icc-womens-champions-trophy-schedule-launch-show--willow",
+          "name": "Willow",
+          "normalized_name": "willow",
+          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5eb15da4-9104-492a-8f34-d6bff79dac0f/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "srhady-willow-event",
+          "source_ids": [
+            "srhady-willow-event"
+          ],
+          "primary_stream_id": "icc-womens-champions-trophy-icc-womens-champions-trophy-schedule-launch-show--willow--1",
+          "stream_count": 2,
+          "backup_count": 1,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "icc-womens-champions-trophy-icc-womens-champions-trophy-schedule-launch-show--willow--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_c2e01ddbb5e31a4fcdaca6ad",
+              "provider": "srhady-willow-event",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_3383c2771053e681d1e1a3dd54439149",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "icc-womens-champions-trophy-icc-womens-champions-trophy-schedule-launch-show--willow--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_765fa26abf337923a446084f",
+              "provider": "srhady-willow-event",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_f4b9626ab3aa21d24e65a1b93abd3bcf",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 2,
+      "default_channel_id": "icc-womens-champions-trophy-icc-womens-champions-trophy-schedule-launch-show--prime-video",
+      "channel_stats": {
+        "streams_in": 6,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 2,
+        "variants": 6,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "srhady-primevideo-sports",
+          "source_name": "Prime Video Free Sports",
+          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
+        },
+        {
+          "source_id": "srhady-willow-event",
+          "source_name": "Willow Event Sports",
+          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
+        }
+      ],
+      "source_ids": [
+        "srhady-primevideo-sports",
+        "srhady-willow-event"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-02T14:05:26+00:00",
+      "start_at": "2026-12-02T14:05:26+00:00",
+      "end_time": "2026-12-02T19:05:26+00:00",
+      "end_time_source": "sport",
+      "fixture_id": "provider:icc-women-s-champions-trophy-icc-women-s-champions-trophy-schedule-launch-show|2026-12-02",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "time_verification": "provider_feed",
+      "sport_class": "confirmed_cricket",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "cricket",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_dae0954394f69f20c312c8530156fc72",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
+    },
+    {
+      "id": "icc-womens-t20-champions-trophy-2027-schedule-launch-show",
+      "name": "ICC Women's T20 Champions Trophy 2027 Schedule Launch Show",
+      "primary_stream_key": "8b00251d31df2dccf77a405598f7c7b9d9408a02807ec091562cb9ca1dc66140",
+      "sport_type": "cricket",
+      "sport_type_derived": true,
+      "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.e48b5e3d-f7cc-42ff-a3fd-e95ac0132678/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "srhady-primevideo-sports",
+      "metadata_only": false,
+      "available_link_count": 3,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "hls-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_f39a925af8c1d87e49547f4ce2778456",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_4a947344dd295f02e94504d9ba5cc9ac",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
+      "channels": [
+        {
+          "id": "icc-womens-t20-champions-trophy-2027-schedule-launch-show--prime-video",
+          "name": "Prime Video",
+          "normalized_name": "prime-video",
+          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.e48b5e3d-f7cc-42ff-a3fd-e95ac0132678/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "srhady-primevideo-sports",
+          "source_ids": [
+            "srhady-primevideo-sports"
+          ],
+          "primary_stream_id": "icc-womens-t20-champions-trophy-2027-schedule-launch-show--prime-video--1",
+          "stream_count": 3,
+          "backup_count": 2,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "icc-womens-t20-champions-trophy-2027-schedule-launch-show--prime-video--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_40b5984104c08534ce93ba98",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_9437f7b847773f0c5bb05b00932d1d67",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "icc-womens-t20-champions-trophy-2027-schedule-launch-show--prime-video--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_64b1265d54d66528d0699925",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_f39a925af8c1d87e49547f4ce2778456",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "icc-womens-t20-champions-trophy-2027-schedule-launch-show--prime-video--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_69b889f788a97aa5addcd66d",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_4a947344dd295f02e94504d9ba5cc9ac",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "icc-womens-t20-champions-trophy-2027-schedule-launch-show--prime-video",
+      "channel_stats": {
+        "streams_in": 3,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 3,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "srhady-primevideo-sports",
+          "source_name": "Prime Video Free Sports",
+          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
+        }
+      ],
+      "source_ids": [
+        "srhady-primevideo-sports"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-02T14:05:26+00:00",
+      "start_at": "2026-12-02T14:05:26+00:00",
+      "end_time": "2026-12-02T18:05:26+00:00",
+      "end_time_source": "sport",
+      "fixture_id": "provider:icc-women-s-t20-champions-trophy-2027-schedule-launch-show|2026-12-02",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "time_verification": "provider_feed",
+      "sport_class": "confirmed_cricket",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "cricket",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_9437f7b847773f0c5bb05b00932d1d67",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
+    },
+    {
       "id": "dubai-capitals-vs-mi-emirates",
       "name": "Dubai Capitals vs Mi Emirates",
       "primary_stream_key": "1fc68985a78debbf7099a30fb8fade99fc69b49baa3efc6dd8ae30c059f15eab",
@@ -945,35 +1579,6 @@
       "backups": [
         {
           "name": "Backup-1",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_0beb42739412d1ca021266b2a3bf2809",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -1002,7 +1607,7 @@
           }
         },
         {
-          "name": "Backup-3",
+          "name": "Backup-2",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -1022,6 +1627,35 @@
           "resolution": "FHD",
           "resolution_height": 1080,
           "playback_id": "ctv_2a469bc0b21d14410e9a75796d5f7daa",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-3",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_0beb42739412d1ca021266b2a3bf2809",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1128,19 +1762,6 @@
               "id": "dubai-capitals-vs-mi-emirates--prime-video--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_d241214da763e715695ebf83",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_0beb42739412d1ca021266b2a3bf2809",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "dubai-capitals-vs-mi-emirates--prime-video--3",
-              "role": "backup",
-              "playback_type": "native",
               "variant_key": "sv_f6a71a654c9d541b50a01863",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
@@ -1151,7 +1772,7 @@
               "stream_type": "dash"
             },
             {
-              "id": "dubai-capitals-vs-mi-emirates--prime-video--4",
+              "id": "dubai-capitals-vs-mi-emirates--prime-video--3",
               "role": "backup",
               "playback_type": "native",
               "variant_key": "sv_5068c2126e490f1bce0d6b6f",
@@ -1159,6 +1780,19 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_2a469bc0b21d14410e9a75796d5f7daa",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "dubai-capitals-vs-mi-emirates--prime-video--4",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_d241214da763e715695ebf83",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_0beb42739412d1ca021266b2a3bf2809",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1248,9 +1882,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-02T14:06:57+00:00",
-      "start_at": "2026-12-02T14:06:57+00:00",
-      "end_time": "2026-12-02T18:06:57+00:00",
+      "start_time": "2026-12-02T14:05:26+00:00",
+      "start_at": "2026-12-02T14:05:26+00:00",
+      "end_time": "2026-12-02T18:05:26+00:00",
       "end_time_source": "sport",
       "competition": "International League T20 2026 - 16th Match",
       "fixture_id": "provider:dubai-capitals-vs-mi-emirates|international league t20 2026 16th|2026-12-02",
@@ -1263,6 +1897,21 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
+      "authority_end_status": "UPCOMING",
+      "authority_end_confidence": "HIGH",
+      "authority_end_families": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=Scheduled (Scheduled, event 1557458)",
+        "LiveScore livescore=NS (1, event 1903945)"
+      ],
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "1557458",
+        "livescore": "1903945"
+      },
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/f95loc1721480695.png",
@@ -1366,7 +2015,7 @@
       "resolution_height": 1080,
       "start_time": "2026-12-02T12:15:00+00:00",
       "start_at": "2026-12-02T12:15:00+00:00",
-      "end_time": "2026-12-02T14:45:27+00:00",
+      "end_time": "2026-12-02T15:05:26+00:00",
       "end_time_source": "assumed",
       "competition": "AFC Champions League Elite",
       "fixture_id": "provider:port-fc-vs-kashima-antlers|afc champions league elite|2026-12-02",
@@ -1387,7 +2036,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=20' (STATUS_FIRST_HALF, event 401912591)"
+        "ESPN espn-header=81' (STATUS_SECOND_HALF, event 401912591)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -1398,7 +2047,7 @@
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/fmn4hj1582396491.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/2s8ady1578238881.png",
-      "playback_id": "ctv_666c89c3d6b6ee8cbf226862b882d180"
+      "playback_id": "ctv_6c0277bd74c6dc2012a8a745800264f7"
     }
   ]
 }
