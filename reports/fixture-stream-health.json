@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:04:30.220075+00:00",
+  "generated_at": "2026-12-02T06:24:37.366812+00:00",
   "note": "One row per fixture. A route is not a match: a fixture carried by three feeds with backups is a dozen routes, and most of them can fail while the match plays. Route failures are counted here against the fixtures they belong to.",
   "totals": {
     "fixtures": 64,
@@ -17,12 +17,12 @@
     "fixtures_touched_by_a_route_failure": 11,
     "fixtures_left_with_nothing": 5,
     "distinct_failure_codes": 5,
-    "unrecognised_candidate_groups": 98,
-    "unrecognised_failed_routes": 239
+    "unrecognised_candidate_groups": 99,
+    "unrecognised_failed_routes": 241
   },
   "failure_codes": {
-    "http_403": 116,
-    "http_404": 90,
+    "http_403": 117,
+    "http_404": 91,
     "browser_unreachable": 34,
     "verification_failed": 6,
     "http_452": 6,
@@ -30,16 +30,16 @@
     "http_400": 3,
     "dns": 2,
     "connection": 2,
-    "http_500": 1,
     "http_503": 1,
+    "http_504": 1,
     "http_410": 1
   },
   "failure_code_fixtures": {
     "http_403": 8,
     "http_404": 2,
     "browser_unreachable": 2,
-    "dns": 1,
-    "http_400": 1
+    "http_400": 1,
+    "dns": 1
   },
   "fixtures": [
     {
@@ -110,10 +110,9 @@
       "failed_stream_count": 13,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "http_500",
+        "http_404",
         "verification_failed",
         "http_403",
-        "http_404",
         "http_410",
         "browser_unreachable"
       ],
@@ -259,33 +258,6 @@
       "targeted": false
     },
     {
-      "fixture_id": "golden-state-warriors-vs-utah-jazz",
-      "fixture_key": "golden-state-warriors-vs-utah-jazz",
-      "fixture_name": "Golden State Warriors Vs Utah Jazz",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 6,
-      "verified_stream_count": 0,
-      "failed_stream_count": 6,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "http_403",
-        "http_404",
-        "browser_unreachable"
-      ],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
       "fixture_id": "monday-night-raw",
       "fixture_key": "monday-night-raw",
       "fixture_name": "Monday Night RAW",
@@ -349,6 +321,33 @@
       ],
       "candidate_stream_count": 6,
       "verified_stream_count": 1,
+      "failed_stream_count": 5,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_403",
+        "http_404",
+        "browser_unreachable"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "golden-state-warriors-vs-utah-jazz",
+      "fixture_key": "golden-state-warriors-vs-utah-jazz",
+      "fixture_name": "Golden State Warriors Vs Utah Jazz",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 5,
+      "verified_stream_count": 0,
       "failed_stream_count": 5,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -495,9 +494,9 @@
       "targeted": false
     },
     {
-      "fixture_id": "us-open",
-      "fixture_key": "us-open",
-      "fixture_name": "US OPEN",
+      "fixture_id": "tour-de-france",
+      "fixture_key": "tour-de-france",
+      "fixture_name": "Tour De France",
       "recognised_fixture": false,
       "source_id": "sm-sports-data",
       "source_ids": [
@@ -509,7 +508,8 @@
       "unchecked_stream_count": 0,
       "failure_codes": [
         "http_403",
-        "http_400"
+        "http_504",
+        "http_404"
       ],
       "fallback_available": false,
       "published": false,
@@ -783,21 +783,20 @@
       "targeted": false
     },
     {
-      "fixture_id": "tour-de-france",
-      "fixture_key": "tour-de-france",
-      "fixture_name": "Tour De France",
+      "fixture_id": "ucl-multicast",
+      "fixture_key": "ucl-multicast",
+      "fixture_name": "UCL Multicast",
       "recognised_fixture": false,
       "source_id": "sm-sports-data",
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 5,
-      "verified_stream_count": 2,
+      "candidate_stream_count": 3,
+      "verified_stream_count": 0,
       "failed_stream_count": 3,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "http_403",
-        "http_404"
+        "http_403"
       ],
       "fallback_available": false,
       "published": false,
@@ -809,9 +808,35 @@
       "targeted": false
     },
     {
-      "fixture_id": "ucl-multicast",
-      "fixture_key": "ucl-multicast",
-      "fixture_name": "UCL Multicast",
+      "fixture_id": "us-open",
+      "fixture_key": "us-open",
+      "fixture_name": "US OPEN",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 4,
+      "verified_stream_count": 1,
+      "failed_stream_count": 3,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_403",
+        "http_400"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "wwe-nxt",
+      "fixture_key": "wwe-nxt",
+      "fixture_name": "WWE NXT",
       "recognised_fixture": false,
       "source_id": "sm-sports-data",
       "source_ids": [
@@ -1116,6 +1141,31 @@
       "targeted": false
     },
     {
+      "fixture_id": "los-angeles-kings-vs-vegas-golden-knights",
+      "fixture_key": "los-angeles-kings-vs-vegas-golden-knights",
+      "fixture_name": "Los Angeles Kings Vs Vegas Golden Knights",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 3,
+      "verified_stream_count": 1,
+      "failed_stream_count": 2,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_404"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
       "fixture_id": "mckenna-vs-aleksejevs",
       "fixture_key": "mckenna-vs-aleksejevs",
       "fixture_name": "McKenna Vs Aleksejevs",
@@ -1202,8 +1252,8 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 3,
-      "verified_stream_count": 1,
+      "candidate_stream_count": 4,
+      "verified_stream_count": 2,
       "failed_stream_count": 2,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -1245,20 +1295,21 @@
       "targeted": false
     },
     {
-      "fixture_id": "seattle-kraken-vs-dallas-stars",
-      "fixture_key": "seattle-kraken-vs-dallas-stars",
-      "fixture_name": "Seattle Kraken Vs Dallas Stars",
+      "fixture_id": "tennis",
+      "fixture_key": "tennis",
+      "fixture_name": "TENNIS | EVENTO",
       "recognised_fixture": false,
       "source_id": "sm-sports-data",
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 3,
-      "verified_stream_count": 1,
+      "candidate_stream_count": 10,
+      "verified_stream_count": 8,
       "failed_stream_count": 2,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "http_404"
+        "http_400",
+        "browser_unreachable"
       ],
       "fallback_available": false,
       "published": false,
@@ -1299,31 +1350,6 @@
       "fixture_id": "wst",
       "fixture_key": "wst",
       "fixture_name": "WST",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 2,
-      "verified_stream_count": 0,
-      "failed_stream_count": 2,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "http_403"
-      ],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "wwe-nxt",
-      "fixture_key": "wwe-nxt",
-      "fixture_name": "WWE NXT",
       "recognised_fixture": false,
       "source_id": "sm-sports-data",
       "source_ids": [
@@ -2246,6 +2272,31 @@
       "targeted": false
     },
     {
+      "fixture_id": "seattle-kraken-vs-dallas-stars",
+      "fixture_key": "seattle-kraken-vs-dallas-stars",
+      "fixture_name": "Seattle Kraken Vs Dallas Stars",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 2,
+      "verified_stream_count": 1,
+      "failed_stream_count": 1,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_404"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
       "fixture_id": "southern-methodist-mustangs-vs-stephen-f-austin-lumberjacks",
       "fixture_key": "southern-methodist-mustangs-vs-stephen-f-austin-lumberjacks",
       "fixture_name": "Southern Methodist Mustangs Vs Stephen F Austin Lumberjacks",
@@ -2310,31 +2361,6 @@
       "unchecked_stream_count": 0,
       "failure_codes": [
         "http_404"
-      ],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "tennis",
-      "fixture_key": "tennis",
-      "fixture_name": "TENNIS | EVENTO",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 9,
-      "verified_stream_count": 8,
-      "failed_stream_count": 1,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "browser_unreachable"
       ],
       "fallback_available": false,
       "published": false,
@@ -2454,8 +2480,8 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 2,
-      "verified_stream_count": 1,
+      "candidate_stream_count": 1,
+      "verified_stream_count": 0,
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -3459,29 +3485,6 @@
       "targeted": false
     },
     {
-      "fixture_id": "los-angeles-kings-vs-vegas-golden-knights",
-      "fixture_key": "los-angeles-kings-vs-vegas-golden-knights",
-      "fixture_name": "Los Angeles Kings Vs Vegas Golden Knights",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 3,
-      "verified_stream_count": 3,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
       "fixture_id": "provider:melbourne-renegades-vs-perth-scorchers|big bash league 2026 27 1st|2026-12-12",
       "fixture_key": "melbourne-renegades-vs-perth-scorchers",
       "fixture_name": "Melbourne Renegades vs Perth Scorchers",
@@ -4004,6 +4007,29 @@
       "published": true,
       "published_tab": "upcoming",
       "published_without_stream": true,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "uefa-nations-league",
+      "fixture_key": "uefa-nations-league",
+      "fixture_name": "UEFA Nations League",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 1,
+      "verified_stream_count": 1,
+      "failed_stream_count": 0,
+      "unchecked_stream_count": 0,
+      "failure_codes": [],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
       "first_link_at": "",
