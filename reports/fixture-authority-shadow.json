@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:24:21.632923+00:00",
+  "generated_at": "2026-12-02T00:44:14.998421+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,7 +12,8 @@
       "requests_ok": 6,
       "fixtures": 470,
       "unknown_statuses": [
-        "10|HT"
+        "2|14'",
+        "3|64'"
       ],
       "attempts": [
         {
@@ -105,45 +106,44 @@
   "authority_unavailable": [],
   "totals": {
     "today_match": 3,
-    "upcoming": 48,
-    "fixtures": 51,
+    "upcoming": 47,
+    "fixtures": 50,
     "verdicts": {
       "UNVERIFIED": 31,
-      "CONFLICT": 1,
       "VERIFIED": 18,
       "PARTIAL_AUTHORITY": 1
     },
     "verified": 18,
     "partial_authority": 1,
     "unverified": 31,
-    "conflict": 1,
+    "conflict": 0,
     "matched_by_authority": {
       "espn-header": {
-        "matched": 21,
-        "unmatched": 30
+        "unmatched": 30,
+        "matched": 20
       },
       "livescore": {
-        "matched": 18,
+        "matched": 17,
         "unmatched": 33
       }
     },
-    "matched_by_two_independent_authorities": 14,
-    "authority_agreements": 14,
+    "matched_by_two_independent_authorities": 13,
+    "authority_agreements": 13,
     "authority_disagreements": 0,
-    "card_status_conflicts": 1,
+    "card_status_conflicts": 0,
     "conflict_reason_counts": {
-      "kickoff": 4,
-      "card says LIVE, authority says FINISHED": 1
+      "kickoff": 4
     },
     "identity_near_misses": 9,
     "independent_authority_count_distribution": {
       "0": 31,
       "1": 6,
-      "2": 14
+      "2": 13
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "10|HT"
+        "2|14'",
+        "3|64'"
       ],
       "espn-header": []
     }
@@ -223,6 +223,67 @@
     }
   ],
   "fixtures": [
+    {
+      "fixture_id": "provider:bucaramanga-vs-deportivo-cali|primera a|2026-12-02",
+      "card_id": "bucaramanga-vs-deportivo-cali",
+      "name": "Bucaramanga Vs Deportivo Cali",
+      "competition": "Primera A",
+      "kickoff": "2026-12-02T00:10:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "ambiguous_kickoff_lifted",
+          "verified": false,
+          "event_id": "1920950",
+          "upstream_family": "LiveScore",
+          "name": "Bucaramanga vs Deportivo Cali",
+          "home": "Bucaramanga",
+          "away": "Deportivo Cali",
+          "home_team_id": "10100",
+          "away_team_id": "7162",
+          "competition": "Primera A: Clausura: Play-off: Group B",
+          "competition_id": "667",
+          "kickoff": "2026-12-01T23:20:00+00:00",
+          "kickoff_delta_minutes": -50.0,
+          "status_raw": "64'",
+          "status_code": "3",
+          "status": "UNKNOWN",
+          "sport": "football",
+          "round": "4",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [
+        "LiveScore"
+      ],
+      "near_miss_count": 1,
+      "conflict_reasons": [
+        "kickoff: ours 2026-12-02T00:10, livescore 2026-12-01T23:20 (-50.0 min)"
+      ],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "today_match"
+    },
     {
       "fixture_id": "provider:internazionale-vs-genoa|2026-12-01",
       "card_id": "internazionale-vs-genoa",
@@ -381,95 +442,6 @@
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:ce-europa-vs-rayo-vallecano|copa del rey|2026-12-01",
-      "card_id": "ce-europa-vs-rayo-vallecano",
-      "name": "CE Europa Vs Rayo Vallecano",
-      "competition": "Copa del Rey",
-      "kickoff": "2026-12-01T20:00:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401936400",
-          "upstream_family": "ESPN",
-          "name": "CE Europa vs Rayo Vallecano",
-          "home": "CE Europa",
-          "away": "Rayo Vallecano",
-          "home_team_id": "21290",
-          "away_team_id": "101",
-          "competition": "Spanish Copa del Rey",
-          "competition_id": "3951",
-          "kickoff": "2026-12-01T20:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT-Pens",
-          "status_code": "STATUS_FINAL_PEN",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT-Pens",
-          "espn_status_description": "Final Score - After Penalties",
-          "espn_completed": true,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:3951~e:401936400~c:401936400"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1920990",
-          "upstream_family": "LiveScore",
-          "name": "CE Europa vs Rayo Vallecano",
-          "home": "CE Europa",
-          "away": "Rayo Vallecano",
-          "home_team_id": "82430",
-          "away_team_id": "4253",
-          "competition": "Copa del Rey: Round 2",
-          "competition_id": "139",
-          "kickoff": "2026-12-01T20:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "AP",
-          "status_code": "13",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "2",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
-      ],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -1107,67 +1079,6 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:bucaramanga-vs-deportivo-cali|primera a|2026-12-02",
-      "card_id": "bucaramanga-vs-deportivo-cali",
-      "name": "Bucaramanga Vs Deportivo Cali",
-      "competition": "Primera A",
-      "kickoff": "2026-12-02T01:30:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "ambiguous_kickoff_lifted",
-          "verified": false,
-          "event_id": "1920950",
-          "upstream_family": "LiveScore",
-          "name": "Bucaramanga vs Deportivo Cali",
-          "home": "Bucaramanga",
-          "away": "Deportivo Cali",
-          "home_team_id": "10100",
-          "away_team_id": "7162",
-          "competition": "Primera A: Clausura: Play-off: Group B",
-          "competition_id": "667",
-          "kickoff": "2026-12-01T23:20:00+00:00",
-          "kickoff_delta_minutes": -130.0,
-          "status_raw": "HT",
-          "status_code": "10",
-          "status": "UNKNOWN",
-          "sport": "football",
-          "round": "4",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [
-        "LiveScore"
-      ],
-      "near_miss_count": 1,
-      "conflict_reasons": [
-        "kickoff: ours 2026-12-02T01:30, livescore 2026-12-01T23:20 (-130.0 min)"
-      ],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
-      "tab": "upcoming"
-    },
-    {
       "fixture_id": "provider:cd-toluca-vs-cruz-azul|liga mx apertura|2026-12-03",
       "card_id": "cd-toluca-vs-cruz-azul",
       "name": "CD Toluca Vs Cruz Azul",
@@ -1760,17 +1671,12 @@
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "sm-sports-data",
-        "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "sm-sports-data"
       ],
       "upstream_families": [
-        "FanCode",
         "SM-Aggregate"
       ],
-      "independent_witness_count": 2,
+      "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
           "result": "matched",
@@ -2673,9 +2579,9 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:real-sociedad-vs-real-madrid|laliga|2026-12-02",
-      "card_id": "real-sociedad-vs-real-madrid",
-      "name": "Real Sociedad Vs Real Madrid",
+      "fixture_id": "provider:real-madrid-vs-real-sociedad|laliga|2026-12-02",
+      "card_id": "real-madrid-vs-real-sociedad",
+      "name": "Real Madrid Vs Real Sociedad",
       "competition": "LaLiga",
       "kickoff": "2026-12-02T18:00:00+00:00",
       "schedule_status": "UPCOMING",
@@ -3109,27 +3015,24 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:south-africa-vs-bangladesh|2026-12-04",
+      "fixture_id": "provider:south-africa-vs-bangladesh|odi series|2026-12-04",
       "card_id": "south-africa-vs-bangladesh",
-      "name": "South Africa vs Bangladesh",
-      "competition": "",
+      "name": "South Africa Vs Bangladesh",
+      "competition": "ODI SERIES",
       "kickoff": "2026-12-04T11:30:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "srhady-willow-event",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror"
+        "sm-sports-data"
       ],
       "upstream_families": [
-        "FanCode",
-        "Willow"
+        "SM-Aggregate"
       ],
-      "independent_witness_count": 2,
+      "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
           "result": "unmatched"
@@ -3263,6 +3166,96 @@
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
       "tab": "upcoming"
+    }
+  ],
+  "retired_or_unpublished": [
+    {
+      "fixture_id": "provider:ce-europa-vs-rayo-vallecano|copa del rey|2026-12-01",
+      "card_id": "ce-europa-vs-rayo-vallecano",
+      "name": "CE Europa Vs Rayo Vallecano",
+      "competition": "Copa del Rey",
+      "kickoff": "2026-12-01T20:00:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401936400",
+          "upstream_family": "ESPN",
+          "name": "CE Europa vs Rayo Vallecano",
+          "home": "CE Europa",
+          "away": "Rayo Vallecano",
+          "home_team_id": "21290",
+          "away_team_id": "101",
+          "competition": "Spanish Copa del Rey",
+          "competition_id": "3951",
+          "kickoff": "2026-12-01T20:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT-Pens",
+          "status_code": "STATUS_FINAL_PEN",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT-Pens",
+          "espn_status_description": "Final Score - After Penalties",
+          "espn_completed": true,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3951~e:401936400~c:401936400"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1920990",
+          "upstream_family": "LiveScore",
+          "name": "CE Europa vs Rayo Vallecano",
+          "home": "CE Europa",
+          "away": "Rayo Vallecano",
+          "home_team_id": "82430",
+          "away_team_id": "4253",
+          "competition": "Copa del Rey: Round 2",
+          "competition_id": "139",
+          "kickoff": "2026-12-01T20:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "AP",
+          "status_code": "13",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "2",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
+        "card says LIVE, authority says FINISHED"
+      ],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT"
     }
   ]
 }
