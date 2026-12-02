@@ -1,40 +1,41 @@
 {
-  "timestamp": "2026-12-02T17:37:10.512170+00:00",
+  "timestamp": "2026-12-02T17:42:07.186254+00:00",
   "mode": "upcoming-targeted",
   "pipelined": true,
-  "total_input_pool": 11,
-  "total_global_network_checked": 11,
-  "total_proxy_selected": 2,
-  "total_proxy_checked": 2,
-  "total_processed": 11,
+  "total_input_pool": 8,
+  "total_global_network_checked": 8,
+  "total_proxy_selected": 1,
+  "total_proxy_checked": 1,
+  "total_processed": 8,
   "total_publishable": 1,
   "strict_player_hidden": 1,
-  "browser_unreachable_hidden": 2,
+  "browser_unreachable_hidden": 0,
   "unproven_hidden": 0,
   "status_counts": {
-    "failed": 7,
-    "unreachable_from_browser": 2,
     "verified_global": 1,
+    "failed": 6,
     "metadata_only": 1
   },
   "groups": {
-    "failed": [
+    "verified_global": [
       {
-        "id": "ad-ceuta-vs-cádiz",
-        "name": "AD Ceuta Vs Cádiz",
+        "id": "el-salvador-w-vs-costa-rica-w",
+        "name": "El Salvador W Vs Costa Rica W",
         "source_id": "sm-sports-data",
         "source_pipeline": "today_match",
-        "url": "https://live1.quickscoreboardz.com/live/channel4/playlist.m3u8",
-        "verification_status": "failed",
-        "verification_mode": "same_run_player_gate",
-        "publish_allowed": false,
-        "http_status": 403,
-        "proxy_name": "default-cloudflare-worker",
-        "proxy_http_status": 403,
-        "verification_error": "HTTP 403: Forbidden",
-        "verification_note": "Retained in verification reports but hidden from Click TV: neither the browser-style direct retry nor the configured proxy proved playable media in this run.",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+        "verification_status": "verified_global",
+        "verification_mode": "global",
+        "publish_allowed": true,
+        "http_status": 200,
+        "proxy_name": "",
+        "proxy_http_status": 0,
+        "verification_error": "",
+        "verification_note": "",
         "permanent_fail_count": 0
-      },
+      }
+    ],
+    "failed": [
       {
         "id": "real-madrid-vs-real-sociedad",
         "name": "Real Madrid Vs Real Sociedad",
@@ -128,58 +129,6 @@
         "proxy_name": "",
         "proxy_http_status": 0,
         "verification_error": "HLS response does not contain #EXTM3U",
-        "verification_note": "",
-        "permanent_fail_count": 0
-      }
-    ],
-    "unreachable_from_browser": [
-      {
-        "id": "amedspor-vs-karşıyaka",
-        "name": "Amedspor Vs Karşıyaka",
-        "source_id": "sm-sports-data",
-        "source_pipeline": "today_match",
-        "url": "http://193.47.62.55/hls/GMMMAAA.m3u8",
-        "verification_status": "unreachable_from_browser",
-        "verification_mode": "undeliverable_bare_ip",
-        "publish_allowed": false,
-        "http_status": 0,
-        "proxy_name": "",
-        "proxy_http_status": 0,
-        "verification_error": "the playback proxy cannot fetch a bare IP host (193.47.62.55): Cloudflare refuses a direct-IP fetch with error code: 1003, and an HTTPS page cannot load an http:// stream directly, so no route to the viewer exists",
-        "verification_note": "Hidden from Click TV: an http:// link on a bare IP address has no viewer route. The browser blocks it as mixed content and the Cloudflare playback proxy cannot fetch a raw IP host (error code 1003).",
-        "permanent_fail_count": 0
-      },
-      {
-        "id": "ad-ceuta-vs-cádiz",
-        "name": "AD Ceuta Vs Cádiz",
-        "source_id": "sm-sports-data",
-        "source_pipeline": "today_match",
-        "url": "http://193.47.62.50/hls/7UUUAAAQQQQ.m3u8",
-        "verification_status": "unreachable_from_browser",
-        "verification_mode": "undeliverable_bare_ip",
-        "publish_allowed": false,
-        "http_status": 0,
-        "proxy_name": "",
-        "proxy_http_status": 0,
-        "verification_error": "the playback proxy cannot fetch a bare IP host (193.47.62.50): Cloudflare refuses a direct-IP fetch with error code: 1003, and an HTTPS page cannot load an http:// stream directly, so no route to the viewer exists",
-        "verification_note": "Hidden from Click TV: an http:// link on a bare IP address has no viewer route. The browser blocks it as mixed content and the Cloudflare playback proxy cannot fetch a raw IP host (error code 1003).",
-        "permanent_fail_count": 0
-      }
-    ],
-    "verified_global": [
-      {
-        "id": "el-salvador-w-vs-costa-rica-w",
-        "name": "El Salvador W Vs Costa Rica W",
-        "source_id": "sm-sports-data",
-        "source_pipeline": "today_match",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-        "verification_status": "verified_global",
-        "verification_mode": "global",
-        "publish_allowed": true,
-        "http_status": 200,
-        "proxy_name": "",
-        "proxy_http_status": 0,
-        "verification_error": "",
         "verification_note": "",
         "permanent_fail_count": 0
       }
