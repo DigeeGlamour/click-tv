@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:44:20.313268+00:00",
+  "generated_at": "2026-12-02T23:04:22.965085+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,11 +12,11 @@
       "requests_ok": 6,
       "fixtures": 468,
       "unknown_statuses": [
+        "10|HT",
         "12|Int.",
-        "2|14'",
-        "2|42'",
-        "2|45'",
-        "3|48'"
+        "2|32'",
+        "3|48'",
+        "3|67'"
       ],
       "attempts": [
         {
@@ -108,50 +108,52 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 14,
-    "upcoming": 48,
-    "fixtures": 62,
+    "today_match": 11,
+    "upcoming": 56,
+    "fixtures": 67,
     "verdicts": {
-      "VERIFIED": 13,
-      "CONFLICT": 9,
-      "UNVERIFIED": 39,
+      "CONFLICT": 7,
+      "UNVERIFIED": 40,
+      "VERIFIED": 19,
       "PARTIAL_AUTHORITY": 1
     },
-    "verified": 13,
+    "verified": 19,
     "partial_authority": 1,
-    "unverified": 39,
-    "conflict": 9,
+    "unverified": 40,
+    "conflict": 7,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 38,
-        "matched": 24
+        "unmatched": 40,
+        "matched": 27
       },
       "livescore": {
-        "matched": 23,
-        "unmatched": 39
+        "matched": 27,
+        "unmatched": 40
       }
     },
-    "matched_by_two_independent_authorities": 19,
-    "authority_agreements": 19,
-    "authority_disagreements": 0,
-    "card_status_conflicts": 9,
+    "matched_by_two_independent_authorities": 22,
+    "authority_agreements": 20,
+    "authority_disagreements": 2,
+    "card_status_conflicts": 5,
     "conflict_reason_counts": {
-      "card says LIVE, authority says FINISHED": 9,
-      "kickoff": 4
+      "card says LIVE, authority says UPCOMING": 1,
+      "authorities disagree": 2,
+      "kickoff": 4,
+      "card says LIVE, authority says FINISHED": 4
     },
-    "identity_near_misses": 11,
+    "identity_near_misses": 12,
     "independent_authority_count_distribution": {
-      "0": 39,
-      "1": 4,
-      "2": 19
+      "0": 40,
+      "1": 5,
+      "2": 22
     },
     "unknown_authority_statuses": {
       "livescore": [
+        "10|HT",
         "12|Int.",
-        "2|14'",
-        "2|42'",
-        "2|45'",
-        "3|48'"
+        "2|32'",
+        "3|48'",
+        "3|67'"
       ],
       "espn-header": []
     }
@@ -244,6 +246,14 @@
       "agreed_side": "fluminense",
       "ours": "red bull bragantino",
       "theirs": "rb bragantino"
+    },
+    {
+      "fixture": "Spain U17 Vs Ireland U17",
+      "authority": "espn-header",
+      "authority_name": "Spain U17 vs Republic of Ireland U17",
+      "agreed_side": "spain u17",
+      "ours": "ireland u17",
+      "theirs": "republic of ireland u17"
     }
   ],
   "fixtures": [
@@ -253,9 +263,9 @@
       "name": "Boca Juniors Vs Club Atlético Platense",
       "competition": "Copa Argentina",
       "kickoff": "2026-12-02T23:00:00+00:00",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
+      "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
@@ -309,10 +319,12 @@
       "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -322,7 +334,7 @@
       "competition": "LaLiga",
       "kickoff": "2026-12-02T20:30:00+00:00",
       "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
+      "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
@@ -350,18 +362,18 @@
           "competition_id": "740",
           "kickoff": "2026-12-02T20:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
+          "status_raw": "63'",
+          "status_code": "STATUS_SECOND_HALF",
+          "status": "LIVE",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "63'",
+          "espn_status_description": "Second Half",
+          "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:740~e:401882700~c:401882700"
         },
@@ -397,10 +409,10 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
+        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
       ],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": true,
+      "authority_agreement": "DISAGREE",
+      "card_status_conflict": false,
       "verdict": "CONFLICT",
       "tab": "today_match"
     },
@@ -439,240 +451,6 @@
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:fc-barcelona-vs-atletico-de-madrid|laliga 2026 27|2026-12-02",
-      "card_id": "fc-barcelona-vs-atletico-de-madrid",
-      "name": "FC Barcelona vs Atletico de Madrid",
-      "competition": "LALIGA 2026-27",
-      "kickoff": "2026-12-02T20:30:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "AWAITING_LINK",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-fancode",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Barcelona vs Atlético Madrid",
-              "event_id": "401882700",
-              "agreed_side": "barcelona",
-              "ours": "atletico de madrid",
-              "theirs": "atletico madrid"
-            }
-          ]
-        },
-        "livescore": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Barcelona vs Atletico Madrid",
-              "event_id": "1810862",
-              "agreed_side": "barcelona",
-              "ours": "atletico de madrid",
-              "theirs": "atletico madrid"
-            }
-          ]
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:chelsea-vs-crystal-palace|premier league|2026-12-02",
-      "card_id": "chelsea-vs-crystal-palace",
-      "name": "Chelsea Vs Crystal Palace",
-      "competition": "English Premier League",
-      "kickoff": "2026-12-02T19:30:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401879222",
-          "upstream_family": "ESPN",
-          "name": "Chelsea vs Crystal Palace",
-          "home": "Chelsea",
-          "away": "Crystal Palace",
-          "home_team_id": "363",
-          "away_team_id": "384",
-          "competition": "English Premier League",
-          "competition_id": "700",
-          "kickoff": "2026-12-02T19:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:700~e:401879222~c:401879222"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1793664",
-          "upstream_family": "LiveScore",
-          "name": "Chelsea vs Crystal Palace",
-          "home": "Chelsea",
-          "away": "Crystal Palace",
-          "home_team_id": "2881",
-          "away_team_id": "2772",
-          "competition": "Premier League",
-          "competition_id": "65",
-          "kickoff": "2026-12-02T19:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "13",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
-      ],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:como-vs-cremonese|coppa italia|2026-12-02",
-      "card_id": "como-vs-cremonese",
-      "name": "Como Vs Cremonese",
-      "competition": "Coppa Italia",
-      "kickoff": "2026-12-02T20:00:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401912495",
-          "upstream_family": "ESPN",
-          "name": "Como vs Cremonese",
-          "home": "Como",
-          "away": "Cremonese",
-          "home_team_id": "2572",
-          "away_team_id": "4050",
-          "competition": "Coppa Italia",
-          "competition_id": "3956",
-          "kickoff": "2026-12-02T20:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:3956~e:401912495~c:401912495"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1862507",
-          "upstream_family": "LiveScore",
-          "name": "Como 1907 vs Cremonese",
-          "home": "Como 1907",
-          "away": "Cremonese",
-          "home_team_id": "4227",
-          "away_team_id": "4441",
-          "competition": "Coppa Italia: Round of 16",
-          "competition_id": "445",
-          "kickoff": "2026-12-02T20:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "8th Finals",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
-      ],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -768,184 +546,6 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:hull-city-vs-nottingham-forest|premier league|2026-12-02",
-      "card_id": "hull-city-vs-nottingham-forest",
-      "name": "Hull City Vs Nottingham Forest",
-      "competition": "English Premier League",
-      "kickoff": "2026-12-02T19:30:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401879220",
-          "upstream_family": "ESPN",
-          "name": "Hull City vs Nottingham Forest",
-          "home": "Hull City",
-          "away": "Nottingham Forest",
-          "home_team_id": "306",
-          "away_team_id": "393",
-          "competition": "English Premier League",
-          "competition_id": "700",
-          "kickoff": "2026-12-02T19:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:700~e:401879220~c:401879220"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1793665",
-          "upstream_family": "LiveScore",
-          "name": "Hull City vs Nottingham Forest",
-          "home": "Hull City",
-          "away": "Nottingham Forest",
-          "home_team_id": "2871",
-          "away_team_id": "3060",
-          "competition": "Premier League",
-          "competition_id": "65",
-          "kickoff": "2026-12-02T19:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "13",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
-      ],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:liverpool-fc-vs-sunderland|premier league|2026-12-02",
-      "card_id": "liverpool-fc-vs-sunderland",
-      "name": "Liverpool FC Vs Sunderland",
-      "competition": "English Premier League",
-      "kickoff": "2026-12-02T19:30:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401879219",
-          "upstream_family": "ESPN",
-          "name": "Liverpool vs Sunderland",
-          "home": "Liverpool",
-          "away": "Sunderland",
-          "home_team_id": "364",
-          "away_team_id": "366",
-          "competition": "English Premier League",
-          "competition_id": "700",
-          "kickoff": "2026-12-02T19:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:700~e:401879219~c:401879219"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1793666",
-          "upstream_family": "LiveScore",
-          "name": "Liverpool vs Sunderland",
-          "home": "Liverpool",
-          "away": "Sunderland",
-          "home_team_id": "3340",
-          "away_team_id": "2949",
-          "competition": "Premier League",
-          "competition_id": "65",
-          "kickoff": "2026-12-02T19:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "13",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
-      ],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
-      "tab": "today_match"
-    },
-    {
       "fixture_id": "provider:dubai-capitals-vs-mi-emirates|international league t20 2026 16th|2026-12-02",
       "card_id": "dubai-capitals-vs-mi-emirates",
       "name": "Dubai Capitals vs Mi Emirates",
@@ -1038,13 +638,425 @@
       "tab": "today_match"
     },
     {
+      "fixture_id": "provider:fc-barcelona-vs-atletico-de-madrid|laliga 2026 27|2026-12-02",
+      "card_id": "fc-barcelona-vs-atletico-de-madrid",
+      "name": "FC Barcelona vs Atletico de Madrid",
+      "competition": "LALIGA 2026-27",
+      "kickoff": "2026-12-02T20:30:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "AWAITING_LINK",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-fancode",
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Barcelona vs Atlético Madrid",
+              "event_id": "401882700",
+              "agreed_side": "barcelona",
+              "ours": "atletico de madrid",
+              "theirs": "atletico madrid"
+            }
+          ]
+        },
+        "livescore": {
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Barcelona vs Atletico Madrid",
+              "event_id": "1810862",
+              "agreed_side": "barcelona",
+              "ours": "atletico de madrid",
+              "theirs": "atletico madrid"
+            }
+          ]
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:chelsea-vs-crystal-palace|premier league|2026-12-02",
+      "card_id": "chelsea-vs-crystal-palace",
+      "name": "Chelsea Vs Crystal Palace",
+      "competition": "English Premier League",
+      "kickoff": "2026-12-02T19:30:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401879222",
+          "upstream_family": "ESPN",
+          "name": "Chelsea vs Crystal Palace",
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "home_team_id": "363",
+          "away_team_id": "384",
+          "competition": "English Premier League",
+          "competition_id": "700",
+          "kickoff": "2026-12-02T19:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:700~e:401879222~c:401879222"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1793664",
+          "upstream_family": "LiveScore",
+          "name": "Chelsea vs Crystal Palace",
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "home_team_id": "2881",
+          "away_team_id": "2772",
+          "competition": "Premier League",
+          "competition_id": "65",
+          "kickoff": "2026-12-02T19:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "13",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
+        "card says LIVE, authority says FINISHED"
+      ],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:como-vs-cremonese|coppa italia|2026-12-02",
+      "card_id": "como-vs-cremonese",
+      "name": "Como Vs Cremonese",
+      "competition": "Coppa Italia",
+      "kickoff": "2026-12-02T20:00:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401912495",
+          "upstream_family": "ESPN",
+          "name": "Como vs Cremonese",
+          "home": "Como",
+          "away": "Cremonese",
+          "home_team_id": "2572",
+          "away_team_id": "4050",
+          "competition": "Coppa Italia",
+          "competition_id": "3956",
+          "kickoff": "2026-12-02T20:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3956~e:401912495~c:401912495"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1862507",
+          "upstream_family": "LiveScore",
+          "name": "Como 1907 vs Cremonese",
+          "home": "Como 1907",
+          "away": "Cremonese",
+          "home_team_id": "4227",
+          "away_team_id": "4441",
+          "competition": "Coppa Italia: Round of 16",
+          "competition_id": "445",
+          "kickoff": "2026-12-02T20:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "8th Finals",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
+        "card says LIVE, authority says FINISHED"
+      ],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:hull-city-vs-nottingham-forest|premier league|2026-12-02",
+      "card_id": "hull-city-vs-nottingham-forest",
+      "name": "Hull City Vs Nottingham Forest",
+      "competition": "English Premier League",
+      "kickoff": "2026-12-02T19:30:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401879220",
+          "upstream_family": "ESPN",
+          "name": "Hull City vs Nottingham Forest",
+          "home": "Hull City",
+          "away": "Nottingham Forest",
+          "home_team_id": "306",
+          "away_team_id": "393",
+          "competition": "English Premier League",
+          "competition_id": "700",
+          "kickoff": "2026-12-02T19:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:700~e:401879220~c:401879220"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1793665",
+          "upstream_family": "LiveScore",
+          "name": "Hull City vs Nottingham Forest",
+          "home": "Hull City",
+          "away": "Nottingham Forest",
+          "home_team_id": "2871",
+          "away_team_id": "3060",
+          "competition": "Premier League",
+          "competition_id": "65",
+          "kickoff": "2026-12-02T19:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "13",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
+        "card says LIVE, authority says FINISHED"
+      ],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:liverpool-fc-vs-sunderland|premier league|2026-12-02",
+      "card_id": "liverpool-fc-vs-sunderland",
+      "name": "Liverpool FC Vs Sunderland",
+      "competition": "English Premier League",
+      "kickoff": "2026-12-02T19:30:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401879219",
+          "upstream_family": "ESPN",
+          "name": "Liverpool vs Sunderland",
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "home_team_id": "364",
+          "away_team_id": "366",
+          "competition": "English Premier League",
+          "competition_id": "700",
+          "kickoff": "2026-12-02T19:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:700~e:401879219~c:401879219"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1793666",
+          "upstream_family": "LiveScore",
+          "name": "Liverpool vs Sunderland",
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "home_team_id": "3340",
+          "away_team_id": "2949",
+          "competition": "Premier League",
+          "competition_id": "65",
+          "kickoff": "2026-12-02T19:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "13",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
+        "card says LIVE, authority says FINISHED"
+      ],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
+      "tab": "today_match"
+    },
+    {
       "fixture_id": "provider:newcastle-united-vs-manchester-united|premier league|2026-12-02",
       "card_id": "newcastle-united-vs-manchester-united",
       "name": "Newcastle United Vs Manchester United",
       "competition": "English Premier League",
       "kickoff": "2026-12-02T20:15:00+00:00",
       "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
@@ -1072,18 +1084,18 @@
           "competition_id": "700",
           "kickoff": "2026-12-02T20:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
+          "status_raw": "82'",
+          "status_code": "STATUS_SECOND_HALF",
+          "status": "LIVE",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "82'",
+          "espn_status_description": "Second Half",
+          "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:700~e:401879217~c:401879217"
         },
@@ -1119,277 +1131,10 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
+        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
       ],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:manchester-city-vs-leeds-united|premier league|2026-12-02",
-      "card_id": "manchester-city-vs-leeds-united",
-      "name": "Manchester City Vs Leeds United",
-      "competition": "English Premier League",
-      "kickoff": "2026-12-02T19:30:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401879218",
-          "upstream_family": "ESPN",
-          "name": "Manchester City vs Leeds United",
-          "home": "Manchester City",
-          "away": "Leeds United",
-          "home_team_id": "382",
-          "away_team_id": "357",
-          "competition": "English Premier League",
-          "competition_id": "700",
-          "kickoff": "2026-12-02T19:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:700~e:401879218~c:401879218"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1793663",
-          "upstream_family": "LiveScore",
-          "name": "Manchester City vs Leeds United",
-          "home": "Manchester City",
-          "away": "Leeds United",
-          "home_team_id": "12633",
-          "away_team_id": "3143",
-          "competition": "Premier League",
-          "competition_id": "65",
-          "kickoff": "2026-12-02T19:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "Regular Season",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
-      ],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:heart-of-midlothian-vs-aberdeen|scottish premiership|2026-12-02",
-      "card_id": "heart-of-midlothian-vs-aberdeen",
-      "name": "Heart of Midlothian Vs Aberdeen",
-      "competition": "Scottish Premiership",
-      "kickoff": "2026-12-02T19:45:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401878324",
-          "upstream_family": "ESPN",
-          "name": "Heart of Midlothian vs Aberdeen",
-          "home": "Heart of Midlothian",
-          "away": "Aberdeen",
-          "home_team_id": "262",
-          "away_team_id": "263",
-          "competition": "Scottish Premiership",
-          "competition_id": "735",
-          "kickoff": "2026-12-02T19:45:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:735~e:401878324~c:401878324"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1792855",
-          "upstream_family": "LiveScore",
-          "name": "Hearts vs Aberdeen",
-          "home": "Hearts",
-          "away": "Aberdeen",
-          "home_team_id": "4669",
-          "away_team_id": "4672",
-          "competition": "Premiership",
-          "competition_id": "69",
-          "kickoff": "2026-12-02T19:45:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "1st Phase",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
-      ],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:rangers-vs-dundee-united|scottish premiership|2026-12-02",
-      "card_id": "rangers-vs-dundee-united",
-      "name": "Rangers Vs Dundee United",
-      "competition": "Scottish Premiership",
-      "kickoff": "2026-12-02T19:45:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401878322",
-          "upstream_family": "ESPN",
-          "name": "Rangers vs Dundee United",
-          "home": "Rangers",
-          "away": "Dundee United",
-          "home_team_id": "257",
-          "away_team_id": "264",
-          "competition": "Scottish Premiership",
-          "competition_id": "735",
-          "kickoff": "2026-12-02T19:45:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:735~e:401878322~c:401878322"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1792859",
-          "upstream_family": "LiveScore",
-          "name": "Rangers vs Dundee United",
-          "home": "Rangers",
-          "away": "Dundee United",
-          "home_team_id": "450",
-          "away_team_id": "3064",
-          "competition": "Premiership",
-          "competition_id": "69",
-          "kickoff": "2026-12-02T19:45:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "1st Phase",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
-      ],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": true,
+      "authority_agreement": "DISAGREE",
+      "card_status_conflict": false,
       "verdict": "CONFLICT",
       "tab": "today_match"
     },
@@ -1465,6 +1210,98 @@
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:adelaide-united-vs-bg-pathum-united|afc champions league two|2026-12-03",
+      "card_id": "adelaide-united-vs-bg-pathum-united",
+      "name": "Adelaide United Vs BG Pathum United",
+      "competition": "AFC Champions League Two",
+      "kickoff": "2026-12-03T10:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data",
+        "sm-fancode",
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode",
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 2,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401912736",
+          "upstream_family": "ESPN",
+          "name": "Adelaide United FC vs BG Pathum United",
+          "home": "Adelaide United FC",
+          "away": "BG Pathum United",
+          "home_team_id": "5321",
+          "away_team_id": "8519",
+          "competition": "AFC Champions League Two",
+          "competition_id": "2466",
+          "kickoff": "2026-12-03T10:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Thu, December 3rd at 5:00 AM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:2466~e:401912736~c:401912736"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1873906",
+          "upstream_family": "LiveScore",
+          "name": "Adelaide United vs BG Pathum United",
+          "home": "Adelaide United",
+          "away": "BG Pathum United",
+          "home_team_id": "410",
+          "away_team_id": "10258",
+          "competition": "AFC Champions League Two: Group F",
+          "competition_id": "690",
+          "kickoff": "2026-12-03T10:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "6",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -2025,6 +1862,185 @@
       "tab": "upcoming"
     },
     {
+      "fixture_id": "provider:brazil-u17-vs-morocco-u17|u17 world championship|2026-12-03",
+      "card_id": "brazil-u17-vs-morocco-u17",
+      "name": "Brazil U17 Vs Morocco U17",
+      "competition": "U17 World Championship",
+      "kickoff": "2026-12-03T15:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data",
+        "sm-fancode",
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode",
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 2,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401937004",
+          "upstream_family": "ESPN",
+          "name": "Brazil U17 vs Morocco U17",
+          "home": "Brazil U17",
+          "away": "Morocco U17",
+          "home_team_id": "5377",
+          "away_team_id": "16295",
+          "competition": "FIFA Under-17 World Cup",
+          "competition_id": "5697",
+          "kickoff": "2026-12-03T15:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Thu, December 3rd at 10:00 AM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:5697~e:401937004~c:401937004"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1924008",
+          "upstream_family": "LiveScore",
+          "name": "Brazil U17 vs Morocco U17",
+          "home": "Brazil U17",
+          "away": "Morocco U17",
+          "home_team_id": "9173",
+          "away_team_id": "272520",
+          "competition": "Knockout Stages",
+          "competition_id": "26881",
+          "kickoff": "2026-12-03T15:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "1/8",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:cd-atlético-paso-vs-sevilla|copa del rey|2026-12-03",
+      "card_id": "cd-atlético-paso-vs-sevilla",
+      "name": "CD Atlético Paso Vs Sevilla",
+      "competition": "Copa del Rey",
+      "kickoff": "2026-12-03T18:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401936409",
+          "upstream_family": "ESPN",
+          "name": "Atlético Paso vs Sevilla",
+          "home": "Atlético Paso",
+          "away": "Sevilla",
+          "home_team_id": "21717",
+          "away_team_id": "243",
+          "competition": "Spanish Copa del Rey",
+          "competition_id": "3951",
+          "kickoff": "2026-12-03T18:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Thu, December 3rd at 1:00 PM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3951~e:401936409~c:401936409"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1920987",
+          "upstream_family": "LiveScore",
+          "name": "CD Atletico Paso vs Sevilla",
+          "home": "CD Atletico Paso",
+          "away": "Sevilla",
+          "home_team_id": "82189",
+          "away_team_id": "12634",
+          "competition": "Copa del Rey: Round 2",
+          "competition_id": "139",
+          "kickoff": "2026-12-03T18:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "2",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
       "fixture_id": "provider:cd-toluca-vs-cruz-azul|liga mx apertura|2026-12-03",
       "card_id": "cd-toluca-vs-cruz-azul",
       "name": "CD Toluca Vs Cruz Azul",
@@ -2094,6 +2110,93 @@
           "status": "UPCOMING",
           "sport": "football",
           "round": "Semi Finals",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:croatia-u17-vs-argentina-u17|u17 world championship|2026-12-03",
+      "card_id": "croatia-u17-vs-argentina-u17",
+      "name": "Croatia U17 Vs Argentina U17",
+      "competition": "U17 World Championship",
+      "kickoff": "2026-12-03T14:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401937032",
+          "upstream_family": "ESPN",
+          "name": "Croatia U17 vs Argentina U17",
+          "home": "Croatia U17",
+          "away": "Argentina U17",
+          "home_team_id": "16287",
+          "away_team_id": "8412",
+          "competition": "FIFA Under-17 World Cup",
+          "competition_id": "5697",
+          "kickoff": "2026-12-03T14:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Thu, December 3rd at 9:00 AM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:5697~e:401937032~c:401937032"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1924007",
+          "upstream_family": "LiveScore",
+          "name": "Croatia U17 vs Argentina U17",
+          "home": "Croatia U17",
+          "away": "Argentina U17",
+          "home_team_id": "10136",
+          "away_team_id": "9865",
+          "competition": "Knockout Stages",
+          "competition_id": "26881",
+          "kickoff": "2026-12-03T14:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "1/8",
           "format": "",
           "gender": ""
         }
@@ -2530,6 +2633,43 @@
       "tab": "upcoming"
     },
     {
+      "fixture_id": "provider:hnk-rijeka-vs-gnk-dinamo-zagreb|hnl|2026-12-03",
+      "card_id": "hnk-rijeka-vs-gnk-dinamo-zagreb",
+      "name": "HNK Rijeka Vs GNK Dinamo Zagreb",
+      "competition": "HNL",
+      "kickoff": "2026-12-03T17:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
       "fixture_id": "provider:ias-invincibles-vs-muscat-thunderers|oman d20 2026|2026-12-03",
       "card_id": "ias-invincibles-vs-muscat-thunderers",
       "name": "IAS Invincibles vs Muscat Thunderers",
@@ -2719,6 +2859,93 @@
       "tab": "upcoming"
     },
     {
+      "fixture_id": "provider:italy-u17-vs-belgium-u17|u17 world championship|2026-12-03",
+      "card_id": "italy-u17-vs-belgium-u17",
+      "name": "Italy U17 Vs Belgium U17",
+      "competition": "U17 World Championship",
+      "kickoff": "2026-12-03T13:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401937029",
+          "upstream_family": "ESPN",
+          "name": "Italy U17 vs Belgium U17",
+          "home": "Italy U17",
+          "away": "Belgium U17",
+          "home_team_id": "16218",
+          "away_team_id": "6649",
+          "competition": "FIFA Under-17 World Cup",
+          "competition_id": "5697",
+          "kickoff": "2026-12-03T13:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Thu, December 3rd at 8:00 AM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:5697~e:401937029~c:401937029"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1924005",
+          "upstream_family": "LiveScore",
+          "name": "Italy U17 vs Belgium U17",
+          "home": "Italy U17",
+          "away": "Belgium U17",
+          "home_team_id": "9679",
+          "away_team_id": "10166",
+          "competition": "Knockout Stages",
+          "competition_id": "26881",
+          "kickoff": "2026-12-03T13:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "1/8",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
       "fixture_id": "provider:kitchee-sc-vs-kuching-city-fc|afc champions league two 2026 27|2026-12-03",
       "card_id": "kitchee-sc-vs-kuching-city-fc",
       "name": "Kitchee SC vs Kuching City FC",
@@ -2797,93 +3024,43 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:lion-city-sailors-vs-tai-po-fc|afc champions league two 2026 27|2026-12-03",
-      "card_id": "lion-city-sailors-vs-tai-po-fc",
-      "name": "Lion City Sailors vs Tai Po FC",
-      "competition": "AFC Champions League Two 2026-27",
-      "kickoff": "2026-12-03T10:00:00+00:00",
+      "fixture_id": "provider:mali-u17-vs-venezuela-u17|u17 world championship|2026-12-04",
+      "card_id": "mali-u17-vs-venezuela-u17",
+      "name": "Mali U17 Vs Venezuela U17",
+      "competition": "U17 World Championship",
+      "kickoff": "2026-12-04T13:00:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "sm-fancode",
+        "sm-sports-data",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
-        "FanCode"
+        "FanCode",
+        "SM-Aggregate"
       ],
-      "independent_witness_count": 1,
+      "independent_witness_count": 2,
       "authorities": {
         "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401912737",
-          "upstream_family": "ESPN",
-          "name": "Lion City Sailors FC vs Tai Po FC",
-          "home": "Lion City Sailors FC",
-          "away": "Tai Po FC",
-          "home_team_id": "8040",
-          "away_team_id": "131377",
-          "competition": "AFC Champions League Two",
-          "competition_id": "2466",
-          "kickoff": "2026-12-03T10:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Thu, December 3rd at 5:00 AM EST",
-          "espn_status_description": "Scheduled",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:2466~e:401912737~c:401912737"
+          "result": "unmatched"
         },
         "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1873904",
-          "upstream_family": "LiveScore",
-          "name": "Lion City Sailors FC vs Tai Po",
-          "home": "Lion City Sailors FC",
-          "away": "Tai Po",
-          "home_team_id": "10583",
-          "away_team_id": "4611",
-          "competition": "AFC Champions League Two: Group F",
-          "competition_id": "690",
-          "kickoff": "2026-12-03T10:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "6",
-          "format": "",
-          "gender": ""
+          "result": "unmatched"
         }
       },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "authority_agreement": "NONE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "UNVERIFIED",
       "tab": "upcoming"
     },
     {
@@ -3256,6 +3433,93 @@
       "tab": "upcoming"
     },
     {
+      "fixture_id": "provider:real-zaragoza-vs-burgos-club-de-fútbol|copa del rey|2026-12-03",
+      "card_id": "real-zaragoza-vs-burgos-club-de-fútbol",
+      "name": "Real Zaragoza Vs Burgos Club de Fútbol",
+      "competition": "Copa del Rey",
+      "kickoff": "2026-12-03T20:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401936419",
+          "upstream_family": "ESPN",
+          "name": "Real Zaragoza vs Burgos",
+          "home": "Real Zaragoza",
+          "away": "Burgos",
+          "home_team_id": "91",
+          "away_team_id": "12597",
+          "competition": "Spanish Copa del Rey",
+          "competition_id": "3951",
+          "kickoff": "2026-12-03T20:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Thu, December 3rd at 3:00 PM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3951~e:401936419~c:401936419"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1921009",
+          "upstream_family": "LiveScore",
+          "name": "Real Zaragoza vs Burgos CF",
+          "home": "Real Zaragoza",
+          "away": "Burgos CF",
+          "home_team_id": "396",
+          "away_team_id": "4182",
+          "competition": "Copa del Rey: Round 2",
+          "competition_id": "139",
+          "kickoff": "2026-12-03T20:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "2",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
       "fixture_id": "provider:red-bull-bragantino-vs-fluminense|campeonato brasileiro s rie a|2026-12-03",
       "card_id": "red-bull-bragantino-vs-fluminense",
       "name": "Red Bull Bragantino Vs Fluminense",
@@ -3415,46 +3679,6 @@
       "authority_agreement": "AGREE",
       "card_status_conflict": false,
       "verdict": "VERIFIED",
-      "tab": "upcoming"
-    },
-    {
-      "fixture_id": "provider:royal-oman-stallions-vs-majees-titans|oman d20 2026|2026-12-03",
-      "card_id": "royal-oman-stallions-vs-majees-titans",
-      "name": "Royal Oman Stallions vs Majees Titans",
-      "competition": "Oman D20 2026",
-      "kickoff": "2026-12-03T15:00:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
       "tab": "upcoming"
     },
     {
@@ -3682,8 +3906,8 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "sm-fancode",
+        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
         "vk1817-fancode-mirror"
       ],
@@ -3782,6 +4006,164 @@
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:south-australia-vs-tasmania|sheffield shield 2026 27|2026-12-03",
+      "card_id": "south-australia-vs-tasmania",
+      "name": "South Australia vs Tasmania",
+      "competition": "Sheffield Shield, 2026/27",
+      "kickoff": "2026-12-03T00:00:00+00:00",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "STARTING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-fancode",
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1544881",
+          "upstream_family": "ESPN",
+          "name": "South Australia vs Tasmania",
+          "home": "South Australia",
+          "away": "Tasmania",
+          "home_team_id": "520",
+          "away_team_id": "560",
+          "competition": "Sheffield Shield",
+          "competition_id": "8043",
+          "kickoff": "2026-12-03T00:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "18th Match",
+          "format": "Test",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
+          "espn_completed": null,
+          "espn_end_date_raw": "2026-12-07T23:59:00Z",
+          "authority_uid": "s:200~e:1544881~c:1544881"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1820600",
+          "upstream_family": "LiveScore",
+          "name": "South Australia vs Tasmania",
+          "home": "South Australia",
+          "away": "Tasmania",
+          "home_team_id": "86297",
+          "away_team_id": "86292",
+          "competition": "Sheffield Shield",
+          "competition_id": "25761",
+          "kickoff": "2026-12-03T00:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "Match 18",
+          "format": "Domestic First Class",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:spain-u17-vs-ireland-u17|u17 world championship|2026-12-03",
+      "card_id": "spain-u17-vs-ireland-u17",
+      "name": "Spain U17 Vs Ireland U17",
+      "competition": "U17 World Championship",
+      "kickoff": "2026-12-03T16:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Spain U17 vs Republic of Ireland U17",
+              "event_id": "401937007",
+              "agreed_side": "spain u17",
+              "ours": "ireland u17",
+              "theirs": "republic of ireland u17"
+            }
+          ]
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1924009",
+          "upstream_family": "LiveScore",
+          "name": "Spain U17 vs Ireland U17",
+          "home": "Spain U17",
+          "away": "Ireland U17",
+          "home_team_id": "9648",
+          "away_team_id": "9233",
+          "competition": "Knockout Stages",
+          "competition_id": "26881",
+          "kickoff": "2026-12-03T16:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "1/8",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -3903,42 +4285,6 @@
   ],
   "retired_or_unpublished": [
     {
-      "fixture_id": "provider:chelsea-vs-crystal-palace|premier league|2026-11-30",
-      "card_id": "chelsea-vs-crystal-palace",
-      "name": "Chelsea Vs Crystal Palace",
-      "competition": "Premier League",
-      "kickoff": "2026-11-30T19:30:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED"
-    },
-    {
       "fixture_id": "provider:como-vs-cremonese|coppa italia|2026-12-01",
       "card_id": "como-vs-cremonese",
       "name": "Como Vs Cremonese",
@@ -4033,222 +4379,6 @@
       "name": "Hull City Vs Nottingham Forest",
       "competition": "Premier League",
       "kickoff": "2026-11-30T19:30:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED"
-    },
-    {
-      "fixture_id": "provider:liverpool-fc-vs-sunderland|premier league|2026-11-30",
-      "card_id": "liverpool-fc-vs-sunderland",
-      "name": "Liverpool FC Vs Sunderland",
-      "competition": "Premier League",
-      "kickoff": "2026-11-30T19:28:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED"
-    },
-    {
-      "fixture_id": "provider:manchester-city-vs-leeds-united|premier league|2026-11-30",
-      "card_id": "manchester-city-vs-leeds-united",
-      "name": "Manchester City Vs Leeds United",
-      "competition": "Premier League",
-      "kickoff": "2026-11-30T19:30:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED"
-    },
-    {
-      "fixture_id": "provider:newcastle-united-vs-manchester-united|premier league|2026-11-28",
-      "card_id": "newcastle-united-vs-manchester-united",
-      "name": "Newcastle United Vs Manchester United",
-      "competition": "Premier League",
-      "kickoff": "2026-11-28T20:15:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED"
-    },
-    {
-      "fixture_id": "provider:aston-villa-vs-everton|premier league|2026-11-28",
-      "card_id": "aston-villa-vs-everton",
-      "name": "Aston Villa Vs Everton",
-      "competition": "Premier League",
-      "kickoff": "2026-11-28T20:15:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED"
-    },
-    {
-      "fixture_id": "provider:bournemouth-vs-brighton-hove-albion|premier league|2026-11-28",
-      "card_id": "bournemouth-vs-brighton-hove-albion",
-      "name": "Bournemouth Vs Brighton Hove Albion",
-      "competition": "Premier League",
-      "kickoff": "2026-11-28T20:15:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED"
-    },
-    {
-      "fixture_id": "provider:brentford-vs-arsenal|premier league|2026-11-28",
-      "card_id": "brentford-vs-arsenal",
-      "name": "Brentford Vs Arsenal",
-      "competition": "Premier League",
-      "kickoff": "2026-11-28T20:15:00+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "",
       "card_status_normalized": "LIVE",
@@ -4616,11 +4746,11 @@
       "verdict": "UNVERIFIED"
     },
     {
-      "fixture_id": "provider:club-portugalete-vs-deportivo-de-a-coruña|copa del rey|2026-12-02",
-      "card_id": "club-portugalete-vs-deportivo-de-a-coruña",
-      "name": "Club Portugalete Vs Deportivo de A Coruña",
-      "competition": "Copa del Rey",
-      "kickoff": "2026-12-02T18:00:00+00:00",
+      "fixture_id": "provider:manchester-city-vs-leeds-united|premier league|2026-12-02",
+      "card_id": "manchester-city-vs-leeds-united",
+      "name": "Manchester City Vs Leeds United",
+      "competition": "English Premier League",
+      "kickoff": "2026-12-02T19:30:00+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "END_PENDING",
       "card_status_normalized": "LIVE",
@@ -4639,16 +4769,16 @@
           "result": "matched",
           "matched_by": "same_fixture",
           "verified": true,
-          "event_id": "401936415",
+          "event_id": "401879218",
           "upstream_family": "ESPN",
-          "name": "Portugalete vs Deportivo",
-          "home": "Portugalete",
-          "away": "Deportivo",
-          "home_team_id": "5464",
-          "away_team_id": "90",
-          "competition": "Spanish Copa del Rey",
-          "competition_id": "3951",
-          "kickoff": "2026-12-02T18:00:00+00:00",
+          "name": "Manchester City vs Leeds United",
+          "home": "Manchester City",
+          "away": "Leeds United",
+          "home_team_id": "382",
+          "away_team_id": "357",
+          "competition": "English Premier League",
+          "competition_id": "700",
+          "kickoff": "2026-12-02T19:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
           "status_raw": "FT",
           "status_code": "STATUS_FULL_TIME",
@@ -4663,104 +4793,28 @@
           "espn_status_description": "Full Time",
           "espn_completed": true,
           "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:3951~e:401936415~c:401936415"
-        },
-        "livescore": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Portugalete vs Deportivo A Coruna",
-              "event_id": "1921005",
-              "agreed_side": "portugalete",
-              "ours": "deportivo de a coruna",
-              "theirs": "deportivo a coruna"
-            }
-          ]
-        }
-      },
-      "authority_upstreams": [
-        "ESPN"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
-      ],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT"
-    },
-    {
-      "fixture_id": "provider:arosa-sc-vs-celta-vigo|copa del rey|2026-12-02",
-      "card_id": "arosa-sc-vs-celta-vigo",
-      "name": "Arosa SC Vs Celta Vigo",
-      "competition": "Copa del Rey",
-      "kickoff": "2026-12-02T20:00:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401936416",
-          "upstream_family": "ESPN",
-          "name": "Arosa vs Celta Vigo",
-          "home": "Arosa",
-          "away": "Celta Vigo",
-          "home_team_id": "22080",
-          "away_team_id": "85",
-          "competition": "Spanish Copa del Rey",
-          "competition_id": "3951",
-          "kickoff": "2026-12-02T20:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:3951~e:401936416~c:401936416"
+          "authority_uid": "s:600~l:700~e:401879218~c:401879218"
         },
         "livescore": {
           "result": "matched",
           "matched_by": "same_fixture",
           "verified": true,
-          "event_id": "1920986",
+          "event_id": "1793663",
           "upstream_family": "LiveScore",
-          "name": "Arosa SC vs Celta Vigo",
-          "home": "Arosa SC",
-          "away": "Celta Vigo",
-          "home_team_id": "82559",
-          "away_team_id": "4162",
-          "competition": "Copa del Rey: Round 2",
-          "competition_id": "139",
-          "kickoff": "2026-12-02T20:00:00+00:00",
+          "name": "Manchester City vs Leeds United",
+          "home": "Manchester City",
+          "away": "Leeds United",
+          "home_team_id": "12633",
+          "away_team_id": "3143",
+          "competition": "Premier League",
+          "competition_id": "65",
+          "kickoff": "2026-12-02T19:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
           "status_raw": "FT",
           "status_code": "6",
           "status": "FINISHED",
           "sport": "football",
-          "round": "2",
+          "round": "Regular Season",
           "format": "",
           "gender": ""
         }
@@ -4780,11 +4834,11 @@
       "verdict": "CONFLICT"
     },
     {
-      "fixture_id": "provider:sestao-river-vs-villarreal|copa del rey|2026-12-02",
-      "card_id": "sestao-river-vs-villarreal",
-      "name": "Sestao River Vs Villarreal",
-      "competition": "Copa del Rey",
-      "kickoff": "2026-12-02T20:00:00+00:00",
+      "fixture_id": "provider:heart-of-midlothian-vs-aberdeen|scottish premiership|2026-12-02",
+      "card_id": "heart-of-midlothian-vs-aberdeen",
+      "name": "Heart of Midlothian Vs Aberdeen",
+      "competition": "Scottish Premiership",
+      "kickoff": "2026-12-02T19:45:00+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "END_PENDING",
       "card_status_normalized": "LIVE",
@@ -4803,16 +4857,16 @@
           "result": "matched",
           "matched_by": "same_fixture",
           "verified": true,
-          "event_id": "401936398",
+          "event_id": "401878324",
           "upstream_family": "ESPN",
-          "name": "Sestao vs Villarreal",
-          "home": "Sestao",
-          "away": "Villarreal",
-          "home_team_id": "6856",
-          "away_team_id": "102",
-          "competition": "Spanish Copa del Rey",
-          "competition_id": "3951",
-          "kickoff": "2026-12-02T20:00:00+00:00",
+          "name": "Heart of Midlothian vs Aberdeen",
+          "home": "Heart of Midlothian",
+          "away": "Aberdeen",
+          "home_team_id": "262",
+          "away_team_id": "263",
+          "competition": "Scottish Premiership",
+          "competition_id": "735",
+          "kickoff": "2026-12-02T19:45:00+00:00",
           "kickoff_delta_minutes": 0.0,
           "status_raw": "FT",
           "status_code": "STATUS_FULL_TIME",
@@ -4827,28 +4881,116 @@
           "espn_status_description": "Full Time",
           "espn_completed": true,
           "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:3951~e:401936398~c:401936398"
+          "authority_uid": "s:600~l:735~e:401878324~c:401878324"
         },
         "livescore": {
           "result": "matched",
           "matched_by": "same_fixture",
           "verified": true,
-          "event_id": "1920995",
+          "event_id": "1792855",
           "upstream_family": "LiveScore",
-          "name": "Sestao vs Villarreal",
-          "home": "Sestao",
-          "away": "Villarreal",
-          "home_team_id": "3407",
-          "away_team_id": "3608",
-          "competition": "Copa del Rey: Round 2",
-          "competition_id": "139",
-          "kickoff": "2026-12-02T20:00:00+00:00",
+          "name": "Hearts vs Aberdeen",
+          "home": "Hearts",
+          "away": "Aberdeen",
+          "home_team_id": "4669",
+          "away_team_id": "4672",
+          "competition": "Premiership",
+          "competition_id": "69",
+          "kickoff": "2026-12-02T19:45:00+00:00",
           "kickoff_delta_minutes": 0.0,
           "status_raw": "FT",
           "status_code": "6",
           "status": "FINISHED",
           "sport": "football",
-          "round": "2",
+          "round": "1st Phase",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
+        "card says LIVE, authority says FINISHED"
+      ],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT"
+    },
+    {
+      "fixture_id": "provider:rangers-vs-dundee-united|scottish premiership|2026-12-02",
+      "card_id": "rangers-vs-dundee-united",
+      "name": "Rangers Vs Dundee United",
+      "competition": "Scottish Premiership",
+      "kickoff": "2026-12-02T19:45:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401878322",
+          "upstream_family": "ESPN",
+          "name": "Rangers vs Dundee United",
+          "home": "Rangers",
+          "away": "Dundee United",
+          "home_team_id": "257",
+          "away_team_id": "264",
+          "competition": "Scottish Premiership",
+          "competition_id": "735",
+          "kickoff": "2026-12-02T19:45:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:735~e:401878322~c:401878322"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1792859",
+          "upstream_family": "LiveScore",
+          "name": "Rangers vs Dundee United",
+          "home": "Rangers",
+          "away": "Dundee United",
+          "home_team_id": "450",
+          "away_team_id": "3064",
+          "competition": "Premiership",
+          "competition_id": "69",
+          "kickoff": "2026-12-02T19:45:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "1st Phase",
           "format": "",
           "gender": ""
         }
