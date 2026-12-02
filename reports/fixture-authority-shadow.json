@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:24:24.134283+00:00",
+  "generated_at": "2026-12-02T01:44:23.470034+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,7 +12,9 @@
       "requests_ok": 6,
       "fixtures": 469,
       "unknown_statuses": [
-        "10|HT"
+        "2|13'",
+        "2|8'",
+        "3|58'"
       ],
       "attempts": [
         {
@@ -104,27 +106,27 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 2,
+    "today_match": 3,
     "upcoming": 49,
-    "fixtures": 51,
+    "fixtures": 52,
     "verdicts": {
       "CONFLICT": 1,
-      "UNVERIFIED": 29,
+      "UNVERIFIED": 30,
       "VERIFIED": 20,
       "PARTIAL_AUTHORITY": 1
     },
     "verified": 20,
     "partial_authority": 1,
-    "unverified": 29,
+    "unverified": 30,
     "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 30,
+        "unmatched": 31,
         "matched": 21
       },
       "livescore": {
         "matched": 19,
-        "unmatched": 32
+        "unmatched": 33
       }
     },
     "matched_by_two_independent_authorities": 15,
@@ -135,15 +137,17 @@
       "card says LIVE, authority says FINISHED": 1,
       "kickoff": 2
     },
-    "identity_near_misses": 10,
+    "identity_near_misses": 11,
     "independent_authority_count_distribution": {
-      "0": 29,
+      "0": 30,
       "1": 7,
       "2": 15
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "10|HT"
+        "2|13'",
+        "2|8'",
+        "3|58'"
       ],
       "espn-header": []
     }
@@ -156,6 +160,14 @@
       "agreed_side": "deportivo cali",
       "ours": "bucaramanga",
       "theirs": "atletico bucaramanga"
+    },
+    {
+      "fixture": "United States vs Jamaica",
+      "authority": "livescore",
+      "authority_name": "USA W vs Jamaica W",
+      "agreed_side": "jamaica",
+      "ours": "united states",
+      "theirs": "usa"
     },
     {
       "fixture": "Al Hilal SFC vs Diriyah",
@@ -299,6 +311,52 @@
       "authority_agreement": "SINGLE",
       "card_status_conflict": true,
       "verdict": "CONFLICT",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:united-states-vs-jamaica|2026-12-02",
+      "card_id": "united-states-vs-jamaica",
+      "name": "United States vs Jamaica",
+      "competition": "",
+      "kickoff": "2026-12-02T01:44:23+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "provider_identity": "",
+      "source_ids": [
+        "srhady-primevideo-sports"
+      ],
+      "upstream_families": [
+        "PrimeVideo"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "USA W vs Jamaica W",
+              "event_id": "1923791",
+              "agreed_side": "jamaica",
+              "ours": "united states",
+              "theirs": "usa"
+            }
+          ]
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
       "tab": "today_match"
     },
     {
@@ -3277,68 +3335,6 @@
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
       "tab": "upcoming"
-    }
-  ],
-  "retired_or_unpublished": [
-    {
-      "fixture_id": "provider:bucaramanga-vs-deportivo-cali|primera a|2026-12-02",
-      "card_id": "bucaramanga-vs-deportivo-cali",
-      "name": "Bucaramanga Vs Deportivo Cali",
-      "competition": "Primera A",
-      "kickoff": "2026-12-02T00:10:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "kickoff_lifted",
-          "verified": false,
-          "event_id": "1920950",
-          "upstream_family": "LiveScore",
-          "name": "Bucaramanga vs Deportivo Cali",
-          "home": "Bucaramanga",
-          "away": "Deportivo Cali",
-          "home_team_id": "10100",
-          "away_team_id": "7162",
-          "competition": "Primera A: Clausura: Play-off: Group B",
-          "competition_id": "667",
-          "kickoff": "2026-12-01T23:20:00+00:00",
-          "kickoff_delta_minutes": -50.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "4",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [
-        "LiveScore"
-      ],
-      "near_miss_count": 1,
-      "conflict_reasons": [
-        "kickoff: ours 2026-12-02T00:10, livescore 2026-12-01T23:20 (-50.0 min)"
-      ],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED"
     }
   ]
 }
