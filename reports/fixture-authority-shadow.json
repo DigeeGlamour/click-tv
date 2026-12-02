@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:04:33.102958+00:00",
+  "generated_at": "2026-12-02T01:24:24.134283+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -10,10 +10,9 @@
       "state": "ok",
       "requests": 6,
       "requests_ok": 6,
-      "fixtures": 470,
+      "fixtures": 469,
       "unknown_statuses": [
-        "2|32'",
-        "3|85'"
+        "10|HT"
       ],
       "attempts": [
         {
@@ -44,7 +43,7 @@
           "sport": "football",
           "date": "2026-12-02",
           "result": "ok",
-          "fixtures": 164
+          "fixtures": 163
         },
         {
           "sport": "football",
@@ -106,49 +105,58 @@
   "authority_unavailable": [],
   "totals": {
     "today_match": 2,
-    "upcoming": 47,
-    "fixtures": 49,
+    "upcoming": 49,
+    "fixtures": 51,
     "verdicts": {
-      "UNVERIFIED": 30,
-      "VERIFIED": 18,
+      "CONFLICT": 1,
+      "UNVERIFIED": 29,
+      "VERIFIED": 20,
       "PARTIAL_AUTHORITY": 1
     },
-    "verified": 18,
+    "verified": 20,
     "partial_authority": 1,
-    "unverified": 30,
-    "conflict": 0,
+    "unverified": 29,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
         "unmatched": 30,
-        "matched": 19
+        "matched": 21
       },
       "livescore": {
-        "matched": 17,
+        "matched": 19,
         "unmatched": 32
       }
     },
-    "matched_by_two_independent_authorities": 13,
-    "authority_agreements": 13,
+    "matched_by_two_independent_authorities": 15,
+    "authority_agreements": 15,
     "authority_disagreements": 0,
-    "card_status_conflicts": 0,
+    "card_status_conflicts": 1,
     "conflict_reason_counts": {
-      "kickoff": 3
+      "card says LIVE, authority says FINISHED": 1,
+      "kickoff": 2
     },
-    "identity_near_misses": 9,
+    "identity_near_misses": 10,
     "independent_authority_count_distribution": {
-      "0": 30,
-      "1": 6,
-      "2": 13
+      "0": 29,
+      "1": 7,
+      "2": 15
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "2|32'",
-        "3|85'"
+        "10|HT"
       ],
       "espn-header": []
     }
   },
   "identity_near_misses": [
+    {
+      "fixture": "Bucaramanga Vs Deportivo Cali",
+      "authority": "espn-header",
+      "authority_name": "Atlético Bucaramanga vs Deportivo Cali",
+      "agreed_side": "deportivo cali",
+      "ours": "bucaramanga",
+      "theirs": "atletico bucaramanga"
+    },
     {
       "fixture": "Al Hilal SFC vs Diriyah",
       "authority": "espn-header",
@@ -224,11 +232,11 @@
   ],
   "fixtures": [
     {
-      "fixture_id": "provider:bucaramanga-vs-deportivo-cali|primera a|2026-12-02",
+      "fixture_id": "provider:bucaramanga-vs-deportivo-cali|primera a|2026-12-01",
       "card_id": "bucaramanga-vs-deportivo-cali",
       "name": "Bucaramanga Vs Deportivo Cali",
       "competition": "Primera A",
-      "kickoff": "2026-12-02T00:10:00+00:00",
+      "kickoff": "2026-12-01T23:20:00+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -244,12 +252,21 @@
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "unmatched"
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Atlético Bucaramanga vs Deportivo Cali",
+              "event_id": "401936053",
+              "agreed_side": "deportivo cali",
+              "ours": "bucaramanga",
+              "theirs": "atletico bucaramanga"
+            }
+          ]
         },
         "livescore": {
           "result": "matched",
-          "matched_by": "ambiguous_kickoff_lifted",
-          "verified": false,
+          "matched_by": "same_fixture",
+          "verified": true,
           "event_id": "1920950",
           "upstream_family": "LiveScore",
           "name": "Bucaramanga vs Deportivo Cali",
@@ -260,28 +277,28 @@
           "competition": "Primera A: Clausura: Play-off: Group B",
           "competition_id": "667",
           "kickoff": "2026-12-01T23:20:00+00:00",
-          "kickoff_delta_minutes": -50.0,
-          "status_raw": "85'",
-          "status_code": "3",
-          "status": "UNKNOWN",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
           "sport": "football",
           "round": "4",
           "format": "",
           "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [
+      "authority_upstreams": [
         "LiveScore"
       ],
-      "near_miss_count": 1,
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
       "conflict_reasons": [
-        "kickoff: ours 2026-12-02T00:10, livescore 2026-12-01T23:20 (-50.0 min)"
+        "card says LIVE, authority says FINISHED"
       ],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -637,8 +654,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -731,17 +748,12 @@
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "sm-sports-data",
-        "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "sm-sports-data"
       ],
       "upstream_families": [
-        "FanCode",
         "SM-Aggregate"
       ],
-      "independent_witness_count": 2,
+      "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
           "result": "unmatched",
@@ -1384,8 +1396,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1497,6 +1509,93 @@
       "tab": "upcoming"
     },
     {
+      "fixture_id": "provider:dundee-fc-vs-celtic|scottish premiership|2026-12-02",
+      "card_id": "dundee-fc-vs-celtic",
+      "name": "Dundee FC Vs Celtic",
+      "competition": "Scottish Premiership",
+      "kickoff": "2026-12-02T19:45:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401878326",
+          "upstream_family": "ESPN",
+          "name": "Dundee vs Celtic",
+          "home": "Dundee",
+          "away": "Celtic",
+          "home_team_id": "261",
+          "away_team_id": "256",
+          "competition": "Scottish Premiership",
+          "competition_id": "735",
+          "kickoff": "2026-12-02T19:45:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Wed, December 2nd at 2:45 PM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:735~e:401878326~c:401878326"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1792854",
+          "upstream_family": "LiveScore",
+          "name": "Dundee FC vs Celtic",
+          "home": "Dundee FC",
+          "away": "Celtic",
+          "home_team_id": "3077",
+          "away_team_id": "4700",
+          "competition": "Premiership",
+          "competition_id": "69",
+          "kickoff": "2026-12-02T19:45:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "16",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
       "fixture_id": "provider:eintracht-frankfurt-vs-borussia-dortmund|dfb pokal|2026-12-02",
       "card_id": "eintracht-frankfurt-vs-borussia-dortmund",
       "name": "Eintracht Frankfurt Vs Borussia Dortmund",
@@ -1509,17 +1608,12 @@
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "sm-sports-data",
-        "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "sm-sports-data"
       ],
       "upstream_families": [
-        "FanCode",
         "SM-Aggregate"
       ],
-      "independent_witness_count": 2,
+      "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
           "result": "matched",
@@ -1571,6 +1665,98 @@
           "status": "UPCOMING",
           "sport": "football",
           "round": "1/8",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:el-salvador-w-vs-costa-rica-w|concacaf women championship|2026-12-02",
+      "card_id": "el-salvador-w-vs-costa-rica-w",
+      "name": "El Salvador W Vs Costa Rica W",
+      "competition": "CONCACAF W Championship",
+      "kickoff": "2026-12-02T18:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data",
+        "sm-fancode",
+        "sportlive-fancode-backup",
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode",
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 2,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401917875",
+          "upstream_family": "ESPN",
+          "name": "El Salvador vs Costa Rica",
+          "home": "El Salvador",
+          "away": "Costa Rica",
+          "home_team_id": "21476",
+          "away_team_id": "2894",
+          "competition": "Concacaf W Championship",
+          "competition_id": "18969",
+          "kickoff": "2026-12-02T18:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Wed, December 2nd at 1:00 PM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:18969~e:401917875~c:401917875"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1924038",
+          "upstream_family": "LiveScore",
+          "name": "El Salvador W vs Costa Rica W",
+          "home": "El Salvador W",
+          "away": "Costa Rica W",
+          "home_team_id": "11289",
+          "away_team_id": "9672",
+          "competition": "CONCACAF Play-In",
+          "competition_id": "26898",
+          "kickoff": "2026-12-02T18:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "final",
           "format": "",
           "gender": ""
         }
@@ -1691,8 +1877,8 @@
         "srhady-willow-event",
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1782,8 +1968,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1896,8 +2082,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1974,8 +2160,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2339,8 +2525,8 @@
         "sm-sports-data",
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2417,6 +2603,93 @@
       "tab": "upcoming"
     },
     {
+      "fixture_id": "provider:panama-w-vs-haiti-w|concacaf women championship|2026-12-02",
+      "card_id": "panama-w-vs-haiti-w",
+      "name": "Panama W Vs Haiti W",
+      "competition": "CONCACAF W Championship",
+      "kickoff": "2026-12-02T21:30:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401917874",
+          "upstream_family": "ESPN",
+          "name": "Panama vs Haiti",
+          "home": "Panama",
+          "away": "Haiti",
+          "home_team_id": "2895",
+          "away_team_id": "2891",
+          "competition": "Concacaf W Championship",
+          "competition_id": "18969",
+          "kickoff": "2026-12-02T21:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Wed, December 2nd at 4:30 PM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:18969~e:401917874~c:401917874"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1924037",
+          "upstream_family": "LiveScore",
+          "name": "Panama W vs Haiti W",
+          "home": "Panama W",
+          "away": "Haiti W",
+          "home_team_id": "11952",
+          "away_team_id": "12705",
+          "competition": "CONCACAF Play-In",
+          "competition_id": "26898",
+          "kickoff": "2026-12-02T21:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "final",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
       "fixture_id": "provider:port-fc-vs-kashima-antlers|afc champions league elite|2026-12-02",
       "card_id": "port-fc-vs-kashima-antlers",
       "name": "Port FC Vs Kashima Antlers",
@@ -2432,8 +2705,8 @@
         "sm-sports-data",
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2491,98 +2764,6 @@
           "status": "UPCOMING",
           "sport": "football",
           "round": "6",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "upcoming"
-    },
-    {
-      "fixture_id": "provider:real-madrid-vs-real-sociedad|laliga|2026-12-02",
-      "card_id": "real-madrid-vs-real-sociedad",
-      "name": "Real Madrid Vs Real Sociedad",
-      "competition": "LaLiga",
-      "kickoff": "2026-12-02T18:00:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data",
-        "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode",
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 2,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401882698",
-          "upstream_family": "ESPN",
-          "name": "Real Sociedad vs Real Madrid",
-          "home": "Real Sociedad",
-          "away": "Real Madrid",
-          "home_team_id": "89",
-          "away_team_id": "86",
-          "competition": "Spanish LALIGA",
-          "competition_id": "740",
-          "kickoff": "2026-12-02T18:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Wed, December 2nd at 1:00 PM EST",
-          "espn_status_description": "Scheduled",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:740~e:401882698~c:401882698"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1810867",
-          "upstream_family": "LiveScore",
-          "name": "Real Sociedad vs Real Madrid",
-          "home": "Real Sociedad",
-          "away": "Real Madrid",
-          "home_team_id": "4169",
-          "away_team_id": "4009",
-          "competition": "LaLiga",
-          "competition_id": "75",
-          "kickoff": "2026-12-02T18:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "23",
           "format": "",
           "gender": ""
         }
@@ -2765,8 +2946,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2919,8 +3100,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3034,8 +3215,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3100,69 +3281,60 @@
   ],
   "retired_or_unpublished": [
     {
-      "fixture_id": "provider:sharjah-warriorz-vs-gulf-giants|international league t20 2026 14th|2026-12-01",
-      "card_id": "sharjah-warriorz-vs-gulf-giants",
-      "name": "Sharjah Warriorz vs Gulf Giants",
-      "competition": "International League T20 2026 - 14th Match",
-      "kickoff": "2026-12-01T18:44:30+00:00",
+      "fixture_id": "provider:bucaramanga-vs-deportivo-cali|primera a|2026-12-02",
+      "card_id": "bucaramanga-vs-deportivo-cali",
+      "name": "Bucaramanga Vs Deportivo Cali",
+      "competition": "Primera A",
+      "kickoff": "2026-12-02T00:10:00+00:00",
       "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
+      "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "srhady-primevideo-sports",
-        "srhady-willow-event"
+        "sm-sports-data"
       ],
       "upstream_families": [
-        "PrimeVideo",
-        "Willow"
+        "SM-Aggregate"
       ],
-      "independent_witness_count": 2,
+      "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
           "result": "matched",
           "matched_by": "kickoff_lifted",
           "verified": false,
-          "event_id": "1557456",
-          "upstream_family": "ESPN",
-          "name": "Sharjah Warriorz vs Gulf Giants",
-          "home": "Sharjah Warriorz",
-          "away": "Gulf Giants",
-          "home_team_id": "1133698",
-          "away_team_id": "1346030",
-          "competition": "International League T20",
-          "competition_id": "20921",
-          "kickoff": "2026-12-01T14:30:00+00:00",
-          "kickoff_delta_minutes": -254.5,
-          "status_raw": "Result",
-          "status_code": "Result",
+          "event_id": "1920950",
+          "upstream_family": "LiveScore",
+          "name": "Bucaramanga vs Deportivo Cali",
+          "home": "Bucaramanga",
+          "away": "Deportivo Cali",
+          "home_team_id": "10100",
+          "away_team_id": "7162",
+          "competition": "Primera A: Clausura: Play-off: Group B",
+          "competition_id": "667",
+          "kickoff": "2026-12-01T23:20:00+00:00",
+          "kickoff_delta_minutes": -50.0,
+          "status_raw": "FT",
+          "status_code": "6",
           "status": "FINISHED",
-          "sport": "cricket",
-          "round": "14th Match (D/N)",
-          "format": "T20",
-          "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "Final",
-          "espn_status_description": "Result",
-          "espn_completed": null,
-          "espn_end_date_raw": "2026-12-02T23:59:00Z",
-          "authority_uid": "s:200~e:1557456~c:1557456"
-        },
-        "livescore": {
-          "result": "unmatched"
+          "sport": "football",
+          "round": "4",
+          "format": "",
+          "gender": ""
         }
       },
       "authority_upstreams": [],
       "independent_authority_count": 0,
       "near_miss_upstreams": [
-        "ESPN"
+        "LiveScore"
       ],
       "near_miss_count": 1,
       "conflict_reasons": [
-        "kickoff: ours 2026-12-01T18:44, espn-header 2026-12-01T14:30 (-254.5 min)"
+        "kickoff: ours 2026-12-02T00:10, livescore 2026-12-01T23:20 (-50.0 min)"
       ],
       "authority_agreement": "NONE",
       "card_status_conflict": false,
