@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:24:48.232101+00:00",
+  "generated_at": "2026-12-02T11:45:32.253173+00:00",
   "today_match_count": 4,
   "upcoming_count": 50,
   "today_missing_logo": [
@@ -21,18 +21,18 @@
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 257,
-  "provider_rejected": 196,
+  "provider_fixture": 258,
+  "provider_rejected": 197,
   "provider_rejected_reasons": {
-    "provider_dead_status": 168,
+    "provider_dead_status": 169,
     "status_neither_live_nor_upcoming": 1,
     "kickoff_missing_and_not_live": 1,
     "upcoming_kickoff_already_passed": 26
   },
   "provider_rejected_by_source": {
     "sm-sports-data": {
-      "provider_dead_status": 168,
-      "total": 168
+      "provider_dead_status": 169,
+      "total": 169
     },
     "srhady-crichd-footy-live": {
       "upcoming_kickoff_already_passed": 5,
@@ -601,17 +601,9 @@
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 257,
-    "discarded": 107,
+    "total": 258,
+    "discarded": 106,
     "examples": [
-      {
-        "name": "Adelaide 36ers Vs South East Melbourne Phoenix",
-        "source": "sm-sports-data",
-        "competition": "NBL",
-        "sport_type": "",
-        "reason": "basketball gazetteer",
-        "evidence": "basketball"
-      },
       {
         "name": "GOLF EVENTO",
         "source": "sm-sports-data",
@@ -742,7 +734,7 @@
       },
       {
         "name": "Michigan State Spartans Vs Minnesota Golden Gophers",
-        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, drmliv",
+        "source": "sm-sports-data, sm-fancode, vk1817-fancode-mirror, sportlive",
         "competition": "NCAA Men's Division I",
         "sport_type": "",
         "reason": "basketball gazetteer",
@@ -950,7 +942,7 @@
       },
       {
         "name": "AEW",
-        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, drmliv",
+        "source": "sm-sports-data, sm-fancode, vk1817-fancode-mirror, sportlive",
         "competition": "AEW DYNAMIC",
         "sport_type": "",
         "reason": "wrestling / mma / boxing gazetteer",
@@ -1083,6 +1075,14 @@
         "sport_type": "",
         "reason": "wrestling / mma / boxing gazetteer",
         "evidence": "boxing"
+      },
+      {
+        "name": "Snooker",
+        "source": "sm-sports-data",
+        "competition": "Snooker",
+        "sport_type": "",
+        "reason": "other gazetteer",
+        "evidence": "snooker"
       }
     ]
   },
@@ -1090,44 +1090,64 @@
   "authority_status": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 1,
+    "live": 0,
     "recorded": 20,
-    "conflict": 0,
+    "conflict": 1,
     "unmatched": 33,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "LIVE": 1,
       "UPCOMING": 20
     },
     "by_confidence": {
-      "HIGH": 18,
+      "CONFLICT": 1,
+      "HIGH": 17,
       "LOW": 3
     },
     "applied_fixtures": [],
-    "conflicts": []
+    "conflicts": [
+      {
+        "name": "Australia Vs England",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1528710); LiveScore livescore=Play in progress (33, event 1757845)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      }
+    ]
   },
   "authority_status_carried": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 1,
+    "live": 0,
     "recorded": 0,
-    "conflict": 0,
+    "conflict": 1,
     "unmatched": 2,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
-    "by_status": {
-      "LIVE": 1
-    },
+    "by_status": {},
     "by_confidence": {
-      "HIGH": 1
+      "CONFLICT": 1
     },
     "applied_fixtures": [],
-    "conflicts": []
+    "conflicts": [
+      {
+        "name": "Australia Vs England",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1528710); LiveScore livescore=Play in progress (33, event 1757845)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      }
+    ]
   },
   "fixture_status_api": {
     "asked": 1,
@@ -1169,7 +1189,9 @@
     "decided_this_scan": 0
   },
   "source_outage": {
-    "sources_in_outage": [],
+    "sources_in_outage": [
+      "kajju-sonyliv-backup"
+    ],
     "held": 0,
     "held_names": [],
     "considered": 0,
@@ -1178,7 +1200,7 @@
   },
   "channel_names": {
     "stamped": 0,
-    "unresolved": 95,
+    "unresolved": 96,
     "names": {}
   },
   "streamed_provider": {
@@ -1201,7 +1223,7 @@
   },
   "sports_poster_enrichment": {
     "attempted": 51,
-    "poster_filled": 5,
+    "poster_filled": 6,
     "badge_filled": 42,
     "badge_used_as_logo": 2,
     "cache_hits": 24,
@@ -1244,18 +1266,18 @@
       "quarantined": 3,
       "states": {
         "confirmed_cricket": 30,
-        "confirmed_other": 2,
         "confirmed_football": 24,
+        "confirmed_other": 2,
         "unknown": 3
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 30,
+          "total": 29,
           "cricket": 6,
-          "football": 19,
+          "football": 18,
           "quarantined": 3,
           "rejected": 2,
-          "published": 25
+          "published": 24
         },
         "srhady-primevideo-sports": {
           "total": 1,
@@ -1281,6 +1303,14 @@
           "rejected": 0,
           "published": 20
         },
+        "vk1817-fancode-mirror": {
+          "total": 20,
+          "cricket": 13,
+          "football": 7,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 20
+        },
         "sportlive-fancode-backup": {
           "total": 19,
           "cricket": 12,
@@ -1296,14 +1326,6 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 19
-        },
-        "vk1817-fancode-mirror": {
-          "total": 20,
-          "cricket": 13,
-          "football": 7,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 20
         }
       },
       "rejected_examples": [
@@ -1414,22 +1436,22 @@
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 23,
+          "total": 22,
           "cricket": 4,
-          "football": 19,
+          "football": 18,
           "quarantined": 0,
           "rejected": 0,
-          "published": 23
-        },
-        "srhady-willow-event": {
-          "total": 12,
-          "cricket": 12,
-          "football": 0,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 12
+          "published": 22
         },
         "sm-fancode": {
+          "total": 19,
+          "cricket": 12,
+          "football": 7,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 19
+        },
+        "vk1817-fancode-mirror": {
           "total": 19,
           "cricket": 12,
           "football": 7,
@@ -1453,13 +1475,13 @@
           "rejected": 0,
           "published": 19
         },
-        "vk1817-fancode-mirror": {
-          "total": 19,
+        "srhady-willow-event": {
+          "total": 12,
           "cricket": 12,
-          "football": 7,
+          "football": 0,
           "quarantined": 0,
           "rejected": 0,
-          "published": 19
+          "published": 12
         }
       },
       "rejected_examples": [],
@@ -1482,10 +1504,10 @@
     ]
   },
   "sport_pipeline": {
-    "raw_events": 453,
+    "raw_events": 455,
     "cricket_kept": 30,
     "football_kept": 24,
-    "other_discarded": 109,
+    "other_discarded": 108,
     "unresolved": 3,
     "today_final": 4,
     "upcoming_final": 50,
@@ -1525,39 +1547,41 @@
   "fixture_stream_health": {
     "fixtures": 67,
     "published_fixtures": 54,
-    "fixtures_with_verified_stream": 14,
-    "fixtures_with_zero_verified": 53,
+    "fixtures_with_verified_stream": 15,
+    "fixtures_with_zero_verified": 52,
     "published_without_stream": 51,
     "fallback_available": 2,
     "targeted_fixtures": 3,
     "targeted_attempts": 15,
     "fixtures_with_a_first_link_time": 2,
     "candidate_routes": 90,
-    "verified_routes": 50,
-    "failed_routes": 40,
+    "verified_routes": 51,
+    "failed_routes": 39,
     "fixtures_touched_by_a_route_failure": 16,
-    "fixtures_left_with_nothing": 10,
+    "fixtures_left_with_nothing": 9,
     "distinct_failure_codes": 4,
     "unrecognised_candidate_groups": 57,
-    "unrecognised_failed_routes": 176
+    "unrecognised_failed_routes": 175
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
     "fixtures": 54,
-    "verified": 21,
+    "verified": 20,
     "partial_authority": 0,
     "unverified": 33,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_two_independent_authorities": 18,
-    "authority_agreements": 18,
-    "authority_disagreements": 0,
+    "authority_agreements": 17,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
     "not_published": 0
   },
   "stream_health": {
-    "sources_in_outage": [],
+    "sources_in_outage": [
+      "kajju-sonyliv-backup"
+    ],
     "published_fixtures": 54,
     "fixtures_with_stream": 3,
     "fixtures_playable_via_catalogue": 0,
