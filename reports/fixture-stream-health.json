@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:14:16.557992+00:00",
+  "generated_at": "2026-12-03T07:24:40.189549+00:00",
   "note": "One row per fixture. A route is not a match: a fixture carried by three feeds with backups is a dozen routes, and most of them can fail while the match plays. Route failures are counted here against the fixtures they belong to.",
   "totals": {
     "fixtures": 66,
@@ -18,19 +18,21 @@
     "fixtures_left_with_nothing": 6,
     "distinct_failure_codes": 4,
     "unrecognised_candidate_groups": 84,
-    "unrecognised_failed_routes": 214
+    "unrecognised_failed_routes": 216
   },
   "failure_codes": {
-    "http_403": 108,
+    "http_403": 107,
     "http_404": 56,
     "browser_unreachable": 35,
     "timeout": 23,
     "http_452": 6,
     "http_400": 4,
     "dns": 2,
+    "verification_failed": 2,
     "connection": 2,
+    "http_500": 1,
     "http_503": 1,
-    "verification_failed": 1,
+    "http_504": 1,
     "http_410": 1
   },
   "failure_code_fixtures": {
@@ -136,8 +138,9 @@
       "failed_stream_count": 12,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "http_403",
+        "http_500",
         "verification_failed",
+        "http_403",
         "http_404",
         "http_410",
         "browser_unreachable"
@@ -463,6 +466,33 @@
       "targeted": false
     },
     {
+      "fixture_id": "tour-de-france",
+      "fixture_key": "tour-de-france",
+      "fixture_name": "Tour De France",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 5,
+      "verified_stream_count": 1,
+      "failed_stream_count": 4,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_403",
+        "http_504",
+        "http_404"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
       "fixture_id": "aew",
       "fixture_key": "aew",
       "fixture_name": "AEW",
@@ -643,6 +673,33 @@
       "targeted": false
     },
     {
+      "fixture_id": "los-angeles-clippers-vs-minnesota-timberwolves",
+      "fixture_key": "los-angeles-clippers-vs-minnesota-timberwolves",
+      "fixture_name": "Los Angeles Clippers Vs Minnesota Timberwolves",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 3,
+      "verified_stream_count": 0,
+      "failed_stream_count": 3,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "verification_failed",
+        "http_404",
+        "browser_unreachable"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
       "fixture_id": "motogp",
       "fixture_key": "motogp",
       "fixture_name": "MotoGP",
@@ -736,32 +793,6 @@
       "unchecked_stream_count": 0,
       "failure_codes": [
         "http_403"
-      ],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "tour-de-france",
-      "fixture_key": "tour-de-france",
-      "fixture_name": "Tour De France",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 5,
-      "verified_stream_count": 2,
-      "failed_stream_count": 3,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "http_403",
-        "http_404"
       ],
       "fallback_available": false,
       "published": false,
@@ -1044,32 +1075,6 @@
       "failure_codes": [
         "http_404",
         "http_403"
-      ],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "los-angeles-clippers-vs-minnesota-timberwolves",
-      "fixture_key": "los-angeles-clippers-vs-minnesota-timberwolves",
-      "fixture_name": "Los Angeles Clippers Vs Minnesota Timberwolves",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 3,
-      "verified_stream_count": 1,
-      "failed_stream_count": 2,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "http_404",
-        "browser_unreachable"
       ],
       "fallback_available": false,
       "published": false,
@@ -2090,8 +2095,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "candidate_stream_count": 0,
@@ -2117,8 +2122,8 @@
       "source_ids": [
         "sm-sports-data",
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "candidate_stream_count": 0,
@@ -2143,8 +2148,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "candidate_stream_count": 0,
@@ -2169,8 +2174,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -2355,8 +2360,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -2380,8 +2385,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "candidate_stream_count": 0,
@@ -2498,8 +2503,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "candidate_stream_count": 0,
@@ -2524,8 +2529,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -2825,8 +2830,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "candidate_stream_count": 0,
@@ -2851,8 +2856,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -2923,8 +2928,8 @@
       "source_ids": [
         "sm-sports-data",
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "candidate_stream_count": 0,
@@ -3065,8 +3070,8 @@
       "source_ids": [
         "sm-sports-data",
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "candidate_stream_count": 0,
@@ -3092,8 +3097,8 @@
       "source_ids": [
         "sm-sports-data",
         "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -3186,8 +3191,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "candidate_stream_count": 0,
@@ -3235,8 +3240,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -3260,8 +3265,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "candidate_stream_count": 0,
@@ -3494,8 +3499,8 @@
       "source_ids": [
         "srhady-willow-event",
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "candidate_stream_count": 0,
@@ -3589,8 +3594,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -3660,8 +3665,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "candidate_stream_count": 0,
       "verified_stream_count": 0,
@@ -3731,8 +3736,8 @@
       "source_id": "sm-fancode",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "candidate_stream_count": 0,
