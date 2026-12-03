@@ -1,7 +1,7 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-03T22:25:11.475915+00:00",
-  "count": 9,
+  "updated_at": "2026-12-03T22:45:17.160549+00:00",
+  "count": 8,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
   "items": [
@@ -171,7 +171,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 7,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-03T20:45:19.868922+00:00"
     },
@@ -341,7 +341,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 11,
+      "carried_forward_misses": 12,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-03T19:04:51.789509+00:00",
       "authority_near_misses": [
@@ -475,16 +475,20 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_bc7164403fa3c22a507b8b10a0118e7c",
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 7,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-03T20:25:09.753634+00:00"
+      "carried_forward_misses": 8,
+      "carried_forward_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-03T20:25:09.753634+00:00",
+      "end_pending": true,
+      "end_pending_confirmations": 8,
+      "ended_seen_at": "2026-12-03T22:45:12.254083+00:00",
+      "lifecycle_end_basis": "estimate"
     },
     {
       "id": "sassuolo-vs-juventus",
@@ -514,35 +518,6 @@
       "backups": [
         {
           "name": "Backup-1",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": true,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_f8de50dc4103eb7921e2847a8f35906f",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -562,6 +537,35 @@
           "resolution": "FHD",
           "resolution_height": 1080,
           "playback_id": "ctv_c249bf8b48453f9aeaa9a377eed07ac1",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": true,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_ea70d93045a3e2fd57faf732f8ac4257",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -619,7 +623,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_ea70d93045a3e2fd57faf732f8ac4257",
+          "playback_id": "ctv_f8de50dc4103eb7921e2847a8f35906f",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -689,78 +693,6 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_22966c18618c75a65f1f9fe4eb59ddf9",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
-          "id": "sassuolo-vs-juventus--dazn-sports",
-          "name": "DAZN SPORTS",
-          "normalized_name": "dazn-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/2793/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "sassuolo-vs-juventus--dazn-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "sassuolo-vs-juventus--dazn-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_8738d9247bf5fccd876d8fbe",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_666c84e3f6335bd84beb460e3f921225",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
-          "id": "sassuolo-vs-juventus--cbs-sports",
-          "name": "CBS SPORTS",
-          "normalized_name": "cbs-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/2793/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "sassuolo-vs-juventus--cbs-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "sassuolo-vs-juventus--cbs-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_4302ddc535a5db2c0f916d61",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_f8de50dc4103eb7921e2847a8f35906f",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -840,6 +772,78 @@
           ]
         },
         {
+          "id": "sassuolo-vs-juventus--dazn-sports",
+          "name": "DAZN SPORTS",
+          "normalized_name": "dazn-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/2793/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "sassuolo-vs-juventus--dazn-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "sassuolo-vs-juventus--dazn-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_8738d9247bf5fccd876d8fbe",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_666c84e3f6335bd84beb460e3f921225",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "sassuolo-vs-juventus--cbs-sports",
+          "name": "CBS SPORTS",
+          "normalized_name": "cbs-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/2793/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "sassuolo-vs-juventus--cbs-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "sassuolo-vs-juventus--cbs-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_4302ddc535a5db2c0f916d61",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_f8de50dc4103eb7921e2847a8f35906f",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
           "id": "sassuolo-vs-juventus--fubo-sports",
           "name": "FUBO SPORTS",
           "normalized_name": "fubo-sports",
@@ -874,6 +878,81 @@
               "stream_type": "dash"
             }
           ]
+        },
+        {
+          "id": "juventus-vs-sassuolo--prime-video",
+          "name": "Prime Video",
+          "normalized_name": "prime-video",
+          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.ac27f11f-8af8-487b-bb89-f4ab6c01468d/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "srhady-primevideo-sports",
+          "source_ids": [
+            "srhady-primevideo-sports"
+          ],
+          "primary_stream_id": "juventus-vs-sassuolo--prime-video--1",
+          "stream_count": 4,
+          "backup_count": 3,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "juventus-vs-sassuolo--prime-video--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_b9a4754dd8779c45821c460d",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "juventus-vs-sassuolo--prime-video--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_c2976ef28b75526dffdfcc0a",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "juventus-vs-sassuolo--prime-video--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_0e638de706138f746f0f4bb0",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_bf3b78725f4f61359e1922ef278f7e75",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "juventus-vs-sassuolo--prime-video--4",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_5458cc437e60a57ab38df02d",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_ac3792e29cacb02687085875e0fd2294",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
         }
       ],
       "channel_count": 6,
@@ -895,7 +974,8 @@
         }
       ],
       "source_ids": [
-        "sm-sports-data"
+        "sm-sports-data",
+        "srhady-primevideo-sports"
       ],
       "drm": {
         "type": "clearkey",
@@ -905,7 +985,7 @@
       "resolution_height": 1080,
       "start_time": "2026-12-03T20:00:00+00:00",
       "start_at": "2026-12-03T20:00:00+00:00",
-      "end_time": "2026-12-03T23:24:52+00:00",
+      "end_time": "2026-12-03T23:44:59+00:00",
       "end_time_source": "assumed",
       "competition": "Coppa Italia",
       "fixture_id": "provider:sassuolo-vs-juventus|coppa italia|2026-12-03",
@@ -920,32 +1000,22 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "FINISHED",
-      "authority_end_confidence": "HIGH",
+      "authority_finished_seen_at": "2026-12-03T22:24:52.126434+00:00",
+      "authority_finished_confirmations": 1,
+      "ended_seen_at": "2026-12-03T22:24:52.126434+00:00",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401912261)",
+        "ESPN espn-header=65' (STATUS_SECOND_HALF, event 401912261)",
         "LiveScore livescore=FT (6, event 1862510)"
       ],
-      "authority_independent_count": 2,
-      "authority_event_ids": {
-        "espn-header": "401912261",
-        "livescore": "1862510"
-      },
-      "authority_finished_confirmations": 1,
-      "authority_finished_seen_at": "2026-12-03T22:24:52.126434+00:00",
-      "authority_status": "FINISHED",
-      "authority_remove_after": "2026-12-03T22:44:52.126434+00:00",
-      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
-      "lifecycle_state": "END_PENDING",
-      "lifecycle_reason": "finished, holding for the post-match grace",
-      "end_pending": true,
-      "end_pending_confirmations": 0,
-      "ended_seen_at": "2026-12-03T22:24:52.126434+00:00",
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=65' (STATUS_SECOND_HALF, event 401912261); LiveScore livescore=FT (6, event 1862510)",
       "event_type": "today_match",
+      "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/xystvp1448806138.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/uxf0gr1742983727.png",
       "playback_id": "ctv_22966c18618c75a65f1f9fe4eb59ddf9",
@@ -986,64 +1056,6 @@
       "backups": [
         {
           "name": "Backup-1",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.live.fly.ww.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "HD",
-          "resolution_height": 720,
-          "playback_id": "ctv_2f5c83227202f4715c31a6bcca0b40ce",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": true,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "HD",
-          "resolution_height": 720,
-          "playback_id": "ctv_223d8b66aced306fe24bda0392cce68c",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-3",
           "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
           "header_profile": "android_tv",
           "proxy_mode": "direct_first",
@@ -1062,7 +1074,7 @@
           "playback_id": "ctv_ab2abf831bad7b8de7a8d8b2d9f0d6af"
         },
         {
-          "name": "Backup-4",
+          "name": "Backup-2",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -1091,7 +1103,36 @@
           }
         },
         {
-          "name": "Backup-5",
+          "name": "Backup-3",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "HD",
+          "resolution_height": 720,
+          "playback_id": "ctv_2f5c83227202f4715c31a6bcca0b40ce",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-4",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -1111,6 +1152,35 @@
           "resolution": "HD",
           "resolution_height": 720,
           "playback_id": "ctv_f501b476581d2057dc25ea43156a1c7d",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-5",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": true,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "HD",
+          "resolution_height": 720,
+          "playback_id": "ctv_223d8b66aced306fe24bda0392cce68c",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1317,7 +1387,7 @@
       "resolution_height": 1080,
       "start_time": "2026-12-03T20:00:00+00:00",
       "start_at": "2026-12-03T20:00:00+00:00",
-      "end_time": "2026-12-03T23:24:52+00:00",
+      "end_time": "2026-12-03T23:44:59+00:00",
       "end_time_source": "assumed",
       "competition": "English Premier League",
       "fixture_id": "provider:fulham-vs-tottenham-hotspur|premier league|2026-12-03",
@@ -1332,181 +1402,26 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "FINISHED",
-      "authority_end_confidence": "HIGH",
+      "authority_finished_seen_at": "2026-12-03T22:24:52.126434+00:00",
+      "authority_finished_confirmations": 1,
+      "ended_seen_at": "2026-12-03T22:24:52.126434+00:00",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401878749)",
+        "ESPN espn-header=67' (STATUS_SECOND_HALF, event 401878749)",
         "LiveScore livescore=FT (6, event 1793668)"
       ],
-      "authority_independent_count": 2,
-      "authority_event_ids": {
-        "espn-header": "401878749",
-        "livescore": "1793668"
-      },
-      "authority_finished_confirmations": 1,
-      "authority_finished_seen_at": "2026-12-03T22:24:52.126434+00:00",
-      "authority_status": "FINISHED",
-      "authority_remove_after": "2026-12-03T22:44:52.126434+00:00",
-      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
-      "lifecycle_state": "END_PENDING",
-      "lifecycle_reason": "finished, holding for the post-match grace",
-      "end_pending": true,
-      "end_pending_confirmations": 0,
-      "ended_seen_at": "2026-12-03T22:24:52.126434+00:00",
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=67' (STATUS_SECOND_HALF, event 401878749); LiveScore livescore=FT (6, event 1793668)",
       "event_type": "today_match",
+      "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png",
       "competition_from_source": "Premier League",
       "playback_id": "ctv_2330751924f6e4d60c8310f25b5126c7"
-    },
-    {
-      "id": "afc-ajax-vs-fc-den-bosch",
-      "name": "AFC Ajax Vs FC Den Bosch",
-      "primary_stream_key": "3f3fde7af55d1d08b0aac25e8014ef87811c17cf944ec5fb04fcd7e943d36730",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/2953/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "afc-ajax-vs-fc-den-bosch--sportdigital-fussball",
-          "name": "SportDigital FussBall",
-          "normalized_name": "sportdigital-fussball",
-          "logo": "https://img.sofascore.com/api/v1/team/2953/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "afc-ajax-vs-fc-den-bosch--sportdigital-fussball--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "afc-ajax-vs-fc-den-bosch--sportdigital-fussball--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_d01639e8473ac9c8fc4abd73",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_a728d53c7382c88791a799075ed845f0",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "afc-ajax-vs-fc-den-bosch--sportdigital-fussball",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-03T20:00:00+00:00",
-      "start_at": "2026-12-03T20:00:00+00:00",
-      "end_time": "2026-12-03T23:24:52+00:00",
-      "end_time_source": "assumed",
-      "competition": "Eurojackpot KNVB Beker",
-      "fixture_id": "provider:afc-ajax-vs-fc-den-bosch|eurojackpot knvb beker|2026-12-03",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "source_start_time": "2026-12-03T20:00:00+00:00",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_end_status": "FINISHED",
-      "authority_end_confidence": "HIGH",
-      "authority_end_families": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "authority_end_evidence": [
-        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401932558)",
-        "LiveScore livescore=FT (6, event 1913631)"
-      ],
-      "authority_independent_count": 2,
-      "authority_event_ids": {
-        "espn-header": "401932558",
-        "livescore": "1913631"
-      },
-      "authority_finished_confirmations": 1,
-      "authority_finished_seen_at": "2026-12-03T22:24:52.126434+00:00",
-      "authority_status": "FINISHED",
-      "authority_remove_after": "2026-12-03T22:44:52.126434+00:00",
-      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
-      "lifecycle_state": "END_PENDING",
-      "lifecycle_reason": "finished, holding for the post-match grace",
-      "end_pending": true,
-      "end_pending_confirmations": 0,
-      "ended_seen_at": "2026-12-03T22:24:52.126434+00:00",
-      "event_type": "today_match",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/zg9tii1755495289.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/3ftbir1489836926.png",
-      "playback_id": "ctv_a728d53c7382c88791a799075ed845f0",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
     },
     {
       "id": "extreme-fighting-championship-efc-140",
@@ -1713,7 +1628,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 7,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-03T20:45:19.868922+00:00"
     },
@@ -1966,7 +1881,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 3,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-03T22:05:02.020438+00:00"
     },
@@ -2042,7 +1957,7 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 4,
+      "carried_forward_misses": 5,
       "carried_forward_reason": "still live: authority_live",
       "carried_forward_first_missed_at": "2026-12-03T21:25:09.267609+00:00"
     }
