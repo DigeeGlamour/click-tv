@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-03T02:04:30.477654+00:00",
+  "updated_at": "2026-12-03T02:24:47.604913+00:00",
   "count": 18,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -92,7 +92,7 @@
           "competition": "Sheffield Shield",
           "kickoff": "2026-12-02T23:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status": "UNKNOWN"
+          "status": "LIVE"
         }
       ],
       "allow_without_stream": true,
@@ -363,7 +363,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 7,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-03T00:24:46.162026+00:00"
     },
@@ -532,22 +532,25 @@
       "authority_event_ids": {
         "livescore": "1918462"
       },
-      "authority_finished_confirmations": 4,
+      "authority_finished_confirmations": 5,
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_0d97cdffac85e304f87fb3570c976c59",
-      "lifecycle_reason": "an end signal is disputed by a trusted authority still calling this live",
+      "lifecycle_reason": "finished, holding for the post-match grace",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 3,
-      "carried_forward_reason": "an end signal is disputed by a trusted authority still calling this live",
+      "carried_forward_misses": 4,
+      "carried_forward_reason": "finished, holding for the post-match grace",
       "carried_forward_first_missed_at": "2026-12-03T01:24:35.222768+00:00",
       "authority_finished_seen_at": "2026-12-03T01:44:21.342674+00:00",
       "authority_status": "FINISHED",
       "authority_remove_after": "2026-12-03T02:04:21.342674+00:00",
-      "contradicted_end_confirmations": 2,
-      "authority_end_conflict": "authority says FINISHED while the card still carries a route"
+      "contradicted_end_confirmations": 3,
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-03T02:24:40.806242+00:00"
     },
     {
       "id": "mls-countdown",
@@ -669,7 +672,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 7,
+      "carried_forward_misses": 8,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-03T00:04:25.096017+00:00"
     },
@@ -793,7 +796,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 7,
+      "carried_forward_misses": 8,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-03T00:04:25.096017+00:00"
     },
@@ -902,24 +905,39 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "league map",
       "sport_class_evidence": "MLS",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=72' (STATUS_SECOND_HALF, event 401933719)"
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401933719)",
+        "LiveScore livescore=FT (6, event 1923704)"
       ],
-      "authority_independent_count": 1,
+      "authority_independent_count": 2,
       "authority_event_ids": {
-        "espn-header": "401933719"
+        "espn-header": "401933719",
+        "livescore": "1923704"
       },
-      "authority_status": "LIVE",
+      "authority_status": "FINISHED",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/1ula2l1639493143.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/gyznyo1602103682.png",
-      "playback_id": "ctv_66c7b29cc772aeec5a3e9da022c35942"
+      "playback_id": "ctv_4de78b593f158a7d4871a3bc9ac7ad54",
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-03T02:24:25.796374+00:00",
+      "authority_remove_after": "2026-12-03T02:44:25.796374+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "lifecycle_reason": "an end signal is disputed by a trusted authority still calling this live",
+      "contradicted_end_confirmations": 1,
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "an end signal is disputed by a trusted authority still calling this live",
+      "carried_forward_first_missed_at": "2026-12-03T02:24:40.806242+00:00"
     },
     {
       "id": "athletico-vs-são-paulo",
@@ -1014,7 +1032,7 @@
       "resolution_height": 576,
       "start_time": "2026-12-03T00:30:00+00:00",
       "start_at": "2026-12-03T00:30:00+00:00",
-      "end_time": "2026-12-03T03:04:17+00:00",
+      "end_time": "2026-12-03T03:24:25+00:00",
       "end_time_source": "assumed",
       "competition": "Campeonato Brasileiro Série A",
       "fixture_id": "provider:athletico-vs-são-paulo|campeonato brasileiro s rie a|2026-12-03",
@@ -1035,7 +1053,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401841338)"
+        "ESPN espn-header=70' (STATUS_SECOND_HALF, event 401841338)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -1146,7 +1164,7 @@
       "resolution_height": 576,
       "start_time": "2026-12-03T00:30:00+00:00",
       "start_at": "2026-12-03T00:30:00+00:00",
-      "end_time": "2026-12-03T03:04:17+00:00",
+      "end_time": "2026-12-03T03:24:25+00:00",
       "end_time_source": "assumed",
       "competition": "Campeonato Brasileiro Série A",
       "fixture_id": "provider:bahia-vs-atlético-mineiro|campeonato brasileiro s rie a|2026-12-03",
@@ -1267,7 +1285,7 @@
       "resolution_height": 1080,
       "start_time": "2026-12-03T00:30:00+00:00",
       "start_at": "2026-12-03T00:30:00+00:00",
-      "end_time": "2026-12-03T03:04:17+00:00",
+      "end_time": "2026-12-03T03:24:25+00:00",
       "end_time_source": "assumed",
       "competition": "Campeonato Brasileiro Série A",
       "fixture_id": "provider:cruzeiro-vs-internacional|campeonato brasileiro s rie a|2026-12-03",
@@ -1288,7 +1306,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401841340)"
+        "ESPN espn-header=69' (STATUS_SECOND_HALF, event 401841340)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -1401,7 +1419,7 @@
       "resolution_height": 1080,
       "start_time": "2026-12-03T00:30:00+00:00",
       "start_at": "2026-12-03T00:30:00+00:00",
-      "end_time": "2026-12-03T03:04:17+00:00",
+      "end_time": "2026-12-03T03:24:25+00:00",
       "end_time_source": "assumed",
       "competition": "Campeonato Brasileiro Série A",
       "fixture_id": "provider:grêmio-vs-mirassol|campeonato brasileiro s rie a|2026-12-03",
@@ -1422,7 +1440,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401841347)"
+        "ESPN espn-header=69' (STATUS_SECOND_HALF, event 401841347)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -1535,7 +1553,7 @@
       "resolution_height": 1080,
       "start_time": "2026-12-03T00:30:00+00:00",
       "start_at": "2026-12-03T00:30:00+00:00",
-      "end_time": "2026-12-03T03:04:17+00:00",
+      "end_time": "2026-12-03T03:24:25+00:00",
       "end_time_source": "assumed",
       "competition": "Campeonato Brasileiro Série A",
       "fixture_id": "provider:palmeiras-vs-coritiba|campeonato brasileiro s rie a|2026-12-03",
@@ -1556,7 +1574,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401841343)"
+        "ESPN espn-header=69' (STATUS_SECOND_HALF, event 401841343)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -1669,7 +1687,7 @@
       "resolution_height": 1080,
       "start_time": "2026-12-03T00:30:00+00:00",
       "start_at": "2026-12-03T00:30:00+00:00",
-      "end_time": "2026-12-03T03:04:17+00:00",
+      "end_time": "2026-12-03T03:24:25+00:00",
       "end_time_source": "assumed",
       "competition": "Campeonato Brasileiro Série A",
       "fixture_id": "provider:red-bull-bragantino-vs-fluminense|campeonato brasileiro s rie a|2026-12-03",
@@ -1690,7 +1708,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401841344)"
+        "ESPN espn-header=69' (STATUS_SECOND_HALF, event 401841344)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -1801,7 +1819,7 @@
       "resolution_height": 576,
       "start_time": "2026-12-03T00:30:00+00:00",
       "start_at": "2026-12-03T00:30:00+00:00",
-      "end_time": "2026-12-03T03:04:17+00:00",
+      "end_time": "2026-12-03T03:24:25+00:00",
       "end_time_source": "assumed",
       "competition": "Campeonato Brasileiro Série A",
       "fixture_id": "provider:remo-vs-corinthians|campeonato brasileiro s rie a|2026-12-03",
@@ -1822,7 +1840,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401841345)"
+        "ESPN espn-header=70' (STATUS_SECOND_HALF, event 401841345)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -1935,7 +1953,7 @@
       "resolution_height": 1080,
       "start_time": "2026-12-03T00:30:00+00:00",
       "start_at": "2026-12-03T00:30:00+00:00",
-      "end_time": "2026-12-03T03:04:17+00:00",
+      "end_time": "2026-12-03T03:24:25+00:00",
       "end_time_source": "assumed",
       "competition": "Campeonato Brasileiro Série A",
       "fixture_id": "provider:santos-vs-botafogo|campeonato brasileiro s rie a|2026-12-03",
@@ -1956,7 +1974,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401841346)"
+        "ESPN espn-header=69' (STATUS_SECOND_HALF, event 401841346)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -2209,7 +2227,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=12' (STATUS_FIRST_HALF, event 401936042)"
+        "ESPN espn-header=36' (STATUS_FIRST_HALF, event 401936042)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -2225,12 +2243,21 @@
         "headers": [],
         "query_parameters": [],
         "drm": true
-      }
+      },
+      "lifecycle_reason": "still live: authority_live, primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "authority_live",
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-03T02:24:40.806242+00:00"
     },
     {
       "id": "cruz-azul-vs-cd-toluca",
       "name": "Cruz Azul Vs CD Toluca",
-      "primary_stream_key": "af60f94526b25225b29aaac87dd03c49c46b7f94a4081cfd4aa21e484c526913",
+      "primary_stream_key": "b9f9d887caa664ae3260930d5055b379ae0a7e3ca7e20ffe7268534845f05f09",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://img.sofascore.com/api/v1/team/1947/image",
@@ -2238,7 +2265,7 @@
       "header_profile": "android_chrome",
       "proxy_mode": "proxy_only",
       "stream_type": "dash",
-      "requires_headers": true,
+      "requires_headers": false,
       "inherit_manifest_query": false,
       "verification_mode": "global",
       "verification_status": "verified_global",
@@ -2251,10 +2278,39 @@
       "routing_reason": "configured_event_pipeline",
       "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 2,
+      "available_link_count": 3,
       "backups": [
         {
           "name": "Backup-1",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": true,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_a25161210dce50a9cbb6ea5639fc9d9c",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -2284,6 +2340,42 @@
         }
       ],
       "channels": [
+        {
+          "id": "cruz-azul-vs-cd-toluca--fox-one",
+          "name": "FOX ONE",
+          "normalized_name": "fox-one",
+          "logo": "https://img.sofascore.com/api/v1/team/1947/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "cruz-azul-vs-cd-toluca--fox-one--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "cruz-azul-vs-cd-toluca--fox-one--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_e3ddf2e4b13f30800bbe6645",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_277f148b7deee6b33eeb0e32b0d3850f",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
         {
           "id": "cruz-azul-vs-cd-toluca--canal5",
           "name": "CANAL5",
@@ -2357,14 +2449,14 @@
           ]
         }
       ],
-      "channel_count": 2,
-      "default_channel_id": "cruz-azul-vs-cd-toluca--canal5",
+      "channel_count": 3,
+      "default_channel_id": "cruz-azul-vs-cd-toluca--fox-one",
       "channel_stats": {
-        "streams_in": 2,
+        "streams_in": 3,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 2,
-        "variants": 2,
+        "channels": 3,
+        "variants": 3,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
@@ -2401,23 +2493,24 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401931984)"
+        "ESPN espn-header=6' (STATUS_FIRST_HALF, event 401931984)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
         "espn-header": "401931984"
       },
+      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wcd2yi1781543370.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/y64wy91523913186.png",
-      "playback_id": "ctv_a25161210dce50a9cbb6ea5639fc9d9c",
+      "playback_id": "ctv_277f148b7deee6b33eeb0e32b0d3850f",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
