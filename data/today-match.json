@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-03T15:02:35.385303+00:00",
+  "updated_at": "2026-12-03T15:05:07.509037+00:00",
   "count": 13,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -398,7 +398,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 5,
+      "carried_forward_misses": 6,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-03T13:25:36.666769+00:00",
       "authority_near_misses": [
@@ -604,7 +604,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_cec984618050693ccb004868260eb49a",
       "protected_source": true,
       "requires_credentials": true,
@@ -615,14 +615,18 @@
         ],
         "drm": false
       },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 7,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-03T12:45:06.328833+00:00"
+      "carried_forward_misses": 8,
+      "carried_forward_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-03T12:45:06.328833+00:00",
+      "end_pending": true,
+      "end_pending_confirmations": 8,
+      "ended_seen_at": "2026-12-03T15:05:04.337501+00:00",
+      "lifecycle_end_basis": "estimate"
     },
     {
       "id": "phnom-penh-crown-vs-gangwon-fc",
@@ -725,34 +729,39 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=73' (STATUS_SECOND_HALF, event 401912732)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401912732)",
         "LiveScore livescore=FT (6, event 1873857)"
       ],
-      "authority_independent_count": 1,
+      "authority_independent_count": 2,
       "authority_event_ids": {
-        "espn-header": "401912732"
+        "espn-header": "401912732",
+        "livescore": "1873857"
       },
-      "authority_status": "LIVE",
+      "authority_status": "FINISHED",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/gn6rcc1693035778.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/c4igx71579729617.png",
       "playback_id": "ctv_de82c0bf1876f3dafb6348e603853eda",
-      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_reason": "an end signal is disputed by a trusted authority still calling this live",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "an end signal is disputed by a trusted authority still calling this live",
       "carried_forward_first_missed_at": "2026-12-03T14:25:08.809705+00:00",
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=73' (STATUS_SECOND_HALF, event 401912732); LiveScore livescore=FT (6, event 1873857)"
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-03T15:04:50.517064+00:00",
+      "authority_remove_after": "2026-12-03T15:24:50.517064+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "contradicted_end_confirmations": 1
     },
     {
       "id": "kitchee-sc-vs-kuching-city-fc",
@@ -820,13 +829,13 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "LIVE",
+      "authority_end_status": "FINISHED",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=72' (STATUS_SECOND_HALF, event 401912733)"
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401912733)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -837,10 +846,17 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "provider_poster_url": "https://r2.thesportsdb.com/images/media/event/thumb/joi0zg1787253580.jpg",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/grq9681583952832.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/49xztr1614887710.png"
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/49xztr1614887710.png",
+      "authority_finished_confirmations": 1,
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 1,
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-03T15:05:04.337501+00:00"
     },
     {
       "id": "italy-u17-vs-belgium-u17",
@@ -935,7 +951,7 @@
       "resolution_height": 720,
       "start_time": "2026-12-03T13:00:00+00:00",
       "start_at": "2026-12-03T13:00:00+00:00",
-      "end_time": "2026-12-03T15:44:52+00:00",
+      "end_time": "2026-12-03T16:04:50+00:00",
       "end_time_source": "assumed",
       "competition": "U17 World Championship",
       "fixture_id": "provider:italy-u17-vs-belgium-u17|u17 world championship|2026-12-03",
@@ -950,21 +966,32 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=44' (STATUS_FIRST_HALF, event 401937029)"
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401937029)",
+        "LiveScore livescore=FT (6, event 1924005)"
       ],
-      "authority_independent_count": 1,
+      "authority_independent_count": 2,
       "authority_event_ids": {
-        "espn-header": "401937029"
+        "espn-header": "401937029",
+        "livescore": "1924005"
       },
-      "authority_status": "LIVE",
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-03T15:04:50.517064+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-12-03T15:24:50.517064+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "lifecycle_state": "END_PENDING",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-03T15:04:50.517064+00:00",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/o7tny81731992143.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/7eymck1731986767.png",
       "playback_id": "ctv_a3bc78dfa3bd6605531250bcc3deffa3",
@@ -1018,7 +1045,7 @@
           "publish_allowed": true,
           "source_id": "sm-sports-data",
           "host": "live3979.zundrixmediapipeline.com",
-          "playback_id": "ctv_6066633f9886e77c0eb7d44bbddef93d"
+          "playback_id": "ctv_f4cafc92bc4613ad06e23cc291512658"
         }
       ],
       "channels": [
@@ -1129,23 +1156,24 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401937032)"
+        "ESPN espn-header=HT (STATUS_HALFTIME, event 401937032)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
         "espn-header": "401937032"
       },
+      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/gw7qqn1731987551.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ip4lfg1730997914.png",
-      "playback_id": "ctv_9821200f528343e346555ff7de96a8e8"
+      "playback_id": "ctv_65c90f74af5894a7f65bd13314380c01"
     },
     {
       "id": "al-shabab-vs-al-ettifaq",
@@ -1248,222 +1276,22 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401900440)"
+        "ESPN espn-header=14' (STATUS_FIRST_HALF, event 401900440)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
         "espn-header": "401900440"
       },
+      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_2581e15e78bc01e872521643a0ef6b89"
-    },
-    {
-      "id": "live-f3x3-africa-cup-2026-day-one",
-      "name": "LIVE F3X3 Africa Cup 2026 Day One",
-      "primary_stream_key": "202c19e362d10b4ead243eabb3e0e3d79a5acf6f0d74fddc1e41da2b4b004065",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f2f4009f-f8ed-43e6-9855-39e0e2ffed8e/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "srhady-primevideo-sports",
-      "metadata_only": false,
-      "available_link_count": 3,
-      "backups": [
-        {
-          "name": "Backup-1",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "dash-ott.bia-cf.live.pv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_89800de1966d6801059b41b36a6a9516",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "hls-ott.bia-cf.live.pv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_d8413854dcbaf90e09fad63e39b7120d",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        }
-      ],
-      "channels": [
-        {
-          "id": "live-f3x3-africa-cup-2026-day-one--prime-video",
-          "name": "Prime Video",
-          "normalized_name": "prime-video",
-          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f2f4009f-f8ed-43e6-9855-39e0e2ffed8e/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "srhady-primevideo-sports",
-          "source_ids": [
-            "srhady-primevideo-sports"
-          ],
-          "primary_stream_id": "live-f3x3-africa-cup-2026-day-one--prime-video--1",
-          "stream_count": 3,
-          "backup_count": 2,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "live-f3x3-africa-cup-2026-day-one--prime-video--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_bba228a6f45cef07a8d7fd96",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_4c7b61aa5290ba21209513f1a4d1dd90",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "live-f3x3-africa-cup-2026-day-one--prime-video--2",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_a42bda72b543e33e3998afcb",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_89800de1966d6801059b41b36a6a9516",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "live-f3x3-africa-cup-2026-day-one--prime-video--3",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_2b2bf2d770cbfcd141846bb1",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_d8413854dcbaf90e09fad63e39b7120d",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "live-f3x3-africa-cup-2026-day-one--prime-video",
-      "channel_stats": {
-        "streams_in": 3,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 3,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "srhady-primevideo-sports",
-          "source_name": "Prime Video Free Sports",
-          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
-        }
-      ],
-      "source_ids": [
-        "srhady-primevideo-sports"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-03T14:44:52+00:00",
-      "start_at": "2026-12-03T14:44:52+00:00",
-      "end_time": "2026-12-03T18:44:52+00:00",
-      "end_time_source": "assumed",
-      "fixture_id": "provider:f3x3-africa-cup-2026-day-one|2026-12-03",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
-      "time_verification": "provider_feed",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_4c7b61aa5290ba21209513f1a4d1dd90",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
+      "playback_id": "ctv_0578259b2e62809e74de3351f40c9197"
     },
     {
       "id": "al-taawoun-vs-abha",
@@ -1507,7 +1335,7 @@
           "publish_allowed": true,
           "source_id": "sm-sports-data",
           "host": "live3979.zundrixmediapipeline.com",
-          "playback_id": "ctv_47fbc6d9abf471f78ef087f9905705e1"
+          "playback_id": "ctv_5f1a35389cdd10a363d9ccd68a1b9cc2"
         }
       ],
       "channels": [
@@ -1607,9 +1435,9 @@
       "end_time_source": "sport",
       "competition": "Saudi Pro League",
       "fixture_id": "provider:al-taawoun-vs-abha|saudi pro league|2026-12-03",
-      "status": "STARTING_SOON",
+      "status": "LIVE_NOW",
       "original_status": "LIVE",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "schedule_verified": true,
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "source_start_time": "2026-12-03T14:45:00+00:00",
@@ -1618,26 +1446,22 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
-      "authority_end_confidence": "HIGH",
+      "authority_end_status": "LIVE",
+      "authority_end_confidence": "LOW",
       "authority_end_families": [
-        "ESPN",
-        "LiveScore"
+        "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401900864)",
-        "LiveScore livescore=NS (1, event 1845697)"
+        "ESPN espn-header=9' (STATUS_FIRST_HALF, event 401900864)"
       ],
-      "authority_independent_count": 2,
+      "authority_independent_count": 1,
       "authority_event_ids": {
-        "espn-header": "401900864",
-        "livescore": "1845697"
+        "espn-header": "401900864"
       },
-      "start_window_claimed": "LIVE_NOW",
-      "authority_start_conflict": "a source called this LIVE_NOW while ESPN/LiveScore and our own schedule both put kickoff 0 minute(s) away",
+      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_81f08b2717e45a39f9f3feb7f6abac92"
+      "playback_id": "ctv_d7ee2305ab9cc02aaecd0a598701b43a"
     },
     {
       "id": "brazil-u17-vs-morocco-u17",
@@ -1681,7 +1505,7 @@
           "publish_allowed": true,
           "source_id": "sm-sports-data",
           "host": "live3979.zundrixmediapipeline.com",
-          "playback_id": "ctv_10487599c7596c41046a70dde71a4ac0"
+          "playback_id": "ctv_65f0da1a73ffa8af8da4960b8b08b9ed"
         },
         {
           "name": "Backup-2",
@@ -1846,9 +1670,9 @@
       "end_time_source": "sport",
       "competition": "U17 World Championship",
       "fixture_id": "provider:brazil-u17-vs-morocco-u17|u17 world championship|2026-12-03",
-      "status": "STARTING_SOON",
+      "status": "LIVE_NOW",
       "original_status": "LIVE",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "schedule_verified": true,
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "source_start_time": "2026-12-03T15:00:00+00:00",
@@ -1858,27 +1682,223 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
       "authority_end_status": "UPCOMING",
-      "authority_end_confidence": "HIGH",
+      "authority_end_confidence": "LOW",
       "authority_end_families": [
-        "ESPN",
-        "LiveScore"
+        "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401937004)",
-        "LiveScore livescore=NS (1, event 1924008)"
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401937004)"
       ],
-      "authority_independent_count": 2,
+      "authority_independent_count": 1,
       "authority_event_ids": {
-        "espn-header": "401937004",
-        "livescore": "1924008"
+        "espn-header": "401937004"
       },
-      "start_window_claimed": "LIVE_NOW",
-      "authority_start_conflict": "a source called this LIVE_NOW while ESPN/LiveScore and our own schedule both put kickoff 15 minute(s) away",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/qnf0ju1730997990.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/x2jl9v1730998242.png",
-      "playback_id": "ctv_104ed76e7baf74cf361f37ea530d94cf"
+      "playback_id": "ctv_646669cf677b7a53b4032ad597ac4862"
+    },
+    {
+      "id": "live-f3x3-africa-cup-2026-day-one",
+      "name": "LIVE F3X3 Africa Cup 2026 Day One",
+      "primary_stream_key": "202c19e362d10b4ead243eabb3e0e3d79a5acf6f0d74fddc1e41da2b4b004065",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f2f4009f-f8ed-43e6-9855-39e0e2ffed8e/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "srhady-primevideo-sports",
+      "metadata_only": false,
+      "available_link_count": 3,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "hls-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_d8413854dcbaf90e09fad63e39b7120d",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_89800de1966d6801059b41b36a6a9516",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
+      "channels": [
+        {
+          "id": "live-f3x3-africa-cup-2026-day-one--prime-video",
+          "name": "Prime Video",
+          "normalized_name": "prime-video",
+          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f2f4009f-f8ed-43e6-9855-39e0e2ffed8e/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "srhady-primevideo-sports",
+          "source_ids": [
+            "srhady-primevideo-sports"
+          ],
+          "primary_stream_id": "live-f3x3-africa-cup-2026-day-one--prime-video--1",
+          "stream_count": 3,
+          "backup_count": 2,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "live-f3x3-africa-cup-2026-day-one--prime-video--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_bba228a6f45cef07a8d7fd96",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_4c7b61aa5290ba21209513f1a4d1dd90",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "live-f3x3-africa-cup-2026-day-one--prime-video--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_2b2bf2d770cbfcd141846bb1",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_d8413854dcbaf90e09fad63e39b7120d",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "live-f3x3-africa-cup-2026-day-one--prime-video--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_a42bda72b543e33e3998afcb",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_89800de1966d6801059b41b36a6a9516",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "live-f3x3-africa-cup-2026-day-one--prime-video",
+      "channel_stats": {
+        "streams_in": 3,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 3,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "srhady-primevideo-sports",
+          "source_name": "Prime Video Free Sports",
+          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
+        }
+      ],
+      "source_ids": [
+        "srhady-primevideo-sports"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-03T15:04:50+00:00",
+      "start_at": "2026-12-03T15:04:50+00:00",
+      "end_time": "2026-12-03T19:04:50+00:00",
+      "end_time_source": "assumed",
+      "fixture_id": "provider:f3x3-africa-cup-2026-day-one|2026-12-03",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "time_verification": "provider_feed",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_4c7b61aa5290ba21209513f1a4d1dd90",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
     },
     {
       "id": "al-jazira-vs-al-ain",
@@ -1955,11 +1975,18 @@
         "livescore": "1901374"
       },
       "event_type": "today_match",
-      "lifecycle_state": "UPCOMING",
+      "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/uknsoq1642708421.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/0w2bk51747334688.png",
       "allow_without_stream": true,
-      "routing_changed_from": "upcoming"
+      "routing_changed_from": "upcoming",
+      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_first_missed_at": "2026-12-03T15:05:04.337501+00:00"
     }
   ]
 }
