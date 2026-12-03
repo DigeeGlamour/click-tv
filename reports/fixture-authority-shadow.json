@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:24:41.381805+00:00",
+  "generated_at": "2026-12-03T11:44:51.164453+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -14,10 +14,11 @@
       "unknown_statuses": [
         "12|Int.",
         "132|Stumps - day 1",
-        "2|23'",
-        "3|64'",
-        "3|68'",
-        "3|69'"
+        "214|Bad light",
+        "2|43'",
+        "3|85'",
+        "3|88'",
+        "3|89'"
       ],
       "attempts": [
         {
@@ -110,49 +111,49 @@
   "authority_unavailable": [],
   "totals": {
     "today_match": 10,
-    "upcoming": 54,
-    "fixtures": 64,
+    "upcoming": 53,
+    "fixtures": 63,
     "verdicts": {
-      "CONFLICT": 3,
+      "PARTIAL_AUTHORITY": 3,
       "UNVERIFIED": 37,
-      "VERIFIED": 24
+      "VERIFIED": 23
     },
-    "verified": 24,
-    "partial_authority": 0,
+    "verified": 23,
+    "partial_authority": 3,
     "unverified": 37,
-    "conflict": 3,
+    "conflict": 0,
     "matched_by_authority": {
       "espn-header": {
         "matched": 25,
-        "unmatched": 39
+        "unmatched": 38
       },
       "livescore": {
-        "matched": 27,
+        "matched": 26,
         "unmatched": 37
       }
     },
     "matched_by_two_independent_authorities": 19,
     "authority_agreements": 16,
     "authority_disagreements": 0,
-    "card_status_conflicts": 3,
+    "card_status_conflicts": 0,
     "conflict_reason_counts": {
-      "card says LIVE, authority says UPCOMING": 3,
       "kickoff": 2
     },
     "identity_near_misses": 8,
     "independent_authority_count_distribution": {
       "0": 37,
-      "1": 8,
+      "1": 7,
       "2": 19
     },
     "unknown_authority_statuses": {
       "livescore": [
         "12|Int.",
         "132|Stumps - day 1",
-        "2|23'",
-        "3|64'",
-        "3|68'",
-        "3|69'"
+        "214|Bad light",
+        "2|43'",
+        "3|85'",
+        "3|88'",
+        "3|89'"
       ],
       "espn-header": []
     }
@@ -183,6 +184,14 @@
       "theirs": "republic of ireland u17"
     },
     {
+      "fixture": "Kitchee SC Vs Kuching City",
+      "authority": "livescore",
+      "authority_name": "Kitchee vs Kuching FA",
+      "agreed_side": "kitchee",
+      "ours": "kuching city",
+      "theirs": "kuching fa"
+    },
+    {
       "fixture": "Al Hilal Vs Diriyah",
       "authority": "espn-header",
       "authority_name": "Al Hilal vs Al Diriyah",
@@ -197,14 +206,6 @@
       "agreed_side": "al hilal",
       "ours": "diriyah",
       "theirs": "al diriyah"
-    },
-    {
-      "fixture": "Kitchee SC Vs Kuching City",
-      "authority": "livescore",
-      "authority_name": "Kitchee vs Kuching FA",
-      "agreed_side": "kitchee",
-      "ours": "kuching city",
-      "theirs": "kuching fa"
     },
     {
       "fixture": "San Pedro Vs Deportivo Mixco",
@@ -259,17 +260,17 @@
           "competition_id": "2466",
           "kickoff": "2026-12-03T10:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
+          "status_raw": "45'",
+          "status_code": "STATUS_FIRST_HALF",
+          "status": "LIVE",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Thu, December 3rd at 5:00 AM EST",
-          "espn_status_description": "Scheduled",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "45'",
+          "espn_status_description": "First Half",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:2466~e:401912736~c:401912736"
@@ -289,7 +290,7 @@
           "competition_id": "690",
           "kickoff": "2026-12-03T10:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "68'",
+          "status_raw": "88'",
           "status_code": "3",
           "status": "UNKNOWN",
           "sport": "football",
@@ -305,12 +306,10 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says UPCOMING"
-      ],
+      "conflict_reasons": [],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
+      "card_status_conflict": false,
+      "verdict": "PARTIAL_AUTHORITY",
       "tab": "today_match"
     },
     {
@@ -326,12 +325,15 @@
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "sm-sports-data"
+        "sm-sports-data",
+        "sm-fancode",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
+        "FanCode",
         "SM-Aggregate"
       ],
-      "independent_witness_count": 1,
+      "independent_witness_count": 2,
       "authorities": {
         "espn-header": {
           "result": "matched",
@@ -348,17 +350,17 @@
           "competition_id": "2466",
           "kickoff": "2026-12-03T10:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
+          "status_raw": "45'",
+          "status_code": "STATUS_FIRST_HALF",
+          "status": "LIVE",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Thu, December 3rd at 5:00 AM EST",
-          "espn_status_description": "Scheduled",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "45'",
+          "espn_status_description": "First Half",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:2466~e:401912737~c:401912737"
@@ -378,7 +380,7 @@
           "competition_id": "690",
           "kickoff": "2026-12-03T10:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "68'",
+          "status_raw": "88'",
           "status_code": "3",
           "status": "UNKNOWN",
           "sport": "football",
@@ -394,12 +396,10 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says UPCOMING"
-      ],
+      "conflict_reasons": [],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
+      "card_status_conflict": false,
+      "verdict": "PARTIAL_AUTHORITY",
       "tab": "today_match"
     },
     {
@@ -437,17 +437,17 @@
           "competition_id": "2466",
           "kickoff": "2026-12-03T10:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
+          "status_raw": "45'",
+          "status_code": "STATUS_FIRST_HALF",
+          "status": "LIVE",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Thu, December 3rd at 5:00 AM EST",
-          "espn_status_description": "Scheduled",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "45'",
+          "espn_status_description": "First Half",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:2466~e:401912735~c:401912735"
@@ -467,7 +467,7 @@
           "competition_id": "690",
           "kickoff": "2026-12-03T10:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "69'",
+          "status_raw": "89'",
           "status_code": "3",
           "status": "UNKNOWN",
           "sport": "football",
@@ -483,12 +483,10 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says UPCOMING"
-      ],
+      "conflict_reasons": [],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
+      "card_status_conflict": false,
+      "verdict": "PARTIAL_AUTHORITY",
       "tab": "today_match"
     },
     {
@@ -551,7 +549,7 @@
       "card_id": "live-f3x3-africa-cup-2026-day-one",
       "name": "LIVE F3X3 Africa Cup 2026 Day One",
       "competition": "",
-      "kickoff": "2026-12-03T11:24:41+00:00",
+      "kickoff": "2026-12-03T11:44:51+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -588,7 +586,7 @@
       "card_id": "perth-scorchers-women-vs-brisbane-heat-women",
       "name": "Perth Scorchers Women vs Brisbane Heat Women",
       "competition": "Womens Big Bash League 2026 - Challenger",
-      "kickoff": "2026-12-03T11:24:41+00:00",
+      "kickoff": "2026-12-03T11:44:51+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -619,18 +617,18 @@
           "competition": "Women's Big Bash League",
           "competition_id": "21284",
           "kickoff": "2026-12-03T08:10:00+00:00",
-          "kickoff_delta_minutes": -194.7,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
+          "kickoff_delta_minutes": -214.8,
+          "status_raw": "Live",
+          "status_code": "Live",
+          "status": "LIVE",
           "sport": "cricket",
           "round": "Challenger (D/N)",
           "format": "",
           "gender": "women",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "Live",
+          "espn_status_description": "Live",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-03T23:59:00Z",
           "authority_uid": "s:200~e:1543985~c:1543985"
@@ -649,9 +647,9 @@
           "competition": "Women's Big Bash League",
           "competition_id": "25707",
           "kickoff": "2026-12-03T08:10:00+00:00",
-          "kickoff_delta_minutes": -194.7,
-          "status_raw": "Play in progress",
-          "status_code": "33",
+          "kickoff_delta_minutes": -214.8,
+          "status_raw": "Between innings",
+          "status_code": "157",
           "status": "LIVE",
           "sport": "cricket",
           "round": "The Challenger",
@@ -667,8 +665,8 @@
       ],
       "near_miss_count": 2,
       "conflict_reasons": [
-        "kickoff: ours 2026-12-03T11:24, espn-header 2026-12-03T08:10 (-194.7 min)",
-        "kickoff: ours 2026-12-03T11:24, livescore 2026-12-03T08:10 (-194.7 min)"
+        "kickoff: ours 2026-12-03T11:44, espn-header 2026-12-03T08:10 (-214.8 min)",
+        "kickoff: ours 2026-12-03T11:44, livescore 2026-12-03T08:10 (-214.8 min)"
       ],
       "authority_agreement": "NONE",
       "card_status_conflict": false,
@@ -872,8 +870,8 @@
           "competition_id": "8043",
           "kickoff": "2026-12-03T00:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Live",
-          "status_code": "Live",
+          "status_raw": "Stumps",
+          "status_code": "Stumps",
           "status": "LIVE",
           "sport": "cricket",
           "round": "18th Match",
@@ -882,7 +880,7 @@
           "espn_state": "in",
           "espn_status": "in",
           "espn_status_detail": "Live",
-          "espn_status_description": "Live",
+          "espn_status_description": "Stumps",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-07T23:59:00Z",
           "authority_uid": "s:200~e:1544881~c:1544881"
@@ -1162,6 +1160,168 @@
       "near_miss_count": 0,
       "conflict_reasons": [],
       "authority_agreement": "SINGLE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:kitchee-sc-vs-kuching-city|afc champions league two|2026-12-03",
+      "card_id": "kitchee-sc-vs-kuching-city",
+      "name": "Kitchee SC Vs Kuching City",
+      "competition": "AFC Champions League Two",
+      "kickoff": "2026-12-03T12:15:00+00:00",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401912733",
+          "upstream_family": "ESPN",
+          "name": "Kitchee SC vs Kuching City",
+          "home": "Kitchee SC",
+          "away": "Kuching City",
+          "home_team_id": "17686",
+          "away_team_id": "21844",
+          "competition": "AFC Champions League Two",
+          "competition_id": "2466",
+          "kickoff": "2026-12-03T12:15:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Thu, December 3rd at 7:15 AM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:2466~e:401912733~c:401912733"
+        },
+        "livescore": {
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Kitchee vs Kuching FA",
+              "event_id": "1873856",
+              "agreed_side": "kitchee",
+              "ours": "kuching city",
+              "theirs": "kuching fa"
+            }
+          ]
+        }
+      },
+      "authority_upstreams": [
+        "ESPN"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:phnom-penh-crown-vs-gangwon-fc|afc champions league two|2026-12-03",
+      "card_id": "phnom-penh-crown-vs-gangwon-fc",
+      "name": "Phnom Penh Crown Vs Gangwon FC",
+      "competition": "AFC Champions League Two",
+      "kickoff": "2026-12-03T12:15:00+00:00",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401912732",
+          "upstream_family": "ESPN",
+          "name": "Phnom Penh Crown FC vs Gangwon FC",
+          "home": "Phnom Penh Crown FC",
+          "away": "Gangwon FC",
+          "home_team_id": "21432",
+          "away_team_id": "131373",
+          "competition": "AFC Champions League Two",
+          "competition_id": "2466",
+          "kickoff": "2026-12-03T12:15:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Thu, December 3rd at 7:15 AM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:2466~e:401912732~c:401912732"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1873857",
+          "upstream_family": "LiveScore",
+          "name": "Phnom Penh vs Gangwon FC",
+          "home": "Phnom Penh",
+          "away": "Gangwon FC",
+          "home_team_id": "206484",
+          "away_team_id": "8099",
+          "competition": "AFC Champions League Two: Group H",
+          "competition_id": "690",
+          "kickoff": "2026-12-03T12:15:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "6",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
       "card_status_conflict": false,
       "verdict": "VERIFIED",
       "tab": "upcoming"
@@ -2631,65 +2791,6 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:eyüpspor-vs-muş-spor-kulübü|t rkiye kupas|2026-12-03",
-      "card_id": "eyüpspor-vs-muş-spor-kulübü",
-      "name": "Eyüpspor Vs Muş Spor Kulübü",
-      "competition": "Türkiye Kupası",
-      "kickoff": "2026-12-03T12:30:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1915623",
-          "upstream_family": "LiveScore",
-          "name": "Eyupspor vs Mus Spor",
-          "home": "Eyupspor",
-          "away": "Mus Spor",
-          "home_team_id": "418",
-          "away_team_id": "225854",
-          "competition": "Turkiye Cup: Qualification",
-          "competition_id": "26603",
-          "kickoff": "2026-12-03T12:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "4",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "LiveScore"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "upcoming"
-    },
-    {
       "fixture_id": "provider:fulham-vs-tottenham-hotspur|premier league|2026-12-03",
       "card_id": "fulham-vs-tottenham-hotspur",
       "name": "Fulham Vs Tottenham Hotspur",
@@ -3015,81 +3116,6 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:kitchee-sc-vs-kuching-city|afc champions league two|2026-12-03",
-      "card_id": "kitchee-sc-vs-kuching-city",
-      "name": "Kitchee SC Vs Kuching City",
-      "competition": "AFC Champions League Two",
-      "kickoff": "2026-12-03T12:15:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401912733",
-          "upstream_family": "ESPN",
-          "name": "Kitchee SC vs Kuching City",
-          "home": "Kitchee SC",
-          "away": "Kuching City",
-          "home_team_id": "17686",
-          "away_team_id": "21844",
-          "competition": "AFC Champions League Two",
-          "competition_id": "2466",
-          "kickoff": "2026-12-03T12:15:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Thu, December 3rd at 7:15 AM EST",
-          "espn_status_description": "Scheduled",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:2466~e:401912733~c:401912733"
-        },
-        "livescore": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Kitchee vs Kuching FA",
-              "event_id": "1873856",
-              "agreed_side": "kitchee",
-              "ours": "kuching city",
-              "theirs": "kuching fa"
-            }
-          ]
-        }
-      },
-      "authority_upstreams": [
-        "ESPN"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "upcoming"
-    },
-    {
       "fixture_id": "provider:melbourne-renegades-vs-perth-scorchers|big bash league 2026 27 1st|2026-12-12",
       "card_id": "melbourne-renegades-vs-perth-scorchers",
       "name": "Melbourne Renegades vs Perth Scorchers",
@@ -3371,93 +3397,6 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:phnom-penh-crown-vs-gangwon-fc|afc champions league two|2026-12-03",
-      "card_id": "phnom-penh-crown-vs-gangwon-fc",
-      "name": "Phnom Penh Crown Vs Gangwon FC",
-      "competition": "AFC Champions League Two",
-      "kickoff": "2026-12-03T12:15:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401912732",
-          "upstream_family": "ESPN",
-          "name": "Phnom Penh Crown FC vs Gangwon FC",
-          "home": "Phnom Penh Crown FC",
-          "away": "Gangwon FC",
-          "home_team_id": "21432",
-          "away_team_id": "131373",
-          "competition": "AFC Champions League Two",
-          "competition_id": "2466",
-          "kickoff": "2026-12-03T12:15:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Thu, December 3rd at 7:15 AM EST",
-          "espn_status_description": "Scheduled",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:2466~e:401912732~c:401912732"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1873857",
-          "upstream_family": "LiveScore",
-          "name": "Phnom Penh vs Gangwon FC",
-          "home": "Phnom Penh",
-          "away": "Gangwon FC",
-          "home_team_id": "206484",
-          "away_team_id": "8099",
-          "competition": "AFC Champions League Two: Group H",
-          "competition_id": "690",
-          "kickoff": "2026-12-03T12:15:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "6",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "upcoming"
-    },
-    {
       "fixture_id": "provider:rubio-ñu-vs-cerro-porteño|primera divisi n|2026-12-03",
       "card_id": "rubio-ñu-vs-cerro-porteño",
       "name": "Rubio Ñu Vs Cerro Porteño",
@@ -3553,7 +3492,7 @@
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
+      "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
@@ -4062,6 +4001,93 @@
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED"
+    },
+    {
+      "fixture_id": "provider:lion-city-sailors-vs-tai-po-fc|afc champions league two 2026 27|2026-12-03",
+      "card_id": "lion-city-sailors-vs-tai-po-fc",
+      "name": "Lion City Sailors vs Tai Po FC",
+      "competition": "AFC Champions League Two 2026-27",
+      "kickoff": "2026-12-03T10:00:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "",
+      "card_status_normalized": "AWAITING_LINK",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-fancode",
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401912737",
+          "upstream_family": "ESPN",
+          "name": "Lion City Sailors FC vs Tai Po FC",
+          "home": "Lion City Sailors FC",
+          "away": "Tai Po FC",
+          "home_team_id": "8040",
+          "away_team_id": "131377",
+          "competition": "AFC Champions League Two",
+          "competition_id": "2466",
+          "kickoff": "2026-12-03T10:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "45'",
+          "status_code": "STATUS_FIRST_HALF",
+          "status": "LIVE",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "45'",
+          "espn_status_description": "First Half",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:2466~e:401912737~c:401912737"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1873904",
+          "upstream_family": "LiveScore",
+          "name": "Lion City Sailors FC vs Tai Po",
+          "home": "Lion City Sailors FC",
+          "away": "Tai Po",
+          "home_team_id": "10583",
+          "away_team_id": "4611",
+          "competition": "AFC Champions League Two: Group F",
+          "competition_id": "690",
+          "kickoff": "2026-12-03T10:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "88'",
+          "status_code": "3",
+          "status": "UNKNOWN",
+          "sport": "football",
+          "round": "6",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": false,
+      "verdict": "PARTIAL_AUTHORITY"
     }
   ]
 }
