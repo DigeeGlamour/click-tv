@@ -1,7 +1,7 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-03T01:41:57.016874+00:00",
-  "count": 15,
+  "updated_at": "2026-12-03T01:44:38.843056+00:00",
+  "count": 18,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
   "items": [
@@ -81,7 +81,7 @@
           "competition": "Sheffield Shield",
           "kickoff": "2026-12-02T23:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status": "UPCOMING"
+          "status": "LIVE"
         },
         {
           "authority": "livescore",
@@ -92,7 +92,7 @@
           "competition": "Sheffield Shield",
           "kickoff": "2026-12-02T23:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status": "LIVE"
+          "status": "UNKNOWN"
         }
       ],
       "allow_without_stream": true,
@@ -363,7 +363,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 4,
+      "carried_forward_misses": 5,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-03T00:24:46.162026+00:00"
     },
@@ -532,17 +532,22 @@
       "authority_event_ids": {
         "livescore": "1918462"
       },
-      "authority_finished_confirmations": 2,
+      "authority_finished_confirmations": 3,
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "playback_id": "ctv_0d97cdffac85e304f87fb3570c976c59",
-      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_reason": "an end signal is disputed by a trusted authority still calling this live",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "still live: authority_live",
-      "carried_forward_first_missed_at": "2026-12-03T01:24:35.222768+00:00"
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "an end signal is disputed by a trusted authority still calling this live",
+      "carried_forward_first_missed_at": "2026-12-03T01:24:35.222768+00:00",
+      "authority_finished_seen_at": "2026-12-03T01:44:21.342674+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-12-03T02:04:21.342674+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "contradicted_end_confirmations": 1
     },
     {
       "id": "mls-countdown",
@@ -664,7 +669,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 5,
+      "carried_forward_misses": 6,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-03T00:04:25.096017+00:00"
     },
@@ -788,9 +793,133 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 5,
+      "carried_forward_misses": 6,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-03T00:04:25.096017+00:00"
+    },
+    {
+      "id": "new-england-revolution-vs-philadelphia-union",
+      "name": "New England Revolution Vs Philadelphia Union",
+      "primary_stream_key": "03977fdcf67b2bb8c8fd9e4749f37d0d55375c1c555cf40207ce93c720f4d0b0",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/2511/image",
+      "category": "today_match",
+      "url": "https://chatgpt.hereisman.net/playlist/61711/load-playlist-multi?&.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "proxy_first",
+      "stream_type": "media",
+      "requires_headers": true,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "new-england-revolution-vs-philadelphia-union--mls-tv",
+          "name": "MLS TV",
+          "normalized_name": "mls-tv",
+          "logo": "https://img.sofascore.com/api/v1/team/2511/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "new-england-revolution-vs-philadelphia-union--mls-tv--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "new-england-revolution-vs-philadelphia-union--mls-tv--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_3d7d029a46a005e5ab7b5f52",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_66c7b29cc772aeec5a3e9da022c35942",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "media"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "new-england-revolution-vs-philadelphia-union--mls-tv",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "resolution": "HD",
+      "resolution_height": 720,
+      "start_time": "2026-12-03T00:00:00+00:00",
+      "start_at": "2026-12-03T00:00:00+00:00",
+      "end_time": "2026-12-03T02:44:21+00:00",
+      "end_time_source": "assumed",
+      "competition": "MLS",
+      "fixture_id": "provider:new-england-revolution-vs-philadelphia-union|mls|2026-12-03",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "source_start_time": "2026-12-03T00:00:00+00:00",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "league map",
+      "sport_class_evidence": "MLS",
+      "authority_end_status": "LIVE",
+      "authority_end_confidence": "LOW",
+      "authority_end_families": [
+        "ESPN"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=14' (STATUS_FIRST_HALF, event 401933719)"
+      ],
+      "authority_independent_count": 1,
+      "authority_event_ids": {
+        "espn-header": "401933719"
+      },
+      "authority_status": "LIVE",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/1ula2l1639493143.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/gyznyo1602103682.png",
+      "playback_id": "ctv_66c7b29cc772aeec5a3e9da022c35942"
     },
     {
       "id": "athletico-vs-são-paulo",
@@ -1841,21 +1970,387 @@
       }
     },
     {
-      "id": "cd-toluca-vs-cruz-azul",
-      "name": "CD Toluca Vs Cruz Azul",
+      "id": "cs-cartaginés-vs-ld-alajuelense",
+      "name": "CS Cartaginés Vs LD Alajuelense",
+      "primary_stream_key": "9bec3bc31132d2a00567cff13817cae6e3b5e3a9631e82689daf8f3c484f01df",
       "sport_type": "football",
       "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/1931/image",
+      "logo": "https://img.sofascore.com/api/v1/team/7044/image",
       "category": "today_match",
-      "verification_status": "metadata_only",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": true,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
       "publish_allowed": true,
       "source_pipeline": "today_match",
       "original_source_pipeline": "today_match",
       "content_kind": "event",
-      "routing_reason": "schedule_status_routing",
+      "routing_reason": "configured_event_pipeline",
       "source_id": "sm-sports-data",
-      "metadata_only": true,
-      "available_link_count": 0,
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "cs-cartagin-s-vs-ld-alajuelense--cbs-sports",
+          "name": "CBS SPORTS",
+          "normalized_name": "cbs-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/7044/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "cs-cartagin-s-vs-ld-alajuelense--cbs-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "cs-cartagin-s-vs-ld-alajuelense--cbs-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_4302ddc535a5db2c0f916d61",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_f8de50dc4103eb7921e2847a8f35906f",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "cs-cartagin-s-vs-ld-alajuelense--cbs-sports",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-03T01:00:00+00:00",
+      "start_at": "2026-12-03T01:00:00+00:00",
+      "end_time": "2026-12-03T03:30:00+00:00",
+      "end_time_source": "sport",
+      "competition": "CONCACAF Central American Cup",
+      "fixture_id": "provider:cs-cartaginés-vs-ld-alajuelense|concacaf central american cup|2026-12-03",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "source_start_time": "2026-12-03T01:00:00+00:00",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_f8de50dc4103eb7921e2847a8f35906f",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
+    },
+    {
+      "id": "atlético-nacional-vs-santa-fe",
+      "name": "Atlético Nacional Vs Santa Fe",
+      "primary_stream_key": "6ec1dbbda0a82b9cff81cd8bee28e82636665e2e9c3a6b449299bee010532dc9",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/6106/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "atl-tico-nacional-vs-santa-fe--fox-deportes",
+          "name": "FOX DEPORTES",
+          "normalized_name": "fox-deportes",
+          "logo": "https://img.sofascore.com/api/v1/team/6106/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "atl-tico-nacional-vs-santa-fe--fox-deportes--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "atl-tico-nacional-vs-santa-fe--fox-deportes--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_f735739a3a8dd38feba6b45a",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_8070a2ce5760068df10ed58b08afb7ee",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "atl-tico-nacional-vs-santa-fe--fox-deportes",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "HD",
+      "resolution_height": 720,
+      "start_time": "2026-12-03T01:30:00+00:00",
+      "start_at": "2026-12-03T01:30:00+00:00",
+      "end_time": "2026-12-03T04:00:00+00:00",
+      "end_time_source": "sport",
+      "competition": "Primera A",
+      "fixture_id": "provider:atlético-nacional-vs-santa-fe|primera a|2026-12-03",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "source_start_time": "2026-12-03T01:30:00+00:00",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "authority_end_status": "UPCOMING",
+      "authority_end_confidence": "LOW",
+      "authority_end_families": [
+        "ESPN"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401936042)"
+      ],
+      "authority_independent_count": 1,
+      "authority_event_ids": {
+        "espn-header": "401936042"
+      },
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_8070a2ce5760068df10ed58b08afb7ee",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
+    },
+    {
+      "id": "cruz-azul-vs-cd-toluca",
+      "name": "Cruz Azul Vs CD Toluca",
+      "primary_stream_key": "911718ecdfe9cedf3b4d0085e304760f68d9f8a2e0e5a3c085f334e1859920dd",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/1947/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": true,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 2,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": true,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_a25161210dce50a9cbb6ea5639fc9d9c",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
+      "channels": [
+        {
+          "id": "cruz-azul-vs-cd-toluca--tudn-mexico",
+          "name": "TUDN MEXICO",
+          "normalized_name": "tudn-mexico",
+          "logo": "https://img.sofascore.com/api/v1/team/1947/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "cruz-azul-vs-cd-toluca--tudn-mexico--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "cruz-azul-vs-cd-toluca--tudn-mexico--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_e864728f2380365e99136c6b",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_dc1591b229a21c0c9b17e5ed3378c8a1",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "cruz-azul-vs-cd-toluca--canal5",
+          "name": "CANAL5",
+          "normalized_name": "canal5",
+          "logo": "https://img.sofascore.com/api/v1/team/1947/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "cruz-azul-vs-cd-toluca--canal5--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "cruz-azul-vs-cd-toluca--canal5--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_81bd720e703859de3fd05603",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_a25161210dce50a9cbb6ea5639fc9d9c",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 2,
+      "default_channel_id": "cruz-azul-vs-cd-toluca--tudn-mexico",
       "channel_stats": {
         "streams_in": 2,
         "unresolved_channel_streams": 0,
@@ -1875,12 +2370,18 @@
       "source_ids": [
         "sm-sports-data"
       ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
       "start_time": "2026-12-03T02:00:00+00:00",
       "start_at": "2026-12-03T02:00:00+00:00",
       "end_time": "2026-12-03T04:30:00+00:00",
       "end_time_source": "sport",
       "competition": "Liga MX, Apertura",
-      "fixture_id": "provider:cd-toluca-vs-cruz-azul|liga mx apertura|2026-12-03",
+      "fixture_id": "provider:cruz-azul-vs-cd-toluca|liga mx apertura|2026-12-03",
       "status": "STARTING_SOON",
       "original_status": "LIVE",
       "schedule_status": "STARTING_SOON",
@@ -1907,14 +2408,20 @@
         "espn-header": "401931984",
         "livescore": "1923992"
       },
+      "start_window_claimed": "LIVE_NOW",
+      "authority_start_conflict": "a source called this LIVE_NOW while ESPN/LiveScore and our own schedule both put kickoff 15 minute(s) away",
       "event_type": "today_match",
-      "routing_changed_from": "today_match",
-      "url": "",
-      "link_held_until_window": true,
       "lifecycle_state": "LIVE",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/y64wy91523913186.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wcd2yi1781543370.png",
-      "allow_without_stream": true
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wcd2yi1781543370.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/y64wy91523913186.png",
+      "playback_id": "ctv_dc1591b229a21c0c9b17e5ed3378c8a1",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
     }
   ]
 }
