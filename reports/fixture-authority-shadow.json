@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:24:23.420192+00:00",
+  "generated_at": "2026-12-03T00:44:27.010603+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -10,15 +10,17 @@
       "state": "ok",
       "requests": 6,
       "requests_ok": 6,
-      "fixtures": 499,
+      "fixtures": 498,
       "unknown_statuses": [
-        "10|HT",
         "12|Int.",
-        "2|15'",
-        "3|57'",
-        "3|59'",
-        "3|62'",
-        "3|90+7'"
+        "2|10'",
+        "2|11'",
+        "2|14'",
+        "2|35'",
+        "3|65'",
+        "3|77'",
+        "3|79'",
+        "3|82'"
       ],
       "attempts": [
         {
@@ -49,7 +51,7 @@
           "sport": "football",
           "date": "2026-12-03",
           "result": "ok",
-          "fixtures": 120
+          "fixtures": 119
         },
         {
           "sport": "football",
@@ -110,49 +112,53 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 17,
-    "upcoming": 46,
-    "fixtures": 63,
+    "today_match": 16,
+    "upcoming": 45,
+    "fixtures": 61,
     "verdicts": {
-      "UNVERIFIED": 37,
-      "VERIFIED": 26
+      "UNVERIFIED": 36,
+      "CONFLICT": 7,
+      "VERIFIED": 18
     },
-    "verified": 26,
+    "verified": 18,
     "partial_authority": 0,
-    "unverified": 37,
-    "conflict": 0,
+    "unverified": 36,
+    "conflict": 7,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 34,
-        "matched": 29
+        "unmatched": 33,
+        "matched": 28
       },
       "livescore": {
-        "matched": 27,
-        "unmatched": 36
+        "matched": 26,
+        "unmatched": 35
       }
     },
-    "matched_by_two_independent_authorities": 21,
-    "authority_agreements": 21,
+    "matched_by_two_independent_authorities": 20,
+    "authority_agreements": 14,
     "authority_disagreements": 0,
-    "card_status_conflicts": 0,
+    "card_status_conflicts": 7,
     "conflict_reason_counts": {
+      "card says LIVE, authority says UPCOMING": 7,
       "kickoff": 4
     },
-    "identity_near_misses": 10,
+    "identity_near_misses": 8,
     "independent_authority_count_distribution": {
-      "0": 37,
+      "0": 36,
       "1": 5,
-      "2": 21
+      "2": 20
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "10|HT",
         "12|Int.",
-        "2|15'",
-        "3|57'",
-        "3|59'",
-        "3|62'",
-        "3|90+7'"
+        "2|10'",
+        "2|11'",
+        "2|14'",
+        "2|35'",
+        "3|65'",
+        "3|77'",
+        "3|79'",
+        "3|82'"
       ],
       "espn-header": []
     }
@@ -189,22 +195,6 @@
       "agreed_side": "fluminense",
       "ours": "red bull bragantino",
       "theirs": "rb bragantino"
-    },
-    {
-      "fixture": "FC Barcelona vs Atletico de Madrid",
-      "authority": "espn-header",
-      "authority_name": "Barcelona vs Atlético Madrid",
-      "agreed_side": "barcelona",
-      "ours": "atletico de madrid",
-      "theirs": "atletico madrid"
-    },
-    {
-      "fixture": "FC Barcelona vs Atletico de Madrid",
-      "authority": "livescore",
-      "authority_name": "Barcelona vs Atletico Madrid",
-      "agreed_side": "barcelona",
-      "ours": "atletico de madrid",
-      "theirs": "atletico madrid"
     },
     {
       "fixture": "Al Hilal SFC vs Diriyah",
@@ -287,7 +277,7 @@
           "competition_id": "24326",
           "kickoff": "2026-12-02T23:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "62'",
+          "status_raw": "82'",
           "status_code": "3",
           "status": "UNKNOWN",
           "sport": "football",
@@ -314,9 +304,9 @@
       "name": "Athletico Vs São Paulo",
       "competition": "Campeonato Brasileiro Série A",
       "kickoff": "2026-12-03T00:30:00+00:00",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
+      "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
@@ -373,11 +363,11 @@
           "competition_id": "155",
           "kickoff": "2026-12-03T00:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "10'",
+          "status_code": "2",
+          "status": "UNKNOWN",
           "sport": "football",
-          "round": "38",
+          "round": "Regular Season",
           "format": "",
           "gender": ""
         }
@@ -389,10 +379,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -456,9 +448,9 @@
       "name": "Cruzeiro Vs Internacional",
       "competition": "Campeonato Brasileiro Série A",
       "kickoff": "2026-12-03T00:30:00+00:00",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
+      "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
@@ -515,9 +507,9 @@
           "competition_id": "155",
           "kickoff": "2026-12-03T00:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "11'",
+          "status_code": "2",
+          "status": "UNKNOWN",
           "sport": "football",
           "round": "38",
           "format": "",
@@ -531,10 +523,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -543,9 +537,9 @@
       "name": "Grêmio Vs Mirassol",
       "competition": "Campeonato Brasileiro Série A",
       "kickoff": "2026-12-03T00:30:00+00:00",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
+      "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
@@ -602,9 +596,9 @@
           "competition_id": "155",
           "kickoff": "2026-12-03T00:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "11'",
+          "status_code": "2",
+          "status": "UNKNOWN",
           "sport": "football",
           "round": "38",
           "format": "",
@@ -618,10 +612,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -718,9 +714,9 @@
       "name": "Palmeiras Vs Coritiba",
       "competition": "Campeonato Brasileiro Série A",
       "kickoff": "2026-12-03T00:30:00+00:00",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
+      "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
@@ -777,9 +773,9 @@
           "competition_id": "155",
           "kickoff": "2026-12-03T00:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "11'",
+          "status_code": "2",
+          "status": "UNKNOWN",
           "sport": "football",
           "round": "38",
           "format": "",
@@ -793,10 +789,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -805,9 +803,9 @@
       "name": "Red Bull Bragantino Vs Fluminense",
       "competition": "Campeonato Brasileiro Série A",
       "kickoff": "2026-12-03T00:30:00+00:00",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
+      "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
@@ -868,10 +866,12 @@
       "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -880,9 +880,9 @@
       "name": "Remo Vs Corinthians",
       "competition": "Campeonato Brasileiro Série A",
       "kickoff": "2026-12-03T00:30:00+00:00",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
+      "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
@@ -939,11 +939,11 @@
           "competition_id": "155",
           "kickoff": "2026-12-03T00:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "11'",
+          "status_code": "2",
+          "status": "UNKNOWN",
           "sport": "football",
-          "round": "38",
+          "round": "Regular Season",
           "format": "",
           "gender": ""
         }
@@ -955,10 +955,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -967,9 +969,9 @@
       "name": "Santos Vs Botafogo",
       "competition": "Campeonato Brasileiro Série A",
       "kickoff": "2026-12-03T00:30:00+00:00",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
+      "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
@@ -1026,9 +1028,9 @@
           "competition_id": "155",
           "kickoff": "2026-12-03T00:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "11'",
+          "status_code": "2",
+          "status": "UNKNOWN",
           "sport": "football",
           "round": "38",
           "format": "",
@@ -1042,10 +1044,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -1426,62 +1430,6 @@
         "kickoff: ours 2026-12-02T18:44, espn-header 2026-12-02T14:30 (-254.7 min)",
         "kickoff: ours 2026-12-02T18:44, livescore 2026-12-02T14:30 (-254.7 min)"
       ],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:fc-barcelona-vs-atletico-de-madrid|laliga 2026 27|2026-12-02",
-      "card_id": "fc-barcelona-vs-atletico-de-madrid",
-      "name": "FC Barcelona vs Atletico de Madrid",
-      "competition": "LALIGA 2026-27",
-      "kickoff": "2026-12-02T20:30:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "AWAITING_LINK",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-fancode",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Barcelona vs Atlético Madrid",
-              "event_id": "401882700",
-              "agreed_side": "barcelona",
-              "ours": "atletico de madrid",
-              "theirs": "atletico madrid"
-            }
-          ]
-        },
-        "livescore": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Barcelona vs Atletico Madrid",
-              "event_id": "1810862",
-              "agreed_side": "barcelona",
-              "ours": "atletico de madrid",
-              "theirs": "atletico madrid"
-            }
-          ]
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
@@ -1962,93 +1910,6 @@
           "status": "UPCOMING",
           "sport": "football",
           "round": "14",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "upcoming"
-    },
-    {
-      "fixture_id": "provider:atlético-nacional-vs-santa-fe|primera a|2026-12-03",
-      "card_id": "atlético-nacional-vs-santa-fe",
-      "name": "Atlético Nacional Vs Santa Fe",
-      "competition": "Primera A",
-      "kickoff": "2026-12-03T01:30:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401936042",
-          "upstream_family": "ESPN",
-          "name": "Atlético Nacional vs Independiente Santa Fe",
-          "home": "Atlético Nacional",
-          "away": "Independiente Santa Fe",
-          "home_team_id": "5264",
-          "away_team_id": "5488",
-          "competition": "Colombian Primera A",
-          "competition_id": "650",
-          "kickoff": "2026-12-03T01:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Wed, December 2nd at 8:30 PM EST",
-          "espn_status_description": "Scheduled",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:650~e:401936042~c:401936042"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1920952",
-          "upstream_family": "LiveScore",
-          "name": "Atletico Nacional vs Santa Fe",
-          "home": "Atletico Nacional",
-          "away": "Santa Fe",
-          "home_team_id": "6561",
-          "away_team_id": "8330",
-          "competition": "Primera A: Clausura: Play-off: Group A",
-          "competition_id": "667",
-          "kickoff": "2026-12-03T01:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "4",
           "format": "",
           "gender": ""
         }
@@ -4202,6 +4063,61 @@
         },
         "livescore": {
           "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "fixture_id": "provider:fc-barcelona-vs-atletico-de-madrid|laliga 2026 27|2026-12-02",
+      "card_id": "fc-barcelona-vs-atletico-de-madrid",
+      "name": "FC Barcelona vs Atletico de Madrid",
+      "competition": "LALIGA 2026-27",
+      "kickoff": "2026-12-02T20:30:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "AWAITING_LINK",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-fancode",
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Barcelona vs Atlético Madrid",
+              "event_id": "401882700",
+              "agreed_side": "barcelona",
+              "ours": "atletico de madrid",
+              "theirs": "atletico madrid"
+            }
+          ]
+        },
+        "livescore": {
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Barcelona vs Atletico Madrid",
+              "event_id": "1810862",
+              "agreed_side": "barcelona",
+              "ours": "atletico de madrid",
+              "theirs": "atletico madrid"
+            }
+          ]
         }
       },
       "authority_upstreams": [],
