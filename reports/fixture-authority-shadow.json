@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:04:33.273069+00:00",
+  "generated_at": "2026-12-03T04:24:24.468622+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -13,7 +13,7 @@
       "fixtures": 494,
       "unknown_statuses": [
         "12|Int.",
-        "2|45+5'"
+        "3|49'"
       ],
       "attempts": [
         {
@@ -110,13 +110,13 @@
     "fixtures": 61,
     "verdicts": {
       "UNVERIFIED": 35,
-      "CONFLICT": 3,
-      "VERIFIED": 23
+      "CONFLICT": 4,
+      "VERIFIED": 22
     },
-    "verified": 23,
+    "verified": 22,
     "partial_authority": 0,
     "unverified": 35,
-    "conflict": 3,
+    "conflict": 4,
     "matched_by_authority": {
       "espn-header": {
         "unmatched": 36,
@@ -128,12 +128,12 @@
       }
     },
     "matched_by_two_independent_authorities": 18,
-    "authority_agreements": 16,
-    "authority_disagreements": 2,
-    "card_status_conflicts": 1,
+    "authority_agreements": 17,
+    "authority_disagreements": 1,
+    "card_status_conflicts": 3,
     "conflict_reason_counts": {
-      "authorities disagree": 2,
-      "card says LIVE, authority says FINISHED": 1
+      "authorities disagree": 1,
+      "card says LIVE, authority says FINISHED": 3
     },
     "identity_near_misses": 13,
     "independent_authority_count_distribution": {
@@ -144,7 +144,7 @@
     "unknown_authority_statuses": {
       "livescore": [
         "12|Int.",
-        "2|45+5'"
+        "3|49'"
       ],
       "espn-header": []
     }
@@ -346,8 +346,8 @@
           "competition_id": "760",
           "kickoff": "2026-12-03T02:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "20'",
-          "status_code": "STATUS_FIRST_HALF",
+          "status_raw": "83'",
+          "status_code": "STATUS_IN_PROGRESS",
           "status": "LIVE",
           "sport": "football",
           "round": "",
@@ -355,8 +355,8 @@
           "gender": "",
           "espn_state": "in",
           "espn_status": "in",
-          "espn_status_detail": "20'",
-          "espn_status_description": "First Half",
+          "espn_status_detail": "83'",
+          "espn_status_description": "In Progress",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:760~e:401931984~c:401931984"
@@ -522,18 +522,18 @@
           "competition_id": "630",
           "kickoff": "2026-12-03T00:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "84'",
-          "status_code": "STATUS_SECOND_HALF",
-          "status": "LIVE",
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "84'",
-          "espn_status_description": "Second Half",
-          "espn_completed": false,
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:630~e:401841344~c:401841344"
         },
@@ -556,10 +556,12 @@
       "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
+      "conflict_reasons": [
+        "card says LIVE, authority says FINISHED"
+      ],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -705,13 +707,102 @@
       "tab": "today_match"
     },
     {
+      "fixture_id": "provider:atlético-nacional-vs-santa-fe|primera a|2026-12-03",
+      "card_id": "atlético-nacional-vs-santa-fe",
+      "name": "Atlético Nacional Vs Santa Fe",
+      "competition": "Primera A",
+      "kickoff": "2026-12-03T01:30:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401936042",
+          "upstream_family": "ESPN",
+          "name": "Atlético Nacional vs Independiente Santa Fe",
+          "home": "Atlético Nacional",
+          "away": "Independiente Santa Fe",
+          "home_team_id": "5264",
+          "away_team_id": "5488",
+          "competition": "Colombian Primera A",
+          "competition_id": "650",
+          "kickoff": "2026-12-03T01:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:650~e:401936042~c:401936042"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1920952",
+          "upstream_family": "LiveScore",
+          "name": "Atletico Nacional vs Santa Fe",
+          "home": "Atletico Nacional",
+          "away": "Santa Fe",
+          "home_team_id": "6561",
+          "away_team_id": "8330",
+          "competition": "Primera A: Clausura: Play-off: Group A",
+          "competition_id": "667",
+          "kickoff": "2026-12-03T01:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "4",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
+        "card says LIVE, authority says FINISHED"
+      ],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
+      "tab": "today_match"
+    },
+    {
       "fixture_id": "provider:st-louis-city-vs-los-angeles-fc|mls|2026-12-03",
       "card_id": "st-louis-city-vs-los-angeles-fc",
       "name": "St Louis City Vs Los Angeles FC",
       "competition": "MLS",
       "kickoff": "2026-12-03T01:30:00+00:00",
       "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
@@ -771,95 +862,6 @@
       ],
       "authority_agreement": "SINGLE",
       "card_status_conflict": true,
-      "verdict": "CONFLICT",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:atlético-nacional-vs-santa-fe|primera a|2026-12-03",
-      "card_id": "atlético-nacional-vs-santa-fe",
-      "name": "Atlético Nacional Vs Santa Fe",
-      "competition": "Primera A",
-      "kickoff": "2026-12-03T01:30:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401936042",
-          "upstream_family": "ESPN",
-          "name": "Atlético Nacional vs Independiente Santa Fe",
-          "home": "Atlético Nacional",
-          "away": "Independiente Santa Fe",
-          "home_team_id": "5264",
-          "away_team_id": "5488",
-          "competition": "Colombian Primera A",
-          "competition_id": "650",
-          "kickoff": "2026-12-03T01:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "HT",
-          "status_code": "STATUS_HALFTIME",
-          "status": "LIVE",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "HT",
-          "espn_status_description": "Halftime",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:650~e:401936042~c:401936042"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1920952",
-          "upstream_family": "LiveScore",
-          "name": "Atletico Nacional vs Santa Fe",
-          "home": "Atletico Nacional",
-          "away": "Santa Fe",
-          "home_team_id": "6561",
-          "away_team_id": "8330",
-          "competition": "Primera A: Clausura: Play-off: Group A",
-          "competition_id": "667",
-          "kickoff": "2026-12-03T01:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "4",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
-      ],
-      "authority_agreement": "DISAGREE",
-      "card_status_conflict": false,
       "verdict": "CONFLICT",
       "tab": "today_match"
     },
@@ -3946,18 +3948,18 @@
           "competition_id": "630",
           "kickoff": "2026-12-03T00:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "84'",
-          "status_code": "STATUS_SECOND_HALF",
-          "status": "LIVE",
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "84'",
-          "espn_status_description": "Second Half",
-          "espn_completed": false,
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:630~e:401841338~c:401841338"
         },
@@ -3993,10 +3995,10 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
-        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
+        "card says LIVE, authority says FINISHED"
       ],
-      "authority_agreement": "DISAGREE",
-      "card_status_conflict": false,
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
       "verdict": "CONFLICT"
     },
     {
@@ -4034,18 +4036,18 @@
           "competition_id": "630",
           "kickoff": "2026-12-03T00:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "83'",
-          "status_code": "STATUS_SECOND_HALF",
-          "status": "LIVE",
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "83'",
-          "espn_status_description": "Second Half",
-          "espn_completed": false,
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:630~e:401841347~c:401841347"
         },
@@ -4081,10 +4083,10 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
-        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
+        "card says LIVE, authority says FINISHED"
       ],
-      "authority_agreement": "DISAGREE",
-      "card_status_conflict": false,
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
       "verdict": "CONFLICT"
     },
     {
@@ -4122,18 +4124,18 @@
           "competition_id": "630",
           "kickoff": "2026-12-03T00:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "84'",
-          "status_code": "STATUS_SECOND_HALF",
-          "status": "LIVE",
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "84'",
-          "espn_status_description": "Second Half",
-          "espn_completed": false,
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:630~e:401841343~c:401841343"
         },
@@ -4169,10 +4171,10 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
-        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
+        "card says LIVE, authority says FINISHED"
       ],
-      "authority_agreement": "DISAGREE",
-      "card_status_conflict": false,
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
       "verdict": "CONFLICT"
     },
     {
@@ -4210,18 +4212,18 @@
           "competition_id": "630",
           "kickoff": "2026-12-03T00:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "84'",
-          "status_code": "STATUS_SECOND_HALF",
-          "status": "LIVE",
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "84'",
-          "espn_status_description": "Second Half",
-          "espn_completed": false,
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:630~e:401841345~c:401841345"
         },
@@ -4257,10 +4259,10 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
-        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
+        "card says LIVE, authority says FINISHED"
       ],
-      "authority_agreement": "DISAGREE",
-      "card_status_conflict": false,
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
       "verdict": "CONFLICT"
     },
     {
@@ -4298,18 +4300,18 @@
           "competition_id": "630",
           "kickoff": "2026-12-03T00:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "84'",
-          "status_code": "STATUS_SECOND_HALF",
-          "status": "LIVE",
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "84'",
-          "espn_status_description": "Second Half",
-          "espn_completed": false,
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:630~e:401841346~c:401841346"
         },
@@ -4345,83 +4347,11 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
-        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
+        "card says LIVE, authority says FINISHED"
       ],
-      "authority_agreement": "DISAGREE",
-      "card_status_conflict": false,
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
       "verdict": "CONFLICT"
-    },
-    {
-      "fixture_id": "provider:mls-countdown|2026-12-02",
-      "card_id": "mls-countdown",
-      "name": "MLS Countdown",
-      "competition": "",
-      "kickoff": "2026-12-02T23:44:21+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
-      "provider_identity": "",
-      "source_ids": [
-        "srhady-primevideo-sports"
-      ],
-      "upstream_families": [
-        "PrimeVideo"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED"
-    },
-    {
-      "fixture_id": "provider:mls-la-previa|2026-12-02",
-      "card_id": "mls-la-previa",
-      "name": "MLS La Previa⁩",
-      "competition": "",
-      "kickoff": "2026-12-02T23:44:21+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
-      "provider_identity": "",
-      "source_ids": [
-        "srhady-primevideo-sports"
-      ],
-      "upstream_families": [
-        "PrimeVideo"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED"
     }
   ]
 }
