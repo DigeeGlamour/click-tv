@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T13:05:22.840557+00:00",
-  "today_match_count": 10,
+  "generated_at": "2026-12-03T13:25:50.112283+00:00",
+  "today_match_count": 9,
   "upcoming_count": 52,
   "today_missing_logo": [
     "IAS Invincibles vs Muscat Thunderers"
@@ -81,15 +81,6 @@
       "status": "FINISHED",
       "reason": "provider_dead_status",
       "start_time": "2026-12-02T08:15:00+00:00"
-    },
-    {
-      "name": "Machida Zelvia Vs Tampines Rovers",
-      "competition": "AFC Champions League Two",
-      "sport": "football",
-      "source_id": "sm-sports-data",
-      "status": "ENDED",
-      "reason": "provider_dead_status",
-      "start_time": "2026-12-03T10:00:00+00:00"
     },
     {
       "name": "Sri Lanka A Vs Pakistan A",
@@ -219,6 +210,15 @@
     },
     {
       "name": "Lion City Sailors Vs Tai Po",
+      "competition": "AFC Champions League Two",
+      "sport": "football",
+      "source_id": "sm-sports-data",
+      "status": "ENDED",
+      "reason": "provider_dead_status",
+      "start_time": "2026-12-03T10:00:00+00:00"
+    },
+    {
+      "name": "Machida Zelvia Vs Tampines Rovers",
       "competition": "AFC Champions League Two",
       "sport": "football",
       "source_id": "sm-sports-data",
@@ -611,7 +611,7 @@
   "direct_channel_unusable": 0,
   "provider_rejected_fixtures_truncated": 63,
   "streams_attached": 0,
-  "fixtures_with_stream": 7,
+  "fixtures_with_stream": 5,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
@@ -1105,16 +1105,17 @@
   "authority_status": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 0,
-    "recorded": 22,
+    "live": 2,
+    "recorded": 20,
     "conflict": 0,
-    "unmatched": 37,
+    "unmatched": 36,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "UPCOMING": 22
+      "LIVE": 2,
+      "UPCOMING": 20
     },
     "by_confidence": {
       "LOW": 8,
@@ -1124,40 +1125,51 @@
     "conflicts": []
   },
   "authority_status_carried": {
-    "applied": 0,
+    "applied": 1,
     "pending_confirmation": 0,
-    "live": 0,
-    "recorded": 2,
-    "conflict": 2,
+    "live": 2,
+    "recorded": 1,
+    "conflict": 0,
     "unmatched": 6,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "UPCOMING": 2
+      "FINISHED": 1,
+      "LIVE": 2,
+      "UPCOMING": 1
     },
     "by_confidence": {
-      "CONFLICT": 2,
-      "LOW": 2
+      "HIGH": 1,
+      "LOW": 3
     },
-    "applied_fixtures": [],
-    "conflicts": [
+    "applied_fixtures": [
       {
         "name": "Adelaide United Vs BG Pathum United",
-        "reason": "independent authorities disagree: ESPN espn-header=88' (STATUS_SECOND_HALF, event 401912736); LiveScore livescore=FT (6, event 1873906)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "fixture_id": "provider:adelaide-united-vs-bg-pathum-united|afc champions league two|2026-12-03",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
-        ]
-      },
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401912736)",
+          "LiveScore livescore=FT (6, event 1873906)"
+        ],
+        "authority_finished_seen_at": "2026-12-03T12:24:47.227642+00:00",
+        "remove_after": "2026-12-03T12:44:47.227642+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "END_PENDING"
+      }
+    ],
+    "conflicts": [
       {
-        "name": "Machida Zelvia Vs Tampines Rovers",
-        "reason": "independent authorities disagree: ESPN espn-header=89' (STATUS_SECOND_HALF, event 401912735); LiveScore livescore=FT (6, event 1873882)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "name": "Adelaide United Vs BG Pathum United",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1166,22 +1178,22 @@
     ]
   },
   "fixture_status_api": {
-    "asked": 2,
+    "asked": 4,
     "finished": 1,
     "unplayable": 0,
-    "cache_hits": 1,
-    "no_verdict": 2
+    "cache_hits": 0,
+    "no_verdict": 3
   },
   "live_protection": {
     "carried_forward": 4,
     "released_ended": 1,
     "released_ended_ids": [
-      "machida-zelvia-vs-tampines-rovers"
+      "adelaide-united-vs-bg-pathum-united"
     ],
     "retired_terminal": [
       {
-        "id": "machida-zelvia-vs-tampines-rovers",
-        "name": "Machida Zelvia Vs Tampines Rovers",
+        "id": "adelaide-united-vs-bg-pathum-united",
+        "name": "Adelaide United Vs BG Pathum United",
         "provenance": "authority_finished",
         "reason": "authoritative finished status"
       }
@@ -1191,15 +1203,14 @@
     "released_stale": 0,
     "released_unscheduled_expired": 0,
     "released_exhausted": 0,
-    "probe_alive": 2,
+    "probe_alive": 3,
     "probe_dead": 1,
     "probe_inconclusive": 0,
-    "end_pending": 1,
+    "end_pending": 0,
     "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
-      "LIVE": 3,
-      "END_PENDING": 1,
+      "LIVE": 4,
       "ENDED": 1
     },
     "reconciled_into_canonical": 0,
@@ -1208,7 +1219,7 @@
   },
   "event_archive": {
     "added": 1,
-    "total": 2261,
+    "total": 2262,
     "refused": 0,
     "refused_names": [],
     "absence_only": 0,
@@ -1249,15 +1260,15 @@
     "unmatched": 0
   },
   "sports_poster_enrichment": {
-    "attempted": 56,
+    "attempted": 55,
     "poster_filled": 1,
-    "badge_filled": 42,
+    "badge_filled": 40,
     "badge_used_as_logo": 0,
-    "cache_hits": 21,
+    "cache_hits": 22,
     "cached_entries": 2076,
     "provider": {
-      "requests": 10,
-      "hits": 8,
+      "requests": 8,
+      "hits": 6,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
@@ -1284,14 +1295,14 @@
   "sport_filter": {
     "at_merge": {
       "total": 65,
-      "published": 59,
+      "published": 58,
       "rejected": 3,
-      "quarantined": 3,
+      "quarantined": 4,
       "states": {
         "confirmed_football": 28,
-        "confirmed_cricket": 31,
-        "confirmed_other": 3,
-        "unknown": 3
+        "confirmed_cricket": 30,
+        "unknown": 4,
+        "confirmed_other": 3
       },
       "by_source": {
         "sm-sports-data": {
@@ -1304,19 +1315,27 @@
         },
         "srhady-primevideo-sports": {
           "total": 2,
-          "cricket": 1,
+          "cricket": 0,
           "football": 1,
-          "quarantined": 0,
+          "quarantined": 1,
           "rejected": 0,
-          "published": 2
+          "published": 1
         },
         "srhady-willow-event": {
-          "total": 15,
-          "cricket": 15,
+          "total": 14,
+          "cricket": 14,
           "football": 0,
           "quarantined": 0,
           "rejected": 0,
-          "published": 15
+          "published": 14
+        },
+        "drmlive-fancode-mirror": {
+          "total": 21,
+          "cricket": 13,
+          "football": 7,
+          "quarantined": 0,
+          "rejected": 1,
+          "published": 20
         },
         "sm-fancode": {
           "total": 18,
@@ -1327,14 +1346,6 @@
           "published": 17
         },
         "sportlive-fancode-backup": {
-          "total": 20,
-          "cricket": 12,
-          "football": 7,
-          "quarantined": 0,
-          "rejected": 1,
-          "published": 19
-        },
-        "drmlive-fancode-mirror": {
           "total": 20,
           "cricket": 12,
           "football": 7,
@@ -1379,6 +1390,13 @@
       ],
       "quarantined_events": [
         {
+          "name": "Conah Walker vs Alexis Rocha",
+          "source": "srhady-primevideo-sports",
+          "competition": "",
+          "sport_type": "other",
+          "reason": "fixture lookup: no provider answered"
+        },
+        {
           "name": "ARAS Vs FLORES",
           "source": "sm-sports-data",
           "competition": "OKTAGON 99",
@@ -1403,22 +1421,22 @@
       "leaks": []
     },
     "today_match": {
-      "total": 10,
-      "published": 10,
+      "total": 9,
+      "published": 9,
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_football": 7,
+        "confirmed_football": 6,
         "confirmed_cricket": 3
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 7,
+          "total": 6,
           "cricket": 1,
-          "football": 6,
+          "football": 5,
           "quarantined": 0,
           "rejected": 0,
-          "published": 7
+          "published": 6
         },
         "srhady-primevideo-sports": {
           "total": 2,
@@ -1483,6 +1501,14 @@
           "rejected": 0,
           "published": 14
         },
+        "drmlive-fancode-mirror": {
+          "total": 20,
+          "cricket": 13,
+          "football": 7,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 20
+        },
         "sm-fancode": {
           "total": 16,
           "cricket": 11,
@@ -1492,14 +1518,6 @@
           "published": 16
         },
         "sportlive-fancode-backup": {
-          "total": 19,
-          "cricket": 12,
-          "football": 7,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 19
-        },
-        "drmlive-fancode-mirror": {
           "total": 19,
           "cricket": 12,
           "football": 7,
@@ -1537,14 +1555,14 @@
   },
   "sport_pipeline": {
     "raw_events": 508,
-    "cricket_kept": 31,
+    "cricket_kept": 30,
     "football_kept": 28,
     "other_discarded": 146,
-    "unresolved": 3,
-    "today_final": 10,
+    "unresolved": 4,
+    "today_final": 9,
     "upcoming_final": 52,
     "published_states": {
-      "confirmed_football": 31,
+      "confirmed_football": 30,
       "confirmed_cricket": 31
     },
     "other_sport_leak": 0,
@@ -1571,53 +1589,53 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 1,
+      "provider_or_authority": 0,
       "estimate": 0,
       "none": 9
     }
   },
   "fixture_stream_health": {
-    "fixtures": 76,
-    "published_fixtures": 62,
+    "fixtures": 75,
+    "published_fixtures": 61,
     "fixtures_with_verified_stream": 16,
-    "fixtures_with_zero_verified": 60,
+    "fixtures_with_zero_verified": 59,
     "published_without_stream": 54,
     "fallback_available": 3,
-    "targeted_fixtures": 8,
-    "targeted_attempts": 23,
-    "fixtures_with_a_first_link_time": 6,
-    "candidate_routes": 86,
-    "verified_routes": 44,
-    "failed_routes": 42,
-    "fixtures_touched_by_a_route_failure": 24,
+    "targeted_fixtures": 7,
+    "targeted_attempts": 22,
+    "fixtures_with_a_first_link_time": 5,
+    "candidate_routes": 82,
+    "verified_routes": 42,
+    "failed_routes": 40,
+    "fixtures_touched_by_a_route_failure": 23,
     "fixtures_left_with_nothing": 9,
     "distinct_failure_codes": 6,
-    "unrecognised_candidate_groups": 72,
-    "unrecognised_failed_routes": 192
+    "unrecognised_candidate_groups": 73,
+    "unrecognised_failed_routes": 194
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
-    "fixtures": 62,
-    "verified": 19,
-    "partial_authority": 1,
+    "fixtures": 61,
+    "verified": 20,
+    "partial_authority": 2,
     "unverified": 38,
-    "conflict": 4,
-    "matched_by_two_independent_authorities": 17,
+    "conflict": 1,
+    "matched_by_two_independent_authorities": 16,
     "authority_agreements": 14,
-    "authority_disagreements": 1,
-    "card_status_conflicts": 3,
+    "authority_disagreements": 0,
+    "card_status_conflicts": 1,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
     "not_published": 2
   },
   "stream_health": {
     "sources_in_outage": [],
-    "published_fixtures": 62,
-    "fixtures_with_stream": 7,
-    "fixtures_playable_via_catalogue": 1,
-    "fixtures_with_fresh_stream": 5,
-    "fixtures_with_carried_stream": 2,
-    "today_with_stream": 7,
+    "published_fixtures": 61,
+    "fixtures_with_stream": 5,
+    "fixtures_playable_via_catalogue": 2,
+    "fixtures_with_fresh_stream": 4,
+    "fixtures_with_carried_stream": 1,
+    "today_with_stream": 5,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
     "state": "ok",
