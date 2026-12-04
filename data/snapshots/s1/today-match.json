@@ -1,8 +1,8 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-04T15:22:40.951766+00:00",
-  "count": 11,
-  "filtered_stale": 0,
+  "updated_at": "2026-12-04T15:46:02.657068+00:00",
+  "count": 12,
+  "filtered_stale": 1,
   "filtered_unplayable": 0,
   "items": [
     {
@@ -69,7 +69,14 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING"
+      "lifecycle_state": "LIVE",
+      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_first_missed_at": "2026-12-04T15:45:56.231956+00:00"
     },
     {
       "id": "south-africa-vs-bangladesh",
@@ -765,14 +772,14 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "LIVE",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (Scheduled, event 1525665)",
+        "ESPN espn-header=Match delayed by rain (Match delayed by rain, event 1525665)",
         "LiveScore livescore=Play in progress (33, event 1742854)"
       ],
       "event_type": "today_match",
@@ -784,7 +791,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 11,
       "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-04T12:25:40.446781+00:00",
       "authority_independent_count": 2,
@@ -792,8 +799,7 @@
         "espn-header": "1525665",
         "livescore": "1742854"
       },
-      "authority_status": "LIVE",
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1525665); LiveScore livescore=Play in progress (33, event 1742854)"
+      "authority_status": "LIVE"
     },
     {
       "id": "desert-vipers-vs-sharjah-warriorz",
@@ -834,16 +840,10 @@
           "source_id": "sm-fancode",
           "source_name": "SM FanCode Auto Update",
           "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json"
-        },
-        {
-          "source_id": "vk1817-fancode-mirror",
-          "source_name": "FanCode Auto Update (Vk1817)",
-          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
         }
       ],
       "source_ids": [
         "sm-fancode",
-        "vk1817-fancode-mirror",
         "srhady-primevideo-sports",
         "srhady-willow-event"
       ],
@@ -938,9 +938,9 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "start_time": "2026-12-04T15:05:36+00:00",
-          "start_at": "2026-12-04T15:05:36+00:00",
-          "end_time": "2026-12-04T19:05:36+00:00",
+          "start_time": "2026-12-04T15:45:32+00:00",
+          "start_at": "2026-12-04T15:45:32+00:00",
+          "end_time": "2026-12-04T19:45:32+00:00",
           "end_time_source": "sport",
           "competition": "International League T20 2026 - 18th Match",
           "fixture_id": "provider:sharjah-warriorz-vs-desert-vipers|international league t20 2026 18th|2026-12-04",
@@ -953,18 +953,19 @@
           "sport_class": "confirmed_cricket",
           "sport_class_reason": "source sport field",
           "sport_class_evidence": "cricket",
-          "authority_end_status": "UPCOMING",
-          "authority_end_confidence": "LOW",
-          "authority_end_families": [
-            "ESPN"
+          "authority_near_misses": [
+            {
+              "authority": "espn-header",
+              "matched_by": "kickoff_lifted",
+              "event_id": "1557460",
+              "upstream_family": "ESPN",
+              "name": "Sharjah Warriorz vs Desert Vipers",
+              "competition": "International League T20",
+              "kickoff": "2026-12-04T14:30:00+00:00",
+              "kickoff_delta_minutes": -75.5,
+              "status": "UPCOMING"
+            }
           ],
-          "authority_end_evidence": [
-            "ESPN espn-header=Scheduled (Scheduled, event 1557460)"
-          ],
-          "authority_independent_count": 1,
-          "authority_event_ids": {
-            "espn-header": "1557460"
-          },
           "event_type": "today_match",
           "lifecycle_state": "LIVE",
           "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/gq0stf1721480730.png",
@@ -991,14 +992,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "otte.cache.aiv-cdn.net",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_d3a391738431e74a37f5efe21710ff93",
+          "playback_id": "ctv_be8513ea51cf9fc3d07bb912eb9d2b35",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1049,14 +1050,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "host": "otte.cache.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_be8513ea51cf9fc3d07bb912eb9d2b35",
+          "playback_id": "ctv_d3a391738431e74a37f5efe21710ff93",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1078,14 +1079,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-willow-event",
-          "host": "ss-ott.bia-cf.live.pv-cdn.net",
+          "host": "a96aivottlinear-a.akamaihd.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_a4331e959230fafc12269a6e9bcb6a0b",
+          "playback_id": "ctv_ee850e75d890219e58a82a7f62833f5c",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1134,11 +1135,11 @@
               "id": "sharjah-warriorz-vs-desert-vipers--prime-video--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_456b7c8d03c88734541c5f70",
+              "variant_key": "sv_7db20fd9aa36b329c778c6e1",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_d3a391738431e74a37f5efe21710ff93",
+              "playback_id": "ctv_be8513ea51cf9fc3d07bb912eb9d2b35",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1160,11 +1161,11 @@
               "id": "sharjah-warriorz-vs-desert-vipers--prime-video--4",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_7db20fd9aa36b329c778c6e1",
+              "variant_key": "sv_456b7c8d03c88734541c5f70",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_be8513ea51cf9fc3d07bb912eb9d2b35",
+              "playback_id": "ctv_d3a391738431e74a37f5efe21710ff93",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1196,11 +1197,11 @@
               "id": "sharjah-warriorz-vs-desert-vipers--willow--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_cae0a8395705836fc2919682",
+              "variant_key": "sv_113b064dca8182eedf55fd3f",
               "provider": "srhady-willow-event",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_a4331e959230fafc12269a6e9bcb6a0b",
+              "playback_id": "ctv_ee850e75d890219e58a82a7f62833f5c",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1209,11 +1210,11 @@
               "id": "sharjah-warriorz-vs-desert-vipers--willow--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_113b064dca8182eedf55fd3f",
+              "variant_key": "sv_cae0a8395705836fc2919682",
               "provider": "srhady-willow-event",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_ee850e75d890219e58a82a7f62833f5c",
+              "playback_id": "ctv_a4331e959230fafc12269a6e9bcb6a0b",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1225,12 +1226,12 @@
     {
       "id": "ilt20",
       "name": "ILT20",
-      "primary_stream_key": "a604f77d3bef15fafdc9dd5b31f9a3ba3290fb92d6bad2053f82d7c2a3cf5a9a",
+      "primary_stream_key": "8ac8843fda3b40ab808a258df37c4b9885b9a2926ea183b59b160ed5452dbc1b",
       "sport_type": "cricket",
       "sport_type_derived": true,
       "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
       "category": "today_match",
-      "header_profile": "android_chrome",
+      "header_profile": "android_tv",
       "proxy_mode": "proxy_only",
       "stream_type": "dash",
       "requires_headers": false,
@@ -1250,7 +1251,7 @@
       "backups": [
         {
           "name": "Backup-1",
-          "header_profile": "android_tv",
+          "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
           "requires_headers": false,
@@ -1261,14 +1262,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "sm-sports-data",
-          "host": "abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_431c684813433f28501369e0266608de",
+          "playback_id": "ctv_0a9c2b6810a16c0e3ede673772edf2d8",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1304,11 +1305,11 @@
               "id": "ilt20--willow--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_6c58c832ef696c5912ebc1d7",
+              "variant_key": "sv_bd18dcdbaf2bc20d8e2e0071",
               "provider": "sm-sports-data",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_0a9c2b6810a16c0e3ede673772edf2d8",
+              "playback_id": "ctv_431c684813433f28501369e0266608de",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1317,11 +1318,11 @@
               "id": "ilt20--willow--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_bd18dcdbaf2bc20d8e2e0071",
+              "variant_key": "sv_6c58c832ef696c5912ebc1d7",
               "provider": "sm-sports-data",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_431c684813433f28501369e0266608de",
+              "playback_id": "ctv_0a9c2b6810a16c0e3ede673772edf2d8",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1375,7 +1376,7 @@
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_0a9c2b6810a16c0e3ede673772edf2d8",
+      "playback_id": "ctv_431c684813433f28501369e0266608de",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
@@ -1392,7 +1393,6 @@
       "sport_type_derived": true,
       "logo": "",
       "category": "today_match",
-      "url": "",
       "header_profile": "android_tv",
       "proxy_mode": "direct_first",
       "stream_type": "media",
@@ -1410,7 +1410,6 @@
       "source_id": "sm-fancode",
       "metadata_only": true,
       "available_link_count": 0,
-      "backups": [],
       "channel_stats": {
         "streams_in": 1,
         "unresolved_channel_streams": 0,
@@ -1425,28 +1424,10 @@
           "source_id": "sm-fancode",
           "source_name": "SM FanCode Auto Update",
           "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json"
-        },
-        {
-          "source_id": "sportlive-fancode-backup",
-          "source_name": "SportLive18 FanCode Backup",
-          "source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json"
-        },
-        {
-          "source_id": "drmlive-fancode-mirror",
-          "source_name": "FanCode Live Events (drmlive)",
-          "source_url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.json"
-        },
-        {
-          "source_id": "vk1817-fancode-mirror",
-          "source_name": "FanCode Auto Update (Vk1817)",
-          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
         }
       ],
       "source_ids": [
-        "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "sm-fancode"
       ],
       "start_time": "2026-12-04T15:00:00+00:00",
       "start_at": "2026-12-04T15:00:00+00:00",
@@ -1465,6 +1446,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
       "allow_without_stream": true,
+      "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
       "lifecycle_state": "STARTING"
@@ -1562,7 +1544,7 @@
       "resolution_height": 1080,
       "start_time": "2026-12-04T08:00:00+00:00",
       "start_at": "2026-12-04T08:00:00+00:00",
-      "end_time": "2026-12-04T16:05:36+00:00",
+      "end_time": "2026-12-04T16:45:32+00:00",
       "end_time_source": "assumed",
       "competition": "Winter Sports",
       "fixture_id": "provider:winter-sports|winter sports|2026-12-04",
@@ -1689,32 +1671,39 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401900863)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401900863)",
         "LiveScore livescore=FT (6, event 1845695)"
       ],
-      "authority_independent_count": 1,
+      "authority_independent_count": 2,
       "authority_event_ids": {
-        "espn-header": "401900863"
+        "espn-header": "401900863",
+        "livescore": "1845695"
       },
-      "authority_status": "LIVE",
+      "authority_status": "FINISHED",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_0d97cdffac85e304f87fb3570c976c59",
-      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_reason": "finished, holding for the post-match grace",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_misses": 4,
+      "carried_forward_reason": "finished, holding for the post-match grace",
       "carried_forward_first_missed_at": "2026-12-04T14:45:39.935527+00:00",
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401900863); LiveScore livescore=FT (6, event 1845695)"
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-04T15:45:32.495884+00:00",
+      "authority_remove_after": "2026-12-04T16:05:32.495884+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "ended_seen_at": "2026-12-04T15:45:56.231956+00:00"
     },
     {
       "id": "al-khaleej-fc-vs-al-ittihad",
@@ -1776,22 +1765,21 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401900866)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401900866)",
         "LiveScore livescore=FT (6, event 1845703)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401900866); LiveScore livescore=FT (6, event 1845703)",
       "allow_without_stream": true,
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING",
+      "lifecycle_state": "LIVE",
       "backups": [],
       "playback_id": "ctv_f4cafc92bc4613ad06e23cc291512658",
       "promoted_from_absorbed_backup": true,
@@ -1839,7 +1827,25 @@
       ],
       "reconciled_duplicate_count": 1,
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/kiqcvh1676213514.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/zrs4e11693025293.png"
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/zrs4e11693025293.png",
+      "lifecycle_reason": "an end signal is disputed by a trusted authority still calling this live",
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "an end signal is disputed by a trusted authority still calling this live",
+      "carried_forward_first_missed_at": "2026-12-04T15:25:51.751304+00:00",
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "401900866",
+        "livescore": "1845703"
+      },
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-04T15:45:32.495884+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-12-04T16:05:32.495884+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "contradicted_end_confirmations": 1
     },
     {
       "id": "east-bengal-fc-vs-punjab-fc",
@@ -1993,8 +1999,8 @@
       ],
       "start_time": "2026-12-04T14:00:00+00:00",
       "start_at": "2026-12-04T14:00:00+00:00",
-      "end_time": "2026-12-04T16:30:00+00:00",
-      "end_time_source": "sport",
+      "end_time": "2026-12-04T16:45:32+00:00",
+      "end_time_source": "assumed",
       "competition": "Indian Super League",
       "fixture_id": "provider:east-bengal-fc-vs-punjab-fc|indian super league|2026-12-04",
       "status": "LIVE_NOW",
@@ -2008,23 +2014,24 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401925400)"
+        "ESPN espn-header=46' (STATUS_SECOND_HALF, event 401925400)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
         "espn-header": "401925400"
       },
+      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/2dcje31694990604.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/qwet071770822967.png",
-      "playback_id": "ctv_b4d2ff6ad06519b4d31950e156fd06be"
+      "playback_id": "ctv_9b619d608532ebd3a06872e1442c13e7"
     },
     {
       "id": "greece-u17-vs-senegal-u17",
@@ -2112,8 +2119,8 @@
       ],
       "start_time": "2026-12-04T14:00:00+00:00",
       "start_at": "2026-12-04T14:00:00+00:00",
-      "end_time": "2026-12-04T16:30:00+00:00",
-      "end_time_source": "sport",
+      "end_time": "2026-12-04T16:45:32+00:00",
+      "end_time_source": "assumed",
       "competition": "U17 World Championship",
       "fixture_id": "provider:greece-u17-vs-senegal-u17|u17 world championship|2026-12-04",
       "status": "LIVE_NOW",
@@ -2127,23 +2134,24 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401937031)"
+        "ESPN espn-header=48' (STATUS_SECOND_HALF, event 401937031)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
         "espn-header": "401937031"
       },
+      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/miwgdf1731990409.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wg09dx1731000589.png",
-      "playback_id": "ctv_061b4c95b61db86b37345ab82b917a4f"
+      "playback_id": "ctv_7c0ea5b282c7285b1bd642e8c805f5aa"
     },
     {
       "id": "al-ahli-saudi-fc-vs-al-faisaly-saudi",
@@ -2153,7 +2161,6 @@
       "sport_type_derived": true,
       "logo": "",
       "category": "today_match",
-      "url": "",
       "header_profile": "android_tv",
       "proxy_mode": "direct_first",
       "stream_type": "media",
@@ -2171,7 +2178,6 @@
       "source_id": "sm-fancode",
       "metadata_only": true,
       "available_link_count": 0,
-      "backups": [],
       "channel_stats": {
         "streams_in": 1,
         "unresolved_channel_streams": 0,
@@ -2186,16 +2192,10 @@
           "source_id": "sm-fancode",
           "source_name": "SM FanCode Auto Update",
           "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json"
-        },
-        {
-          "source_id": "vk1817-fancode-mirror",
-          "source_name": "FanCode Auto Update (Vk1817)",
-          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
         }
       ],
       "source_ids": [
-        "sm-fancode",
-        "vk1817-fancode-mirror"
+        "sm-fancode"
       ],
       "start_time": "2026-12-04T15:15:00+00:00",
       "start_at": "2026-12-04T15:15:00+00:00",
@@ -2214,9 +2214,145 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
       "allow_without_stream": true,
+      "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
       "lifecycle_state": "STARTING"
+    },
+    {
+      "id": "durban-city-fc-vs-azam-fc",
+      "name": "Durban City FC Vs Azam FC",
+      "primary_stream_key": "550e9766ba9a43d1fa5c456f0a7a4c6271f35a92366181d26e406512cc07da65",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/829159/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": true,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "durban-city-fc-vs-azam-fc--bein-sports-1",
+          "name": "beIN SPORTS 1",
+          "normalized_name": "bein-sports-1",
+          "logo": "https://img.sofascore.com/api/v1/team/829159/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "durban-city-fc-vs-azam-fc--bein-sports-1--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "durban-city-fc-vs-azam-fc--bein-sports-1--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_38fc5bd211dad30f14a30d19",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_e089390201ab6124c72667120868d74f",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "durban-city-fc-vs-azam-fc--bein-sports-1",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-04T16:00:00+00:00",
+      "start_at": "2026-12-04T16:00:00+00:00",
+      "end_time": "2026-12-04T18:30:00+00:00",
+      "end_time_source": "sport",
+      "competition": "CAF Confederations Cup",
+      "fixture_id": "provider:durban-city-fc-vs-azam-fc|caf confederations cup|2026-12-04",
+      "status": "STARTING_SOON",
+      "original_status": "LIVE",
+      "schedule_status": "STARTING_SOON",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "source_start_time": "2026-12-04T16:00:00+00:00",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "authority_end_status": "UPCOMING",
+      "authority_end_confidence": "LOW",
+      "authority_end_families": [
+        "ESPN"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401932103)"
+      ],
+      "authority_independent_count": 1,
+      "authority_event_ids": {
+        "espn-header": "401932103"
+      },
+      "start_window_claimed": "LIVE_NOW",
+      "authority_start_conflict": "a source called this LIVE_NOW while ESPN and our own schedule both put kickoff 14 minute(s) away",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/y6gzkf1754524958.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/lzqhed1673938793.png",
+      "playback_id": "ctv_e089390201ab6124c72667120868d74f",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
     }
   ]
 }
