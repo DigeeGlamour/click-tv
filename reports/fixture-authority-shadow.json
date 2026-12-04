@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:25:27.578903+00:00",
+  "generated_at": "2026-12-04T11:45:16.700683+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,12 +12,13 @@
       "requests_ok": 6,
       "fixtures": 1064,
       "unknown_statuses": [
-        "10|HT",
         "133|Stumps - day 2",
-        "2|23'",
-        "2|25'",
-        "2|26'",
-        "3|90+4'"
+        "2|15'",
+        "2|43'",
+        "2|45'",
+        "2|9'",
+        "3|46'",
+        "3|57'"
       ],
       "attempts": [
         {
@@ -109,49 +110,52 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 7,
+    "today_match": 6,
     "upcoming": 76,
-    "fixtures": 83,
+    "fixtures": 82,
     "verdicts": {
-      "VERIFIED": 53,
+      "CONFLICT": 1,
       "UNVERIFIED": 29,
-      "PARTIAL_AUTHORITY": 1
+      "PARTIAL_AUTHORITY": 1,
+      "VERIFIED": 51
     },
-    "verified": 53,
+    "verified": 51,
     "partial_authority": 1,
     "unverified": 29,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
         "matched": 44,
-        "unmatched": 39
+        "unmatched": 38
       },
       "livescore": {
-        "matched": 45,
+        "matched": 44,
         "unmatched": 38
       }
     },
     "matched_by_two_independent_authorities": 34,
-    "authority_agreements": 34,
-    "authority_disagreements": 0,
+    "authority_agreements": 32,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
     "conflict_reason_counts": {
+      "authorities disagree": 1,
       "kickoff": 1
     },
     "identity_near_misses": 8,
     "independent_authority_count_distribution": {
       "0": 29,
-      "1": 20,
+      "1": 19,
       "2": 34
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "10|HT",
         "133|Stumps - day 2",
-        "2|23'",
-        "2|25'",
-        "2|26'",
-        "3|90+4'"
+        "2|15'",
+        "2|43'",
+        "2|45'",
+        "2|9'",
+        "3|46'",
+        "3|57'"
       ],
       "espn-header": []
     }
@@ -229,9 +233,9 @@
       "name": "South Africa Vs Bangladesh",
       "competition": "ODI SERIES",
       "kickoff": "2026-12-04T11:30:00+00:00",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
+      "card_status_normalized": "LIVE",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
@@ -288,9 +292,9 @@
           "competition_id": "24646",
           "kickoff": "2026-12-04T11:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "Play in progress",
+          "status_code": "33",
+          "status": "LIVE",
           "sport": "cricket",
           "round": "2nd ODI",
           "format": "ODI",
@@ -304,10 +308,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -386,137 +392,6 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:thailand-vs-maldives|gelephu men t20i series 2026|2026-12-04",
-      "card_id": "thailand-vs-maldives",
-      "name": "Thailand vs Maldives",
-      "competition": "Gelephu Men's T20I Series 2026",
-      "kickoff": "2026-12-04T07:30:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "AWAITING_LINK",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-fancode",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1565442",
-          "upstream_family": "ESPN",
-          "name": "Maldives vs Thailand",
-          "home": "Maldives",
-          "away": "Thailand",
-          "home_team_id": "113",
-          "away_team_id": "156",
-          "competition": "Gelephu Men's T20I Series",
-          "competition_id": "1565435",
-          "kickoff": "2026-12-04T07:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Live",
-          "status_code": "Live",
-          "status": "LIVE",
-          "sport": "cricket",
-          "round": "2nd Match",
-          "format": "T20",
-          "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "Live",
-          "espn_status_description": "Live",
-          "espn_completed": null,
-          "espn_end_date_raw": "2026-12-05T23:59:00Z",
-          "authority_uid": "s:200~e:1565442~c:1565442"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [
-        "ESPN"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:tra-united-sc-vs-polisi-tanzania-fc|tanzanian premier league|2026-12-04",
-      "card_id": "tra-united-sc-vs-polisi-tanzania-fc",
-      "name": "TRA United SC Vs Polisi Tanzania FC",
-      "competition": "Tanzanian Premier League",
-      "kickoff": "2026-12-04T11:00:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data",
-        "sm-fancode",
-        "vk1817-fancode-mirror",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode",
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 2,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1861052",
-          "upstream_family": "LiveScore",
-          "name": "TRA United vs Polisi Tanzania FC",
-          "home": "TRA United",
-          "away": "Polisi Tanzania FC",
-          "home_team_id": "267314",
-          "away_team_id": "4248",
-          "competition": "Premier League",
-          "competition_id": "26057",
-          "kickoff": "2026-12-04T11:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "26'",
-          "status_code": "2",
-          "status": "UNKNOWN",
-          "sport": "football",
-          "round": "14",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "LiveScore"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "PARTIAL_AUTHORITY",
-      "tab": "today_match"
-    },
-    {
       "fixture_id": "provider:china-vs-malawi|international friendly games women|2026-12-04",
       "card_id": "china-vs-malawi",
       "name": "China Vs Malawi",
@@ -581,11 +456,11 @@
           "competition_id": "24404",
           "kickoff": "2026-12-04T11:35:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "9'",
+          "status_code": "2",
+          "status": "UNKNOWN",
           "sport": "football",
-          "round": "1",
+          "round": "Friendlies 1",
           "format": "",
           "gender": "women"
         }
@@ -598,9 +473,9 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "PARTIAL_AUTHORITY",
       "tab": "today_match"
     },
     {
@@ -638,6 +513,73 @@
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:thailand-vs-maldives|gelephu men t20i series 2026|2026-12-04",
+      "card_id": "thailand-vs-maldives",
+      "name": "Thailand vs Maldives",
+      "competition": "Gelephu Men's T20I Series 2026",
+      "kickoff": "2026-12-04T07:30:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "AWAITING_LINK",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-fancode",
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1565442",
+          "upstream_family": "ESPN",
+          "name": "Maldives vs Thailand",
+          "home": "Maldives",
+          "away": "Thailand",
+          "home_team_id": "113",
+          "away_team_id": "156",
+          "competition": "Gelephu Men's T20I Series",
+          "competition_id": "1565435",
+          "kickoff": "2026-12-04T07:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Live",
+          "status_code": "Live",
+          "status": "LIVE",
+          "sport": "cricket",
+          "round": "2nd Match",
+          "format": "T20",
+          "gender": "",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "Live",
+          "espn_status_description": "Live",
+          "espn_completed": null,
+          "espn_end_date_raw": "2026-12-05T23:59:00Z",
+          "authority_uid": "s:200~e:1565442~c:1565442"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [
+        "ESPN"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
       "tab": "today_match"
     },
     {
@@ -758,8 +700,8 @@
       "name": "Ajman Vs United",
       "competition": "UAE Pro League",
       "kickoff": "2026-12-04T12:45:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "STARTING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
@@ -3860,8 +3802,8 @@
       "name": "Neom SC Vs Al Kholood",
       "competition": "Saudi Pro League",
       "kickoff": "2026-12-04T12:40:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "STARTING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
@@ -4278,7 +4220,7 @@
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
-      "sport_type": "cricket",
+      "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
