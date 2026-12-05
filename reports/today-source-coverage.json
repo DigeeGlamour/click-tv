@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:52:39.953152+00:00",
+  "generated_at": "2026-12-05T22:05:09.790385+00:00",
   "configured_source_count": 22,
   "content_states": {
     "FRESH": 5,
@@ -10,16 +10,16 @@
   "source_count": 22,
   "unconfigured_source_count": 0,
   "totals": {
-    "raw_items": 594,
-    "parsed_events": 2,
-    "sport_allowed_events": 1,
-    "deduped_events": 0,
+    "raw_items": 623,
+    "parsed_events": 321,
+    "sport_allowed_events": 92,
+    "deduped_events": 98,
     "published_unique_fixtures": 118,
     "published_today": 13,
     "published_upcoming": 105,
     "dropped_count": 0,
-    "verified_streams": 0,
-    "failed_streams": 2
+    "verified_streams": 106,
+    "failed_streams": 121
   },
   "unconfigured_totals": {
     "raw_items": 0,
@@ -106,23 +106,23 @@
     {
       "source_id": "srhady-primevideo-sports",
       "configured": true,
-      "fetch_status": "success_empty",
+      "fetch_status": "success",
       "http_status": 200,
-      "raw_items": 0,
-      "parsed_events": 0,
-      "sport_allowed_events": 0,
-      "deduped_events": 0,
+      "raw_items": 35,
+      "parsed_events": 35,
+      "sport_allowed_events": 30,
+      "deduped_events": 1,
       "published_unique_fixtures": 5,
       "published_today": 5,
       "published_upcoming": 0,
       "dropped_count": 0,
       "drop_reasons": [
-        "nothing fetched from this source"
+        "every fixture this source carries has already kicked off"
       ],
-      "newest_fixture_start": "2026-12-05T21:24:58+00:00",
+      "newest_fixture_start": "2026-12-05T22:04:42+00:00",
       "future_fixture_count": 0,
-      "content_state": "EMPTY",
-      "verified_streams": 0,
+      "content_state": "STALE",
+      "verified_streams": 35,
       "failed_streams": 0,
       "registry": "today_match"
     },
@@ -155,22 +155,22 @@
       "fetch_status": "success",
       "http_status": 304,
       "raw_items": 1,
-      "parsed_events": 0,
-      "sport_allowed_events": 0,
+      "parsed_events": 1,
+      "sport_allowed_events": 1,
       "deduped_events": 0,
       "published_unique_fixtures": 0,
       "published_today": 0,
       "published_upcoming": 0,
       "dropped_count": 0,
       "drop_reasons": [
-        "fetched but no record reached the event pipeline",
-        "every fixture this source carries has already kicked off"
+        "every fixture this source carries has already kicked off",
+        "reached verification and no link passed"
       ],
-      "newest_fixture_start": "",
+      "newest_fixture_start": "2026-10-26T19:00:00+00:00",
       "future_fixture_count": 0,
       "content_state": "STALE",
       "verified_streams": 0,
-      "failed_streams": 0,
+      "failed_streams": 1,
       "registry": "today_match"
     },
     {
@@ -200,23 +200,23 @@
       "source_id": "sm-sports-data",
       "configured": true,
       "fetch_status": "success",
-      "http_status": 304,
-      "raw_items": 322,
-      "parsed_events": 2,
-      "sport_allowed_events": 1,
-      "deduped_events": 0,
+      "http_status": 200,
+      "raw_items": 330,
+      "parsed_events": 201,
+      "sport_allowed_events": 30,
+      "deduped_events": 14,
       "published_unique_fixtures": 16,
       "published_today": 6,
       "published_upcoming": 10,
       "dropped_count": 0,
       "drop_reasons": [
-        "folded into a card another source leads"
+        "30 cricket/football candidate route(s) became 16 published card(s); the rest were folded into them or into cards another source leads"
       ],
       "newest_fixture_start": "2026-12-13T08:30:00+00:00",
-      "future_fixture_count": 11,
+      "future_fixture_count": 41,
       "content_state": "FRESH",
-      "verified_streams": 0,
-      "failed_streams": 2,
+      "verified_streams": 71,
+      "failed_streams": 102,
       "registry": "today_match"
     },
     {
@@ -225,21 +225,21 @@
       "fetch_status": "success",
       "http_status": 304,
       "raw_items": 40,
-      "parsed_events": 0,
-      "sport_allowed_events": 0,
-      "deduped_events": 0,
+      "parsed_events": 30,
+      "sport_allowed_events": 15,
+      "deduped_events": 11,
       "published_unique_fixtures": 11,
       "published_today": 1,
       "published_upcoming": 10,
       "dropped_count": 0,
       "drop_reasons": [
-        "every record was an exact duplicate of another source's; still credited on 11 published card(s)"
+        "15 cricket/football candidate route(s) became 11 published card(s); the rest were folded into them or into cards another source leads"
       ],
       "newest_fixture_start": "2026-12-06T17:30:00+00:00",
-      "future_fixture_count": 10,
+      "future_fixture_count": 19,
       "content_state": "FRESH",
       "verified_streams": 0,
-      "failed_streams": 0,
+      "failed_streams": 5,
       "registry": "today_match"
     },
     {
@@ -248,7 +248,7 @@
       "fetch_status": "success",
       "http_status": 304,
       "raw_items": 8,
-      "parsed_events": 0,
+      "parsed_events": 5,
       "sport_allowed_events": 0,
       "deduped_events": 0,
       "published_unique_fixtures": 0,
@@ -256,14 +256,14 @@
       "published_upcoming": 0,
       "dropped_count": 0,
       "drop_reasons": [
-        "fetched but no record reached the event pipeline",
-        "every fixture this source carries has already kicked off"
+        "every fixture this source carries has already kicked off",
+        "parsed, but no event survived enrichment - no reliable event or channel identity, or not cricket/football"
       ],
-      "newest_fixture_start": "",
+      "newest_fixture_start": "2026-09-23T19:00:00+00:00",
       "future_fixture_count": 0,
       "content_state": "STALE",
       "verified_streams": 0,
-      "failed_streams": 0,
+      "failed_streams": 5,
       "registry": "today_match"
     },
     {
@@ -293,20 +293,18 @@
       "source_id": "sportlive-fancode-backup",
       "configured": true,
       "fetch_status": "success",
-      "http_status": 304,
+      "http_status": 200,
       "raw_items": 38,
-      "parsed_events": 0,
-      "sport_allowed_events": 0,
-      "deduped_events": 0,
+      "parsed_events": 18,
+      "sport_allowed_events": 14,
+      "deduped_events": 24,
       "published_unique_fixtures": 24,
       "published_today": 0,
       "published_upcoming": 24,
       "dropped_count": 0,
-      "drop_reasons": [
-        "every record was an exact duplicate of another source's; still credited on 24 published card(s)"
-      ],
+      "drop_reasons": [],
       "newest_fixture_start": "2026-12-08T14:30:00+00:00",
-      "future_fixture_count": 24,
+      "future_fixture_count": 40,
       "content_state": "FRESH",
       "verified_streams": 0,
       "failed_streams": 0,
@@ -316,9 +314,9 @@
       "source_id": "sportlive-sonyliv-backup",
       "configured": true,
       "fetch_status": "success",
-      "http_status": 304,
+      "http_status": 200,
       "raw_items": 16,
-      "parsed_events": 0,
+      "parsed_events": 5,
       "sport_allowed_events": 0,
       "deduped_events": 0,
       "published_unique_fixtures": 0,
@@ -326,14 +324,14 @@
       "published_upcoming": 0,
       "dropped_count": 0,
       "drop_reasons": [
-        "fetched but no record reached the event pipeline",
-        "every fixture this source carries has already kicked off"
+        "every fixture this source carries has already kicked off",
+        "parsed, but no event survived enrichment - no reliable event or channel identity, or not cricket/football"
       ],
       "newest_fixture_start": "",
       "future_fixture_count": 0,
       "content_state": "STALE",
       "verified_streams": 0,
-      "failed_streams": 0,
+      "failed_streams": 5,
       "registry": "today_match"
     },
     {
@@ -341,8 +339,8 @@
       "configured": true,
       "fetch_status": "success",
       "http_status": 200,
-      "raw_items": 21,
-      "parsed_events": 0,
+      "raw_items": 13,
+      "parsed_events": 2,
       "sport_allowed_events": 0,
       "deduped_events": 0,
       "published_unique_fixtures": 0,
@@ -350,14 +348,14 @@
       "published_upcoming": 0,
       "dropped_count": 0,
       "drop_reasons": [
-        "fetched but no record reached the event pipeline",
-        "every fixture this source carries has already kicked off"
+        "every fixture this source carries has already kicked off",
+        "parsed, but no event survived enrichment - no reliable event or channel identity, or not cricket/football"
       ],
       "newest_fixture_start": "",
       "future_fixture_count": 0,
       "content_state": "STALE",
       "verified_streams": 0,
-      "failed_streams": 0,
+      "failed_streams": 1,
       "registry": "today_match"
     },
     {
@@ -365,7 +363,7 @@
       "configured": true,
       "fetch_status": "success",
       "http_status": 200,
-      "raw_items": 16,
+      "raw_items": 11,
       "parsed_events": 0,
       "sport_allowed_events": 0,
       "deduped_events": 0,
@@ -416,7 +414,7 @@
       "raw_items": 38,
       "parsed_events": 0,
       "sport_allowed_events": 0,
-      "deduped_events": 0,
+      "deduped_events": 24,
       "published_unique_fixtures": 24,
       "published_today": 0,
       "published_upcoming": 24,
@@ -434,9 +432,9 @@
     {
       "source_id": "sayanpal-fancode-mirror",
       "configured": true,
-      "fetch_status": "success",
+      "fetch_status": "success_empty",
       "http_status": 200,
-      "raw_items": 1,
+      "raw_items": 0,
       "parsed_events": 0,
       "sport_allowed_events": 0,
       "deduped_events": 0,
@@ -445,12 +443,11 @@
       "published_upcoming": 0,
       "dropped_count": 0,
       "drop_reasons": [
-        "fetched but no record reached the event pipeline",
-        "every fixture this source carries has already kicked off"
+        "nothing fetched from this source"
       ],
       "newest_fixture_start": "",
       "future_fixture_count": 0,
-      "content_state": "STALE",
+      "content_state": "EMPTY",
       "verified_streams": 0,
       "failed_streams": 0,
       "registry": "today_match"
@@ -463,7 +460,7 @@
       "raw_items": 38,
       "parsed_events": 0,
       "sport_allowed_events": 0,
-      "deduped_events": 0,
+      "deduped_events": 24,
       "published_unique_fixtures": 24,
       "published_today": 0,
       "published_upcoming": 24,
@@ -484,22 +481,22 @@
       "fetch_status": "success",
       "http_status": 304,
       "raw_items": 39,
-      "parsed_events": 0,
-      "sport_allowed_events": 0,
+      "parsed_events": 24,
+      "sport_allowed_events": 2,
       "deduped_events": 0,
       "published_unique_fixtures": 0,
       "published_today": 0,
       "published_upcoming": 0,
       "dropped_count": 0,
       "drop_reasons": [
-        "fetched but no record reached the event pipeline",
-        "every fixture this source carries has already kicked off"
+        "every fixture this source carries has already kicked off",
+        "reached verification and no link passed"
       ],
-      "newest_fixture_start": "",
+      "newest_fixture_start": "2026-10-29T08:10:00+00:00",
       "future_fixture_count": 0,
       "content_state": "STALE",
       "verified_streams": 0,
-      "failed_streams": 0,
+      "failed_streams": 2,
       "registry": "today_match"
     },
     {
@@ -551,7 +548,7 @@
   ],
   "unconfigured_sources": [],
   "invariants": {
-    "checked_at": "2026-12-05T21:52:39.953781+00:00",
+    "checked_at": "2026-12-05T22:05:09.792093+00:00",
     "passed": 10,
     "failed": 0,
     "failures": [],
