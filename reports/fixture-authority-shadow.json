@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:45:10.886646+00:00",
+  "generated_at": "2026-12-05T08:04:48.008401+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,10 +12,8 @@
       "requests_ok": 6,
       "fixtures": 1461,
       "unknown_statuses": [
-        "133|Stumps - day 2",
         "134|Stumps - day 3",
-        "2|15'",
-        "3|84'"
+        "2|35'"
       ],
       "attempts": [
         {
@@ -107,33 +105,34 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 8,
-    "upcoming": 57,
+    "today_match": 9,
+    "upcoming": 56,
     "fixtures": 65,
     "verdicts": {
       "UNVERIFIED": 30,
-      "PARTIAL_AUTHORITY": 1,
+      "CONFLICT": 1,
       "VERIFIED": 34
     },
     "verified": 34,
-    "partial_authority": 1,
+    "partial_authority": 0,
     "unverified": 30,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 34,
-        "matched": 31
+        "unmatched": 35,
+        "matched": 30
       },
       "livescore": {
-        "unmatched": 36,
-        "matched": 29
+        "unmatched": 35,
+        "matched": 30
       }
     },
     "matched_by_two_independent_authorities": 23,
     "authority_agreements": 22,
-    "authority_disagreements": 0,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
     "conflict_reason_counts": {
+      "authorities disagree": 1,
       "kickoff": 2
     },
     "identity_near_misses": 9,
@@ -144,10 +143,8 @@
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "133|Stumps - day 2",
         "134|Stumps - day 3",
-        "2|15'",
-        "3|84'"
+        "2|35'"
       ],
       "espn-header": []
     }
@@ -374,7 +371,7 @@
           "competition_id": "3923",
           "kickoff": "2026-12-05T06:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "5'",
+          "status_raw": "44'",
           "status_code": "STATUS_FIRST_HALF",
           "status": "LIVE",
           "sport": "football",
@@ -383,7 +380,7 @@
           "gender": "women",
           "espn_state": "in",
           "espn_status": "in",
-          "espn_status_detail": "5'",
+          "espn_status_detail": "44'",
           "espn_status_description": "First Half",
           "espn_completed": false,
           "espn_end_date_raw": "",
@@ -404,11 +401,11 @@
           "competition_id": "24404",
           "kickoff": "2026-12-05T06:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "84'",
-          "status_code": "3",
-          "status": "UNKNOWN",
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
           "sport": "football",
-          "round": "Friendlies 1",
+          "round": "1",
           "format": "",
           "gender": "women"
         }
@@ -420,10 +417,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "PARTIAL_AUTHORITY",
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -514,7 +513,6 @@
       "provider_identity": "",
       "source_ids": [
         "sm-fancode",
-        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -569,6 +567,96 @@
       "tab": "today_match"
     },
     {
+      "fixture_id": "provider:sydney-sixers-vs-perth-scorchers-women|women big bash league 2026|2026-12-05",
+      "card_id": "sydney-sixers-women-vs-perth-scorchers-women",
+      "name": "Sydney Sixers Women vs Perth Scorchers Women",
+      "competition": "Women's Big Bash League, 2026",
+      "kickoff": "2026-12-05T08:20:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "STARTING",
+      "card_status_normalized": "AWAITING_LINK",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-fancode",
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1543986",
+          "upstream_family": "ESPN",
+          "name": "Sydney Sixers Women vs Perth Scorchers Women",
+          "home": "Sydney Sixers Women",
+          "away": "Perth Scorchers Women",
+          "home_team_id": "896403",
+          "away_team_id": "896405",
+          "competition": "Women's Big Bash League",
+          "competition_id": "21284",
+          "kickoff": "2026-12-05T08:20:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "Final (D/N)",
+          "format": "",
+          "gender": "women",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
+          "espn_completed": null,
+          "espn_end_date_raw": "2026-12-05T23:59:00Z",
+          "authority_uid": "s:200~e:1543986~c:1543986"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1923481",
+          "upstream_family": "LiveScore",
+          "name": "Sydney Sixers W vs Perth Scorchers W",
+          "home": "Sydney Sixers W",
+          "away": "Perth Scorchers W",
+          "home_team_id": "86301",
+          "away_team_id": "86310",
+          "competition": "Women's Big Bash League",
+          "competition_id": "25707",
+          "kickoff": "2026-12-05T08:20:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "The Final",
+          "format": "Womens Domestic Twenty20",
+          "gender": "women"
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "today_match"
+    },
+    {
       "fixture_id": "provider:bahrain-vs-bhutan|gelephu men t20i series 2026|2026-12-05",
       "card_id": "bahrain-vs-bhutan",
       "name": "Bahrain vs Bhutan",
@@ -603,17 +691,17 @@
           "competition_id": "1565435",
           "kickoff": "2026-12-05T03:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Live",
-          "status_code": "Live",
-          "status": "LIVE",
+          "status_raw": "Result",
+          "status_code": "Result",
+          "status": "FINISHED",
           "sport": "cricket",
           "round": "3rd Match",
           "format": "T20",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "Live",
-          "espn_status_description": "Live",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "Final",
+          "espn_status_description": "Result",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-06T23:59:00Z",
           "authority_uid": "s:200~e:1565443~c:1565443"
@@ -633,6 +721,68 @@
       "card_status_conflict": false,
       "verdict": "VERIFIED",
       "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:western-sydney-wanderers-vs-perth-glory|a league 2026 27|2026-12-05",
+      "card_id": "western-sydney-wanderers-vs-perth-glory",
+      "name": "Western Sydney Wanderers vs Perth Glory",
+      "competition": "A-League 2026-27",
+      "kickoff": "2026-12-05T08:45:00+00:00",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "STARTING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-fancode",
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1843522",
+          "upstream_family": "LiveScore",
+          "name": "Western Sydney Wanderers FC vs Perth Glory",
+          "home": "Western Sydney Wanderers FC",
+          "away": "Perth Glory",
+          "home_team_id": "404",
+          "away_team_id": "409",
+          "competition": "A-League",
+          "competition_id": "128",
+          "kickoff": "2026-12-05T08:40:00+00:00",
+          "kickoff_delta_minutes": -5.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "7",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
     },
     {
       "fixture_id": "provider:abu-dhabi-knight-riders-vs-desert-vipers|international league t20 2026 27th|2026-12-12",
@@ -1671,9 +1821,9 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sm-fancode",
         "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sm-fancode",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -2890,9 +3040,9 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sm-fancode",
         "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sm-fancode",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -4097,72 +4247,6 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:western-sydney-wanderers-vs-perth-glory|a league men|2026-12-05",
-      "card_id": "western-sydney-wanderers-vs-perth-glory",
-      "name": "Western Sydney Wanderers Vs Perth Glory",
-      "competition": "A-League Men",
-      "kickoff": "2026-12-05T08:40:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401892130",
-          "upstream_family": "ESPN",
-          "name": "Western Sydney Wanderers FC vs Perth Glory FC",
-          "home": "Western Sydney Wanderers FC",
-          "away": "Perth Glory FC",
-          "home_team_id": "13696",
-          "away_team_id": "5322",
-          "competition": "Australian A-League Men",
-          "competition_id": "3906",
-          "kickoff": "2026-12-05T08:40:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Sat, December 5th at 3:40 AM EST",
-          "espn_status_description": "Scheduled",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:3906~e:401892130~c:401892130"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [
-        "ESPN"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "upcoming"
-    },
-    {
       "fixture_id": "provider:winter-sports|winter sports|2026-12-05",
       "card_id": "winter-sports",
       "name": "Winter Sports",
@@ -4197,96 +4281,6 @@
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
-      "tab": "upcoming"
-    },
-    {
-      "fixture_id": "provider:sydney-sixers-vs-perth-scorchers-women|women big bash league 2026|2026-12-05",
-      "card_id": "sydney-sixers-women-vs-perth-scorchers-women",
-      "name": "Sydney Sixers Women vs Perth Scorchers Women",
-      "competition": "Women's Big Bash League, 2026",
-      "kickoff": "2026-12-05T08:20:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1543986",
-          "upstream_family": "ESPN",
-          "name": "Sydney Sixers Women vs Perth Scorchers Women",
-          "home": "Sydney Sixers Women",
-          "away": "Perth Scorchers Women",
-          "home_team_id": "896403",
-          "away_team_id": "896405",
-          "competition": "Women's Big Bash League",
-          "competition_id": "21284",
-          "kickoff": "2026-12-05T08:20:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "Final (D/N)",
-          "format": "",
-          "gender": "women",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
-          "espn_completed": null,
-          "espn_end_date_raw": "2026-12-05T23:59:00Z",
-          "authority_uid": "s:200~e:1543986~c:1543986"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1923481",
-          "upstream_family": "LiveScore",
-          "name": "Sydney Sixers W vs Perth Scorchers W",
-          "home": "Sydney Sixers W",
-          "away": "Perth Scorchers W",
-          "home_team_id": "86301",
-          "away_team_id": "86310",
-          "competition": "Women's Big Bash League",
-          "competition_id": "25707",
-          "kickoff": "2026-12-05T08:20:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "The Final",
-          "format": "Womens Domestic Twenty20",
-          "gender": "women"
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
       "tab": "upcoming"
     }
   ]
