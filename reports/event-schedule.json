@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:05:08.295209+00:00",
+  "generated_at": "2026-12-05T11:25:11.553646+00:00",
   "today_match_count": 9,
   "upcoming_count": 56,
   "today_missing_logo": [
@@ -17,13 +17,13 @@
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 190,
-  "provider_rejected": 83,
+  "provider_fixture": 189,
+  "provider_rejected": 84,
   "provider_rejected_reasons": {
     "provider_dead_status": 48,
     "status_neither_live_nor_upcoming": 3,
     "kickoff_missing_and_not_live": 4,
-    "upcoming_kickoff_already_passed": 28
+    "upcoming_kickoff_already_passed": 29
   },
   "provider_rejected_by_source": {
     "sm-sports-data": {
@@ -44,8 +44,8 @@
       "status_neither_live_nor_upcoming": 1
     },
     "sm-fancode": {
-      "upcoming_kickoff_already_passed": 2,
-      "total": 2
+      "upcoming_kickoff_already_passed": 3,
+      "total": 3
     },
     "kajju-sonyliv-backup": {
       "kickoff_missing_and_not_live": 3,
@@ -454,6 +454,15 @@
       "start_time": "2026-10-28T12:15:00+00:00"
     },
     {
+      "name": "Western Sydney Wanderers vs Perth Glory",
+      "competition": "A-League 2026-27",
+      "sport": "football",
+      "source_id": "sm-fancode",
+      "status": "UPCOMING",
+      "reason": "upcoming_kickoff_already_passed",
+      "start_time": "2026-12-05T08:45:00+00:00"
+    },
+    {
       "name": "South Africa Vs Bangladesh",
       "competition": "ODI SERIES",
       "sport": "cricket",
@@ -500,7 +509,7 @@
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 190,
+    "total": 189,
     "discarded": 63,
     "examples": [
       {
@@ -617,7 +626,7 @@
       },
       {
         "name": "Fidelity ADT Lions Vs Vodacom Bulls XV",
-        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, drmliv",
+        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, vk1817",
         "competition": "United Rugby Championship",
         "sport_type": "",
         "reason": "league map: rugby",
@@ -697,7 +706,7 @@
       },
       {
         "name": "Sale Sharks Vs Exeter Chiefs",
-        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, drmliv",
+        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, vk1817",
         "competition": "Prem Rugby",
         "sport_type": "",
         "reason": "rugby gazetteer",
@@ -721,7 +730,7 @@
       },
       {
         "name": "Sharks Vs Stormers",
-        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, drmliv",
+        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, vk1817",
         "competition": "United Rugby Championship",
         "sport_type": "",
         "reason": "league map: rugby",
@@ -729,7 +738,7 @@
       },
       {
         "name": "Snooker",
-        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, drmliv",
+        "source": "sm-sports-data, sm-fancode, sportlive-fancode-backup, vk1817",
         "competition": "Snooker",
         "sport_type": "",
         "reason": "other gazetteer",
@@ -988,7 +997,7 @@
   "reused_event_ids": 0,
   "authority_status": {
     "applied": 0,
-    "pending_confirmation": 1,
+    "pending_confirmation": 0,
     "live": 1,
     "recorded": 30,
     "conflict": 0,
@@ -999,19 +1008,18 @@
     "kickoff_corrections": [],
     "by_status": {
       "UPCOMING": 30,
-      "LIVE": 1,
-      "FINISHED": 1
+      "LIVE": 1
     },
     "by_confidence": {
       "HIGH": 21,
-      "LOW": 11
+      "LOW": 10
     },
     "applied_fixtures": [],
     "conflicts": []
   },
   "authority_status_carried": {
-    "applied": 0,
-    "pending_confirmation": 1,
+    "applied": 1,
+    "pending_confirmation": 0,
     "live": 1,
     "recorded": 0,
     "conflict": 0,
@@ -1027,18 +1035,35 @@
     "by_confidence": {
       "LOW": 2
     },
-    "applied_fixtures": [],
+    "applied_fixtures": [
+      {
+        "name": "Western Sydney Wanderers vs Perth Glory",
+        "fixture_id": "provider:western-sydney-wanderers-vs-perth-glory|a league 2026 27|2026-12-05",
+        "status": "FINISHED",
+        "confidence": "LOW",
+        "upstream_families": [
+          "LiveScore"
+        ],
+        "evidence": [
+          "LiveScore livescore=FT (6, event 1843522)"
+        ],
+        "authority_finished_seen_at": "2026-12-05T11:24:46.175248+00:00",
+        "remove_after": "2026-12-05T11:44:46.175248+00:00",
+        "was_playable": false,
+        "lifecycle_state_before": "STARTING"
+      }
+    ],
     "conflicts": []
   },
   "fixture_status_api": {
-    "asked": 4,
+    "asked": 3,
     "finished": 1,
     "unplayable": 0,
-    "cache_hits": 0,
+    "cache_hits": 1,
     "no_verdict": 3
   },
   "live_protection": {
-    "carried_forward": 4,
+    "carried_forward": 5,
     "released_ended": 0,
     "released_ended_ids": [],
     "retired_terminal": [],
@@ -1050,12 +1075,12 @@
     "probe_alive": 1,
     "probe_dead": 3,
     "probe_inconclusive": 0,
-    "end_pending": 1,
+    "end_pending": 2,
     "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
       "LIVE": 3,
-      "END_PENDING": 1
+      "END_PENDING": 2
     },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
@@ -1104,19 +1129,19 @@
     "unmatched": 0
   },
   "sports_poster_enrichment": {
-    "attempted": 62,
-    "poster_filled": 3,
-    "badge_filled": 46,
+    "attempted": 61,
+    "poster_filled": 2,
+    "badge_filled": 44,
     "badge_used_as_logo": 0,
-    "cache_hits": 28,
+    "cache_hits": 27,
     "cached_entries": 2116,
     "provider": {
-      "requests": 8,
-      "hits": 6,
+      "requests": 9,
+      "hits": 7,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 31,
+      "skipped_rate_limited": 30,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -1131,15 +1156,15 @@
   "competition_labels_clarified": [],
   "sport_filter": {
     "at_merge": {
-      "total": 73,
-      "published": 62,
+      "total": 72,
+      "published": 61,
       "rejected": 8,
       "quarantined": 3,
       "states": {
         "confirmed_cricket": 27,
         "unknown": 3,
         "confirmed_other": 8,
-        "confirmed_football": 35
+        "confirmed_football": 34
       },
       "by_source": {
         "sm-sports-data": {
@@ -1167,12 +1192,12 @@
           "published": 17
         },
         "sm-fancode": {
-          "total": 18,
+          "total": 17,
           "cricket": 6,
-          "football": 10,
+          "football": 9,
           "quarantined": 0,
           "rejected": 2,
-          "published": 16
+          "published": 15
         },
         "sportlive-fancode-backup": {
           "total": 18,
@@ -1182,15 +1207,15 @@
           "rejected": 2,
           "published": 16
         },
-        "drmlive-fancode-mirror": {
-          "total": 18,
+        "vk1817-fancode-mirror": {
+          "total": 17,
           "cricket": 6,
-          "football": 10,
+          "football": 9,
           "quarantined": 0,
           "rejected": 2,
-          "published": 16
+          "published": 15
         },
-        "vk1817-fancode-mirror": {
+        "drmlive-fancode-mirror": {
           "total": 18,
           "cricket": 6,
           "football": 10,
@@ -1234,7 +1259,7 @@
         },
         {
           "name": "Feature Race vs Yas Island (2026)",
-          "source": "sm-fancode, sportlive-fancode-backup, drmlive-fancode-mirror",
+          "source": "sm-fancode, sportlive-fancode-backup, vk1817-fancode-mirror,",
           "competition": "F2 ABU DHABI 2026",
           "sport_type": "motorsport",
           "reason": "source sport field",
@@ -1258,7 +1283,7 @@
         },
         {
           "name": "Sprint Race vs Yas Island (2026)",
-          "source": "sm-fancode, sportlive-fancode-backup, drmlive-fancode-mirror",
+          "source": "sm-fancode, sportlive-fancode-backup, vk1817-fancode-mirror,",
           "competition": "F2 ABU DHABI 2026",
           "sport_type": "motorsport",
           "reason": "source sport field",
@@ -1387,14 +1412,6 @@
           "rejected": 0,
           "published": 16
         },
-        "drmlive-fancode-mirror": {
-          "total": 16,
-          "cricket": 6,
-          "football": 10,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 16
-        },
         "vk1817-fancode-mirror": {
           "total": 13,
           "cricket": 4,
@@ -1402,6 +1419,14 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 13
+        },
+        "drmlive-fancode-mirror": {
+          "total": 16,
+          "cricket": 6,
+          "football": 10,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 16
         }
       },
       "rejected_examples": [],
@@ -1426,7 +1451,7 @@
   "sport_pipeline": {
     "raw_events": 273,
     "cricket_kept": 27,
-    "football_kept": 35,
+    "football_kept": 34,
     "other_discarded": 71,
     "unresolved": 3,
     "today_final": 9,
@@ -1473,9 +1498,9 @@
     ],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 1,
+      "provider_or_authority": 2,
       "estimate": 0,
-      "none": 8
+      "none": 7
     }
   },
   "fixture_stream_health": {
