@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-06T17:32:24.651007+00:00",
+  "updated_at": "2026-12-06T18:04:43.641260+00:00",
   "count": 8,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -368,7 +368,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 10,
+      "carried_forward_misses": 12,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-06T14:44:39.810803+00:00",
       "authority_near_misses": [
@@ -523,22 +523,37 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "league map",
       "sport_class_evidence": "LALIGA",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=90'+3' (STATUS_SECOND_HALF, event 401882785)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401882785)",
         "LiveScore livescore=FT (6, event 1810789)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=90'+3' (STATUS_SECOND_HALF, event 401882785); LiveScore livescore=FT (6, event 1810789)",
       "allow_without_stream": true,
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING"
+      "lifecycle_state": "END_PENDING",
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "401882785",
+        "livescore": "1810789"
+      },
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-06T18:04:23.941838+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-12-06T18:24:23.941838+00:00",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-06T18:04:39.673387+00:00",
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-06T18:04:39.673387+00:00"
     },
     {
       "id": "live-f3x3-africa-cup-2026-day-four",
@@ -787,7 +802,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 4,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-06T17:14:39.322084+00:00"
     },
@@ -896,23 +911,111 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "league map",
       "sport_class_evidence": "MLS",
+      "authority_end_status": "LIVE",
+      "authority_end_confidence": "LOW",
+      "authority_end_families": [
+        "ESPN"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=4' (STATUS_FIRST_HALF, event 401937455)"
+      ],
+      "authority_independent_count": 1,
+      "authority_event_ids": {
+        "espn-header": "401937455"
+      },
+      "authority_status": "LIVE",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/b6p4uz1595434047.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vvhsqc1707631046.png",
+      "playback_id": "ctv_e94590dd78ee0859c2150c051fe96224"
+    },
+    {
+      "id": "getafe-cf-vs-valencia-cf",
+      "name": "Getafe CF vs Valencia CF",
+      "primary_stream_key": "",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://r2.thesportsdb.com/images/media/event/poster/yy5oku1774793014.jpg",
+      "category": "today_match",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "media",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "none",
+      "verification_status": "metadata_only",
+      "verification_badge": "",
+      "verified": false,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "upcoming",
+      "content_kind": "event",
+      "routing_reason": "schedule_status_routing",
+      "source_id": "sm-fancode",
+      "metadata_only": true,
+      "available_link_count": 0,
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 0,
+        "variants": 0,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-fancode",
+          "source_name": "SM FanCode Auto Update",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json"
+        },
+        {
+          "source_id": "vk1817-fancode-mirror",
+          "source_name": "FanCode Auto Update (Vk1817)",
+          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
+        }
+      ],
+      "source_ids": [
+        "sm-fancode",
+        "vk1817-fancode-mirror"
+      ],
+      "start_time": "2026-12-06T17:30:00+00:00",
+      "start_at": "2026-12-06T17:30:00+00:00",
+      "end_time": "2026-12-06T20:00:00+00:00",
+      "end_time_source": "sport",
+      "competition": "LALIGA 2026-27",
+      "fixture_id": "provider:getafe-cf-vs-valencia-cf|laliga 2026 27|2026-12-06",
+      "status": "LINK_UPDATING",
+      "original_status": "UPCOMING",
+      "schedule_status": "LINK_UPDATING",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
+      "source_start_time": "2026-12-06T17:30:00+00:00",
+      "time_verification": "provider_feed",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "league map",
+      "sport_class_evidence": "LALIGA",
       "authority_end_status": "UPCOMING",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401937455)"
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401882782)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
-        "espn-header": "401937455"
+        "espn-header": "401882782"
       },
+      "allow_without_stream": true,
+      "route_failed_while_live": true,
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/b6p4uz1595434047.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vvhsqc1707631046.png",
-      "playback_id": "ctv_5edefe0074a3962fd22f74f9a0c73407"
+      "routing_changed_from": "upcoming",
+      "lifecycle_state": "STARTING",
+      "provider_poster_url": "https://r2.thesportsdb.com/images/media/event/poster/yy5oku1774793014.jpg",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/eyh2891655594452.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
     },
     {
       "id": "diii-championship-game",
@@ -982,14 +1085,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "host": "hls-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_2d6b1a5e2f8a7726bf88a78d1ae46261",
+          "playback_id": "ctv_8fd851a41b0ac911f4c96a66c3365ca5",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1011,14 +1114,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "hls-ott.bia-cf.live.pv-cdn.net",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_8fd851a41b0ac911f4c96a66c3365ca5",
+          "playback_id": "ctv_2d6b1a5e2f8a7726bf88a78d1ae46261",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1080,11 +1183,11 @@
               "id": "diii-championship-game--prime-video--3",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_0139c0170a532534999f66f1",
+              "variant_key": "sv_3be0fc30a7be52cced22f522",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_2d6b1a5e2f8a7726bf88a78d1ae46261",
+              "playback_id": "ctv_8fd851a41b0ac911f4c96a66c3365ca5",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1093,11 +1196,11 @@
               "id": "diii-championship-game--prime-video--4",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_3be0fc30a7be52cced22f522",
+              "variant_key": "sv_0139c0170a532534999f66f1",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_8fd851a41b0ac911f4c96a66c3365ca5",
+              "playback_id": "ctv_2d6b1a5e2f8a7726bf88a78d1ae46261",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1132,9 +1235,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-06T17:24:07+00:00",
-      "start_at": "2026-12-06T17:24:07+00:00",
-      "end_time": "2026-12-06T21:24:07+00:00",
+      "start_time": "2026-12-06T18:04:23+00:00",
+      "start_at": "2026-12-06T18:04:23+00:00",
+      "end_time": "2026-12-06T22:04:23+00:00",
       "end_time_source": "assumed",
       "fixture_id": "provider:diii-championship-game",
       "status": "LIVE_NOW",
@@ -1185,35 +1288,6 @@
       "backups": [
         {
           "name": "Backup-1",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "otte.live.fly.ww.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_bf3b78725f4f61359e1922ef278f7e75",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -1233,6 +1307,35 @@
           "resolution": "FHD",
           "resolution_height": 1080,
           "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_bf3b78725f4f61359e1922ef278f7e75",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1310,11 +1413,11 @@
               "id": "juventus-vs-udinese--prime-video--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_0e638de706138f746f0f4bb0",
+              "variant_key": "sv_b9a4754dd8779c45821c460d",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_bf3b78725f4f61359e1922ef278f7e75",
+              "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1323,11 +1426,11 @@
               "id": "juventus-vs-udinese--prime-video--3",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_b9a4754dd8779c45821c460d",
+              "variant_key": "sv_0e638de706138f746f0f4bb0",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
+              "playback_id": "ctv_bf3b78725f4f61359e1922ef278f7e75",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1375,9 +1478,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-06T17:24:07+00:00",
-      "start_at": "2026-12-06T17:24:07+00:00",
-      "end_time": "2026-12-06T21:24:07+00:00",
+      "start_time": "2026-12-06T18:04:23+00:00",
+      "start_at": "2026-12-06T18:04:23+00:00",
+      "end_time": "2026-12-06T22:04:23+00:00",
       "end_time_source": "assumed",
       "fixture_id": "provider:juventus-vs-udinese|2026-12-06",
       "status": "LIVE_NOW",
@@ -1389,19 +1492,30 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
-      "authority_end_families": [
-        "ESPN"
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401875006",
+          "upstream_family": "ESPN",
+          "name": "Juventus vs Udinese",
+          "competition": "Italian Serie A",
+          "kickoff": "2026-12-06T17:00:00+00:00",
+          "kickoff_delta_minutes": -64.4,
+          "status": "LIVE"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1785458",
+          "upstream_family": "LiveScore",
+          "name": "Juventus vs Udinese",
+          "competition": "Serie A",
+          "kickoff": "2026-12-06T17:00:00+00:00",
+          "kickoff_delta_minutes": -64.4,
+          "status": "UNKNOWN"
+        }
       ],
-      "authority_end_evidence": [
-        "ESPN espn-header=10' (STATUS_FIRST_HALF, event 401875006)"
-      ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401875006"
-      },
-      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/uxf0gr1742983727.png",
@@ -1414,82 +1528,6 @@
         "query_parameters": [],
         "drm": true
       }
-    },
-    {
-      "id": "getafe-cf-vs-valencia-cf",
-      "name": "Getafe CF vs Valencia CF",
-      "primary_stream_key": "",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://r2.thesportsdb.com/images/media/event/poster/yy5oku1774793014.jpg",
-      "category": "today_match",
-      "url": "",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "media",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "none",
-      "verification_status": "metadata_only",
-      "verification_badge": "",
-      "verified": false,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "upcoming",
-      "content_kind": "event",
-      "routing_reason": "schedule_status_routing",
-      "source_id": "sm-fancode",
-      "metadata_only": true,
-      "available_link_count": 0,
-      "backups": [],
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 0,
-        "variants": 0,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-fancode",
-          "source_name": "SM FanCode Auto Update",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json"
-        },
-        {
-          "source_id": "vk1817-fancode-mirror",
-          "source_name": "FanCode Auto Update (Vk1817)",
-          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
-        }
-      ],
-      "source_ids": [
-        "sm-fancode",
-        "vk1817-fancode-mirror"
-      ],
-      "start_time": "2026-12-06T17:30:00+00:00",
-      "start_at": "2026-12-06T17:30:00+00:00",
-      "end_time": "2026-12-06T20:00:00+00:00",
-      "end_time_source": "sport",
-      "competition": "LALIGA 2026-27",
-      "fixture_id": "provider:getafe-cf-vs-valencia-cf|laliga 2026 27|2026-12-06",
-      "status": "LINK_UPDATING",
-      "original_status": "UPCOMING",
-      "schedule_status": "LINK_UPDATING",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
-      "source_start_time": "2026-12-06T17:30:00+00:00",
-      "time_verification": "provider_feed",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "league map",
-      "sport_class_evidence": "LALIGA",
-      "allow_without_stream": true,
-      "event_type": "today_match",
-      "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING",
-      "provider_poster_url": "https://r2.thesportsdb.com/images/media/event/poster/yy5oku1774793014.jpg",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/eyh2891655594452.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
     }
   ]
 }
