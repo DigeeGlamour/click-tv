@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-06T08:04:53.854001+00:00",
+  "updated_at": "2026-12-06T09:04:18.039718+00:00",
   "count": 4,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -91,7 +91,13 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "LIVE"
+      "lifecycle_state": "END_PENDING",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
+      "end_pending": true,
+      "end_pending_confirmations": 3,
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
+      "carried_forward_first_missed_at": "2026-12-06T08:24:25.433008+00:00"
     },
     {
       "id": "d1-championship-game-penn-state-vs-southern-nazarene",
@@ -340,7 +346,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 13,
+      "carried_forward_misses": 16,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-06T04:04:31.164252+00:00"
     },
@@ -410,19 +416,45 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "LOW",
+      "authority_end_families": [
+        "LiveScore"
+      ],
+      "authority_end_evidence": [
+        "LiveScore livescore=FT (6, event 1843520)"
+      ],
+      "authority_independent_count": 1,
+      "authority_event_ids": {
+        "livescore": "1843520"
+      },
+      "authority_finished_confirmations": 3,
       "allow_without_stream": true,
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING",
+      "lifecycle_state": "END_PENDING",
       "provider_poster_url": "https://r2.thesportsdb.com/images/media/team/badge/utgq8z1546110747.png",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/utgq8z1546110747.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wwvsqx1473454564.png"
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wwvsqx1473454564.png",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-06T08:44:28.965833+00:00",
+      "authority_finished_seen_at": "2026-12-06T09:04:05.097552+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-12-06T09:24:05.097552+00:00",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-06T09:04:15.249924+00:00"
     },
     {
       "id": "live-f3x3-africa-cup-2026-day-four",
       "name": "LIVE F3X3 Africa Cup 2026 Day Four",
-      "primary_stream_key": "202c19e362d10b4ead243eabb3e0e3d79a5acf6f0d74fddc1e41da2b4b004065",
+      "primary_stream_key": "fc95fc96fc94c77de62ae98b5b188a5880bcd813d25c07b79146ef4ab6295bbb",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f04f8d9e-d182-4c33-9700-ca7ddf11232f/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
@@ -458,14 +490,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "otte.cache.aiv-cdn.net",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_8abb0861b9cca5be304d66d27423326f",
+          "playback_id": "ctv_4c7b61aa5290ba21209513f1a4d1dd90",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -559,11 +591,11 @@
               "id": "live-f3x3-africa-cup-2026-day-four--prime-video--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_bba228a6f45cef07a8d7fd96",
+              "variant_key": "sv_6508a71ae990114e3c3fc027",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_4c7b61aa5290ba21209513f1a4d1dd90",
+              "playback_id": "ctv_8abb0861b9cca5be304d66d27423326f",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -572,11 +604,11 @@
               "id": "live-f3x3-africa-cup-2026-day-four--prime-video--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_6508a71ae990114e3c3fc027",
+              "variant_key": "sv_bba228a6f45cef07a8d7fd96",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_8abb0861b9cca5be304d66d27423326f",
+              "playback_id": "ctv_4c7b61aa5290ba21209513f1a4d1dd90",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -637,9 +669,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-06T08:04:37+00:00",
-      "start_at": "2026-12-06T08:04:37+00:00",
-      "end_time": "2026-12-06T12:04:37+00:00",
+      "start_time": "2026-12-06T09:04:05+00:00",
+      "start_at": "2026-12-06T09:04:05+00:00",
+      "end_time": "2026-12-06T13:04:05+00:00",
       "end_time_source": "assumed",
       "fixture_id": "provider:f3x3-africa-cup-2026-day-four|2026-12-06",
       "status": "LIVE_NOW",
@@ -653,7 +685,7 @@
       "sport_class_evidence": "football",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_4c7b61aa5290ba21209513f1a4d1dd90",
+      "playback_id": "ctv_8abb0861b9cca5be304d66d27423326f",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
