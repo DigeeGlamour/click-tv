@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:04:28.390892+00:00",
+  "generated_at": "2026-12-06T05:24:40.195016+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -13,10 +13,12 @@
       "fixtures": 1340,
       "unknown_statuses": [
         "134|Stumps - day 3",
-        "2|1'",
-        "2|5'",
-        "3|46'",
-        "3|47'"
+        "2|21'",
+        "2|25'",
+        "2|6'",
+        "2|9'",
+        "3|66'",
+        "3|67'"
       ],
       "attempts": [
         {
@@ -108,22 +110,22 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 7,
-    "upcoming": 41,
+    "today_match": 6,
+    "upcoming": 42,
     "fixtures": 48,
     "verdicts": {
-      "CONFLICT": 1,
-      "VERIFIED": 19,
-      "UNVERIFIED": 28
+      "CONFLICT": 2,
+      "UNVERIFIED": 29,
+      "VERIFIED": 17
     },
-    "verified": 19,
+    "verified": 17,
     "partial_authority": 0,
-    "unverified": 28,
-    "conflict": 1,
+    "unverified": 29,
+    "conflict": 2,
     "matched_by_authority": {
       "espn-header": {
-        "matched": 19,
-        "unmatched": 29
+        "matched": 18,
+        "unmatched": 30
       },
       "livescore": {
         "matched": 16,
@@ -131,25 +133,27 @@
       }
     },
     "matched_by_two_independent_authorities": 15,
-    "authority_agreements": 14,
-    "authority_disagreements": 1,
+    "authority_agreements": 13,
+    "authority_disagreements": 2,
     "card_status_conflicts": 0,
     "conflict_reason_counts": {
-      "authorities disagree": 1
+      "authorities disagree": 2
     },
     "identity_near_misses": 9,
     "independent_authority_count_distribution": {
-      "0": 28,
-      "1": 5,
+      "0": 29,
+      "1": 4,
       "2": 15
     },
     "unknown_authority_statuses": {
       "livescore": [
         "134|Stumps - day 3",
-        "2|1'",
-        "2|5'",
-        "3|46'",
-        "3|47'"
+        "2|21'",
+        "2|25'",
+        "2|6'",
+        "2|9'",
+        "3|66'",
+        "3|67'"
       ],
       "espn-header": []
     }
@@ -264,8 +268,8 @@
           "competition_id": "760",
           "kickoff": "2026-12-06T03:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "45'",
-          "status_code": "STATUS_IN_PROGRESS",
+          "status_raw": "HT",
+          "status_code": "STATUS_HALFTIME",
           "status": "LIVE",
           "sport": "football",
           "round": "",
@@ -273,8 +277,8 @@
           "gender": "",
           "espn_state": "in",
           "espn_status": "in",
-          "espn_status_detail": "45'",
-          "espn_status_description": "In Progress",
+          "espn_status_detail": "HT",
+          "espn_status_description": "Halftime",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:760~e:401931985~c:401931985"
@@ -325,7 +329,7 @@
       "competition": "ICC Cricket World Cup Qualifiers Playoff, 2026",
       "kickoff": "2026-12-06T03:15:00+00:00",
       "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "STARTING",
       "card_status_normalized": "AWAITING_LINK",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
@@ -354,17 +358,17 @@
           "competition_id": "21320",
           "kickoff": "2026-12-06T03:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Live",
-          "status_code": "Live",
-          "status": "LIVE",
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
           "sport": "cricket",
           "round": "5th Match",
           "format": "ODI",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "Live",
-          "espn_status_description": "Live",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-07T23:59:00Z",
           "authority_uid": "s:200~e:1561104~c:1561104"
@@ -400,10 +404,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -478,65 +484,6 @@
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:wellington-phoenix-vs-adelaide-united|a league 2026 27|2026-12-06",
-      "card_id": "wellington-phoenix-vs-adelaide-united",
-      "name": "Wellington Phoenix vs Adelaide United",
-      "competition": "A-League 2026-27",
-      "kickoff": "2026-12-06T02:00:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "AWAITING_LINK",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-fancode"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1843518",
-          "upstream_family": "LiveScore",
-          "name": "Wellington Phoenix vs Adelaide United",
-          "home": "Wellington Phoenix",
-          "away": "Adelaide United",
-          "home_team_id": "403",
-          "away_team_id": "410",
-          "competition": "A-League",
-          "competition_id": "128",
-          "kickoff": "2026-12-06T02:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "Regular Season",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "LiveScore"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
       "tab": "today_match"
     },
     {
@@ -702,8 +649,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -741,8 +688,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -799,8 +746,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -888,8 +835,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1019,8 +966,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1088,8 +1035,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1146,8 +1093,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1322,8 +1269,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1412,8 +1359,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1539,8 +1486,8 @@
       "source_ids": [
         "srhady-willow-event",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1579,8 +1526,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1724,8 +1671,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1961,8 +1908,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2050,8 +1997,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2118,8 +2065,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2195,8 +2142,8 @@
       "source_ids": [
         "srhady-willow-event",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2286,8 +2233,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2325,8 +2272,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2364,8 +2311,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2490,8 +2437,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2654,8 +2601,8 @@
       "source_ids": [
         "srhady-willow-event",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2768,61 +2715,57 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:sydney-fc-vs-melbourne-victory|a league men|2026-12-06",
+      "fixture_id": "provider:sydney-fc-vs-melbourne-victory|a league 2026 27|2026-12-06",
       "card_id": "sydney-fc-vs-melbourne-victory",
-      "name": "Sydney FC Vs Melbourne Victory",
-      "competition": "A-League Men",
+      "name": "Sydney FC vs Melbourne Victory",
+      "competition": "A-League 2026-27",
       "kickoff": "2026-12-06T06:00:00+00:00",
       "schedule_status": "STARTING_SOON",
       "lifecycle_state": "STARTING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
       "provider_identity": "",
       "source_ids": [
-        "sm-sports-data"
+        "sm-fancode",
+        "sportlive-fancode-backup",
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
-        "SM-Aggregate"
+        "FanCode"
       ],
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
           "result": "matched",
           "matched_by": "same_fixture",
           "verified": true,
-          "event_id": "401892129",
-          "upstream_family": "ESPN",
+          "event_id": "1843520",
+          "upstream_family": "LiveScore",
           "name": "Sydney FC vs Melbourne Victory",
           "home": "Sydney FC",
           "away": "Melbourne Victory",
-          "home_team_id": "5327",
-          "away_team_id": "5328",
-          "competition": "Australian A-League Men",
-          "competition_id": "3906",
+          "home_team_id": "349",
+          "away_team_id": "3628",
+          "competition": "A-League",
+          "competition_id": "128",
           "kickoff": "2026-12-06T06:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
+          "status_raw": "NS",
+          "status_code": "1",
           "status": "UPCOMING",
           "sport": "football",
-          "round": "",
+          "round": "7",
           "format": "",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Sun, December 5th at 1:00 AM EST",
-          "espn_status_description": "Scheduled",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:3906~e:401892129~c:401892129"
-        },
-        "livescore": {
-          "result": "unmatched"
+          "gender": ""
         }
       },
       "authority_upstreams": [
-        "ESPN"
+        "LiveScore"
       ],
       "independent_authority_count": 1,
       "near_miss_upstreams": [],
@@ -2958,6 +2901,43 @@
       "tab": "upcoming"
     },
     {
+      "fixture_id": "provider:west-ham-united-vs-middlesbrough-f-c|efl championship 2026 27|2026-12-08",
+      "card_id": "west-ham-united-vs-middlesbrough-f-c",
+      "name": "West Ham United vs Middlesbrough F C",
+      "competition": "EFL Championship 2026-27",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.json",
+      "provider_identity": "",
+      "source_ids": [
+        "drmlive-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
       "fixture_id": "provider:mi-emirates-vs-sharjah-warriorz|dp world ilt20 2026|2026-12-06",
       "card_id": "mi-emirates-vs-sharjah-warriorz",
       "name": "MI Emirates vs Sharjah Warriorz",
@@ -2972,8 +2952,8 @@
       "source_ids": [
         "sm-fancode",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -3038,22 +3018,22 @@
   ],
   "retired_or_unpublished": [
     {
-      "fixture_id": "provider:mls-countdown|2026-12-06",
-      "card_id": "mls-countdown",
-      "name": "MLS Countdown",
-      "competition": "",
-      "kickoff": "2026-12-06T00:24:06+00:00",
-      "schedule_status": "LIVE_NOW",
+      "fixture_id": "provider:wellington-phoenix-vs-adelaide-united|a league 2026 27|2026-12-06",
+      "card_id": "wellington-phoenix-vs-adelaide-united",
+      "name": "Wellington Phoenix vs Adelaide United",
+      "competition": "A-League 2026-27",
+      "kickoff": "2026-12-06T02:00:00+00:00",
+      "schedule_status": "LINK_UPDATING",
       "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "LIVE",
+      "card_status_normalized": "AWAITING_LINK",
       "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
       "provider_identity": "",
       "source_ids": [
-        "srhady-primevideo-sports"
+        "sm-fancode"
       ],
       "upstream_families": [
-        "PrimeVideo"
+        "FanCode"
       ],
       "independent_witness_count": 1,
       "authorities": {
@@ -3061,17 +3041,39 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1843518",
+          "upstream_family": "LiveScore",
+          "name": "Wellington Phoenix vs Adelaide United",
+          "home": "Wellington Phoenix",
+          "away": "Adelaide United",
+          "home_team_id": "403",
+          "away_team_id": "410",
+          "competition": "A-League",
+          "competition_id": "128",
+          "kickoff": "2026-12-06T02:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "Regular Season",
+          "format": "",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED"
+      "verdict": "VERIFIED"
     }
   ]
 }
