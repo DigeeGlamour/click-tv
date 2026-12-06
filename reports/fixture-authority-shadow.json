@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:23:57.463406+00:00",
+  "generated_at": "2026-12-06T09:44:04.800276+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,8 +12,10 @@
       "requests_ok": 6,
       "fixtures": 1340,
       "unknown_statuses": [
-        "10|HT",
-        "12|Int."
+        "12|Int.",
+        "173|Lunch - day 4",
+        "2|12'",
+        "3|54'"
       ],
       "attempts": [
         {
@@ -105,47 +107,60 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 4,
-    "upcoming": 42,
-    "fixtures": 46,
+    "today_match": 3,
+    "upcoming": 41,
+    "fixtures": 44,
     "verdicts": {
-      "UNVERIFIED": 28,
-      "VERIFIED": 18
+      "UNVERIFIED": 27,
+      "CONFLICT": 1,
+      "VERIFIED": 16
     },
-    "verified": 18,
+    "verified": 16,
     "partial_authority": 0,
-    "unverified": 28,
-    "conflict": 0,
+    "unverified": 27,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 29,
+        "unmatched": 27,
         "matched": 17
       },
       "livescore": {
-        "unmatched": 31,
-        "matched": 15
+        "unmatched": 30,
+        "matched": 14
       }
     },
     "matched_by_two_independent_authorities": 14,
     "authority_agreements": 14,
     "authority_disagreements": 0,
-    "card_status_conflicts": 0,
-    "conflict_reason_counts": {},
+    "card_status_conflicts": 1,
+    "conflict_reason_counts": {
+      "card says LIVE, authority says UPCOMING": 1
+    },
     "identity_near_misses": 9,
     "independent_authority_count_distribution": {
-      "0": 28,
-      "1": 4,
+      "0": 27,
+      "1": 3,
       "2": 14
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "10|HT",
-        "12|Int."
+        "12|Int.",
+        "173|Lunch - day 4",
+        "2|12'",
+        "3|54'"
       ],
       "espn-header": []
     }
   },
   "identity_near_misses": [
+    {
+      "fixture": "Mi Emirates vs Sharjah Warriorz",
+      "authority": "livescore",
+      "authority_name": "MI Emirates vs Sharjah Warriors",
+      "agreed_side": "mi emirates",
+      "ours": "sharjah warriorz",
+      "theirs": "sharjah warriors"
+    },
     {
       "fixture": "Al Wasl F C vs Al Ittihad",
       "authority": "espn-header",
@@ -209,14 +224,6 @@
       "agreed_side": "esteghlal",
       "ours": "pfc neftchi",
       "theirs": "neftchi fargona"
-    },
-    {
-      "fixture": "MI Emirates vs Sharjah Warriorz",
-      "authority": "livescore",
-      "authority_name": "MI Emirates vs Sharjah Warriors",
-      "agreed_side": "mi emirates",
-      "ours": "sharjah warriorz",
-      "theirs": "sharjah warriors"
     }
   ],
   "fixtures": [
@@ -225,7 +232,7 @@
       "card_id": "live-f3x3-africa-cup-2026-day-four",
       "name": "LIVE F3X3 Africa Cup 2026 Day Four",
       "competition": "",
-      "kickoff": "2026-12-06T09:23:57+00:00",
+      "kickoff": "2026-12-06T09:44:04+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -258,40 +265,82 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:game-penn-state-vs-southern-nazarene",
-      "card_id": "d1-championship-game-penn-state-vs-southern-nazarene",
-      "name": "D1 Championship Game Penn State vs Southern Nazarene",
-      "competition": "",
-      "kickoff": "2026-12-06T03:44:46+00:00",
+      "fixture_id": "provider:mi-emirates-vs-sharjah-warriorz|international league t20 2026 20th|2026-12-06",
+      "card_id": "mi-emirates-vs-sharjah-warriorz",
+      "name": "Mi Emirates vs Sharjah Warriorz",
+      "competition": "International League T20 2026 - 20th Match",
+      "kickoff": "2026-12-06T09:44:04+00:00",
       "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "END_PENDING",
+      "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
-      "sport_type": "football",
+      "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
       "provider_identity": "",
       "source_ids": [
-        "srhady-primevideo-sports"
+        "srhady-primevideo-sports",
+        "srhady-willow-event"
       ],
       "upstream_families": [
-        "PrimeVideo"
+        "PrimeVideo",
+        "Willow"
       ],
-      "independent_witness_count": 1,
+      "independent_witness_count": 2,
       "authorities": {
         "espn-header": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1557462",
+          "upstream_family": "ESPN",
+          "name": "MI Emirates vs Sharjah Warriorz",
+          "home": "MI Emirates",
+          "away": "Sharjah Warriorz",
+          "home_team_id": "1328788",
+          "away_team_id": "1133698",
+          "competition": "International League T20",
+          "competition_id": "20921",
+          "kickoff": "2026-12-06T10:00:00+00:00",
+          "kickoff_delta_minutes": 15.9,
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "20th Match",
+          "format": "T20",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
+          "espn_completed": null,
+          "espn_end_date_raw": "2026-12-07T23:59:00Z",
+          "authority_uid": "s:200~e:1557462~c:1557462"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "MI Emirates vs Sharjah Warriors",
+              "event_id": "1903934",
+              "agreed_side": "mi emirates",
+              "ours": "sharjah warriorz",
+              "theirs": "sharjah warriors"
+            }
+          ]
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "ESPN"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -378,66 +427,6 @@
       "near_miss_count": 0,
       "conflict_reasons": [],
       "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:sydney-fc-vs-melbourne-victory|a league 2026 27|2026-12-06",
-      "card_id": "sydney-fc-vs-melbourne-victory",
-      "name": "Sydney FC vs Melbourne Victory",
-      "competition": "A-League 2026-27",
-      "kickoff": "2026-12-06T06:00:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "AWAITING_LINK",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-fancode",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1843520",
-          "upstream_family": "LiveScore",
-          "name": "Sydney FC vs Melbourne Victory",
-          "home": "Sydney FC",
-          "away": "Melbourne Victory",
-          "home_team_id": "349",
-          "away_team_id": "3628",
-          "competition": "A-League",
-          "competition_id": "128",
-          "kickoff": "2026-12-06T06:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "7",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "LiveScore"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
       "verdict": "VERIFIED",
       "tab": "today_match"
@@ -2106,8 +2095,8 @@
       "name": "Muscat Thunderers vs Yalla Shabab Giants",
       "competition": "Oman D20 2026",
       "kickoff": "2026-12-06T10:30:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "STARTING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
@@ -2795,84 +2784,44 @@
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
       "tab": "upcoming"
-    },
+    }
+  ],
+  "retired_or_unpublished": [
     {
-      "fixture_id": "provider:mi-emirates-vs-sharjah-warriorz|dp world ilt20 2026|2026-12-06",
-      "card_id": "mi-emirates-vs-sharjah-warriorz",
-      "name": "MI Emirates vs Sharjah Warriorz",
-      "competition": "DP World ILT20 2026",
-      "kickoff": "2026-12-06T10:00:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Fancode_Auto_Update_Playlist/refs/heads/main/fancode_data.json",
+      "fixture_id": "provider:game-penn-state-vs-southern-nazarene",
+      "card_id": "d1-championship-game-penn-state-vs-southern-nazarene",
+      "name": "D1 Championship Game Penn State vs Southern Nazarene",
+      "competition": "",
+      "kickoff": "2026-12-06T03:44:46+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
       "provider_identity": "",
       "source_ids": [
-        "sm-fancode",
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "srhady-primevideo-sports"
       ],
       "upstream_families": [
-        "FanCode"
+        "PrimeVideo"
       ],
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1557462",
-          "upstream_family": "ESPN",
-          "name": "MI Emirates vs Sharjah Warriorz",
-          "home": "MI Emirates",
-          "away": "Sharjah Warriorz",
-          "home_team_id": "1328788",
-          "away_team_id": "1133698",
-          "competition": "International League T20",
-          "competition_id": "20921",
-          "kickoff": "2026-12-06T10:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "20th Match",
-          "format": "T20",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
-          "espn_completed": null,
-          "espn_end_date_raw": "2026-12-07T23:59:00Z",
-          "authority_uid": "s:200~e:1557462~c:1557462"
+          "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "MI Emirates vs Sharjah Warriors",
-              "event_id": "1903934",
-              "agreed_side": "mi emirates",
-              "ours": "sharjah warriorz",
-              "theirs": "sharjah warriors"
-            }
-          ]
+          "result": "unmatched"
         }
       },
-      "authority_upstreams": [
-        "ESPN"
-      ],
-      "independent_authority_count": 1,
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
+      "authority_agreement": "NONE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "upcoming"
+      "verdict": "UNVERIFIED"
     }
   ]
 }
