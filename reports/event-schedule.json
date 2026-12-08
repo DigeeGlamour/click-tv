@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:05:46.121221+00:00",
+  "generated_at": "2026-12-08T14:25:11.028301+00:00",
   "today_match_count": 8,
   "upcoming_count": 49,
   "today_missing_logo": [],
@@ -8,18 +8,18 @@
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 165,
-  "provider_rejected": 70,
+  "provider_fixture": 176,
+  "provider_rejected": 71,
   "provider_rejected_reasons": {
-    "provider_dead_status": 13,
+    "provider_dead_status": 14,
     "status_neither_live_nor_upcoming": 1,
     "kickoff_missing_and_not_live": 2,
     "upcoming_kickoff_already_passed": 54
   },
   "provider_rejected_by_source": {
     "sm-sports-data": {
-      "provider_dead_status": 13,
-      "total": 13
+      "provider_dead_status": 14,
+      "total": 14
     },
     "srhady-crichd-footy-live": {
       "upcoming_kickoff_already_passed": 5,
@@ -34,13 +34,9 @@
       "total": 22,
       "status_neither_live_nor_upcoming": 1
     },
-    "srhady-willow-event": {
-      "kickoff_missing_and_not_live": 1,
-      "total": 1
-    },
     "kajju-sonyliv-backup": {
-      "kickoff_missing_and_not_live": 1,
-      "total": 1
+      "kickoff_missing_and_not_live": 2,
+      "total": 2
     }
   },
   "provider_rejected_fixtures": [
@@ -232,15 +228,6 @@
       "status": "UPCOMING",
       "reason": "upcoming_kickoff_already_passed",
       "start_time": "2026-12-06T14:30:00+00:00"
-    },
-    {
-      "name": "Dubai Capitals vs Sharjah Warriorz",
-      "competition": "International League T20 2026 - 23rd Match",
-      "sport": "cricket",
-      "source_id": "srhady-willow-event",
-      "status": "UPCOMING",
-      "reason": "kickoff_missing_and_not_live",
-      "start_time": ""
     },
     {
       "name": "Emirates Blues vs Abu Dhabi",
@@ -574,6 +561,15 @@
       "status": "ENDED",
       "reason": "provider_dead_status",
       "start_time": "2026-12-08T11:00:00+00:00"
+    },
+    {
+      "name": "Napoli vs Club Brugge",
+      "competition": "UEFA Youth League 2026-27",
+      "sport": "football",
+      "source_id": "kajju-sonyliv-backup",
+      "status": "UPCOMING",
+      "reason": "kickoff_missing_and_not_live",
+      "start_time": ""
     }
   ],
   "ambiguous_suppressed": 0,
@@ -581,13 +577,13 @@
   "direct_channel_kept": 0,
   "direct_channel_unusable": 0,
   "streams_attached": 0,
-  "fixtures_with_stream": 6,
+  "fixtures_with_stream": 7,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 165,
-    "discarded": 66,
+    "total": 176,
+    "discarded": 65,
     "examples": [
       {
         "name": "Highlights Matches",
@@ -604,14 +600,6 @@
         "sport_type": "",
         "reason": "horse racing gazetteer",
         "evidence": "horse racing"
-      },
-      {
-        "name": "Kosner Baskonia Vs Monbus Obradoiro",
-        "source": "sm-sports-data",
-        "competition": "Liga ACB",
-        "sport_type": "",
-        "reason": "basketball gazetteer",
-        "evidence": "basketball"
       },
       {
         "name": "Polish Billiards Championships",
@@ -1068,6 +1056,14 @@
         "sport_type": "",
         "reason": "wrestling / mma / boxing gazetteer",
         "evidence": "boxing"
+      },
+      {
+        "name": "SmackDown",
+        "source": "sm-sports-data",
+        "competition": "Friday Night SmackDown",
+        "sport_type": "",
+        "reason": "wrestling / mma / boxing gazetteer",
+        "evidence": "boxing"
       }
     ]
   },
@@ -1097,15 +1093,19 @@
     "applied": 0,
     "pending_confirmation": 0,
     "live": 0,
-    "recorded": 0,
+    "recorded": 1,
     "conflict": 0,
-    "unmatched": 2,
+    "unmatched": 7,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
-    "by_status": {},
-    "by_confidence": {},
+    "by_status": {
+      "UPCOMING": 1
+    },
+    "by_confidence": {
+      "LOW": 1
+    },
     "applied_fixtures": [],
     "conflicts": []
   },
@@ -1160,7 +1160,7 @@
   },
   "channel_names": {
     "stamped": 1,
-    "unresolved": 73,
+    "unresolved": 74,
     "names": {
       "Dubai": 1
     }
@@ -1191,12 +1191,12 @@
     "cache_hits": 19,
     "cached_entries": 2144,
     "provider": {
-      "requests": 11,
-      "hits": 9,
+      "requests": 16,
+      "hits": 14,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 34,
+      "skipped_rate_limited": 29,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -1227,8 +1227,8 @@
       "rejected": 3,
       "quarantined": 4,
       "states": {
-        "confirmed_cricket": 28,
         "confirmed_football": 28,
+        "confirmed_cricket": 28,
         "confirmed_other": 3,
         "unknown": 4
       },
@@ -1241,29 +1241,21 @@
           "rejected": 3,
           "published": 30
         },
-        "vk1817-fancode-mirror": {
-          "total": 16,
-          "cricket": 10,
-          "football": 6,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 16
-        },
         "srhady-primevideo-sports": {
-          "total": 2,
-          "cricket": 0,
+          "total": 3,
+          "cricket": 1,
           "football": 1,
           "quarantined": 1,
           "rejected": 0,
-          "published": 1
+          "published": 2
         },
         "srhady-willow-event": {
-          "total": 15,
-          "cricket": 15,
+          "total": 16,
+          "cricket": 16,
           "football": 0,
           "quarantined": 0,
           "rejected": 0,
-          "published": 15
+          "published": 16
         },
         "sportlive-fancode-backup": {
           "total": 16,
@@ -1280,6 +1272,14 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 16
+        },
+        "vk1817-fancode-mirror": {
+          "total": 15,
+          "cricket": 9,
+          "football": 6,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 15
         }
       },
       "rejected_examples": [
@@ -1358,18 +1358,18 @@
           "rejected": 0,
           "published": 6
         },
-        "vk1817-fancode-mirror": {
+        "srhady-primevideo-sports": {
+          "total": 2,
+          "cricket": 1,
+          "football": 1,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 2
+        },
+        "srhady-willow-event": {
           "total": 1,
           "cricket": 1,
           "football": 0,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 1
-        },
-        "srhady-primevideo-sports": {
-          "total": 1,
-          "cricket": 0,
-          "football": 1,
           "quarantined": 0,
           "rejected": 0,
           "published": 1
@@ -1443,10 +1443,10 @@
     "wrongly_refused": []
   },
   "sport_pipeline": {
-    "raw_events": 235,
+    "raw_events": 247,
     "cricket_kept": 28,
     "football_kept": 28,
-    "other_discarded": 69,
+    "other_discarded": 68,
     "unresolved": 4,
     "today_final": 8,
     "upcoming_final": 49,
@@ -1469,7 +1469,7 @@
     "schedulable_now": 0
   },
   "undeliverable_routes_dropped": 0,
-  "early_links_held": 7,
+  "early_links_held": 8,
   "end_decisions": {
     "authority_finished": 0,
     "estimate_expired": 0,
@@ -1486,17 +1486,17 @@
   "fixture_stream_health": {
     "fixtures": 71,
     "published_fixtures": 57,
-    "fixtures_with_verified_stream": 16,
-    "fixtures_with_zero_verified": 55,
-    "published_without_stream": 50,
-    "fallback_available": 2,
-    "targeted_fixtures": 0,
-    "targeted_attempts": 0,
-    "fixtures_with_a_first_link_time": 0,
-    "candidate_routes": 44,
-    "verified_routes": 22,
+    "fixtures_with_verified_stream": 18,
+    "fixtures_with_zero_verified": 53,
+    "published_without_stream": 49,
+    "fallback_available": 3,
+    "targeted_fixtures": 1,
+    "targeted_attempts": 1,
+    "fixtures_with_a_first_link_time": 1,
+    "candidate_routes": 56,
+    "verified_routes": 34,
     "failed_routes": 22,
-    "fixtures_touched_by_a_route_failure": 19,
+    "fixtures_touched_by_a_route_failure": 18,
     "fixtures_left_with_nothing": 11,
     "distinct_failure_codes": 5,
     "unrecognised_candidate_groups": 20,
@@ -1505,26 +1505,26 @@
   "fixture_authority_shadow": {
     "shadow_only": true,
     "fixtures": 57,
-    "verified": 26,
+    "verified": 25,
     "partial_authority": 3,
     "unverified": 28,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_two_independent_authorities": 17,
     "authority_agreements": 17,
     "authority_disagreements": 0,
-    "card_status_conflicts": 0,
+    "card_status_conflicts": 1,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 0
+    "not_published": 1
   },
   "stream_health": {
     "sources_in_outage": [],
     "published_fixtures": 57,
-    "fixtures_with_stream": 6,
+    "fixtures_with_stream": 7,
     "fixtures_playable_via_catalogue": 1,
-    "fixtures_with_fresh_stream": 6,
+    "fixtures_with_fresh_stream": 7,
     "fixtures_with_carried_stream": 0,
-    "today_with_stream": 6,
+    "today_with_stream": 7,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
     "state": "ok",
