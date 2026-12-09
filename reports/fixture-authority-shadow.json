@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:24:28.706482+00:00",
+  "generated_at": "2026-12-09T12:44:18.892004+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -10,19 +10,21 @@
       "state": "ok",
       "requests": 6,
       "requests_ok": 6,
-      "fixtures": 337,
+      "fixtures": 338,
       "unknown_statuses": [
-        "10|HT",
         "12|Int.",
         "132|Stumps - day 1",
-        "2|21'",
-        "2|22'",
-        "2|23'",
-        "2|24'",
-        "3|46'",
-        "3|64'",
-        "9|113'",
-        "9|115'"
+        "180|Tea - day 1",
+        "2|14'",
+        "2|40'",
+        "2|41'",
+        "2|42'",
+        "2|43'",
+        "2|45'",
+        "3|55'",
+        "3|83'",
+        "3|85'",
+        "4|Pen"
       ],
       "attempts": [
         {
@@ -53,7 +55,7 @@
           "sport": "football",
           "date": "2026-12-09",
           "result": "ok",
-          "fixtures": 114
+          "fixtures": 115
         },
         {
           "sport": "football",
@@ -119,13 +121,13 @@
     "fixtures": 45,
     "verdicts": {
       "UNVERIFIED": 29,
-      "PARTIAL_AUTHORITY": 1,
+      "CONFLICT": 1,
       "VERIFIED": 15
     },
     "verified": 15,
-    "partial_authority": 1,
+    "partial_authority": 0,
     "unverified": 29,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
         "matched": 17,
@@ -139,8 +141,10 @@
     "matched_by_two_independent_authorities": 13,
     "authority_agreements": 12,
     "authority_disagreements": 0,
-    "card_status_conflicts": 0,
-    "conflict_reason_counts": {},
+    "card_status_conflicts": 1,
+    "conflict_reason_counts": {
+      "card says UPCOMING, authority says LIVE": 1
+    },
     "identity_near_misses": 5,
     "independent_authority_count_distribution": {
       "0": 29,
@@ -149,17 +153,19 @@
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "10|HT",
         "12|Int.",
         "132|Stumps - day 1",
-        "2|21'",
-        "2|22'",
-        "2|23'",
-        "2|24'",
-        "3|46'",
-        "3|64'",
-        "9|113'",
-        "9|115'"
+        "180|Tea - day 1",
+        "2|14'",
+        "2|40'",
+        "2|41'",
+        "2|42'",
+        "2|43'",
+        "2|45'",
+        "3|55'",
+        "3|83'",
+        "3|85'",
+        "4|Pen"
       ],
       "espn-header": []
     }
@@ -272,9 +278,9 @@
           "competition_id": "24864",
           "kickoff": "2026-12-09T08:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Play in progress",
-          "status_code": "33",
-          "status": "LIVE",
+          "status_raw": "Tea - day 1",
+          "status_code": "180",
+          "status": "UNKNOWN",
           "sport": "cricket",
           "round": "Only Test",
           "format": "Womens Test",
@@ -329,8 +335,8 @@
           "competition_id": "24270",
           "kickoff": "2026-12-09T02:20:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Live",
-          "status_code": "Live",
+          "status_raw": "Stumps",
+          "status_code": "Stumps",
           "status": "LIVE",
           "sport": "cricket",
           "round": "1st Test",
@@ -339,7 +345,7 @@
           "espn_state": "in",
           "espn_status": "in",
           "espn_status_detail": "Live",
-          "espn_status_description": "Live",
+          "espn_status_description": "Stumps",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-14T23:59:00Z",
           "authority_uid": "s:200~e:1528711~c:1528711"
@@ -375,6 +381,43 @@
         "LiveScore"
       ],
       "near_miss_count": 2,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:tennis-premier-league-day-two|2026-12-09",
+      "card_id": "live-tennis-premier-league-day-two",
+      "name": "LIVE Tennis Premier League Day Two",
+      "competition": "",
+      "kickoff": "2026-12-09T12:44:18+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "provider_identity": "",
+      "source_ids": [
+        "srhady-primevideo-sports"
+      ],
+      "upstream_families": [
+        "PrimeVideo"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
       "conflict_reasons": [],
       "authority_agreement": "NONE",
       "card_status_conflict": false,
@@ -490,17 +533,17 @@
           "competition_id": "8316",
           "kickoff": "2026-12-09T11:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
+          "status_raw": "HT",
+          "status_code": "STATUS_HALFTIME",
+          "status": "LIVE",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Wed, December 9th at 6:30 AM EST",
-          "espn_status_description": "Scheduled",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "HT",
+          "espn_status_description": "Halftime",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:8316~e:401925395~c:401925395"
@@ -520,8 +563,8 @@
           "competition_id": "175",
           "kickoff": "2026-12-09T11:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "HT",
-          "status_code": "10",
+          "status_raw": "55'",
+          "status_code": "3",
           "status": "UNKNOWN",
           "sport": "football",
           "round": "1",
@@ -536,47 +579,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
+      "conflict_reasons": [
+        "card says UPCOMING, authority says LIVE"
+      ],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "PARTIAL_AUTHORITY",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:tennis-premier-league-day-two|2026-12-09",
-      "card_id": "live-tennis-premier-league-day-two",
-      "name": "LIVE Tennis Premier League Day Two",
-      "competition": "",
-      "kickoff": "2026-12-09T12:04:29+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
-      "provider_identity": "",
-      "source_ids": [
-        "srhady-primevideo-sports"
-      ],
-      "upstream_families": [
-        "PrimeVideo"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -614,17 +622,17 @@
           "competition_id": "1565435",
           "kickoff": "2026-12-09T07:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
+          "status_raw": "Live",
+          "status_code": "Live",
+          "status": "LIVE",
           "sport": "cricket",
           "round": "10th Match",
           "format": "T20",
           "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "Live",
+          "espn_status_description": "Live",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-10T23:59:00Z",
           "authority_uid": "s:200~e:1565450~c:1565450"
