@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:15:50.793228+00:00",
+  "generated_at": "2026-12-09T21:24:51.330572+00:00",
   "today_match_count": 18,
   "upcoming_count": 33,
   "today_missing_logo": [],
@@ -8,7 +8,7 @@
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 145,
+  "provider_fixture": 149,
   "provider_rejected": 104,
   "provider_rejected_reasons": {
     "provider_dead_status": 36,
@@ -600,7 +600,7 @@
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 145,
+    "total": 149,
     "discarded": 40,
     "examples": [
       {
@@ -733,7 +733,7 @@
       },
       {
         "name": "Dallas Stars Vs Toronto Maple Leafs",
-        "source": "sm-sports-data, sportlive-fancode-backup, drmlive-fancode-mi",
+        "source": "sm-sports-data, drmlive-fancode-mirror, sportlive-fancode-ba",
         "competition": "NHL",
         "sport_type": "",
         "reason": "league map: hockey",
@@ -749,7 +749,7 @@
       },
       {
         "name": "Maryland Terrapins Vs Michigan State Spartans",
-        "source": "sm-sports-data, sportlive-fancode-backup, drmlive-fancode-mi",
+        "source": "sm-sports-data, drmlive-fancode-mirror, sportlive-fancode-ba",
         "competition": "NCAA Men's Division I",
         "sport_type": "",
         "reason": "basketball gazetteer",
@@ -927,11 +927,11 @@
   },
   "reused_event_ids": 0,
   "authority_status": {
-    "applied": 0,
+    "applied": 1,
     "pending_confirmation": 0,
     "live": 6,
     "recorded": 4,
-    "conflict": 1,
+    "conflict": 0,
     "unmatched": 32,
     "start_window": 0,
     "start_window_fixtures": [],
@@ -939,58 +939,75 @@
     "kickoff_corrections": [],
     "by_status": {
       "LIVE": 6,
+      "FINISHED": 1,
       "UPCOMING": 4
     },
     "by_confidence": {
       "LOW": 6,
-      "CONFLICT": 1,
-      "HIGH": 4
+      "HIGH": 5
     },
-    "applied_fixtures": [],
-    "conflicts": [
+    "applied_fixtures": [
       {
         "name": "Rayo Vallecano vs Athletic Club",
-        "reason": "independent authorities disagree: ESPN espn-header=82' (STATUS_SECOND_HALF, event 401882849); LiveScore livescore=FT (6, event 1810715)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "fixture_id": "provider:rayo-vallecano-vs-athletic-club|laliga 2026 27|2026-12-09",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
-        ]
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401882849)",
+          "LiveScore livescore=FT (6, event 1810715)"
+        ],
+        "authority_finished_seen_at": "2026-12-09T21:24:37.974651+00:00",
+        "remove_after": "2026-12-09T21:44:37.974651+00:00",
+        "was_playable": false,
+        "lifecycle_state_before": ""
       }
-    ]
+    ],
+    "conflicts": []
   },
   "authority_status_carried": {
-    "applied": 0,
+    "applied": 1,
     "pending_confirmation": 0,
     "live": 8,
     "recorded": 0,
-    "conflict": 1,
-    "unmatched": 8,
+    "conflict": 0,
+    "unmatched": 9,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
+      "FINISHED": 1,
       "LIVE": 8
     },
     "by_confidence": {
-      "CONFLICT": 1,
+      "HIGH": 1,
       "LOW": 8
     },
-    "applied_fixtures": [],
-    "conflicts": [
+    "applied_fixtures": [
       {
         "name": "Rayo Vallecano vs Athletic Club",
-        "reason": "independent authorities disagree: ESPN espn-header=82' (STATUS_SECOND_HALF, event 401882849); LiveScore livescore=FT (6, event 1810715)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "fixture_id": "provider:rayo-vallecano-vs-athletic-club|laliga 2026 27|2026-12-09",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
-        ]
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401882849)",
+          "LiveScore livescore=FT (6, event 1810715)"
+        ],
+        "authority_finished_seen_at": "2026-12-09T21:24:37.974651+00:00",
+        "remove_after": "2026-12-09T21:44:37.974651+00:00",
+        "was_playable": false,
+        "lifecycle_state_before": "STARTING"
       }
-    ]
+    ],
+    "conflicts": []
   },
   "fixture_status_api": {
     "asked": 5,
@@ -1073,12 +1090,12 @@
     "cache_hits": 24,
     "cached_entries": 2170,
     "provider": {
-      "requests": 8,
-      "hits": 6,
+      "requests": 7,
+      "hits": 5,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 17,
+      "skipped_rate_limited": 18,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -1144,12 +1161,12 @@
           "published": 16
         },
         "drmlive-fancode-mirror": {
-          "total": 16,
-          "cricket": 13,
+          "total": 17,
+          "cricket": 14,
           "football": 3,
           "quarantined": 0,
           "rejected": 0,
-          "published": 16
+          "published": 17
         }
       },
       "rejected_examples": [],
@@ -1261,12 +1278,12 @@
           "published": 16
         },
         "drmlive-fancode-mirror": {
-          "total": 16,
-          "cricket": 13,
+          "total": 17,
+          "cricket": 14,
           "football": 3,
           "quarantined": 0,
           "rejected": 0,
-          "published": 16
+          "published": 17
         },
         "sm-sports-data": {
           "total": 3,
@@ -1298,7 +1315,7 @@
     "wrongly_refused": []
   },
   "sport_pipeline": {
-    "raw_events": 249,
+    "raw_events": 253,
     "cricket_kept": 28,
     "football_kept": 15,
     "other_discarded": 40,
@@ -1333,9 +1350,9 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 1,
+      "provider_or_authority": 2,
       "estimate": 0,
-      "none": 17
+      "none": 16
     }
   },
   "fixture_stream_health": {
@@ -1348,25 +1365,25 @@
     "targeted_fixtures": 8,
     "targeted_attempts": 38,
     "fixtures_with_a_first_link_time": 3,
-    "candidate_routes": 76,
+    "candidate_routes": 80,
     "verified_routes": 44,
-    "failed_routes": 32,
+    "failed_routes": 36,
     "fixtures_touched_by_a_route_failure": 16,
     "fixtures_left_with_nothing": 9,
     "distinct_failure_codes": 6,
     "unrecognised_candidate_groups": 37,
-    "unrecognised_failed_routes": 26
+    "unrecognised_failed_routes": 27
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
     "fixtures": 51,
-    "verified": 4,
+    "verified": 5,
     "partial_authority": 6,
     "unverified": 38,
-    "conflict": 3,
+    "conflict": 2,
     "matched_by_two_independent_authorities": 13,
-    "authority_agreements": 4,
-    "authority_disagreements": 1,
+    "authority_agreements": 5,
+    "authority_disagreements": 0,
     "card_status_conflicts": 2,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
