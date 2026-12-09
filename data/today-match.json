@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-09T22:24:53.397662+00:00",
+  "updated_at": "2026-12-09T22:45:01.250389+00:00",
   "count": 17,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -259,7 +259,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 7,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-09T20:45:25.220595+00:00"
     },
@@ -519,7 +519,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 11,
+      "carried_forward_misses": 12,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-09T19:04:51.603634+00:00",
       "authority_near_misses": [
@@ -660,7 +660,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 7,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-09T20:45:25.220595+00:00"
     },
@@ -788,7 +788,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 3,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-09T22:04:55.855309+00:00"
     },
@@ -1040,7 +1040,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 8,
+      "carried_forward_misses": 9,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-09T20:04:49.714753+00:00"
     },
@@ -1106,36 +1106,42 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=90' (STATUS_SECOND_HALF, event 401880104)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401880104)",
         "LiveScore livescore=FT (6, event 1802535)"
       ],
-      "authority_independent_count": 1,
+      "authority_independent_count": 2,
       "authority_event_ids": {
-        "espn-header": "401880104"
+        "espn-header": "401880104",
+        "livescore": "1802535"
       },
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/jioo4z1557155744.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/0ejxwz1601721013.png",
       "competition_from_source": "Championship",
       "allow_without_stream": true,
       "routing_changed_from": "upcoming",
-      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_reason": "finished, holding for the post-match grace",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 10,
-      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_misses": 11,
+      "carried_forward_reason": "finished, holding for the post-match grace",
       "carried_forward_first_missed_at": "2026-12-09T19:25:01.365416+00:00",
-      "authority_status": "LIVE",
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=90' (STATUS_SECOND_HALF, event 401880104); LiveScore livescore=FT (6, event 1802535)"
+      "authority_status": "FINISHED",
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-09T22:44:41.112378+00:00",
+      "authority_remove_after": "2026-12-09T23:04:41.112378+00:00",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-09T22:44:50.726592+00:00"
     },
     {
       "id": "fc-barcelona-hb-vs-sc-magdeburg",
@@ -1230,7 +1236,7 @@
       "resolution_height": 1080,
       "start_time": "2026-12-09T19:45:00+00:00",
       "start_at": "2026-12-09T19:45:00+00:00",
-      "end_time": "2026-12-09T23:24:40+00:00",
+      "end_time": "2026-12-09T23:44:41+00:00",
       "end_time_source": "assumed",
       "competition": "EHF Champions League",
       "fixture_id": "provider:fc-barcelona-hb-vs-sc-magdeburg|ehf champions league|2026-12-09",
@@ -1320,7 +1326,13 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING"
+      "lifecycle_state": "END_PENDING",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 1,
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-09T22:44:50.726592+00:00"
     },
     {
       "id": "fc-andorra-vs-mallorca",
@@ -1402,35 +1414,41 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "league map",
       "sport_class_evidence": "LaLiga",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=71' (STATUS_SECOND_HALF, event 401883122)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401883122)",
         "LiveScore livescore=FT (6, event 1811159)"
       ],
-      "authority_independent_count": 1,
+      "authority_independent_count": 2,
       "authority_event_ids": {
-        "espn-header": "401883122"
+        "espn-header": "401883122",
+        "livescore": "1811159"
       },
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/eyaka21639481902.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ssptsx1473503730.png",
       "allow_without_stream": true,
       "routing_changed_from": "upcoming",
-      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_reason": "finished, holding for the post-match grace",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 9,
-      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_misses": 10,
+      "carried_forward_reason": "finished, holding for the post-match grace",
       "carried_forward_first_missed_at": "2026-12-09T19:44:40.154527+00:00",
-      "authority_status": "LIVE",
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=71' (STATUS_SECOND_HALF, event 401883122); LiveScore livescore=FT (6, event 1811159)"
+      "authority_status": "FINISHED",
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-09T22:44:41.112378+00:00",
+      "authority_remove_after": "2026-12-09T23:04:41.112378+00:00",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-09T22:44:50.726592+00:00"
     },
     {
       "id": "arsenal-vs-real-madrid",
@@ -1476,7 +1494,7 @@
           "host": "cp11.adabmedia.com",
           "resolution": "HD",
           "resolution_height": 720,
-          "playback_id": "ctv_f280ca664c4f9a0dcf130b6a7a3158ea"
+          "playback_id": "ctv_0c4f7f422d9d5448349b82c84c6983ce"
         },
         {
           "name": "Backup-2",
@@ -1493,7 +1511,7 @@
           "publish_allowed": true,
           "source_id": "sm-sports-data",
           "host": "live-pull.aisports.mobi",
-          "playback_id": "ctv_c56e6b543adfd39ee169f6e74553307d"
+          "playback_id": "ctv_0781d44e429309f5d1b1f1446ace745e"
         },
         {
           "name": "Backup-3",
@@ -1930,22 +1948,38 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=71' (STATUS_SECOND_HALF, event 401915367)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401915367)",
         "LiveScore livescore=FT (6, event 1882754)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=71' (STATUS_SECOND_HALF, event 401915367); LiveScore livescore=FT (6, event 1882754)",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png",
-      "playback_id": "ctv_3266f10ef46cc49cad457f6c34676180"
+      "playback_id": "ctv_e825caea9d9eea695a38e9a84467ac32",
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "401915367",
+        "livescore": "1882754"
+      },
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-09T22:44:41.112378+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-12-09T23:04:41.112378+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-09T22:44:50.726592+00:00",
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-09T22:44:50.726592+00:00"
     },
     {
       "id": "borussia-dortmund-vs-inter",
@@ -2186,19 +2220,18 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=70' (STATUS_IN_PROGRESS, event 401915368)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401915368)",
         "LiveScore livescore=FT (6, event 1882768)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=70' (STATUS_IN_PROGRESS, event 401915368); LiveScore livescore=FT (6, event 1882768)",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/tqo8ge1716960353.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ryhu6d1617113103.png",
       "playback_id": "ctv_f8de50dc4103eb7921e2847a8f35906f",
@@ -2208,7 +2241,24 @@
         "headers": [],
         "query_parameters": [],
         "drm": true
-      }
+      },
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "401915368",
+        "livescore": "1882768"
+      },
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-09T22:44:41.112378+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-12-09T23:04:41.112378+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-09T22:44:50.726592+00:00",
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-09T22:44:50.726592+00:00"
     },
     {
       "id": "lask-vs-fenerbahçe",
@@ -2384,19 +2434,18 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=74' (STATUS_SECOND_HALF, event 401915281)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401915281)",
         "LiveScore livescore=FT (6, event 1882864)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=74' (STATUS_SECOND_HALF, event 401915281); LiveScore livescore=FT (6, event 1882864)",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/oox26l1683556395.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/twxxvs1448199691.png",
       "playback_id": "ctv_e00d595341999bc1e255c4094de878f7",
@@ -2406,7 +2455,24 @@
         "headers": [],
         "query_parameters": [],
         "drm": true
-      }
+      },
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "401915281",
+        "livescore": "1882864"
+      },
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-09T22:44:41.112378+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-12-09T23:04:41.112378+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-09T22:44:50.726592+00:00",
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-09T22:44:50.726592+00:00"
     },
     {
       "id": "liverpool-fc-vs-fc-porto",
@@ -2882,22 +2948,38 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=73' (STATUS_SECOND_HALF, event 401915369)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401915369)",
         "LiveScore livescore=FT (6, event 1882745)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=73' (STATUS_SECOND_HALF, event 401915369); LiveScore livescore=FT (6, event 1882745)",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png",
-      "playback_id": "ctv_130bddc3477f581fc1790f7bbe1c87a0"
+      "playback_id": "ctv_4b4d6369f155e98a3d469572acdec55b",
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "401915369",
+        "livescore": "1882745"
+      },
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-09T22:44:41.112378+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-12-09T23:04:41.112378+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-09T22:44:50.726592+00:00",
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-09T22:44:50.726592+00:00"
     },
     {
       "id": "psv-eindhoven-vs-atlético-madrid",
@@ -3138,19 +3220,18 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=71' (STATUS_SECOND_HALF, event 401915366)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401915366)",
         "LiveScore livescore=FT (6, event 1882803)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=71' (STATUS_SECOND_HALF, event 401915366); LiveScore livescore=FT (6, event 1882803)",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/xfsz6i1721297428.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png",
       "playback_id": "ctv_e1bfdd5e541c3faf891d99abaef289cc",
@@ -3160,7 +3241,24 @@
         "headers": [],
         "query_parameters": [],
         "drm": true
-      }
+      },
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "401915366",
+        "livescore": "1882803"
+      },
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-09T22:44:41.112378+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-12-09T23:04:41.112378+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-09T22:44:50.726592+00:00",
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-09T22:44:50.726592+00:00"
     },
     {
       "id": "rc-lens-vs-bodø-glimt",
@@ -3401,19 +3499,18 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=73' (STATUS_SECOND_HALF, event 401915370)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401915370)",
         "LiveScore livescore=FT (6, event 1882872)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=73' (STATUS_SECOND_HALF, event 401915370); LiveScore livescore=FT (6, event 1882872)",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_3d980538ceddd59aeeda868beee7ff45",
       "protected_source": true,
       "requires_credentials": true,
@@ -3421,7 +3518,24 @@
         "headers": [],
         "query_parameters": [],
         "drm": true
-      }
+      },
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "401915370",
+        "livescore": "1882872"
+      },
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-09T22:44:41.112378+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-12-09T23:04:41.112378+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-09T22:44:50.726592+00:00",
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-09T22:44:50.726592+00:00"
     },
     {
       "id": "vfb-stuttgart-vs-losc-lille",
@@ -3606,7 +3720,15 @@
         "headers": [],
         "query_parameters": [],
         "drm": true
-      }
+      },
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-09T22:44:50.726592+00:00"
     },
     {
       "id": "dortmund-vs-inter",
@@ -3849,7 +3971,15 @@
         "headers": [],
         "query_parameters": [],
         "drm": true
-      }
+      },
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-09T22:44:50.726592+00:00"
     }
   ]
 }
