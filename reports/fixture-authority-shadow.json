@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:44:47.226401+00:00",
+  "generated_at": "2026-12-09T03:04:53.549238+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -13,7 +13,8 @@
       "fixtures": 336,
       "unknown_statuses": [
         "12|Int.",
-        "3|65'",
+        "3|84'",
+        "3|85'",
         "44|ToFi"
       ],
       "attempts": [
@@ -106,46 +107,47 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 3,
-    "upcoming": 33,
-    "fixtures": 36,
+    "today_match": 4,
+    "upcoming": 31,
+    "fixtures": 35,
     "verdicts": {
       "CONFLICT": 1,
-      "UNVERIFIED": 26,
+      "UNVERIFIED": 25,
       "VERIFIED": 9
     },
     "verified": 9,
     "partial_authority": 0,
-    "unverified": 26,
+    "unverified": 25,
     "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
         "matched": 13,
-        "unmatched": 23
+        "unmatched": 22
       },
       "livescore": {
         "matched": 11,
-        "unmatched": 25
+        "unmatched": 24
       }
     },
     "matched_by_two_independent_authorities": 6,
-    "authority_agreements": 5,
-    "authority_disagreements": 1,
-    "card_status_conflicts": 0,
+    "authority_agreements": 6,
+    "authority_disagreements": 0,
+    "card_status_conflicts": 1,
     "conflict_reason_counts": {
-      "authorities disagree": 1,
+      "card says LIVE, authority says FINISHED": 1,
       "kickoff": 4
     },
     "identity_near_misses": 4,
     "independent_authority_count_distribution": {
-      "0": 26,
+      "0": 25,
       "1": 4,
       "2": 6
     },
     "unknown_authority_statuses": {
       "livescore": [
         "12|Int.",
-        "3|65'",
+        "3|84'",
+        "3|85'",
         "44|ToFi"
       ],
       "espn-header": []
@@ -193,7 +195,7 @@
       "competition": "Twenty20 International Women",
       "kickoff": "2026-12-08T22:30:00+00:00",
       "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "card_status_normalized": "LIVE",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
@@ -221,17 +223,17 @@
           "competition_id": "24904",
           "kickoff": "2026-12-08T22:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Live",
-          "status_code": "Live",
-          "status": "LIVE",
+          "status_raw": "Result",
+          "status_code": "Result",
+          "status": "FINISHED",
           "sport": "cricket",
           "round": "1st T20I (D/N)",
           "format": "T20",
           "gender": "women",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "Live",
-          "espn_status_description": "Live",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "Final",
+          "espn_status_description": "Result",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-10T23:59:00Z",
           "authority_uid": "s:200~e:1564608~c:1564608"
@@ -268,10 +270,10 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
-        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
+        "card says LIVE, authority says FINISHED"
       ],
-      "authority_agreement": "DISAGREE",
-      "card_status_conflict": false,
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
       "verdict": "CONFLICT",
       "tab": "today_match"
     },
@@ -397,8 +399,8 @@
           "competition_id": "650",
           "kickoff": "2026-12-09T01:15:00+00:00",
           "kickoff_delta_minutes": 180.0,
-          "status_raw": "45'+4'",
-          "status_code": "STATUS_FIRST_HALF",
+          "status_raw": "HT",
+          "status_code": "STATUS_HALFTIME",
           "status": "LIVE",
           "sport": "football",
           "round": "",
@@ -406,8 +408,8 @@
           "gender": "",
           "espn_state": "in",
           "espn_status": "in",
-          "espn_status_detail": "45'+4'",
-          "espn_status_description": "First Half",
+          "espn_status_detail": "HT",
+          "espn_status_description": "Halftime",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:650~e:401937812~c:401937812"
@@ -427,7 +429,7 @@
           "competition_id": "667",
           "kickoff": "2026-12-09T01:15:00+00:00",
           "kickoff_delta_minutes": 180.0,
-          "status_raw": "65'",
+          "status_raw": "85'",
           "status_code": "3",
           "status": "UNKNOWN",
           "sport": "football",
@@ -453,41 +455,93 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:pakistan-under-19-vs-england-under-19|one day international u19|2026-12-09",
-      "card_id": "pakistan-under-19-vs-england-under-19",
-      "name": "Pakistan Under 19 Vs England Under 19",
-      "competition": "One Day International U19",
-      "kickoff": "2026-12-09T04:00:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
-      "card_status_normalized": "UPCOMING",
+      "fixture_id": "provider:canada-vs-italy|icc cricket world cup qualifiers playoff 2026|2026-12-09",
+      "card_id": "canada-vs-italy",
+      "name": "Canada vs Italy",
+      "competition": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+      "kickoff": "2026-12-09T03:15:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "STARTING",
+      "card_status_normalized": "AWAITING_LINK",
       "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
       "provider_identity": "",
       "source_ids": [
-        "sm-sports-data"
+        "sportlive-fancode-backup",
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
-        "SM-Aggregate"
+        "FanCode"
       ],
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1561108",
+          "upstream_family": "ESPN",
+          "name": "Canada vs Italy",
+          "home": "Canada",
+          "away": "Italy",
+          "home_team_id": "17",
+          "away_team_id": "31",
+          "competition": "ICC Cricket World Cup Qualifier Play-off",
+          "competition_id": "21320",
+          "kickoff": "2026-12-09T03:15:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "9th Match",
+          "format": "ODI",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
+          "espn_completed": null,
+          "espn_end_date_raw": "2026-12-10T23:59:00Z",
+          "authority_uid": "s:200~e:1561108~c:1561108"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1916282",
+          "upstream_family": "LiveScore",
+          "name": "Canada vs Italy",
+          "home": "Canada",
+          "away": "Italy",
+          "home_team_id": "86199",
+          "away_team_id": "254208",
+          "competition": "World Cup Qualification Play-off",
+          "competition_id": "26748",
+          "kickoff": "2026-12-09T03:15:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "Match 9",
+          "format": "ODI",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "AGREE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
-      "tab": "upcoming"
+      "verdict": "VERIFIED",
+      "tab": "today_match"
     },
     {
       "fixture_id": "provider:south-africa-vs-bangladesh|t20 international|2026-12-10",
@@ -630,8 +684,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -731,95 +785,6 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:canada-vs-italy|icc cricket world cup qualifiers playoff 2026|2026-12-09",
-      "card_id": "canada-vs-italy",
-      "name": "Canada vs Italy",
-      "competition": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "kickoff": "2026-12-09T03:15:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1561108",
-          "upstream_family": "ESPN",
-          "name": "Canada vs Italy",
-          "home": "Canada",
-          "away": "Italy",
-          "home_team_id": "17",
-          "away_team_id": "31",
-          "competition": "ICC Cricket World Cup Qualifier Play-off",
-          "competition_id": "21320",
-          "kickoff": "2026-12-09T03:15:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "9th Match",
-          "format": "ODI",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
-          "espn_completed": null,
-          "espn_end_date_raw": "2026-12-10T23:59:00Z",
-          "authority_uid": "s:200~e:1561108~c:1561108"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1916282",
-          "upstream_family": "LiveScore",
-          "name": "Canada vs Italy",
-          "home": "Canada",
-          "away": "Italy",
-          "home_team_id": "86199",
-          "away_team_id": "254208",
-          "competition": "World Cup Qualification Play-off",
-          "competition_id": "26748",
-          "kickoff": "2026-12-09T03:15:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "Match 9",
-          "format": "ODI",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "upcoming"
-    },
-    {
       "fixture_id": "provider:danube-titans-vs-sohar-smashers-women|oman women d20 2026|2026-12-09",
       "card_id": "danube-titans-women-vs-sohar-smashers-women",
       "name": "Danube Titans Women vs Sohar Smashers Women",
@@ -833,8 +798,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1036,8 +1001,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1346,8 +1311,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1414,8 +1379,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1503,8 +1468,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1666,8 +1631,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1755,8 +1720,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1977,8 +1942,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2071,8 +2036,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2176,8 +2141,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
