@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-10T22:37:19.238755+00:00",
+  "updated_at": "2026-12-10T22:44:34.706136+00:00",
   "count": 8,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -194,7 +194,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 7,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-10T20:47:53.341466+00:00"
     },
@@ -454,7 +454,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 11,
+      "carried_forward_misses": 12,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-10T19:10:46.934278+00:00",
       "authority_near_misses": [
@@ -544,6 +544,17 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
+      "authority_end_families": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=Scheduled (Scheduled, event 1564609)",
+        "LiveScore livescore=Play in progress (33, event 1921338)"
+      ],
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1564609); LiveScore livescore=Play in progress (33, event 1921338)",
       "allow_without_stream": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
@@ -613,7 +624,13 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING"
+      "lifecycle_state": "END_PENDING",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 1,
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-10T22:44:30.563275+00:00"
     },
     {
       "id": "heart-of-midlothian-vs-fk-borac-banja-luka",
@@ -723,23 +740,24 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401915793)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401915793)",
         "LiveScore livescore=FT (6, event 1883667)"
       ],
-      "authority_independent_count": 1,
+      "authority_independent_count": 2,
       "authority_event_ids": {
-        "espn-header": "401915793"
+        "espn-header": "401915793",
+        "livescore": "1883667"
       },
-      "authority_status": "LIVE",
+      "authority_status": "FINISHED",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/twqvyt1447597939.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wj4g311579090126.png",
       "playback_id": "ctv_d2241e833eb96293f12734ea853a0b58",
@@ -750,15 +768,21 @@
         "query_parameters": [],
         "drm": true
       },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "finished, holding for the post-match grace",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "finished, holding for the post-match grace",
       "carried_forward_first_missed_at": "2026-12-10T22:15:14.152202+00:00",
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=HT (STATUS_HALFTIME, event 401915793); LiveScore livescore=FT (6, event 1883667)"
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-10T22:44:23.231564+00:00",
+      "authority_remove_after": "2026-12-10T23:04:23.231564+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-10T22:44:30.563275+00:00"
     },
     {
       "id": "bayer-04-leverkusen-vs-beşiktaş-jk",
@@ -883,7 +907,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 3,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-10T22:15:14.152202+00:00"
     },
@@ -1010,7 +1034,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 3,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-10T22:15:14.152202+00:00"
     },
@@ -1137,7 +1161,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 3,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-10T22:15:14.152202+00:00"
     }
