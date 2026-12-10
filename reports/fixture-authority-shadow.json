@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:04:35.146725+00:00",
+  "generated_at": "2026-12-10T03:24:21.422395+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,10 +12,11 @@
       "requests_ok": 6,
       "fixtures": 385,
       "unknown_statuses": [
-        "10|HT",
         "12|Int.",
         "132|Stumps - day 1",
-        "3|69'"
+        "3|56'",
+        "3|64'",
+        "3|89'"
       ],
       "attempts": [
         {
@@ -112,12 +113,13 @@
     "fixtures": 51,
     "verdicts": {
       "UNVERIFIED": 31,
-      "VERIFIED": 20
+      "CONFLICT": 1,
+      "VERIFIED": 19
     },
-    "verified": 20,
+    "verified": 19,
     "partial_authority": 0,
     "unverified": 31,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
         "matched": 21,
@@ -129,11 +131,12 @@
       }
     },
     "matched_by_two_independent_authorities": 16,
-    "authority_agreements": 16,
-    "authority_disagreements": 0,
+    "authority_agreements": 15,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
     "conflict_reason_counts": {
-      "kickoff": 4
+      "kickoff": 4,
+      "authorities disagree": 1
     },
     "identity_near_misses": 6,
     "independent_authority_count_distribution": {
@@ -143,10 +146,11 @@
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "10|HT",
         "12|Int.",
         "132|Stumps - day 1",
-        "3|69'"
+        "3|56'",
+        "3|64'",
+        "3|89'"
       ],
       "espn-header": []
     }
@@ -414,9 +418,9 @@
           "competition_id": "26748",
           "kickoff": "2026-12-10T03:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "Play in progress",
+          "status_code": "33",
+          "status": "LIVE",
           "sport": "cricket",
           "round": "Match 11",
           "format": "ODI",
@@ -430,10 +434,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
