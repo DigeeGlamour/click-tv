@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:04:22.932368+00:00",
+  "generated_at": "2026-12-11T10:24:37.033080+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,13 +12,13 @@
       "requests_ok": 6,
       "fixtures": 889,
       "unknown_statuses": [
-        "10|HT",
         "12|Int.",
         "134|Stumps - day 3",
         "171|Lunch - day 2",
         "172|Lunch - day 3",
-        "2|4'",
-        "3|67'"
+        "2|24'",
+        "3|46'",
+        "3|86'"
       ],
       "attempts": [
         {
@@ -110,18 +110,19 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 5,
-    "upcoming": 34,
+    "today_match": 6,
+    "upcoming": 33,
     "fixtures": 39,
     "verdicts": {
       "PARTIAL_AUTHORITY": 1,
-      "VERIFIED": 13,
-      "UNVERIFIED": 25
+      "CONFLICT": 1,
+      "UNVERIFIED": 25,
+      "VERIFIED": 12
     },
-    "verified": 13,
+    "verified": 12,
     "partial_authority": 1,
     "unverified": 25,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
         "unmatched": 26,
@@ -135,8 +136,9 @@
     "matched_by_two_independent_authorities": 9,
     "authority_agreements": 9,
     "authority_disagreements": 0,
-    "card_status_conflicts": 0,
+    "card_status_conflicts": 1,
     "conflict_reason_counts": {
+      "card says LIVE, authority says UPCOMING": 1,
       "kickoff": 4
     },
     "identity_near_misses": 1,
@@ -147,13 +149,13 @@
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "10|HT",
         "12|Int.",
         "134|Stumps - day 3",
         "171|Lunch - day 2",
         "172|Lunch - day 3",
-        "2|4'",
-        "3|67'"
+        "2|24'",
+        "3|46'",
+        "3|86'"
       ],
       "espn-header": []
     }
@@ -207,7 +209,7 @@
           "competition_id": "128",
           "kickoff": "2026-12-11T08:40:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "67'",
+          "status_raw": "86'",
           "status_code": "3",
           "status": "UNKNOWN",
           "sport": "football",
@@ -263,17 +265,17 @@
           "competition_id": "3906",
           "kickoff": "2026-12-11T08:40:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "47'",
-          "status_code": "STATUS_SECOND_HALF",
-          "status": "LIVE",
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "47'",
-          "espn_status_description": "Second Half",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Fri, December 11th at 3:40 AM EST",
+          "espn_status_description": "Scheduled",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:3906~e:401892128~c:401892128"
@@ -288,10 +290,12 @@
       "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -336,7 +340,7 @@
       "card_id": "india-women-u19-vs-indonesia-women-u19",
       "name": "India Women U19 vs Indonesia Women U19",
       "competition": "ACC Women's U19 Asia Cup 2026 - 2nd Match",
-      "kickoff": "2026-12-11T10:04:22+00:00",
+      "kickoff": "2026-12-11T10:24:37+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -371,43 +375,6 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:bengaluru-thunders-vs-bihar-yoddhas|super t10 league 2026|2026-12-11",
-      "card_id": "bengaluru-thunders-vs-bihar-yoddhas",
-      "name": "Bengaluru Thunders vs Bihar Yoddhas",
-      "competition": "Super T10 League 2026",
-      "kickoff": "2026-12-11T08:30:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "AWAITING_LINK",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
-      "provider_identity": "",
-      "source_ids": [
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
-      "tab": "today_match"
-    },
-    {
       "fixture_id": "provider:perth-glory-vs-melbourne-city|a league 2026 27|2026-12-11",
       "card_id": "perth-glory-vs-melbourne-city",
       "name": "Perth Glory vs Melbourne City",
@@ -421,8 +388,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -466,7 +433,44 @@
       "authority_agreement": "SINGLE",
       "card_status_conflict": false,
       "verdict": "VERIFIED",
-      "tab": "upcoming"
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:bengaluru-thunders-vs-bihar-yoddhas|super t10 league 2026|2026-12-11",
+      "card_id": "bengaluru-thunders-vs-bihar-yoddhas",
+      "name": "Bengaluru Thunders vs Bihar Yoddhas",
+      "competition": "Super T10 League 2026",
+      "kickoff": "2026-12-11T08:30:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "STARTING",
+      "card_status_normalized": "AWAITING_LINK",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
+      "provider_identity": "",
+      "source_ids": [
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "today_match"
     },
     {
       "fixture_id": "provider:abu-dhabi-knight-riders-vs-desert-vipers|international league t20 2026 27th|2026-12-12",
@@ -606,8 +610,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -695,8 +699,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -871,8 +875,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -960,8 +964,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1095,8 +1099,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1171,8 +1175,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1210,8 +1214,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1323,8 +1327,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1412,8 +1416,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1501,8 +1505,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1904,8 +1908,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1943,8 +1947,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2032,9 +2036,9 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
+        "drmlive-fancode-mirror",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2238,8 +2242,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2277,8 +2281,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
