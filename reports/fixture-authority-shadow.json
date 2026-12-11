@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:04:18.024090+00:00",
+  "generated_at": "2026-12-11T02:24:17.970899+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -15,8 +15,9 @@
         "12|Int.",
         "132|Stumps - day 1",
         "133|Stumps - day 2",
-        "2|3'",
-        "2|33'"
+        "2|15'",
+        "2|23'",
+        "2|45+7'"
       ],
       "attempts": [
         {
@@ -63,8 +64,8 @@
       "shadow_only": true,
       "state": "ok",
       "requests": 6,
-      "requests_ok": 6,
-      "fixtures": 325,
+      "requests_ok": 5,
+      "fixtures": 293,
       "unknown_statuses": [],
       "attempts": [
         {
@@ -82,8 +83,8 @@
         {
           "sport": "cricket",
           "date": "2026-12-12",
-          "result": "ok",
-          "fixtures": 32
+          "result": "INCONCLUSIVE",
+          "reason": "http 502"
         },
         {
           "sport": "football",
@@ -113,42 +114,46 @@
     "fixtures": 41,
     "verdicts": {
       "UNVERIFIED": 23,
-      "VERIFIED": 18
+      "CONFLICT": 1,
+      "PARTIAL_AUTHORITY": 1,
+      "VERIFIED": 16
     },
-    "verified": 18,
-    "partial_authority": 0,
+    "verified": 16,
+    "partial_authority": 1,
     "unverified": 23,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 24,
-        "matched": 17
+        "unmatched": 28,
+        "matched": 13
       },
       "livescore": {
         "unmatched": 24,
         "matched": 17
       }
     },
-    "matched_by_two_independent_authorities": 12,
-    "authority_agreements": 12,
-    "authority_disagreements": 0,
+    "matched_by_two_independent_authorities": 10,
+    "authority_agreements": 8,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
     "conflict_reason_counts": {
-      "kickoff": 4
+      "authorities disagree": 1,
+      "kickoff": 2
     },
     "identity_near_misses": 2,
     "independent_authority_count_distribution": {
       "0": 23,
-      "1": 6,
-      "2": 12
+      "1": 8,
+      "2": 10
     },
     "unknown_authority_statuses": {
       "livescore": [
         "12|Int.",
         "132|Stumps - day 1",
         "133|Stumps - day 2",
-        "2|3'",
-        "2|33'"
+        "2|15'",
+        "2|23'",
+        "2|45+7'"
       ],
       "espn-header": []
     }
@@ -177,7 +182,7 @@
       "card_id": "australia-vs-new-zealand",
       "name": "Australia vs New Zealand",
       "competition": "New Zealand tour of Australia 2026-27 - 1st Test",
-      "kickoff": "2026-12-11T02:04:18+00:00",
+      "kickoff": "2026-12-11T02:24:17+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -283,17 +288,17 @@
           "competition_id": "24904",
           "kickoff": "2026-12-10T22:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Live",
-          "status_code": "Live",
-          "status": "LIVE",
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
           "sport": "cricket",
           "round": "2nd T20I (D/N)",
           "format": "T20",
           "gender": "women",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "Live",
-          "espn_status_description": "Live",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-12T23:59:00Z",
           "authority_uid": "s:200~e:1564609~c:1564609"
@@ -313,9 +318,9 @@
           "competition_id": "26851",
           "kickoff": "2026-12-10T22:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Play in progress",
-          "status_code": "33",
-          "status": "LIVE",
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
           "sport": "cricket",
           "round": "2nd T20I",
           "format": "Womens Twenty20",
@@ -329,10 +334,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=UPCOMING, livescore=FINISHED"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -400,11 +407,11 @@
           "competition_id": "759",
           "kickoff": "2026-12-11T02:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "15'",
+          "status_code": "2",
+          "status": "UNKNOWN",
           "sport": "football",
-          "round": "final",
+          "round": "Apertura - Final",
           "format": "",
           "gender": ""
         }
@@ -417,9 +424,9 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "PARTIAL_AUTHORITY",
       "tab": "today_match"
     },
     {
@@ -518,34 +525,7 @@
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1557469",
-          "upstream_family": "ESPN",
-          "name": "Abu Dhabi Knight Riders vs Desert Vipers",
-          "home": "Abu Dhabi Knight Riders",
-          "away": "Desert Vipers",
-          "home_team_id": "1346027",
-          "away_team_id": "1346066",
-          "competition": "International League T20",
-          "competition_id": "20921",
-          "kickoff": "2026-12-12T14:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "27th Match (D/N)",
-          "format": "T20",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
-          "espn_completed": null,
-          "espn_end_date_raw": "2026-12-13T23:59:00Z",
-          "authority_uid": "s:200~e:1557469~c:1557469"
+          "result": "unmatched"
         },
         "livescore": {
           "result": "matched",
@@ -572,14 +552,13 @@
         }
       },
       "authority_upstreams": [
-        "ESPN",
         "LiveScore"
       ],
-      "independent_authority_count": 2,
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
       "verdict": "VERIFIED",
       "tab": "upcoming"
@@ -1789,34 +1768,7 @@
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "matched",
-          "matched_by": "kickoff_lifted",
-          "verified": false,
-          "event_id": "1545498",
-          "upstream_family": "ESPN",
-          "name": "Melbourne Renegades vs Perth Scorchers",
-          "home": "Melbourne Renegades",
-          "away": "Perth Scorchers",
-          "home_team_id": "509671",
-          "away_team_id": "509670",
-          "competition": "Big Bash League",
-          "competition_id": "8044",
-          "kickoff": "2026-12-12T09:10:00+00:00",
-          "kickoff_delta_minutes": 70.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "1st Match",
-          "format": "T20",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
-          "espn_completed": null,
-          "espn_end_date_raw": "2026-12-13T23:59:00Z",
-          "authority_uid": "s:200~e:1545498~c:1545498"
+          "result": "unmatched"
         },
         "livescore": {
           "result": "matched",
@@ -1845,12 +1797,10 @@
       "authority_upstreams": [],
       "independent_authority_count": 0,
       "near_miss_upstreams": [
-        "ESPN",
         "LiveScore"
       ],
-      "near_miss_count": 2,
+      "near_miss_count": 1,
       "conflict_reasons": [
-        "kickoff: ours 2026-12-12T08:00, espn-header 2026-12-12T09:10 (+70.0 min)",
         "kickoff: ours 2026-12-12T08:00, livescore 2026-12-12T09:10 (+70.0 min)"
       ],
       "authority_agreement": "NONE",
@@ -1959,34 +1909,7 @@
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1561112",
-          "upstream_family": "ESPN",
-          "name": "Nepal vs Jersey",
-          "home": "Nepal",
-          "away": "Jersey",
-          "home_team_id": "33",
-          "away_team_id": "218211",
-          "competition": "ICC Cricket World Cup Qualifier Play-off",
-          "competition_id": "21320",
-          "kickoff": "2026-12-12T03:15:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "13th Match",
-          "format": "ODI",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
-          "espn_completed": null,
-          "espn_end_date_raw": "2026-12-13T23:59:00Z",
-          "authority_uid": "s:200~e:1561112~c:1561112"
+          "result": "unmatched"
         },
         "livescore": {
           "result": "matched",
@@ -2013,14 +1936,13 @@
         }
       },
       "authority_upstreams": [
-        "ESPN",
         "LiveScore"
       ],
-      "independent_authority_count": 2,
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
       "verdict": "VERIFIED",
       "tab": "upcoming"
@@ -2188,34 +2110,7 @@
       "independent_witness_count": 2,
       "authorities": {
         "espn-header": {
-          "result": "matched",
-          "matched_by": "kickoff_lifted",
-          "verified": false,
-          "event_id": "1525668",
-          "upstream_family": "ESPN",
-          "name": "South Africa vs Bangladesh",
-          "home": "South Africa",
-          "away": "Bangladesh",
-          "home_team_id": "3",
-          "away_team_id": "25",
-          "competition": "Bangladesh tour of South Africa 2026/27",
-          "competition_id": "24484",
-          "kickoff": "2026-12-12T16:00:00+00:00",
-          "kickoff_delta_minutes": 210.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "2nd T20I (D/N)",
-          "format": "T20",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
-          "espn_completed": null,
-          "espn_end_date_raw": "2026-12-14T23:59:00Z",
-          "authority_uid": "s:200~e:1525668~c:1525668"
+          "result": "unmatched"
         },
         "livescore": {
           "result": "matched",
@@ -2244,12 +2139,10 @@
       "authority_upstreams": [],
       "independent_authority_count": 0,
       "near_miss_upstreams": [
-        "ESPN",
         "LiveScore"
       ],
-      "near_miss_count": 2,
+      "near_miss_count": 1,
       "conflict_reasons": [
-        "kickoff: ours 2026-12-12T12:30, espn-header 2026-12-12T16:00 (+210.0 min)",
         "kickoff: ours 2026-12-12T12:30, livescore 2026-12-12T16:00 (+210.0 min)"
       ],
       "authority_agreement": "NONE",
@@ -2609,44 +2502,6 @@
       "card_status_conflict": false,
       "verdict": "VERIFIED",
       "tab": "upcoming"
-    }
-  ],
-  "retired_or_unpublished": [
-    {
-      "fixture_id": "provider:australia-vs-new-zealand|test trans tasman trophy|2026-12-11",
-      "card_id": "australia-vs-new-zealand",
-      "name": "Australia Vs New Zealand",
-      "competition": "Test Trans-Tasman Trophy",
-      "kickoff": "2026-12-11T02:20:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED"
     }
   ]
 }
