@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:44:24.094602+00:00",
+  "generated_at": "2026-12-11T00:04:28.312395+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -10,18 +10,13 @@
       "state": "ok",
       "requests": 6,
       "requests_ok": 6,
-      "fixtures": 383,
+      "fixtures": 890,
       "unknown_statuses": [
+        "12|Int.",
         "132|Stumps - day 1",
         "133|Stumps - day 2"
       ],
       "attempts": [
-        {
-          "sport": "cricket",
-          "date": "2026-12-09",
-          "result": "ok",
-          "fixtures": 10
-        },
         {
           "sport": "cricket",
           "date": "2026-12-10",
@@ -35,10 +30,10 @@
           "fixtures": 13
         },
         {
-          "sport": "football",
-          "date": "2026-12-09",
+          "sport": "cricket",
+          "date": "2026-12-12",
           "result": "ok",
-          "fixtures": 115
+          "fixtures": 18
         },
         {
           "sport": "football",
@@ -51,6 +46,12 @@
           "date": "2026-12-11",
           "result": "ok",
           "fixtures": 154
+        },
+        {
+          "sport": "football",
+          "date": "2026-12-12",
+          "result": "ok",
+          "fixtures": 614
         }
       ]
     },
@@ -60,16 +61,10 @@
       "shadow_only": true,
       "state": "ok",
       "requests": 6,
-      "requests_ok": 6,
-      "fixtures": 225,
+      "requests_ok": 5,
+      "fixtures": 293,
       "unknown_statuses": [],
       "attempts": [
-        {
-          "sport": "cricket",
-          "date": "2026-12-09",
-          "result": "ok",
-          "fixtures": 26
-        },
         {
           "sport": "cricket",
           "date": "2026-12-10",
@@ -83,10 +78,10 @@
           "fixtures": 24
         },
         {
-          "sport": "football",
-          "date": "2026-12-09",
-          "result": "ok",
-          "fixtures": 49
+          "sport": "cricket",
+          "date": "2026-12-12",
+          "result": "INCONCLUSIVE",
+          "reason": "http 502"
         },
         {
           "sport": "football",
@@ -99,51 +94,57 @@
           "date": "2026-12-11",
           "result": "ok",
           "fixtures": 50
+        },
+        {
+          "sport": "football",
+          "date": "2026-12-12",
+          "result": "ok",
+          "fixtures": 143
         }
       ]
     }
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 6,
+    "today_match": 5,
     "upcoming": 37,
-    "fixtures": 43,
+    "fixtures": 42,
     "verdicts": {
-      "CONFLICT": 2,
-      "UNVERIFIED": 28,
-      "VERIFIED": 13
+      "UNVERIFIED": 24,
+      "VERIFIED": 17,
+      "CONFLICT": 1
     },
-    "verified": 13,
+    "verified": 17,
     "partial_authority": 0,
-    "unverified": 28,
-    "conflict": 2,
+    "unverified": 24,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 28,
+        "unmatched": 27,
         "matched": 15
       },
       "livescore": {
-        "matched": 12,
-        "unmatched": 31
+        "unmatched": 25,
+        "matched": 17
       }
     },
     "matched_by_two_independent_authorities": 10,
-    "authority_agreements": 9,
-    "authority_disagreements": 1,
+    "authority_agreements": 10,
+    "authority_disagreements": 0,
     "card_status_conflicts": 1,
     "conflict_reason_counts": {
-      "card says LIVE, authority says FINISHED": 1,
-      "authorities disagree": 1,
-      "kickoff": 2
+      "kickoff": 4,
+      "card says LIVE, authority says FINISHED": 1
     },
     "identity_near_misses": 5,
     "independent_authority_count_distribution": {
-      "0": 28,
-      "1": 5,
+      "0": 24,
+      "1": 8,
       "2": 10
     },
     "unknown_authority_statuses": {
       "livescore": [
+        "12|Int.",
         "132|Stumps - day 1",
         "133|Stumps - day 2"
       ],
@@ -151,14 +152,6 @@
     }
   },
   "identity_near_misses": [
-    {
-      "fixture": "Club Xelajü Vs Antigua Guatemala",
-      "authority": "espn-header",
-      "authority_name": "Xelajú MC vs Antigua GFC",
-      "agreed_side": "xelaju",
-      "ours": "antigua guatemala",
-      "theirs": "antigua gfc"
-    },
     {
       "fixture": "Bayer 04 Leverkusen Vs Beşiktaş JK",
       "authority": "espn-header",
@@ -174,6 +167,14 @@
       "agreed_side": "besiktas jk",
       "ours": "bayer 04 leverkusen",
       "theirs": "bayer leverkusen"
+    },
+    {
+      "fixture": "Club Xelajü Vs Antigua Guatemala",
+      "authority": "espn-header",
+      "authority_name": "Xelajú MC vs Antigua GFC",
+      "agreed_side": "xelaju",
+      "ours": "antigua guatemala",
+      "theirs": "antigua gfc"
     },
     {
       "fixture": "Sharjah Warriorz vs MI Emirates",
@@ -193,76 +194,6 @@
     }
   ],
   "fixtures": [
-    {
-      "fixture_id": "provider:club-xelajü-vs-antigua-guatemala|liga nacional apertura|2026-12-10",
-      "card_id": "club-xelajü-vs-antigua-guatemala",
-      "name": "Club Xelajü Vs Antigua Guatemala",
-      "competition": "Liga Nacional Apertura",
-      "kickoff": "2026-12-10T21:00:00+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Xelajú MC vs Antigua GFC",
-              "event_id": "401938818",
-              "agreed_side": "xelaju",
-              "ours": "antigua guatemala",
-              "theirs": "antigua gfc"
-            }
-          ]
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1926095",
-          "upstream_family": "LiveScore",
-          "name": "Club Xelaju vs Antigua Guatemala",
-          "home": "Club Xelaju",
-          "away": "Antigua Guatemala",
-          "home_team_id": "4827",
-          "away_team_id": "4799",
-          "competition": "Liga Nacional: Apertura Play-off",
-          "competition_id": "26892",
-          "kickoff": "2026-12-10T21:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "Semi Finals",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "LiveScore"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says FINISHED"
-      ],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
-      "tab": "today_match"
-    },
     {
       "fixture_id": "provider:são-paulo-w-vs-palmeiras-w|brasileir o paulista feminino|2026-12-10",
       "card_id": "são-paulo-w-vs-palmeiras-w",
@@ -307,7 +238,7 @@
       "competition": "Pakistan Women tour of West Indies, 2026",
       "kickoff": "2026-12-10T22:30:00+00:00",
       "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "STARTING",
+      "lifecycle_state": "LIVE",
       "card_status_normalized": "AWAITING_LINK",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
@@ -335,17 +266,17 @@
           "competition_id": "24904",
           "kickoff": "2026-12-10T22:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
+          "status_raw": "Live",
+          "status_code": "Live",
+          "status": "LIVE",
           "sport": "cricket",
           "round": "2nd T20I (D/N)",
           "format": "T20",
           "gender": "women",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "Live",
+          "espn_status_description": "Live",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-12T23:59:00Z",
           "authority_uid": "s:200~e:1564609~c:1564609"
@@ -381,12 +312,10 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [
-        "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
-      ],
-      "authority_agreement": "DISAGREE",
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
       "card_status_conflict": false,
-      "verdict": "CONFLICT",
+      "verdict": "VERIFIED",
       "tab": "today_match"
     },
     {
@@ -537,40 +466,73 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:leicester-city-f-c-vs-sheffield-wednesday-f-c|league one 2026 27|2026-12-10",
-      "card_id": "leicester-city-f-c-vs-sheffield-wednesday-f-c",
-      "name": "Leicester City F C vs Sheffield Wednesday F C",
-      "competition": "League One 2026-27",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "schedule_status": "LINK_UPDATING",
+      "fixture_id": "provider:club-xelajü-vs-antigua-guatemala|liga nacional apertura|2026-12-10",
+      "card_id": "club-xelajü-vs-antigua-guatemala",
+      "name": "Club Xelajü Vs Antigua Guatemala",
+      "competition": "Liga Nacional Apertura",
+      "kickoff": "2026-12-10T21:00:00+00:00",
+      "schedule_status": "LIVE_NOW",
       "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "AWAITING_LINK",
+      "card_status_normalized": "LIVE",
       "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "vk1817-fancode-mirror"
+        "sm-sports-data"
       ],
       "upstream_families": [
-        "FanCode"
+        "SM-Aggregate"
       ],
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "unmatched"
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Xelajú MC vs Antigua GFC",
+              "event_id": "401938818",
+              "agreed_side": "xelaju",
+              "ours": "antigua guatemala",
+              "theirs": "antigua gfc"
+            }
+          ]
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1926095",
+          "upstream_family": "LiveScore",
+          "name": "Club Xelaju vs Antigua Guatemala",
+          "home": "Club Xelaju",
+          "away": "Antigua Guatemala",
+          "home_team_id": "4827",
+          "away_team_id": "4799",
+          "competition": "Liga Nacional: Apertura Play-off",
+          "competition_id": "26892",
+          "kickoff": "2026-12-10T21:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "Semi Finals",
+          "format": "",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "conflict_reasons": [
+        "card says LIVE, authority says FINISHED"
+      ],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -597,17 +559,39 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1903940",
+          "upstream_family": "LiveScore",
+          "name": "Desert Vipers vs Abu Dhabi Knight Riders",
+          "home": "Desert Vipers",
+          "away": "Abu Dhabi Knight Riders",
+          "home_team_id": "242938",
+          "away_team_id": "242939",
+          "competition": "International League T20",
+          "competition_id": "26586",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "Match 27",
+          "format": "Domestic Twenty20",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -1182,17 +1166,39 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1843521",
+          "upstream_family": "LiveScore",
+          "name": "Auckland FC vs Sydney FC",
+          "home": "Auckland FC",
+          "away": "Sydney FC",
+          "home_team_id": "335031",
+          "away_team_id": "349",
+          "competition": "A-League",
+          "competition_id": "128",
+          "kickoff": "2026-12-12T04:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "8",
+          "format": "",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -1971,14 +1977,38 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "kickoff_lifted",
+          "verified": false,
+          "event_id": "1832786",
+          "upstream_family": "LiveScore",
+          "name": "Melbourne Renegades vs Perth Scorchers",
+          "home": "Melbourne Renegades",
+          "away": "Perth Scorchers",
+          "home_team_id": "86312",
+          "away_team_id": "86311",
+          "competition": "Big Bash League",
+          "competition_id": "25844",
+          "kickoff": "2026-12-12T09:10:00+00:00",
+          "kickoff_delta_minutes": 70.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "Match 1",
+          "format": "Domestic Twenty20",
+          "gender": ""
         }
       },
       "authority_upstreams": [],
       "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
+      "near_miss_upstreams": [
+        "LiveScore"
+      ],
+      "near_miss_count": 1,
+      "conflict_reasons": [
+        "kickoff: ours 2026-12-12T08:00, livescore 2026-12-12T09:10 (+70.0 min)"
+      ],
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
@@ -2086,17 +2116,39 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1916292",
+          "upstream_family": "LiveScore",
+          "name": "Nepal vs Jersey",
+          "home": "Nepal",
+          "away": "Jersey",
+          "home_team_id": "86192",
+          "away_team_id": "86200",
+          "competition": "World Cup Qualification Play-off",
+          "competition_id": "26748",
+          "kickoff": "2026-12-12T03:15:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "Match 13",
+          "format": "ODI",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -2273,14 +2325,38 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "kickoff_lifted",
+          "verified": false,
+          "event_id": "1743150",
+          "upstream_family": "LiveScore",
+          "name": "South Africa vs Bangladesh",
+          "home": "South Africa",
+          "away": "Bangladesh",
+          "home_team_id": "86128",
+          "away_team_id": "86123",
+          "competition": "South Africa v Bangladesh Twenty20 Series",
+          "competition_id": "24654",
+          "kickoff": "2026-12-12T16:00:00+00:00",
+          "kickoff_delta_minutes": 210.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "2nd T20I",
+          "format": "Twenty20",
+          "gender": ""
         }
       },
       "authority_upstreams": [],
       "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
+      "near_miss_upstreams": [
+        "LiveScore"
+      ],
+      "near_miss_count": 1,
+      "conflict_reasons": [
+        "kickoff: ours 2026-12-12T12:30, livescore 2026-12-12T16:00 (+210.0 min)"
+      ],
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
@@ -2564,22 +2640,22 @@
   ],
   "retired_or_unpublished": [
     {
-      "fixture_id": "provider:ilt20|international league t20|2026-12-10",
-      "card_id": "ilt20",
-      "name": "ILT20",
-      "competition": "International League T20",
-      "kickoff": "2026-12-10T14:00:00+00:00",
-      "schedule_status": "LIVE_NOW",
+      "fixture_id": "provider:leicester-city-f-c-vs-sheffield-wednesday-f-c|league one 2026 27|2026-12-10",
+      "card_id": "leicester-city-f-c-vs-sheffield-wednesday-f-c",
+      "name": "Leicester City F C vs Sheffield Wednesday F C",
+      "competition": "League One 2026-27",
+      "kickoff": "2026-12-10T20:00:00+00:00",
+      "schedule_status": "LINK_UPDATING",
       "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "LIVE",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "card_status_normalized": "AWAITING_LINK",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
       "provider_identity": "",
       "source_ids": [
-        "sm-sports-data"
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
-        "SM-Aggregate"
+        "FanCode"
       ],
       "independent_witness_count": 1,
       "authorities": {
