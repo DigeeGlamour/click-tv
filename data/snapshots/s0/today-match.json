@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-12T17:32:21.526676+00:00",
+  "updated_at": "2026-12-12T18:05:02.169339+00:00",
   "count": 26,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -29,7 +29,7 @@
       "routing_reason": "schedule_status_routing",
       "source_id": "vk1817-fancode-mirror",
       "metadata_only": true,
-      "available_link_count": 5,
+      "available_link_count": 4,
       "channel_stats": {
         "streams_in": 1,
         "unresolved_channel_streams": 1,
@@ -67,27 +67,22 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "HIGH",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
         "ESPN espn-header=Live (Live, event 1557469)",
-        "LiveScore livescore=Play in progress (33, event 1903940)"
+        "LiveScore livescore=FT (6, event 1903940)"
       ],
-      "authority_independent_count": 2,
-      "authority_event_ids": {
-        "espn-header": "1557469",
-        "livescore": "1903940"
-      },
-      "authority_status": "LIVE",
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Live (Live, event 1557469); LiveScore livescore=FT (6, event 1903940)",
       "allow_without_stream": true,
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "STARTING",
       "backups": [
         {
           "id": "abu-dhabi-knight-riders-vs-desert-vipers",
@@ -113,15 +108,15 @@
           "routing_reason": "configured_event_pipeline",
           "source_id": "srhady-primevideo-sports",
           "metadata_only": false,
-          "available_link_count": 6,
-          "channel_count": 2,
+          "available_link_count": 4,
+          "channel_count": 1,
           "default_channel_id": "abu-dhabi-knight-riders-vs-desert-vipers--prime-video",
           "channel_stats": {
-            "streams_in": 6,
+            "streams_in": 4,
             "unresolved_channel_streams": 0,
             "exact_duplicates_removed": 0,
-            "channels": 2,
-            "variants": 6,
+            "channels": 1,
+            "variants": 4,
             "embed_variants": 0,
             "generic_server_channels": 0
           },
@@ -143,9 +138,9 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "start_time": "2026-12-12T17:24:17+00:00",
-          "start_at": "2026-12-12T17:24:17+00:00",
-          "end_time": "2026-12-12T21:24:17+00:00",
+          "start_time": "2026-12-12T18:04:23+00:00",
+          "start_at": "2026-12-12T18:04:23+00:00",
+          "end_time": "2026-12-12T22:04:23+00:00",
           "end_time_source": "sport",
           "competition": "International League T20 2026 - 27th Match",
           "fixture_id": "provider:abu-dhabi-knight-riders-vs-desert-vipers|international league t20 2026 27th|2026-12-12",
@@ -167,7 +162,7 @@
               "name": "Abu Dhabi Knight Riders vs Desert Vipers",
               "competition": "International League T20",
               "kickoff": "2026-12-12T14:30:00+00:00",
-              "kickoff_delta_minutes": -174.3,
+              "kickoff_delta_minutes": -214.4,
               "status": "LIVE"
             },
             {
@@ -178,8 +173,8 @@
               "name": "Desert Vipers vs Abu Dhabi Knight Riders",
               "competition": "International League T20",
               "kickoff": "2026-12-12T14:30:00+00:00",
-              "kickoff_delta_minutes": -174.3,
-              "status": "LIVE"
+              "kickoff_delta_minutes": -214.4,
+              "status": "FINISHED"
             }
           ],
           "event_type": "today_match",
@@ -208,6 +203,35 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_e8d25d6d8fc87d3e5250bbb42922de51",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
           "host": "hls-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
@@ -225,7 +249,7 @@
           }
         },
         {
-          "name": "Backup-2",
+          "name": "Backup-3",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -245,64 +269,6 @@
           "resolution": "FHD",
           "resolution_height": 1080,
           "playback_id": "ctv_8899c228c502bf888a67d052b75d8649",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-3",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "dash-ott.bia-cf.live.pv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_e8d25d6d8fc87d3e5250bbb42922de51",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-4",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-willow-event",
-          "host": "a96aivottlinear-a.akamaihd.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_90099b1fe956ed2913c442e6f342ec26",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -351,6 +317,19 @@
               "id": "abu-dhabi-knight-riders-vs-desert-vipers--prime-video--2",
               "role": "backup",
               "playback_type": "native",
+              "variant_key": "sv_95a5842ecd0506bf54c5eb7b",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_e8d25d6d8fc87d3e5250bbb42922de51",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "abu-dhabi-knight-riders-vs-desert-vipers--prime-video--3",
+              "role": "backup",
+              "playback_type": "native",
               "variant_key": "sv_6ad2ff9899efcbcaa5909160",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
@@ -361,7 +340,7 @@
               "stream_type": "dash"
             },
             {
-              "id": "abu-dhabi-knight-riders-vs-desert-vipers--prime-video--3",
+              "id": "abu-dhabi-knight-riders-vs-desert-vipers--prime-video--4",
               "role": "backup",
               "playback_type": "native",
               "variant_key": "sv_4fd920e3f04241c74b253d6b",
@@ -369,68 +348,6 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_8899c228c502bf888a67d052b75d8649",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "abu-dhabi-knight-riders-vs-desert-vipers--prime-video--4",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_95a5842ecd0506bf54c5eb7b",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_e8d25d6d8fc87d3e5250bbb42922de51",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
-          "id": "abu-dhabi-knight-riders-vs-desert-vipers--willow",
-          "name": "Willow",
-          "normalized_name": "willow",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.55c54b93-a714-4ccc-866a-3f0bf1382c05/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "srhady-willow-event",
-          "source_ids": [
-            "srhady-willow-event"
-          ],
-          "primary_stream_id": "abu-dhabi-knight-riders-vs-desert-vipers--willow--1",
-          "stream_count": 2,
-          "backup_count": 1,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "abu-dhabi-knight-riders-vs-desert-vipers--willow--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_ec3015670a84c349269e6394",
-              "provider": "srhady-willow-event",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_90099b1fe956ed2913c442e6f342ec26",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "abu-dhabi-knight-riders-vs-desert-vipers--willow--2",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_6b9785768abfd807aba388fa",
-              "provider": "srhady-willow-event",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_20eed54f7fb5e39606199f271fb82e84",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1222,7 +1139,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 3,
+      "carried_forward_misses": 5,
       "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-12T16:45:05.725613+00:00"
     },
@@ -1445,9 +1362,9 @@
       ],
       "resolution": "HD",
       "resolution_height": 720,
-      "start_time": "2026-12-12T17:24:17+00:00",
-      "start_at": "2026-12-12T17:24:17+00:00",
-      "end_time": "2026-12-12T21:24:17+00:00",
+      "start_time": "2026-12-12T18:04:23+00:00",
+      "start_at": "2026-12-12T18:04:23+00:00",
+      "end_time": "2026-12-12T22:04:23+00:00",
       "end_time_source": "sport",
       "competition": "International League T20",
       "fixture_id": "provider:ilt-t20|international league t20|2026-12-12",
@@ -1463,7 +1380,7 @@
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_c0c1a76f7d264d470b555f85dd1f3c99"
+      "playback_id": "ctv_5380f05ee263973b0ed512c675f12fe4"
     },
     {
       "id": "south-africa-vs-bangladesh",
@@ -1610,7 +1527,7 @@
         },
         {
           "name": "Backup-5",
-          "header_profile": "android_tv",
+          "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
           "requires_headers": false,
@@ -1620,15 +1537,15 @@
           "verification_badge": "Verified",
           "verified": true,
           "publish_allowed": true,
-          "source_id": "srhady-willow-event",
-          "host": "a96aivottlinear-a.akamaihd.net",
+          "source_id": "srhady-primevideo-sports",
+          "host": "otte.cache.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_86edd151a6f9f647a22cbd3476f634d8",
+          "playback_id": "ctv_bc6d4692e3c85cddfd7121b20ad66ad5",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1751,55 +1668,6 @@
           ]
         },
         {
-          "id": "south-africa-vs-bangladesh--willow",
-          "name": "Willow",
-          "normalized_name": "willow",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f85f338d-ba00-4772-aadb-69ac6ed4fcbd/4/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "srhady-willow-event",
-          "source_ids": [
-            "srhady-willow-event"
-          ],
-          "primary_stream_id": "south-africa-vs-bangladesh--willow--1",
-          "stream_count": 2,
-          "backup_count": 1,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "south-africa-vs-bangladesh--willow--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_a8a769d3f2fdb3ccd9bc4655",
-              "provider": "srhady-willow-event",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_86edd151a6f9f647a22cbd3476f634d8",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "south-africa-vs-bangladesh--willow--2",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_2b024e4fc0060cab386e53ed",
-              "provider": "srhady-willow-event",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_cafec936a69557907de54c2f7dfdcc2c",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
           "id": "south-africa-vs-bangladesh--fancode",
           "name": "FANCODE",
           "normalized_name": "fancode",
@@ -1836,87 +1704,17 @@
           ]
         }
       ],
-      "channel_count": 4,
+      "channel_count": 3,
       "default_channel_id": "south-africa-vs-bangladesh--t-sports",
       "channel_stats": {
-        "streams_in": 8,
+        "streams_in": 6,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 4,
-        "variants": 8,
+        "channels": 3,
+        "variants": 6,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
-      "standby_link_count": 2,
-      "standby": [
-        {
-          "name": "Standby-1",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "requires_headers": false,
-          "verification_status": "verified_global",
-          "verified": true,
-          "source_id": "srhady-primevideo-sports",
-          "source_provenance": [
-            {
-              "source_id": "srhady-primevideo-sports",
-              "source_name": "Prime Video Free Sports",
-              "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
-            },
-            {
-              "source_id": "srhady-willow-event",
-              "source_name": "Willow Event Sports",
-              "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
-            }
-          ],
-          "host": "otte.cache.aiv-cdn.net",
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_3a4b24327cada4ebdf096d4ef34884c6",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Standby-2",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "requires_headers": false,
-          "verification_status": "verified_global",
-          "verified": true,
-          "source_id": "srhady-willow-event",
-          "source_provenance": [
-            {
-              "source_id": "srhady-willow-event",
-              "source_name": "Willow Event Sports",
-              "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
-            }
-          ],
-          "host": "ss-ott.bia-cf.live.pv-cdn.net",
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_3bd50ab0cd67440f0775aae13df9a8d8",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        }
-      ],
       "source_provenance": [
         {
           "source_id": "sm-sports-data",
@@ -1929,9 +1727,9 @@
       ],
       "resolution": "HD",
       "resolution_height": 720,
-      "start_time": "2026-12-12T17:24:17+00:00",
-      "start_at": "2026-12-12T17:24:17+00:00",
-      "end_time": "2026-12-12T21:24:17+00:00",
+      "start_time": "2026-12-12T18:04:23+00:00",
+      "start_at": "2026-12-12T18:04:23+00:00",
+      "end_time": "2026-12-12T22:04:23+00:00",
       "end_time_source": "sport",
       "competition": "T20 International",
       "fixture_id": "provider:south-africa-vs-bangladesh|t20 international|2026-12-12",
@@ -1954,8 +1752,8 @@
           "name": "South Africa vs Bangladesh",
           "competition": "Bangladesh tour of South Africa 2026/27",
           "kickoff": "2026-12-12T16:00:00+00:00",
-          "kickoff_delta_minutes": -84.3,
-          "status": "UPCOMING"
+          "kickoff_delta_minutes": -124.4,
+          "status": "LIVE"
         },
         {
           "authority": "livescore",
@@ -1965,13 +1763,13 @@
           "name": "South Africa vs Bangladesh",
           "competition": "South Africa v Bangladesh Twenty20 Series",
           "kickoff": "2026-12-12T16:00:00+00:00",
-          "kickoff_delta_minutes": -84.3,
-          "status": "LIVE"
+          "kickoff_delta_minutes": -124.4,
+          "status": "UNKNOWN"
         }
       ],
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_beeb14b11a6a4bfc12b83eaa95e0d25c"
+      "playback_id": "ctv_956b3a9da50ad0a322333cf7f2375355"
     },
     {
       "id": "hertha-bsc-vs-darmstadt-98",
@@ -2095,7 +1893,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 11,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-12T14:44:40.037682+00:00",
       "authority_near_misses": [
@@ -2240,7 +2038,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 8,
+      "carried_forward_misses": 10,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-12T15:04:53.202355+00:00",
       "authority_near_misses": [
@@ -2635,11 +2433,11 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 7,
+      "carried_forward_misses": 9,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-12T15:24:38.298709+00:00",
       "end_pending": true,
-      "end_pending_confirmations": 7,
+      "end_pending_confirmations": 9,
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/0fnldv1730217291.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/h86ghn1583254754.png",
       "authority_near_misses": [
@@ -2914,7 +2712,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 8,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-12T15:45:02.018891+00:00"
     },
@@ -3040,7 +2838,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 8,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-12T15:45:02.018891+00:00",
       "authority_near_misses": [
@@ -3246,7 +3044,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 4,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-12T17:04:37.320984+00:00"
     },
@@ -3373,7 +3171,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 4,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-12T17:04:37.320984+00:00",
       "authority_near_misses": [
@@ -3575,6 +3373,14 @@
       "lifecycle_state": "LIVE",
       "competition_from_source": "Bundesliga",
       "playback_id": "ctv_a3ecc87e55aceea54e6c6be07d8fc791",
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 4,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-12T17:04:37.320984+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -3598,7 +3404,430 @@
           "kickoff_delta_minutes": -134.5,
           "status": "FINISHED"
         }
+      ]
+    },
+    {
+      "id": "cardiff-city-vs-southampton",
+      "name": "Cardiff City Vs Southampton",
+      "primary_stream_key": "68a8122a524c8812c6ec445d9fca44380cad0a02a8c9b382dbad85c7b46d7540",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/61/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "cardiff-city-vs-southampton--paramount",
+          "name": "PARAMOUNT+",
+          "normalized_name": "paramount",
+          "logo": "https://img.sofascore.com/api/v1/team/61/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "cardiff-city-vs-southampton--paramount--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "cardiff-city-vs-southampton--paramount--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_9e5d9cbdfbf9cf77057f36b4",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_fe9437dc85fed27309c711c545c25f15",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
       ],
+      "channel_count": 1,
+      "default_channel_id": "cardiff-city-vs-southampton--paramount",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-12T17:24:17+00:00",
+      "start_at": "2026-12-12T17:24:17+00:00",
+      "end_time": "2026-12-12T19:54:17+00:00",
+      "end_time_source": "sport",
+      "competition": "EFL Championship",
+      "fixture_id": "provider:cardiff-city-vs-southampton|championship|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "END_PENDING",
+      "competition_from_source": "Championship",
+      "playback_id": "ctv_fe9437dc85fed27309c711c545c25f15",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-12T17:47:57.600965+00:00",
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-12T17:47:57.600965+00:00",
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401880098",
+          "upstream_family": "ESPN",
+          "name": "Cardiff City vs Southampton",
+          "competition": "English League Championship",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1802574",
+          "upstream_family": "LiveScore",
+          "name": "Cardiff City vs Southampton",
+          "competition": "Championship",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        }
+      ]
+    },
+    {
+      "id": "charlton-athletic-vs-swansea-city",
+      "name": "Charlton Athletic Vs Swansea City",
+      "primary_stream_key": "d4e20b458c871da786c8d53e663502de3621d18f318caf1739924d79ef0ca60c",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/47/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "charlton-athletic-vs-swansea-city--bein-sports",
+          "name": "beIN SPORTS",
+          "normalized_name": "bein-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/47/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "charlton-athletic-vs-swansea-city--bein-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "charlton-athletic-vs-swansea-city--bein-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_c002db260de2fe559d08ddaf",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_052cad0b47c32a2519966d1427fea44e",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "charlton-athletic-vs-swansea-city--bein-sports",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-12T17:24:17+00:00",
+      "start_at": "2026-12-12T17:24:17+00:00",
+      "end_time": "2026-12-12T19:54:17+00:00",
+      "end_time_source": "sport",
+      "competition": "EFL Championship",
+      "fixture_id": "provider:charlton-athletic-vs-swansea-city|championship|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "END_PENDING",
+      "competition_from_source": "Championship",
+      "playback_id": "ctv_052cad0b47c32a2519966d1427fea44e",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-12T17:47:57.600965+00:00",
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401880097",
+          "upstream_family": "ESPN",
+          "name": "Charlton Athletic vs Swansea City",
+          "competition": "English League Championship",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1802581",
+          "upstream_family": "LiveScore",
+          "name": "Charlton Athletic vs Swansea City",
+          "competition": "Championship",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        }
+      ],
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-12T18:04:48.925177+00:00"
+    },
+    {
+      "id": "sheffield-united-vs-burnley",
+      "name": "Sheffield United Vs Burnley",
+      "primary_stream_key": "1b91d6fbcf12e835fc0a949a2cf91002ac3455116285c47070df8972b28f6993",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/15/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "sheffield-united-vs-burnley--paramount",
+          "name": "PARAMOUNT+",
+          "normalized_name": "paramount",
+          "logo": "https://img.sofascore.com/api/v1/team/15/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "sheffield-united-vs-burnley--paramount--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "sheffield-united-vs-burnley--paramount--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_24e4d8ae23f5ec17529aaa98",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_20656e4edbc8632525fe1a7ddb40c2cd",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "sheffield-united-vs-burnley--paramount",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-12T17:24:17+00:00",
+      "start_at": "2026-12-12T17:24:17+00:00",
+      "end_time": "2026-12-12T19:54:17+00:00",
+      "end_time_source": "sport",
+      "competition": "EFL Championship",
+      "fixture_id": "provider:sheffield-united-vs-burnley|championship|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "competition_from_source": "Championship",
+      "playback_id": "ctv_20656e4edbc8632525fe1a7ddb40c2cd",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
       "lifecycle_reason": "still live: primary_playable, backup_playable",
       "lifecycle_protections": [
         "primary_playable",
@@ -3606,12 +3835,836 @@
       ],
       "carried_forward_misses": 2,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-12T17:04:37.320984+00:00"
+      "carried_forward_first_missed_at": "2026-12-12T17:47:57.600965+00:00",
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401880092",
+          "upstream_family": "ESPN",
+          "name": "Sheffield United vs Burnley",
+          "competition": "English League Championship",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1802580",
+          "upstream_family": "LiveScore",
+          "name": "Sheffield United vs Burnley",
+          "competition": "Championship",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        }
+      ]
+    },
+    {
+      "id": "west-ham-united-vs-bristol-city",
+      "name": "West Ham United Vs Bristol City",
+      "primary_stream_key": "c0a40e0a887687d235cb989534de1f9f972c37360823563638d5ca55c1ae4cc9",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/37/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "west-ham-united-vs-bristol-city--paramount",
+          "name": "PARAMOUNT+",
+          "normalized_name": "paramount",
+          "logo": "https://img.sofascore.com/api/v1/team/37/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "west-ham-united-vs-bristol-city--paramount--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "west-ham-united-vs-bristol-city--paramount--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_a7425f3ef4bd0766784068a6",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_8e3d9e94f40c8e37a64210e0d995ac18",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "west-ham-united-vs-bristol-city--paramount",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-12T17:24:17+00:00",
+      "start_at": "2026-12-12T17:24:17+00:00",
+      "end_time": "2026-12-12T19:54:17+00:00",
+      "end_time_source": "sport",
+      "competition": "EFL Championship",
+      "fixture_id": "provider:west-ham-united-vs-bristol-city|championship|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "competition_from_source": "Championship",
+      "playback_id": "ctv_8e3d9e94f40c8e37a64210e0d995ac18",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-12T17:47:57.600965+00:00",
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401880090",
+          "upstream_family": "ESPN",
+          "name": "West Ham United vs Bristol City",
+          "competition": "English League Championship",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1802584",
+          "upstream_family": "LiveScore",
+          "name": "West Ham United vs Bristol City",
+          "competition": "Championship",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        }
+      ]
+    },
+    {
+      "id": "wolverhampton-vs-millwall",
+      "name": "Wolverhampton Vs Millwall",
+      "primary_stream_key": "a06683c3b209b938febc1252988d2fef3b80017b17c0bb04bb038c0a910503d8",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/3/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "wolverhampton-vs-millwall--cbs-sports",
+          "name": "CBS SPORTS",
+          "normalized_name": "cbs-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/3/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "wolverhampton-vs-millwall--cbs-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "wolverhampton-vs-millwall--cbs-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_af5224a150c3c3d1deba6ff5",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_ac6a9460ab746ef5e2d1bbe19f9855b5",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "wolverhampton-vs-millwall--cbs-sports",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-12T17:24:17+00:00",
+      "start_at": "2026-12-12T17:24:17+00:00",
+      "end_time": "2026-12-12T19:54:17+00:00",
+      "end_time_source": "sport",
+      "competition": "EFL Championship",
+      "fixture_id": "provider:wolverhampton-vs-millwall|championship|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "competition_from_source": "Championship",
+      "playback_id": "ctv_ac6a9460ab746ef5e2d1bbe19f9855b5",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-12T17:47:57.600965+00:00",
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401880089",
+          "upstream_family": "ESPN",
+          "name": "Wolverhampton Wanderers vs Millwall",
+          "competition": "English League Championship",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        }
+      ]
+    },
+    {
+      "id": "fulham-vs-brentford",
+      "name": "Fulham Vs Brentford",
+      "primary_stream_key": "e7024358f9609d7153e656bf3612a748aedad361f3714f5ee7cd6b4ffadadd24",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/43/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "fulham-vs-brentford--sky-sport-mix",
+          "name": "Sky Sport Mix",
+          "normalized_name": "sky-sport-mix",
+          "logo": "https://img.sofascore.com/api/v1/team/43/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "fulham-vs-brentford--sky-sport-mix--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "fulham-vs-brentford--sky-sport-mix--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_7e88aff46bccd02827587023",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_8259201f4df605114606139cde93c1bf",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "fulham-vs-brentford--sky-sport-mix",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "HD",
+      "resolution_height": 720,
+      "start_time": "2026-12-12T17:24:17+00:00",
+      "start_at": "2026-12-12T17:24:17+00:00",
+      "end_time": "2026-12-12T19:54:17+00:00",
+      "end_time_source": "sport",
+      "competition": "English Premier League",
+      "fixture_id": "provider:fulham-vs-brentford|premier league|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "competition_from_source": "Premier League",
+      "playback_id": "ctv_8259201f4df605114606139cde93c1bf",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-12T17:47:57.600965+00:00",
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401879206",
+          "upstream_family": "ESPN",
+          "name": "Fulham vs Brentford",
+          "competition": "English Premier League",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1793644",
+          "upstream_family": "LiveScore",
+          "name": "Fulham vs Brentford",
+          "competition": "Premier League",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        }
+      ]
+    },
+    {
+      "id": "ipswich-town-vs-newcastle-united",
+      "name": "Ipswich Town Vs Newcastle United",
+      "primary_stream_key": "99da1b2b7ee3b028ce7f4eb58103535a56072e06fcb9b1d049da0e3ad7a2f685",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/32/image",
+      "category": "today_match",
+      "url": "https://hlsdemo2.furcaloid.com/live/00584136.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "hls",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "ipswich-town-vs-newcastle-united--server-1",
+          "name": "Server-1",
+          "normalized_name": "server-1",
+          "logo": "https://img.sofascore.com/api/v1/team/32/image",
+          "name_confidence": "generic",
+          "name_source": "generic",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "ipswich-town-vs-newcastle-united--server-1--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "ipswich-town-vs-newcastle-united--server-1--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_8085b5c311531d2ee8863a19",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_832b796330d5346ee851b5a61a73a48c",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "hls"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "ipswich-town-vs-newcastle-united--server-1",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 1,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 1
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "resolution": "HD",
+      "resolution_height": 720,
+      "start_time": "2026-12-12T17:24:17+00:00",
+      "start_at": "2026-12-12T17:24:17+00:00",
+      "end_time": "2026-12-12T19:54:17+00:00",
+      "end_time_source": "sport",
+      "competition": "English Premier League",
+      "fixture_id": "provider:ipswich-town-vs-newcastle-united|premier league|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "END_PENDING",
+      "competition_from_source": "Premier League",
+      "playback_id": "ctv_0ea86c8c2bb65926e4953d16769e50b9",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 2,
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-12T17:47:57.600965+00:00",
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401878744",
+          "upstream_family": "ESPN",
+          "name": "Ipswich Town vs Newcastle United",
+          "competition": "English Premier League",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1793648",
+          "upstream_family": "LiveScore",
+          "name": "Ipswich Town vs Newcastle United",
+          "competition": "Premier League",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        }
+      ]
+    },
+    {
+      "id": "liverpool-fc-vs-leeds-united",
+      "name": "Liverpool FC Vs Leeds United",
+      "primary_stream_key": "ce1e2d2272240ccf7b95a643ec5b87ee0ac21908f2dda4759e4626341228a474",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/44/image",
+      "category": "today_match",
+      "url": "https://hlsdemo2.furcaloid.com/live/00584135.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "hls",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "liverpool-fc-vs-leeds-united--stream",
+          "name": "STREAM",
+          "normalized_name": "stream",
+          "logo": "https://img.sofascore.com/api/v1/team/44/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "liverpool-fc-vs-leeds-united--stream--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "liverpool-fc-vs-leeds-united--stream--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_a58198eafc4769e915023c58",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_26838f9745e23231b18930004b4fff7d",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "hls"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "liverpool-fc-vs-leeds-united--stream",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "resolution": "HD",
+      "resolution_height": 720,
+      "start_time": "2026-12-12T17:24:17+00:00",
+      "start_at": "2026-12-12T17:24:17+00:00",
+      "end_time": "2026-12-12T19:54:17+00:00",
+      "end_time_source": "sport",
+      "competition": "English Premier League",
+      "fixture_id": "provider:liverpool-fc-vs-leeds-united|premier league|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "END_PENDING",
+      "competition_from_source": "Premier League",
+      "playback_id": "ctv_4a7aaa40c5f0851ba10bffed27b15f84",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 2,
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-12T17:47:57.600965+00:00",
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401878743",
+          "upstream_family": "ESPN",
+          "name": "Liverpool vs Leeds United",
+          "competition": "English Premier League",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1793653",
+          "upstream_family": "LiveScore",
+          "name": "Liverpool vs Leeds United",
+          "competition": "Premier League",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "kickoff_delta_minutes": -144.3,
+          "status": "FINISHED"
+        }
+      ]
+    },
+    {
+      "id": "malaga-vs-fc-barcelona",
+      "name": "Malaga vs FC Barcelona",
+      "primary_stream_key": "",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247727_53004_MAG_BAR_FC-Web.png",
+      "category": "today_match",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "media",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "none",
+      "verification_status": "metadata_only",
+      "verification_badge": "",
+      "verified": false,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "upcoming",
+      "content_kind": "event",
+      "routing_reason": "schedule_status_routing",
+      "source_id": "vk1817-fancode-mirror",
+      "metadata_only": true,
+      "available_link_count": 0,
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 1,
+        "exact_duplicates_removed": 0,
+        "channels": 0,
+        "variants": 0,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "vk1817-fancode-mirror",
+          "source_name": "FanCode Auto Update (Vk1817)",
+          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
+        }
+      ],
+      "source_ids": [
+        "vk1817-fancode-mirror"
+      ],
+      "start_time": "2026-12-12T17:30:00+00:00",
+      "start_at": "2026-12-12T17:30:00+00:00",
+      "end_time": "2026-12-12T20:00:00+00:00",
+      "end_time_source": "sport",
+      "competition": "LALIGA 2026-27",
+      "fixture_id": "provider:malaga-vs-fc-barcelona|laliga 2026 27|2026-12-12",
+      "status": "LINK_UPDATING",
+      "original_status": "UPCOMING",
+      "schedule_status": "LINK_UPDATING",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
+      "source_start_time": "2026-12-12T17:30:00+00:00",
+      "time_verification": "provider_feed",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "league map",
+      "sport_class_evidence": "LALIGA",
+      "authority_end_status": "UPCOMING",
+      "authority_end_confidence": "LOW",
+      "authority_end_families": [
+        "ESPN"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401882770)"
+      ],
+      "authority_independent_count": 1,
+      "authority_event_ids": {
+        "espn-header": "401882770"
+      },
+      "allow_without_stream": true,
+      "route_failed_while_live": true,
+      "event_type": "today_match",
+      "routing_changed_from": "upcoming",
+      "lifecycle_state": "STARTING",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/upqyvr1473502952.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png"
     },
     {
       "id": "villarreal-vs-rayo-vallecano",
       "name": "Villarreal Vs Rayo Vallecano",
-      "primary_stream_key": "ef44794040d56413b9a8d4b74b2db3aa2f51ad7bd2467617f36c1cff68b62a9d",
+      "primary_stream_key": "69f3c76ac45bdad03b7ee0f923400a6fd9e9733a1f49d4a0db613a447e24a9b0",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://img.sofascore.com/api/v1/team/2819/image",
@@ -3683,7 +4736,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_cbe13337ac1d27ca35a4ff28be010225",
+          "playback_id": "ctv_b66380fa61e482891144861759632f3b",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -3694,42 +4747,6 @@
         }
       ],
       "channels": [
-        {
-          "id": "villarreal-vs-rayo-vallecano--d-sports-es-aq",
-          "name": "D Sports ES - AQ",
-          "normalized_name": "d-sports-es-aq",
-          "logo": "https://img.sofascore.com/api/v1/team/2819/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "villarreal-vs-rayo-vallecano--d-sports-es-aq--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "villarreal-vs-rayo-vallecano--d-sports-es-aq--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_1fed9ea04070e31c1e3ce28d",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_b66380fa61e482891144861759632f3b",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
         {
           "id": "villarreal-vs-rayo-vallecano--bein-sports",
           "name": "beIN SPORTS",
@@ -3760,6 +4777,42 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_cbe13337ac1d27ca35a4ff28be010225",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "villarreal-vs-rayo-vallecano--d-sports-es-aq",
+          "name": "D Sports ES - AQ",
+          "normalized_name": "d-sports-es-aq",
+          "logo": "https://img.sofascore.com/api/v1/team/2819/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "villarreal-vs-rayo-vallecano--d-sports-es-aq--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "villarreal-vs-rayo-vallecano--d-sports-es-aq--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_1fed9ea04070e31c1e3ce28d",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_b66380fa61e482891144861759632f3b",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -3804,10 +4857,10 @@
         }
       ],
       "channel_count": 3,
-      "default_channel_id": "villarreal-vs-rayo-vallecano--d-sports-es-aq",
+      "default_channel_id": "villarreal-vs-rayo-vallecano--bein-sports",
       "channel_stats": {
-        "streams_in": 4,
-        "unresolved_channel_streams": 1,
+        "streams_in": 3,
+        "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
         "channels": 3,
         "variants": 3,
@@ -3830,9 +4883,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-12T16:44:31+00:00",
-      "start_at": "2026-12-12T16:44:31+00:00",
-      "end_time": "2026-12-12T19:14:31+00:00",
+      "start_time": "2026-12-12T17:47:28+00:00",
+      "start_at": "2026-12-12T17:47:28+00:00",
+      "end_time": "2026-12-12T20:17:28+00:00",
       "end_time_source": "sport",
       "competition": "LaLiga",
       "fixture_id": "provider:villarreal-vs-rayo-vallecano|laliga|2026-12-12",
@@ -3846,6 +4899,16 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "league map",
       "sport_class_evidence": "LaLiga",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_cbe13337ac1d27ca35a4ff28be010225",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -3855,8 +4918,8 @@
           "name": "Villarreal vs Rayo Vallecano",
           "competition": "Spanish LALIGA",
           "kickoff": "2026-12-12T15:15:00+00:00",
-          "kickoff_delta_minutes": -89.5,
-          "status": "LIVE"
+          "kickoff_delta_minutes": -152.5,
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -3866,20 +4929,168 @@
           "name": "Villarreal vs Rayo Vallecano",
           "competition": "LaLiga",
           "kickoff": "2026-12-12T15:15:00+00:00",
-          "kickoff_delta_minutes": -89.5,
-          "status": "UNKNOWN"
+          "kickoff_delta_minutes": -152.5,
+          "status": "FINISHED"
         }
       ],
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-12T18:04:48.925177+00:00"
+    },
+    {
+      "id": "cádiz-vs-ce-sabadell",
+      "name": "Cádiz Vs CE Sabadell",
+      "primary_stream_key": "7fb4d1ee6d22778347c0e0c2831fbd4ba9a6944c282fa3e1d2aa2572a0b31ad8",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/4488/image",
+      "category": "today_match",
+      "header_profile": "android_tv",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "c-diz-vs-ce-sabadell--playz-tv",
+          "name": "PlayZ TV",
+          "normalized_name": "playz-tv",
+          "logo": "https://img.sofascore.com/api/v1/team/4488/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "c-diz-vs-ce-sabadell--playz-tv--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "c-diz-vs-ce-sabadell--playz-tv--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_b1e565dc372fbcfb6fab6ebb",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_376adb6b05836b1c254c9c13eefeb6b4",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "c-diz-vs-ce-sabadell--playz-tv",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-12T17:47:28+00:00",
+      "start_at": "2026-12-12T17:47:28+00:00",
+      "end_time": "2026-12-12T20:17:28+00:00",
+      "end_time_source": "sport",
+      "competition": "LaLiga 2",
+      "fixture_id": "provider:cádiz-vs-ce-sabadell|laliga 2|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "league map",
+      "sport_class_evidence": "LaLiga",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_b66380fa61e482891144861759632f3b",
+      "playback_id": "ctv_376adb6b05836b1c254c9c13eefeb6b4",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
         "headers": [],
         "query_parameters": [],
         "drm": true
-      }
+      },
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401883093",
+          "upstream_family": "ESPN",
+          "name": "Cádiz vs CD Sabadell",
+          "competition": "Spanish LALIGA 2",
+          "kickoff": "2026-12-12T15:15:00+00:00",
+          "kickoff_delta_minutes": -152.5,
+          "status": "FINISHED"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1811184",
+          "upstream_family": "LiveScore",
+          "name": "Cadiz vs Sabadell",
+          "competition": "LaLiga 2",
+          "kickoff": "2026-12-12T15:15:00+00:00",
+          "kickoff_delta_minutes": -152.5,
+          "status": "FINISHED"
+        }
+      ],
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-12T18:04:48.925177+00:00"
     },
     {
       "id": "brooks-xc-championship",
@@ -3920,35 +5131,6 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "hls-ott.bia-cf.live.pv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_ec8c5782e2324d7d0db0db5d224ed9d0",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
           "host": "dash-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
@@ -3966,7 +5148,7 @@
           }
         },
         {
-          "name": "Backup-3",
+          "name": "Backup-2",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -3986,6 +5168,35 @@
           "resolution": "FHD",
           "resolution_height": 1080,
           "playback_id": "ctv_790011f782de0b35adc32993ce02bb83",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-3",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "hls-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_ec8c5782e2324d7d0db0db5d224ed9d0",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -4034,19 +5245,6 @@
               "id": "brooks-xc-championship--prime-video--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_01b11c32d050778527634c31",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_ec8c5782e2324d7d0db0db5d224ed9d0",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "brooks-xc-championship--prime-video--3",
-              "role": "backup",
-              "playback_type": "native",
               "variant_key": "sv_b7f37c054f02157af5afadd6",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
@@ -4057,7 +5255,7 @@
               "stream_type": "dash"
             },
             {
-              "id": "brooks-xc-championship--prime-video--4",
+              "id": "brooks-xc-championship--prime-video--3",
               "role": "backup",
               "playback_type": "native",
               "variant_key": "sv_8db6155c66a901f36b688c53",
@@ -4065,6 +5263,19 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_790011f782de0b35adc32993ce02bb83",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "brooks-xc-championship--prime-video--4",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_01b11c32d050778527634c31",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_ec8c5782e2324d7d0db0db5d224ed9d0",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -4099,9 +5310,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-12T17:24:17+00:00",
-      "start_at": "2026-12-12T17:24:17+00:00",
-      "end_time": "2026-12-12T21:24:17+00:00",
+      "start_time": "2026-12-12T18:04:23+00:00",
+      "start_at": "2026-12-12T18:04:23+00:00",
+      "end_time": "2026-12-12T22:04:23+00:00",
       "end_time_source": "assumed",
       "fixture_id": "provider:brooks-xc-championship",
       "status": "LIVE_NOW",
@@ -4215,9 +5426,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-12T17:24:17+00:00",
-      "start_at": "2026-12-12T17:24:17+00:00",
-      "end_time": "2026-12-12T21:24:17+00:00",
+      "start_time": "2026-12-12T18:04:23+00:00",
+      "start_at": "2026-12-12T18:04:23+00:00",
+      "end_time": "2026-12-12T22:04:23+00:00",
       "end_time_source": "assumed",
       "fixture_id": "provider:glory-collision-10-kromah-vs-plazibat|2026-12-12",
       "status": "LIVE_NOW",
@@ -4239,1330 +5450,6 @@
         "query_parameters": [],
         "drm": true
       }
-    },
-    {
-      "id": "cardiff-city-vs-southampton",
-      "name": "Cardiff City Vs Southampton",
-      "primary_stream_key": "68a8122a524c8812c6ec445d9fca44380cad0a02a8c9b382dbad85c7b46d7540",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/61/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "cardiff-city-vs-southampton--paramount",
-          "name": "PARAMOUNT+",
-          "normalized_name": "paramount",
-          "logo": "https://img.sofascore.com/api/v1/team/61/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "cardiff-city-vs-southampton--paramount--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "cardiff-city-vs-southampton--paramount--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_9e5d9cbdfbf9cf77057f36b4",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_fe9437dc85fed27309c711c545c25f15",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "cardiff-city-vs-southampton--paramount",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-12T17:24:17+00:00",
-      "start_at": "2026-12-12T17:24:17+00:00",
-      "end_time": "2026-12-12T19:54:17+00:00",
-      "end_time_source": "sport",
-      "competition": "EFL Championship",
-      "fixture_id": "provider:cardiff-city-vs-southampton|championship|2026-12-12",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401880098",
-          "upstream_family": "ESPN",
-          "name": "Cardiff City vs Southampton",
-          "competition": "English League Championship",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1802574",
-          "upstream_family": "LiveScore",
-          "name": "Cardiff City vs Southampton",
-          "competition": "Championship",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "competition_from_source": "Championship",
-      "playback_id": "ctv_fe9437dc85fed27309c711c545c25f15",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "charlton-athletic-vs-swansea-city",
-      "name": "Charlton Athletic Vs Swansea City",
-      "primary_stream_key": "d4e20b458c871da786c8d53e663502de3621d18f318caf1739924d79ef0ca60c",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/47/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "charlton-athletic-vs-swansea-city--bein-sports",
-          "name": "beIN SPORTS",
-          "normalized_name": "bein-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/47/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "charlton-athletic-vs-swansea-city--bein-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "charlton-athletic-vs-swansea-city--bein-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_c002db260de2fe559d08ddaf",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_052cad0b47c32a2519966d1427fea44e",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "charlton-athletic-vs-swansea-city--bein-sports",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-12T17:24:17+00:00",
-      "start_at": "2026-12-12T17:24:17+00:00",
-      "end_time": "2026-12-12T19:54:17+00:00",
-      "end_time_source": "sport",
-      "competition": "EFL Championship",
-      "fixture_id": "provider:charlton-athletic-vs-swansea-city|championship|2026-12-12",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401880097",
-          "upstream_family": "ESPN",
-          "name": "Charlton Athletic vs Swansea City",
-          "competition": "English League Championship",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1802581",
-          "upstream_family": "LiveScore",
-          "name": "Charlton Athletic vs Swansea City",
-          "competition": "Championship",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "competition_from_source": "Championship",
-      "playback_id": "ctv_052cad0b47c32a2519966d1427fea44e",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "sheffield-united-vs-burnley",
-      "name": "Sheffield United Vs Burnley",
-      "primary_stream_key": "1b91d6fbcf12e835fc0a949a2cf91002ac3455116285c47070df8972b28f6993",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/15/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "sheffield-united-vs-burnley--paramount",
-          "name": "PARAMOUNT+",
-          "normalized_name": "paramount",
-          "logo": "https://img.sofascore.com/api/v1/team/15/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "sheffield-united-vs-burnley--paramount--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "sheffield-united-vs-burnley--paramount--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_24e4d8ae23f5ec17529aaa98",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_20656e4edbc8632525fe1a7ddb40c2cd",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "sheffield-united-vs-burnley--paramount",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-12T17:24:17+00:00",
-      "start_at": "2026-12-12T17:24:17+00:00",
-      "end_time": "2026-12-12T19:54:17+00:00",
-      "end_time_source": "sport",
-      "competition": "EFL Championship",
-      "fixture_id": "provider:sheffield-united-vs-burnley|championship|2026-12-12",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401880092",
-          "upstream_family": "ESPN",
-          "name": "Sheffield United vs Burnley",
-          "competition": "English League Championship",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1802580",
-          "upstream_family": "LiveScore",
-          "name": "Sheffield United vs Burnley",
-          "competition": "Championship",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "competition_from_source": "Championship",
-      "playback_id": "ctv_20656e4edbc8632525fe1a7ddb40c2cd",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "west-ham-united-vs-bristol-city",
-      "name": "West Ham United Vs Bristol City",
-      "primary_stream_key": "c0a40e0a887687d235cb989534de1f9f972c37360823563638d5ca55c1ae4cc9",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/37/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "west-ham-united-vs-bristol-city--paramount",
-          "name": "PARAMOUNT+",
-          "normalized_name": "paramount",
-          "logo": "https://img.sofascore.com/api/v1/team/37/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "west-ham-united-vs-bristol-city--paramount--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "west-ham-united-vs-bristol-city--paramount--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_a7425f3ef4bd0766784068a6",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_8e3d9e94f40c8e37a64210e0d995ac18",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "west-ham-united-vs-bristol-city--paramount",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-12T17:24:17+00:00",
-      "start_at": "2026-12-12T17:24:17+00:00",
-      "end_time": "2026-12-12T19:54:17+00:00",
-      "end_time_source": "sport",
-      "competition": "EFL Championship",
-      "fixture_id": "provider:west-ham-united-vs-bristol-city|championship|2026-12-12",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401880090",
-          "upstream_family": "ESPN",
-          "name": "West Ham United vs Bristol City",
-          "competition": "English League Championship",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1802584",
-          "upstream_family": "LiveScore",
-          "name": "West Ham United vs Bristol City",
-          "competition": "Championship",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "competition_from_source": "Championship",
-      "playback_id": "ctv_8e3d9e94f40c8e37a64210e0d995ac18",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "wolverhampton-vs-millwall",
-      "name": "Wolverhampton Vs Millwall",
-      "primary_stream_key": "a06683c3b209b938febc1252988d2fef3b80017b17c0bb04bb038c0a910503d8",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/3/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "wolverhampton-vs-millwall--cbs-sports",
-          "name": "CBS SPORTS",
-          "normalized_name": "cbs-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/3/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "wolverhampton-vs-millwall--cbs-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "wolverhampton-vs-millwall--cbs-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_af5224a150c3c3d1deba6ff5",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_ac6a9460ab746ef5e2d1bbe19f9855b5",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "wolverhampton-vs-millwall--cbs-sports",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-12T17:24:17+00:00",
-      "start_at": "2026-12-12T17:24:17+00:00",
-      "end_time": "2026-12-12T19:54:17+00:00",
-      "end_time_source": "sport",
-      "competition": "EFL Championship",
-      "fixture_id": "provider:wolverhampton-vs-millwall|championship|2026-12-12",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401880089",
-          "upstream_family": "ESPN",
-          "name": "Wolverhampton Wanderers vs Millwall",
-          "competition": "English League Championship",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "competition_from_source": "Championship",
-      "playback_id": "ctv_ac6a9460ab746ef5e2d1bbe19f9855b5",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "fulham-vs-brentford",
-      "name": "Fulham Vs Brentford",
-      "primary_stream_key": "e7024358f9609d7153e656bf3612a748aedad361f3714f5ee7cd6b4ffadadd24",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/43/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "fulham-vs-brentford--sky-sport-mix",
-          "name": "Sky Sport Mix",
-          "normalized_name": "sky-sport-mix",
-          "logo": "https://img.sofascore.com/api/v1/team/43/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "fulham-vs-brentford--sky-sport-mix--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "fulham-vs-brentford--sky-sport-mix--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_7e88aff46bccd02827587023",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_8259201f4df605114606139cde93c1bf",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "fulham-vs-brentford--sky-sport-mix",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "HD",
-      "resolution_height": 720,
-      "start_time": "2026-12-12T17:24:17+00:00",
-      "start_at": "2026-12-12T17:24:17+00:00",
-      "end_time": "2026-12-12T19:54:17+00:00",
-      "end_time_source": "sport",
-      "competition": "English Premier League",
-      "fixture_id": "provider:fulham-vs-brentford|premier league|2026-12-12",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401879206",
-          "upstream_family": "ESPN",
-          "name": "Fulham vs Brentford",
-          "competition": "English Premier League",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1793644",
-          "upstream_family": "LiveScore",
-          "name": "Fulham vs Brentford",
-          "competition": "Premier League",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "competition_from_source": "Premier League",
-      "playback_id": "ctv_8259201f4df605114606139cde93c1bf",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "ipswich-town-vs-newcastle-united",
-      "name": "Ipswich Town Vs Newcastle United",
-      "primary_stream_key": "99da1b2b7ee3b028ce7f4eb58103535a56072e06fcb9b1d049da0e3ad7a2f685",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/32/image",
-      "category": "today_match",
-      "url": "https://hlsdemo2.furcaloid.com/live/00584136.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "hls",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "ipswich-town-vs-newcastle-united--server-1",
-          "name": "Server-1",
-          "normalized_name": "server-1",
-          "logo": "https://img.sofascore.com/api/v1/team/32/image",
-          "name_confidence": "generic",
-          "name_source": "generic",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "ipswich-town-vs-newcastle-united--server-1--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "ipswich-town-vs-newcastle-united--server-1--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_8085b5c311531d2ee8863a19",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_832b796330d5346ee851b5a61a73a48c",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "hls"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "ipswich-town-vs-newcastle-united--server-1",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 1,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 1
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "resolution": "HD",
-      "resolution_height": 720,
-      "start_time": "2026-12-12T17:24:17+00:00",
-      "start_at": "2026-12-12T17:24:17+00:00",
-      "end_time": "2026-12-12T19:54:17+00:00",
-      "end_time_source": "sport",
-      "competition": "English Premier League",
-      "fixture_id": "provider:ipswich-town-vs-newcastle-united|premier league|2026-12-12",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401878744",
-          "upstream_family": "ESPN",
-          "name": "Ipswich Town vs Newcastle United",
-          "competition": "English Premier League",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1793648",
-          "upstream_family": "LiveScore",
-          "name": "Ipswich Town vs Newcastle United",
-          "competition": "Premier League",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "competition_from_source": "Premier League",
-      "playback_id": "ctv_0ea86c8c2bb65926e4953d16769e50b9"
-    },
-    {
-      "id": "liverpool-fc-vs-leeds-united",
-      "name": "Liverpool FC Vs Leeds United",
-      "primary_stream_key": "ce1e2d2272240ccf7b95a643ec5b87ee0ac21908f2dda4759e4626341228a474",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/44/image",
-      "category": "today_match",
-      "url": "https://hlsdemo2.furcaloid.com/live/00584135.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "hls",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "liverpool-fc-vs-leeds-united--stream",
-          "name": "STREAM",
-          "normalized_name": "stream",
-          "logo": "https://img.sofascore.com/api/v1/team/44/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "liverpool-fc-vs-leeds-united--stream--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "liverpool-fc-vs-leeds-united--stream--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_a58198eafc4769e915023c58",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_26838f9745e23231b18930004b4fff7d",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "hls"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "liverpool-fc-vs-leeds-united--stream",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "resolution": "HD",
-      "resolution_height": 720,
-      "start_time": "2026-12-12T17:24:17+00:00",
-      "start_at": "2026-12-12T17:24:17+00:00",
-      "end_time": "2026-12-12T19:54:17+00:00",
-      "end_time_source": "sport",
-      "competition": "English Premier League",
-      "fixture_id": "provider:liverpool-fc-vs-leeds-united|premier league|2026-12-12",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401878743",
-          "upstream_family": "ESPN",
-          "name": "Liverpool vs Leeds United",
-          "competition": "English Premier League",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1793653",
-          "upstream_family": "LiveScore",
-          "name": "Liverpool vs Leeds United",
-          "competition": "Premier League",
-          "kickoff": "2026-12-12T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.3,
-          "status": "FINISHED"
-        }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "competition_from_source": "Premier League",
-      "playback_id": "ctv_4a7aaa40c5f0851ba10bffed27b15f84"
-    },
-    {
-      "id": "cádiz-vs-ce-sabadell",
-      "name": "Cádiz Vs CE Sabadell",
-      "primary_stream_key": "7fb4d1ee6d22778347c0e0c2831fbd4ba9a6944c282fa3e1d2aa2572a0b31ad8",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/4488/image",
-      "category": "today_match",
-      "header_profile": "android_tv",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "c-diz-vs-ce-sabadell--playz-tv",
-          "name": "PlayZ TV",
-          "normalized_name": "playz-tv",
-          "logo": "https://img.sofascore.com/api/v1/team/4488/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "c-diz-vs-ce-sabadell--playz-tv--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "c-diz-vs-ce-sabadell--playz-tv--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_b1e565dc372fbcfb6fab6ebb",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_376adb6b05836b1c254c9c13eefeb6b4",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "c-diz-vs-ce-sabadell--playz-tv",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-12T17:24:17+00:00",
-      "start_at": "2026-12-12T17:24:17+00:00",
-      "end_time": "2026-12-12T19:54:17+00:00",
-      "end_time_source": "sport",
-      "competition": "LaLiga 2",
-      "fixture_id": "provider:cádiz-vs-ce-sabadell|laliga 2|2026-12-12",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "league map",
-      "sport_class_evidence": "LaLiga",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401883093",
-          "upstream_family": "ESPN",
-          "name": "Cádiz vs CD Sabadell",
-          "competition": "Spanish LALIGA 2",
-          "kickoff": "2026-12-12T15:15:00+00:00",
-          "kickoff_delta_minutes": -129.3,
-          "status": "LIVE"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1811184",
-          "upstream_family": "LiveScore",
-          "name": "Cadiz vs Sabadell",
-          "competition": "LaLiga 2",
-          "kickoff": "2026-12-12T15:15:00+00:00",
-          "kickoff_delta_minutes": -129.3,
-          "status": "FINISHED"
-        }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_376adb6b05836b1c254c9c13eefeb6b4",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "malaga-vs-fc-barcelona",
-      "name": "Malaga vs FC Barcelona",
-      "primary_stream_key": "",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247727_53004_MAG_BAR_FC-Web.png",
-      "category": "today_match",
-      "url": "",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "media",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "none",
-      "verification_status": "metadata_only",
-      "verification_badge": "",
-      "verified": false,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "upcoming",
-      "content_kind": "event",
-      "routing_reason": "schedule_status_routing",
-      "source_id": "vk1817-fancode-mirror",
-      "metadata_only": true,
-      "available_link_count": 0,
-      "backups": [],
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 1,
-        "exact_duplicates_removed": 0,
-        "channels": 0,
-        "variants": 0,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "vk1817-fancode-mirror",
-          "source_name": "FanCode Auto Update (Vk1817)",
-          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
-        }
-      ],
-      "source_ids": [
-        "vk1817-fancode-mirror"
-      ],
-      "start_time": "2026-12-12T17:30:00+00:00",
-      "start_at": "2026-12-12T17:30:00+00:00",
-      "end_time": "2026-12-12T20:00:00+00:00",
-      "end_time_source": "sport",
-      "competition": "LALIGA 2026-27",
-      "fixture_id": "provider:malaga-vs-fc-barcelona|laliga 2026 27|2026-12-12",
-      "status": "LINK_UPDATING",
-      "original_status": "UPCOMING",
-      "schedule_status": "LINK_UPDATING",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
-      "source_start_time": "2026-12-12T17:30:00+00:00",
-      "time_verification": "provider_feed",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "league map",
-      "sport_class_evidence": "LALIGA",
-      "allow_without_stream": true,
-      "event_type": "today_match",
-      "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/upqyvr1473502952.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png"
     }
   ]
 }
