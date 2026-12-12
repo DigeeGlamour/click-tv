@@ -1,8 +1,8 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-12T04:02:25.343358+00:00",
+  "updated_at": "2026-12-12T04:04:41.915089+00:00",
   "count": 5,
-  "filtered_stale": 0,
+  "filtered_stale": 2,
   "filtered_unplayable": 0,
   "items": [
     {
@@ -136,7 +136,7 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 10,
+      "carried_forward_misses": 11,
       "carried_forward_reason": "still live: authority_live",
       "carried_forward_first_missed_at": "2026-12-12T01:04:42.689722+00:00"
     },
@@ -323,7 +323,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_ccdee2d103d353d48279b3d2306b3e64",
       "protected_source": true,
       "requires_credentials": true,
@@ -332,14 +332,18 @@
         "query_parameters": [],
         "drm": true
       },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 17,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-11T22:45:05.009259+00:00"
+      "carried_forward_misses": 18,
+      "carried_forward_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-11T22:45:05.009259+00:00",
+      "end_pending": true,
+      "end_pending_confirmations": 18,
+      "ended_seen_at": "2026-12-12T04:04:37.518413+00:00",
+      "lifecycle_end_basis": "estimate"
     },
     {
       "id": "lehigh-valley-spirits-at-utica-city-fc",
@@ -588,7 +592,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 3,
+      "carried_forward_misses": 4,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-12T03:04:37.671523+00:00"
     },
@@ -663,7 +667,26 @@
       "allow_without_stream": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING"
+      "lifecycle_state": "LIVE",
+      "authority_end_status": "UPCOMING",
+      "authority_end_confidence": "LOW",
+      "authority_end_families": [
+        "LiveScore"
+      ],
+      "authority_end_evidence": [
+        "LiveScore livescore=NS (1, event 1843521)"
+      ],
+      "authority_independent_count": 1,
+      "authority_event_ids": {
+        "livescore": "1843521"
+      },
+      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_first_missed_at": "2026-12-12T04:04:37.518413+00:00"
     }
   ]
 }
