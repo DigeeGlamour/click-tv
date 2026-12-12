@@ -1,7 +1,7 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-12T13:24:48.581022+00:00",
-  "count": 13,
+  "updated_at": "2026-12-12T14:12:25.173087+00:00",
+  "count": 15,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
   "items": [
@@ -170,7 +170,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 10,
+      "carried_forward_misses": 12,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-12T10:24:34.646182+00:00"
     },
@@ -304,7 +304,13 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING"
+      "lifecycle_state": "END_PENDING",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 1,
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-12T14:04:50.832525+00:00"
     },
     {
       "id": "south-africa-women-vs-india-women",
@@ -335,9 +341,10 @@
       "backups": [
         {
           "name": "Backup-1",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
           "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
+          "proxy_mode": "direct_first",
+          "stream_type": "hls",
           "requires_headers": false,
           "inherit_manifest_query": false,
           "verification_mode": "global",
@@ -345,83 +352,14 @@
           "verification_badge": "Verified",
           "verified": true,
           "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "dash-ott.bia-cf.live.pv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_32871cb8592b8beb49f3f9502d6d52e3",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
+          "source_id": "sm-sports-data",
+          "host": "bl.rutube.ru",
+          "resolution": "HD",
+          "resolution_height": 720,
+          "playback_id": "ctv_5e7dc803ff77bf8af1eff17b8e1c26b3"
         },
         {
           "name": "Backup-2",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "hls-ott.bia-cf.live.pv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_42ab3d06413718421ec543f9bca1edeb",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-3",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_f3cbad495fe3f3cfec382e9b65b9abfa",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-4",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -450,7 +388,7 @@
           }
         },
         {
-          "name": "Backup-5",
+          "name": "Backup-3",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -461,15 +399,73 @@
           "verification_badge": "Verified",
           "verified": true,
           "publish_allowed": true,
-          "source_id": "srhady-willow-event",
-          "host": "ss-ott.bia-cf.live.pv-cdn.net",
+          "source_id": "srhady-primevideo-sports",
+          "host": "hls-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_4ff5554110c0e5776f941ca4e358c2da",
+          "playback_id": "ctv_42ab3d06413718421ec543f9bca1edeb",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-4",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_32871cb8592b8beb49f3f9502d6d52e3",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-5",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_f3cbad495fe3f3cfec382e9b65b9abfa",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -541,11 +537,11 @@
               "id": "south-africa-women-vs-india-women--prime-video--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_5679a2b17c0f1ea3055e8df8",
+              "variant_key": "sv_dbbc8e75ea40b6fe3d8cb53e",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_32871cb8592b8beb49f3f9502d6d52e3",
+              "playback_id": "ctv_f49021815388d4bc182f1f40ecc437fd",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -567,11 +563,11 @@
               "id": "south-africa-women-vs-india-women--prime-video--3",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_122fe983bad95986d7e5b4ef",
+              "variant_key": "sv_5679a2b17c0f1ea3055e8df8",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_f3cbad495fe3f3cfec382e9b65b9abfa",
+              "playback_id": "ctv_32871cb8592b8beb49f3f9502d6d52e3",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -580,11 +576,11 @@
               "id": "south-africa-women-vs-india-women--prime-video--4",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_dbbc8e75ea40b6fe3d8cb53e",
+              "variant_key": "sv_122fe983bad95986d7e5b4ef",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_f49021815388d4bc182f1f40ecc437fd",
+              "playback_id": "ctv_f3cbad495fe3f3cfec382e9b65b9abfa",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -616,32 +612,6 @@
               "id": "south-africa-women-vs-india-women--willow--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_a336a9893aeabb1c81fedabc",
-              "provider": "srhady-willow-event",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_062871d4efab8e688d17142b2074d7e2",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "south-africa-women-vs-india-women--willow--2",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_57d863c737441ced6f544499",
-              "provider": "srhady-willow-event",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_28490cb12b7b9781e86188922505c198",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "south-africa-women-vs-india-women--willow--3",
-              "role": "backup",
-              "playback_type": "native",
               "variant_key": "sv_a906bfd0a3f5a5be6643196e",
               "provider": "srhady-willow-event",
               "verification_status": "verified_global",
@@ -652,7 +622,7 @@
               "stream_type": "dash"
             },
             {
-              "id": "south-africa-women-vs-india-women--willow--4",
+              "id": "south-africa-women-vs-india-women--willow--2",
               "role": "backup",
               "playback_type": "native",
               "variant_key": "sv_1540a4e8f2fa42d69a4ad257",
@@ -660,6 +630,32 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_4ff5554110c0e5776f941ca4e358c2da",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "south-africa-women-vs-india-women--willow--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_a336a9893aeabb1c81fedabc",
+              "provider": "srhady-willow-event",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_062871d4efab8e688d17142b2074d7e2",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "south-africa-women-vs-india-women--willow--4",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_57d863c737441ced6f544499",
+              "provider": "srhady-willow-event",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_28490cb12b7b9781e86188922505c198",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -727,23 +723,90 @@
               "stream_type": "dash"
             }
           ]
+        },
+        {
+          "id": "south-africa-women-vs-india-women--sky-cricket",
+          "name": "SKY CRICKET",
+          "normalized_name": "sky-cricket",
+          "logo": "https://img.sofascore.com/api/v1/team/213118/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "south-africa-women-vs-india-women--sky-cricket--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "south-africa-women-vs-india-women--sky-cricket--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_57f06c8ec21c83a307d1990b",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_177182fea60c6368701a8a82a4e631e4",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "hls"
+            }
+          ]
         }
       ],
-      "channel_count": 4,
+      "channel_count": 5,
       "default_channel_id": "south-africa-women-vs-india-women--a-sports-aq",
       "channel_stats": {
-        "streams_in": 12,
+        "streams_in": 13,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 4,
-        "variants": 12,
+        "channels": 5,
+        "variants": 13,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
-      "standby_link_count": 6,
+      "standby_link_count": 7,
       "standby": [
         {
           "name": "Standby-1",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "requires_headers": false,
+          "verification_status": "verified_global",
+          "verified": true,
+          "source_id": "srhady-willow-event",
+          "source_provenance": [
+            {
+              "source_id": "srhady-willow-event",
+              "source_name": "Willow Event Sports",
+              "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
+            }
+          ],
+          "host": "ss-ott.bia-cf.live.pv-cdn.net",
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_bb37a0abfeec3ebfeb8b4e436738fffd",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Standby-2",
           "drm": {
             "type": "clearkey",
             "protected": true
@@ -774,7 +837,7 @@
           }
         },
         {
-          "name": "Standby-2",
+          "name": "Standby-3",
           "drm": {
             "type": "clearkey",
             "protected": true
@@ -805,7 +868,7 @@
           }
         },
         {
-          "name": "Standby-3",
+          "name": "Standby-4",
           "drm": {
             "type": "clearkey",
             "protected": true
@@ -836,7 +899,7 @@
           }
         },
         {
-          "name": "Standby-4",
+          "name": "Standby-5",
           "drm": {
             "type": "clearkey",
             "protected": true
@@ -867,7 +930,7 @@
           }
         },
         {
-          "name": "Standby-5",
+          "name": "Standby-6",
           "drm": {
             "type": "clearkey",
             "protected": true
@@ -898,7 +961,7 @@
           }
         },
         {
-          "name": "Standby-6",
+          "name": "Standby-7",
           "drm": {
             "type": "clearkey",
             "protected": true
@@ -941,9 +1004,9 @@
       ],
       "resolution": "HD",
       "resolution_height": 720,
-      "start_time": "2026-12-12T13:24:23+00:00",
-      "start_at": "2026-12-12T13:24:23+00:00",
-      "end_time": "2026-12-12T21:24:23+00:00",
+      "start_time": "2026-12-12T13:44:25+00:00",
+      "start_at": "2026-12-12T13:44:25+00:00",
+      "end_time": "2026-12-12T21:44:25+00:00",
       "end_time_source": "sport",
       "competition": "Test International, Women",
       "fixture_id": "provider:south-africa-vs-india-women|test international women|2026-12-12",
@@ -959,368 +1022,101 @@
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": ""
+      "playback_id": "ctv_2adb68167cc1e966518e24177e58d52d"
     },
     {
-      "id": "australia-vs-new-zealand",
-      "name": "Australia Vs New Zealand",
-      "primary_stream_key": "7b1916ae1a3d6086300702fcd44b284b850118f5f4ed7adac250fc8d48b25347",
+      "id": "desert-vipers-vs-abu-dhabi-knight-riders",
+      "name": "Desert Vipers vs Abu Dhabi Knight Riders",
+      "primary_stream_key": "",
       "sport_type": "cricket",
       "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251075_53162_DV_ADKR_FC-WEB.jpg",
       "category": "today_match",
-      "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+      "url": "",
       "header_profile": "android_tv",
       "proxy_mode": "direct_first",
-      "stream_type": "hls",
+      "stream_type": "media",
       "requires_headers": false,
       "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
+      "verification_mode": "none",
+      "verification_status": "metadata_only",
+      "verification_badge": "",
+      "verified": false,
       "publish_allowed": true,
       "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
+      "original_source_pipeline": "upcoming",
       "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 5,
-      "backups": [
-        {
-          "name": "Backup-1",
-          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "header_profile": "android_tv",
-          "proxy_mode": "direct_first",
-          "stream_type": "hls",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "live.msnetworks.net",
-          "resolution": "HD",
-          "resolution_height": 720,
-          "playback_id": "ctv_5380f05ee263973b0ed512c675f12fe4"
-        },
-        {
-          "name": "Backup-2",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.live.fly.ww.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_d8121b174242db69dea8e58c561ddb9d",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-3",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_1ad69b0123b4c072176896030bd5c6fe",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-4",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.live.fly.ww.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_e1281797c68e599278a4d143c082c814",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        }
-      ],
-      "channels": [
-        {
-          "id": "australia-vs-new-zealand--ptv-sports",
-          "name": "PTV SPORTS",
-          "normalized_name": "ptv-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "australia-vs-new-zealand--ptv-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "australia-vs-new-zealand--ptv-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_4e122b2d316eb8cd9466d4d5",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_9e307b3ea9b22bcc7796be0716ef58b3",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "hls"
-            }
-          ]
-        },
-        {
-          "id": "australia-vs-new-zealand--fancode",
-          "name": "FANCODE",
-          "normalized_name": "fancode",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "australia-vs-new-zealand--fancode--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "australia-vs-new-zealand--fancode--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_a868cabf5daba9984c70ba6d",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_d8121b174242db69dea8e58c561ddb9d",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
-          "id": "australia-vs-new-zealand--willow",
-          "name": "WILLOW",
-          "normalized_name": "willow",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "australia-vs-new-zealand--willow--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "australia-vs-new-zealand--willow--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_2ee6c6654291d8f488f8d6f8",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_e1281797c68e599278a4d143c082c814",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
-          "id": "australia-vs-new-zealand--tnt-sports",
-          "name": "TNT SPORTS",
-          "normalized_name": "tnt-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "australia-vs-new-zealand--tnt-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "australia-vs-new-zealand--tnt-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_91f9815a00ecb0504bba57e8",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_1ad69b0123b4c072176896030bd5c6fe",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
-          "id": "australia-vs-new-zealand--ten-sports",
-          "name": "TEN SPORTS",
-          "normalized_name": "ten-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "australia-vs-new-zealand--ten-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "australia-vs-new-zealand--ten-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_eb6c4a011fe1867d04593718",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_5380f05ee263973b0ed512c675f12fe4",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "hls"
-            }
-          ]
-        }
-      ],
-      "channel_count": 5,
-      "default_channel_id": "australia-vs-new-zealand--ptv-sports",
+      "routing_reason": "schedule_status_routing",
+      "source_id": "sportlive-fancode-backup",
+      "metadata_only": true,
+      "available_link_count": 0,
+      "backups": [],
       "channel_stats": {
-        "streams_in": 5,
+        "streams_in": 1,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 5,
-        "variants": 5,
+        "channels": 0,
+        "variants": 0,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
       "source_provenance": [
         {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+          "source_id": "sportlive-fancode-backup",
+          "source_name": "SportLive18 FanCode Backup",
+          "source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json"
+        },
+        {
+          "source_id": "drmlive-fancode-mirror",
+          "source_name": "FanCode Live Events (drmlive)",
+          "source_url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.json"
+        },
+        {
+          "source_id": "vk1817-fancode-mirror",
+          "source_name": "FanCode Auto Update (Vk1817)",
+          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
         }
       ],
       "source_ids": [
-        "sm-sports-data"
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
-      "resolution": "HD",
-      "resolution_height": 720,
-      "start_time": "2026-12-12T13:24:23+00:00",
-      "start_at": "2026-12-12T13:24:23+00:00",
-      "end_time": "2026-12-12T18:24:23+00:00",
+      "start_time": "2026-12-12T14:30:00+00:00",
+      "start_at": "2026-12-12T14:30:00+00:00",
+      "end_time": "2026-12-12T18:30:00+00:00",
       "end_time_source": "sport",
-      "competition": "Trans-Tasman Trophy",
-      "fixture_id": "provider:australia-vs-new-zealand|trans tasman trophy|2026-12-12",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
+      "competition": "DP World ILT20 2026",
+      "fixture_id": "provider:desert-vipers-vs-abu-dhabi-knight-riders|dp world ilt20 2026|2026-12-12",
+      "status": "STARTING_SOON",
+      "original_status": "UPCOMING",
+      "schedule_status": "STARTING_SOON",
       "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "source_start_time": "2026-12-12T14:30:00+00:00",
       "time_verification": "provider_feed",
-      "source_category": "cricket",
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
+      "authority_end_status": "UPCOMING",
+      "authority_end_confidence": "HIGH",
+      "authority_end_families": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=Scheduled (Scheduled, event 1557469)",
+        "LiveScore livescore=NS (1, event 1903940)"
+      ],
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "1557469",
+        "livescore": "1903940"
+      },
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/lark6k1661780848.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/91xpk81742982935.png",
-      "playback_id": "ctv_9e307b3ea9b22bcc7796be0716ef58b3"
+      "lifecycle_state": "STARTING",
+      "allow_without_stream": true,
+      "routing_changed_from": "upcoming"
     },
     {
       "id": "stoke-city-f-c-vs-west-bromwich-albion-f-c",
@@ -1455,91 +1251,154 @@
       "lifecycle_state": "STARTING"
     },
     {
-      "id": "levante-vs-deportivo-alaves",
-      "name": "Levante vs Deportivo Alaves",
-      "primary_stream_key": "",
+      "id": "preston-north-end-vs-middlesbrough",
+      "name": "Preston North End Vs Middlesbrough",
+      "primary_stream_key": "e975dee2eaf79429c9e62a91cb0b8a968fc2db3c35b2c35a51a32eb253713c51",
       "sport_type": "football",
       "sport_type_derived": true,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247726_53004_LET_ALA_FC-Web.png",
+      "logo": "https://img.sofascore.com/api/v1/team/21/image",
       "category": "today_match",
-      "url": "",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "media",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
       "requires_headers": false,
       "inherit_manifest_query": false,
-      "verification_mode": "none",
-      "verification_status": "metadata_only",
-      "verification_badge": "",
-      "verified": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
       "publish_allowed": true,
       "source_pipeline": "today_match",
-      "original_source_pipeline": "upcoming",
+      "original_source_pipeline": "today_match",
       "content_kind": "event",
-      "routing_reason": "schedule_status_routing",
-      "source_id": "vk1817-fancode-mirror",
-      "metadata_only": true,
-      "available_link_count": 0,
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
       "backups": [],
+      "channels": [
+        {
+          "id": "preston-north-end-vs-middlesbrough--paramount",
+          "name": "PARAMOUNT+",
+          "normalized_name": "paramount",
+          "logo": "https://img.sofascore.com/api/v1/team/21/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "preston-north-end-vs-middlesbrough--paramount--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "preston-north-end-vs-middlesbrough--paramount--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_54876ec494dd15324560f1c4",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_c74c0285b1fbab7cac90ce3f10d180e6",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "preston-north-end-vs-middlesbrough--paramount",
       "channel_stats": {
         "streams_in": 1,
-        "unresolved_channel_streams": 1,
+        "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 0,
-        "variants": 0,
+        "channels": 1,
+        "variants": 1,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
       "source_provenance": [
         {
-          "source_id": "vk1817-fancode-mirror",
-          "source_name": "FanCode Auto Update (Vk1817)",
-          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
         }
       ],
       "source_ids": [
-        "vk1817-fancode-mirror"
+        "sm-sports-data"
       ],
-      "start_time": "2026-12-12T13:00:00+00:00",
-      "start_at": "2026-12-12T13:00:00+00:00",
-      "end_time": "2026-12-12T15:30:00+00:00",
-      "end_time_source": "sport",
-      "competition": "LALIGA 2026-27",
-      "fixture_id": "provider:levante-vs-deportivo-alaves|laliga 2026 27|2026-12-12",
-      "status": "LINK_UPDATING",
-      "original_status": "UPCOMING",
-      "schedule_status": "LINK_UPDATING",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
-      "source_start_time": "2026-12-12T13:00:00+00:00",
-      "time_verification": "provider_feed",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "league map",
-      "sport_class_evidence": "LALIGA",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
-      "authority_end_families": [
-        "ESPN"
-      ],
-      "authority_end_evidence": [
-        "ESPN espn-header=8' (STATUS_FIRST_HALF, event 401882771)"
-      ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401882771"
+      "drm": {
+        "type": "clearkey",
+        "protected": true
       },
-      "authority_status": "LIVE",
-      "allow_without_stream": true,
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-12T13:44:25+00:00",
+      "start_at": "2026-12-12T13:44:25+00:00",
+      "end_time": "2026-12-12T16:14:25+00:00",
+      "end_time_source": "sport",
+      "competition": "EFL Championship",
+      "fixture_id": "provider:preston-north-end-vs-middlesbrough|championship|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401880094",
+          "upstream_family": "ESPN",
+          "name": "Preston North End vs Middlesbrough",
+          "competition": "English League Championship",
+          "kickoff": "2026-12-12T12:30:00+00:00",
+          "kickoff_delta_minutes": -74.4,
+          "status": "LIVE"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1802573",
+          "upstream_family": "LiveScore",
+          "name": "Preston North End vs Middlesbrough",
+          "competition": "Championship",
+          "kickoff": "2026-12-12T12:30:00+00:00",
+          "kickoff_delta_minutes": -74.4,
+          "status": "UNKNOWN"
+        }
+      ],
       "event_type": "today_match",
-      "routing_changed_from": "upcoming",
       "lifecycle_state": "LIVE",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/xwtxsx1473503739.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/mfn99h1734673842.png"
+      "competition_from_source": "Championship",
+      "playback_id": "ctv_c74c0285b1fbab7cac90ce3f10d180e6",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wqtwvw1448811512.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/advjg71780068902.png"
     },
     {
       "id": "chelsea-vs-london-city",
       "name": "Chelsea vs London City",
-      "primary_stream_key": "99fce3a348ae3c8199624a218047c8dc3315a59ac920dae15206ce1ae74d2e72",
+      "primary_stream_key": "2378f87b47c1a3e10af1ae6459f418022cf30673af524ac85342d124e21826b3",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1298b8c4-39a8-41b8-89df-4a86336c5b9e/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
@@ -1560,39 +1419,10 @@
       "routing_reason": "configured_event_pipeline",
       "source_id": "srhady-primevideo-sports",
       "metadata_only": false,
-      "available_link_count": 4,
+      "available_link_count": 3,
       "backups": [
         {
           "name": "Backup-1",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "otte.live.fly.ww.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_bf3b78725f4f61359e1922ef278f7e75",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -1621,7 +1451,7 @@
           }
         },
         {
-          "name": "Backup-3",
+          "name": "Backup-2",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -1663,8 +1493,8 @@
             "srhady-primevideo-sports"
           ],
           "primary_stream_id": "chelsea-vs-london-city--prime-video--1",
-          "stream_count": 4,
-          "backup_count": 3,
+          "stream_count": 3,
+          "backup_count": 2,
           "verified": true,
           "verification_status": "verified_global",
           "playback_types": [
@@ -1676,19 +1506,6 @@
               "id": "chelsea-vs-london-city--prime-video--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_c2976ef28b75526dffdfcc0a",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "chelsea-vs-london-city--prime-video--2",
-              "role": "backup",
-              "playback_type": "native",
               "variant_key": "sv_0e638de706138f746f0f4bb0",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
@@ -1699,7 +1516,7 @@
               "stream_type": "dash"
             },
             {
-              "id": "chelsea-vs-london-city--prime-video--3",
+              "id": "chelsea-vs-london-city--prime-video--2",
               "role": "backup",
               "playback_type": "native",
               "variant_key": "sv_b9a4754dd8779c45821c460d",
@@ -1712,7 +1529,7 @@
               "stream_type": "dash"
             },
             {
-              "id": "chelsea-vs-london-city--prime-video--4",
+              "id": "chelsea-vs-london-city--prime-video--3",
               "role": "backup",
               "playback_type": "native",
               "variant_key": "sv_5458cc437e60a57ab38df02d",
@@ -1730,11 +1547,11 @@
       "channel_count": 1,
       "default_channel_id": "chelsea-vs-london-city--prime-video",
       "channel_stats": {
-        "streams_in": 4,
+        "streams_in": 3,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
         "channels": 1,
-        "variants": 4,
+        "variants": 3,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
@@ -1754,9 +1571,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-12T13:24:23+00:00",
-      "start_at": "2026-12-12T13:24:23+00:00",
-      "end_time": "2026-12-12T15:54:23+00:00",
+      "start_time": "2026-12-12T14:04:26+00:00",
+      "start_at": "2026-12-12T14:04:26+00:00",
+      "end_time": "2026-12-12T16:34:26+00:00",
       "end_time_source": "sport",
       "fixture_id": "provider:chelsea-vs-london-city|2026-12-12",
       "status": "LIVE_NOW",
@@ -1770,7 +1587,7 @@
       "sport_class_evidence": "football",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
+      "playback_id": "ctv_bf3b78725f4f61359e1922ef278f7e75",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
@@ -1870,9 +1687,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-12T13:24:23+00:00",
-      "start_at": "2026-12-12T13:24:23+00:00",
-      "end_time": "2026-12-12T15:54:23+00:00",
+      "start_time": "2026-12-12T14:04:26+00:00",
+      "start_at": "2026-12-12T14:04:26+00:00",
+      "end_time": "2026-12-12T16:34:26+00:00",
       "end_time_source": "sport",
       "competition": "2. Bundesliga",
       "fixture_id": "provider:hertha-bsc-vs-darmstadt-98|2 bundesliga|2026-12-12",
@@ -1895,7 +1712,7 @@
           "name": "Hertha Berlin vs SV Darmstadt 98",
           "competition": "German 2. Bundesliga",
           "kickoff": "2026-12-12T12:00:00+00:00",
-          "kickoff_delta_minutes": -84.4,
+          "kickoff_delta_minutes": -124.4,
           "status": "LIVE"
         }
       ],
@@ -2001,9 +1818,9 @@
       },
       "resolution": "HD",
       "resolution_height": 720,
-      "start_time": "2026-12-12T13:24:23+00:00",
-      "start_at": "2026-12-12T13:24:23+00:00",
-      "end_time": "2026-12-12T15:54:23+00:00",
+      "start_time": "2026-12-12T14:04:26+00:00",
+      "start_at": "2026-12-12T14:04:26+00:00",
+      "end_time": "2026-12-12T16:34:26+00:00",
       "end_time_source": "sport",
       "competition": "2. Bundesliga",
       "fixture_id": "provider:holstein-kiel-vs-hannover-96|2 bundesliga|2026-12-12",
@@ -2026,7 +1843,7 @@
           "name": "Holstein Kiel vs Hannover 96",
           "competition": "German 2. Bundesliga",
           "kickoff": "2026-12-12T12:00:00+00:00",
-          "kickoff_delta_minutes": -84.4,
+          "kickoff_delta_minutes": -124.4,
           "status": "LIVE"
         },
         {
@@ -2037,8 +1854,8 @@
           "name": "Holstein Kiel vs Hannover 96",
           "competition": "2. Bundesliga",
           "kickoff": "2026-12-12T12:00:00+00:00",
-          "kickoff_delta_minutes": -84.4,
-          "status": "UNKNOWN"
+          "kickoff_delta_minutes": -124.4,
+          "status": "FINISHED"
         }
       ],
       "event_type": "today_match",
@@ -2046,149 +1863,6 @@
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/1fpmgs1514394524.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/tqpqqv1473454148.png",
       "playback_id": "ctv_6acb3266f55473505646b1b31984df64",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "preston-north-end-vs-middlesbrough",
-      "name": "Preston North End Vs Middlesbrough",
-      "primary_stream_key": "e975dee2eaf79429c9e62a91cb0b8a968fc2db3c35b2c35a51a32eb253713c51",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/21/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "preston-north-end-vs-middlesbrough--paramount",
-          "name": "PARAMOUNT+",
-          "normalized_name": "paramount",
-          "logo": "https://img.sofascore.com/api/v1/team/21/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "preston-north-end-vs-middlesbrough--paramount--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "preston-north-end-vs-middlesbrough--paramount--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_54876ec494dd15324560f1c4",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_c74c0285b1fbab7cac90ce3f10d180e6",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "preston-north-end-vs-middlesbrough--paramount",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-12T13:24:23+00:00",
-      "start_at": "2026-12-12T13:24:23+00:00",
-      "end_time": "2026-12-12T15:54:23+00:00",
-      "end_time_source": "sport",
-      "competition": "EFL Championship",
-      "fixture_id": "provider:preston-north-end-vs-middlesbrough|championship|2026-12-12",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401880094",
-          "upstream_family": "ESPN",
-          "name": "Preston North End vs Middlesbrough",
-          "competition": "English League Championship",
-          "kickoff": "2026-12-12T12:30:00+00:00",
-          "kickoff_delta_minutes": -54.4,
-          "status": "LIVE"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1802573",
-          "upstream_family": "LiveScore",
-          "name": "Preston North End vs Middlesbrough",
-          "competition": "Championship",
-          "kickoff": "2026-12-12T12:30:00+00:00",
-          "kickoff_delta_minutes": -54.4,
-          "status": "UNKNOWN"
-        }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "competition_from_source": "Championship",
-      "playback_id": "ctv_c74c0285b1fbab7cac90ce3f10d180e6",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
@@ -2288,9 +1962,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-12T13:24:23+00:00",
-      "start_at": "2026-12-12T13:24:23+00:00",
-      "end_time": "2026-12-12T15:54:23+00:00",
+      "start_time": "2026-12-12T14:04:26+00:00",
+      "start_at": "2026-12-12T14:04:26+00:00",
+      "end_time": "2026-12-12T16:34:26+00:00",
       "end_time_source": "sport",
       "competition": "EFL Championship",
       "fixture_id": "provider:stoke-city-vs-west-bromwich-albion|championship|2026-12-12",
@@ -2313,7 +1987,7 @@
           "name": "Stoke City vs West Bromwich Albion",
           "competition": "English League Championship",
           "kickoff": "2026-12-12T12:30:00+00:00",
-          "kickoff_delta_minutes": -54.4,
+          "kickoff_delta_minutes": -94.4,
           "status": "LIVE"
         },
         {
@@ -2324,7 +1998,7 @@
           "name": "Stoke City vs West Bromwich Albion",
           "competition": "Championship",
           "kickoff": "2026-12-12T12:30:00+00:00",
-          "kickoff_delta_minutes": -54.4,
+          "kickoff_delta_minutes": -94.4,
           "status": "UNKNOWN"
         }
       ],
@@ -2332,6 +2006,440 @@
       "lifecycle_state": "LIVE",
       "competition_from_source": "Championship",
       "playback_id": "ctv_052cad0b47c32a2519966d1427fea44e",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/lz89v21781718914.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/rsvuxw1448813527.png"
+    },
+    {
+      "id": "levante-ud-vs-deportivo-alavés",
+      "name": "Levante UD Vs Deportivo Alavés",
+      "primary_stream_key": "69f3c76ac45bdad03b7ee0f923400a6fd9e9733a1f49d4a0db613a447e24a9b0",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/2849/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "levante-ud-vs-deportivo-alav-s--bein-sports",
+          "name": "beIN SPORTS",
+          "normalized_name": "bein-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/2849/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "levante-ud-vs-deportivo-alav-s--bein-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "levante-ud-vs-deportivo-alav-s--bein-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_31dc207df90719794746d1a8",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_cbe13337ac1d27ca35a4ff28be010225",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "levante-ud-vs-deportivo-alav-s--bein-sports",
+      "channel_stats": {
+        "streams_in": 2,
+        "unresolved_channel_streams": 1,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-12T14:04:26+00:00",
+      "start_at": "2026-12-12T14:04:26+00:00",
+      "end_time": "2026-12-12T16:34:26+00:00",
+      "end_time_source": "sport",
+      "competition": "LaLiga",
+      "fixture_id": "provider:levante-ud-vs-deportivo-alavés|laliga|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "league map",
+      "sport_class_evidence": "LaLiga",
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401882771",
+          "upstream_family": "ESPN",
+          "name": "Levante vs Alavés",
+          "competition": "Spanish LALIGA",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "kickoff_delta_minutes": -64.4,
+          "status": "LIVE"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1810778",
+          "upstream_family": "LiveScore",
+          "name": "Levante vs Deportivo Alaves",
+          "competition": "LaLiga",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "kickoff_delta_minutes": -64.4,
+          "status": "UNKNOWN"
+        }
+      ],
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_cbe13337ac1d27ca35a4ff28be010225",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
+    },
+    {
+      "id": "leganés-vs-ad-ceuta",
+      "name": "Leganés Vs AD Ceuta",
+      "primary_stream_key": "7fb4d1ee6d22778347c0e0c2831fbd4ba9a6944c282fa3e1d2aa2572a0b31ad8",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/2845/image",
+      "category": "today_match",
+      "header_profile": "android_tv",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "legan-s-vs-ad-ceuta--playz-tv",
+          "name": "PlayZ TV",
+          "normalized_name": "playz-tv",
+          "logo": "https://img.sofascore.com/api/v1/team/2845/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "legan-s-vs-ad-ceuta--playz-tv--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "legan-s-vs-ad-ceuta--playz-tv--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_b1e565dc372fbcfb6fab6ebb",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_376adb6b05836b1c254c9c13eefeb6b4",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "legan-s-vs-ad-ceuta--playz-tv",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-12T14:04:26+00:00",
+      "start_at": "2026-12-12T14:04:26+00:00",
+      "end_time": "2026-12-12T16:34:26+00:00",
+      "end_time_source": "sport",
+      "competition": "LaLiga 2",
+      "fixture_id": "provider:leganés-vs-ad-ceuta|laliga 2|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "league map",
+      "sport_class_evidence": "LaLiga",
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401883089",
+          "upstream_family": "ESPN",
+          "name": "Leganés vs Ceuta",
+          "competition": "Spanish LALIGA 2",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "kickoff_delta_minutes": -64.4,
+          "status": "LIVE"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1811188",
+          "upstream_family": "LiveScore",
+          "name": "Leganes vs AD Ceuta FC",
+          "competition": "LaLiga 2",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "kickoff_delta_minutes": -64.4,
+          "status": "UNKNOWN"
+        }
+      ],
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_376adb6b05836b1c254c9c13eefeb6b4",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
+    },
+    {
+      "id": "chelsea-fc-vs-london-city-lionesses",
+      "name": "Chelsea FC Vs London City Lionesses",
+      "primary_stream_key": "99fce3a348ae3c8199624a218047c8dc3315a59ac920dae15206ce1ae74d2e72",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/66768/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "chelsea-fc-vs-london-city-lionesses--cbs-sports",
+          "name": "CBS SPORTS",
+          "normalized_name": "cbs-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/66768/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "chelsea-fc-vs-london-city-lionesses--cbs-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "chelsea-fc-vs-london-city-lionesses--cbs-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_c2976ef28b75526dffdfcc0a",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "chelsea-fc-vs-london-city-lionesses--cbs-sports",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        },
+        {
+          "source_id": "srhady-primevideo-sports",
+          "source_name": "Prime Video Free Sports",
+          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data",
+        "srhady-primevideo-sports"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-12T14:04:26+00:00",
+      "start_at": "2026-12-12T14:04:26+00:00",
+      "end_time": "2026-12-12T16:34:26+00:00",
+      "end_time_source": "sport",
+      "competition": "Women's Super League",
+      "fixture_id": "provider:chelsea-fc-vs-london-city-lionesses|women super league|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401902848",
+          "upstream_family": "ESPN",
+          "name": "Chelsea vs London City Lionesses",
+          "competition": "English Women's Super League",
+          "kickoff": "2026-12-12T12:45:00+00:00",
+          "kickoff_delta_minutes": -79.4,
+          "status": "LIVE"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1850347",
+          "upstream_family": "LiveScore",
+          "name": "Chelsea W vs London City Lionesses",
+          "competition": "FA Women’s Super League",
+          "kickoff": "2026-12-12T12:45:00+00:00",
+          "kickoff_delta_minutes": -79.4,
+          "status": "UNKNOWN"
+        }
+      ],
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
