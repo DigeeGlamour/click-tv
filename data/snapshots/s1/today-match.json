@@ -1,8 +1,8 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-12T04:24:30.802076+00:00",
-  "count": 6,
-  "filtered_stale": 2,
+  "updated_at": "2026-12-12T05:12:12.846891+00:00",
+  "count": 8,
+  "filtered_stale": 0,
   "filtered_unplayable": 0,
   "items": [
     {
@@ -121,7 +121,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_fe16712fa492acaa95821898e11fe067",
       "protected_source": true,
       "requires_credentials": true,
@@ -132,14 +132,16 @@
         ],
         "drm": false
       },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 12,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-12T01:04:42.689722+00:00"
+      "carried_forward_misses": 14,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
+      "carried_forward_first_missed_at": "2026-12-12T01:04:42.689722+00:00",
+      "end_pending": true,
+      "end_pending_confirmations": 14
     },
     {
       "id": "nepal-vs-jersey",
@@ -219,15 +221,16 @@
       "lifecycle_state": "STARTING"
     },
     {
-      "id": "uae-vs-nepal",
-      "name": "UAE vs Nepal",
-      "primary_stream_key": "775a5bf2ebcbd1a95959de29c287001050ad665c5ea1bd792d4bffb38af1e0b4",
+      "id": "australia-vs-new-zealand",
+      "name": "Australia Vs New Zealand",
+      "primary_stream_key": "b401aee157b79db0d8a372d08b37e86fb8a91314848edd6109089bec67551f8b",
       "sport_type": "cricket",
       "sport_type_derived": true,
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030965/1796980847093863_AWCU19_12Dec_UAE_vs_Nepal_live_landscape_thumb.jpg",
+      "logo": "https://img.sofascore.com/api/v1/team/187746/image",
       "category": "today_match",
+      "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
       "header_profile": "android_tv",
-      "proxy_mode": "proxy_only",
+      "proxy_mode": "direct_first",
       "stream_type": "hls",
       "requires_headers": false,
       "inherit_manifest_query": false,
@@ -240,23 +243,169 @@
       "original_source_pipeline": "today_match",
       "content_kind": "event",
       "routing_reason": "configured_event_pipeline",
-      "source_id": "drmlive-sonyliv-backup",
+      "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
+      "available_link_count": 6,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_e1281797c68e599278a4d143c082c814",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_1ad69b0123b4c072176896030bd5c6fe",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-3",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "hls-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_56dbcab9e3264cbc00daeb5305d506be",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-4",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_aec08f12860f8dfe821925a141fc7904",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-5",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-willow-event",
+          "host": "ss-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_8873485a29060430603416e8f722f66a",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
       "channels": [
         {
-          "id": "uae-vs-nepal--sony-sports-ten-5",
-          "name": "Sony Sports Ten 5",
-          "normalized_name": "sony-sports-ten-5",
-          "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030965/1796980847093863_AWCU19_12Dec_UAE_vs_Nepal_live_landscape_thumb.jpg",
+          "id": "australia-vs-new-zealand--ten-sports",
+          "name": "TEN SPORTS",
+          "normalized_name": "ten-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "name_confidence": "explicit",
           "name_source": "channel_name",
-          "provider": "drmlive-sonyliv-backup",
+          "provider": "sm-sports-data",
           "source_ids": [
-            "drmlive-sonyliv-backup"
+            "sm-sports-data"
           ],
-          "primary_stream_id": "uae-vs-nepal--sony-sports-ten-5--1",
+          "primary_stream_id": "australia-vs-new-zealand--ten-sports--1",
           "stream_count": 1,
           "backup_count": 0,
           "verified": true,
@@ -267,55 +416,721 @@
           "renderer": "native",
           "streams": [
             {
-              "id": "uae-vs-nepal--sony-sports-ten-5--1",
+              "id": "australia-vs-new-zealand--ten-sports--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_347a6f7213c444cd858b1b88",
-              "provider": "drmlive-sonyliv-backup",
+              "variant_key": "sv_eb6c4a011fe1867d04593718",
+              "provider": "sm-sports-data",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_2423b5556b54e2c7c06f35592d1a0502",
+              "playback_id": "ctv_5380f05ee263973b0ed512c675f12fe4",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "hls"
+            }
+          ]
+        },
+        {
+          "id": "australia-vs-new-zealand--willow-2",
+          "name": "Willow 2",
+          "normalized_name": "willow-2",
+          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/8/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "srhady-willow-event",
+          "source_ids": [
+            "srhady-willow-event"
+          ],
+          "primary_stream_id": "australia-vs-new-zealand--willow-2--1",
+          "stream_count": 5,
+          "backup_count": 4,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "australia-vs-new-zealand--willow-2--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_42172be1f42fea65f36944d5",
+              "provider": "srhady-willow-event",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_9e4712119d6d2f14959dbd3d9f9577fb",
               "resolution": "FHD",
               "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "australia-vs-new-zealand--willow-2--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_02de7fa3dd43a3570c14c119",
+              "provider": "srhady-willow-event",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_3b3f1ef3b21932badf6485701e07ba11",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "australia-vs-new-zealand--willow-2--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_7451639e8005615a1a086f96",
+              "provider": "srhady-willow-event",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_0f367b7b19ea67dbd85901d4326a3daf",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "australia-vs-new-zealand--willow-2--4",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_eb97487abcefd91c91e327f9",
+              "provider": "srhady-willow-event",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_6b7d64297cfb896e1fa12f56bcce3f15",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "australia-vs-new-zealand--willow-2--5",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_73223e838fac75e848215227",
+              "provider": "srhady-willow-event",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_a934e37de6fa518db180ba591b13d4e4",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "australia-vs-new-zealand--willow",
+          "name": "WILLOW",
+          "normalized_name": "willow",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data",
+            "srhady-willow-event"
+          ],
+          "primary_stream_id": "australia-vs-new-zealand--willow--1",
+          "stream_count": 3,
+          "backup_count": 2,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "australia-vs-new-zealand--willow--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_2ee6c6654291d8f488f8d6f8",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_e1281797c68e599278a4d143c082c814",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "australia-vs-new-zealand--willow--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_8ceff557ef5ff482a6ade0c7",
+              "provider": "srhady-willow-event",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_8873485a29060430603416e8f722f66a",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "australia-vs-new-zealand--willow--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_9fb851d6878af26f5483d114",
+              "provider": "srhady-willow-event",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_3fbb4a453db419df2c12d7efc43792f8",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "australia-vs-new-zealand--tnt-sports",
+          "name": "TNT SPORTS",
+          "normalized_name": "tnt-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "australia-vs-new-zealand--tnt-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "australia-vs-new-zealand--tnt-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_91f9815a00ecb0504bba57e8",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_1ad69b0123b4c072176896030bd5c6fe",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "australia-vs-new-zealand--prime-video",
+          "name": "Prime Video",
+          "normalized_name": "prime-video",
+          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "srhady-primevideo-sports",
+          "source_ids": [
+            "srhady-primevideo-sports"
+          ],
+          "primary_stream_id": "australia-vs-new-zealand--prime-video--1",
+          "stream_count": 3,
+          "backup_count": 2,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "australia-vs-new-zealand--prime-video--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_ea3106424de1823249af6a66",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_51b813f964505dae3fd3d03a07f4a80d",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "australia-vs-new-zealand--prime-video--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_7b6a52d5da60a9319119ccba",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_56dbcab9e3264cbc00daeb5305d506be",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "australia-vs-new-zealand--prime-video--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_638ee198863b712b5b2c4b2f",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_aec08f12860f8dfe821925a141fc7904",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "australia-vs-new-zealand--fancode",
+          "name": "FANCODE",
+          "normalized_name": "fancode",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "australia-vs-new-zealand--fancode--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "australia-vs-new-zealand--fancode--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_a868cabf5daba9984c70ba6d",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_d8121b174242db69dea8e58c561ddb9d",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "australia-vs-new-zealand--willow-sports",
+          "name": "WILLOW SPORTS",
+          "normalized_name": "willow-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "australia-vs-new-zealand--willow-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "australia-vs-new-zealand--willow-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_b2b2a7bafa3b55a7beb46c43",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_543e881925aed27da99d0e0f38e64ada",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "australia-vs-new-zealand--ptv-sports",
+          "name": "PTV SPORTS",
+          "normalized_name": "ptv-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "australia-vs-new-zealand--ptv-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "australia-vs-new-zealand--ptv-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_4e122b2d316eb8cd9466d4d5",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_9e307b3ea9b22bcc7796be0716ef58b3",
+              "resolution": "HD",
+              "resolution_height": 720,
               "stream_type": "hls"
             }
           ]
         }
       ],
-      "channel_count": 1,
-      "default_channel_id": "uae-vs-nepal--sony-sports-ten-5",
+      "channel_count": 8,
+      "default_channel_id": "australia-vs-new-zealand--ten-sports",
       "channel_stats": {
-        "streams_in": 1,
+        "streams_in": 16,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
+        "channels": 8,
+        "variants": 16,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
+      "standby_link_count": 10,
+      "standby": [
+        {
+          "name": "Standby-1",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "drm": {},
+          "header_profile": "android_tv",
+          "proxy_mode": "direct_first",
+          "requires_headers": false,
+          "verification_status": "verified_global",
+          "verified": true,
+          "source_id": "sm-sports-data",
+          "source_provenance": [
+            {
+              "source_id": "sm-sports-data",
+              "source_name": "SM Live and Upcoming Sports Data",
+              "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+            }
+          ],
+          "host": "live.msnetworks.net",
+          "resolution": "HD",
+          "resolution_height": 720,
+          "playback_id": "ctv_6b9202be9481b8859216f120b5b91200"
+        },
+        {
+          "name": "Standby-2",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "requires_headers": false,
+          "verification_status": "verified_global",
+          "verified": true,
+          "source_id": "sm-sports-data",
+          "source_provenance": [
+            {
+              "source_id": "sm-sports-data",
+              "source_name": "SM Live and Upcoming Sports Data",
+              "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+            }
+          ],
+          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_4d8e9f82065298b1c0d9e65baeb2e05d",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Standby-3",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "requires_headers": false,
+          "verification_status": "verified_global",
+          "verified": true,
+          "source_id": "sm-sports-data",
+          "source_provenance": [
+            {
+              "source_id": "sm-sports-data",
+              "source_name": "SM Live and Upcoming Sports Data",
+              "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+            }
+          ],
+          "host": "otte.cache.aiv-cdn.net",
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_c3179047d4f3f4d62bd117d692d67a50",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Standby-4",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "requires_headers": false,
+          "verification_status": "verified_global",
+          "verified": true,
+          "source_id": "srhady-primevideo-sports",
+          "source_provenance": [
+            {
+              "source_id": "srhady-primevideo-sports",
+              "source_name": "Prime Video Free Sports",
+              "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
+            },
+            {
+              "source_id": "srhady-willow-event",
+              "source_name": "Willow Event Sports",
+              "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
+            }
+          ],
+          "host": "otte.cache.aiv-cdn.net",
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_fc3c856e87a6864905399b45123e8c21",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Standby-5",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "requires_headers": false,
+          "verification_status": "verified_global",
+          "verified": true,
+          "source_id": "srhady-willow-event",
+          "source_provenance": [
+            {
+              "source_id": "srhady-willow-event",
+              "source_name": "Willow Event Sports",
+              "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
+            }
+          ],
+          "host": "ss-ott.bia-cf.live.pv-cdn.net",
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_176368a3ad655aacc568d857dd27f155",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Standby-6",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "requires_headers": false,
+          "verification_status": "verified_global",
+          "verified": true,
+          "source_id": "srhady-willow-event",
+          "source_provenance": [
+            {
+              "source_id": "srhady-willow-event",
+              "source_name": "Willow Event Sports",
+              "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
+            }
+          ],
+          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_bef766f57d0d7ff2b42c101e78f90ae3",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Standby-7",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "requires_headers": false,
+          "verification_status": "verified_global",
+          "verified": true,
+          "source_id": "srhady-willow-event",
+          "source_provenance": [
+            {
+              "source_id": "srhady-willow-event",
+              "source_name": "Willow Event Sports",
+              "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
+            }
+          ],
+          "host": "otte.cache.aiv-cdn.net",
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_8876939fb265d23e0ed7652e97452e9d",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Standby-8",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "requires_headers": false,
+          "verification_status": "verified_global",
+          "verified": true,
+          "source_id": "srhady-willow-event",
+          "source_provenance": [
+            {
+              "source_id": "srhady-willow-event",
+              "source_name": "Willow Event Sports",
+              "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
+            }
+          ],
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_176a0957a2b62352a79f5818ef362886",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Standby-9",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "requires_headers": false,
+          "verification_status": "verified_global",
+          "verified": true,
+          "source_id": "srhady-willow-event",
+          "source_provenance": [
+            {
+              "source_id": "srhady-willow-event",
+              "source_name": "Willow Event Sports",
+              "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
+            }
+          ],
+          "host": "a96aivottlinear-a.akamaihd.net",
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_1ecade0f87d5489d23987f53b84e6561",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Standby-10",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "requires_headers": false,
+          "verification_status": "verified_global",
+          "verified": true,
+          "source_id": "srhady-willow-event",
+          "source_provenance": [
+            {
+              "source_id": "srhady-willow-event",
+              "source_name": "Willow Event Sports",
+              "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
+            }
+          ],
+          "host": "a96aivottlinear-a.akamaihd.net",
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_6c04df6161a3c547193c7d36b2f08472",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
       "source_provenance": [
         {
-          "source_id": "drmlive-sonyliv-backup",
-          "source_name": "SonyLiv Events (drmlive)",
-          "source_url": "https://raw.githubusercontent.com/drmlive/sliv-live-events/refs/heads/main/sonyliv.json"
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
         }
       ],
       "source_ids": [
-        "drmlive-sonyliv-backup"
+        "sm-sports-data"
       ],
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-12T04:24:16+00:00",
-      "start_at": "2026-12-12T04:24:16+00:00",
-      "end_time": "2026-12-12T09:24:16+00:00",
+      "resolution": "HD",
+      "resolution_height": 720,
+      "start_time": "2026-12-12T04:44:22+00:00",
+      "start_at": "2026-12-12T04:44:22+00:00",
+      "end_time": "2026-12-12T09:44:22+00:00",
       "end_time_source": "sport",
-      "competition": "DP World Women's U19 Asia Cup 2026",
-      "fixture_id": "provider:uae-vs-nepal|dp world women u19 asia cup 2026|2026-12-12",
+      "competition": "Trans-Tasman Trophy",
+      "fixture_id": "provider:australia-vs-new-zealand|trans tasman trophy|2026-12-12",
       "status": "LIVE_NOW",
       "original_status": "LIVE",
       "schedule_status": "LIVE_NOW",
       "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/drmlive/sliv-live-events/refs/heads/main/sonyliv.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "time_verification": "provider_feed",
       "source_category": "cricket",
       "sport_class": "confirmed_cricket",
@@ -323,26 +1138,19 @@
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_2423b5556b54e2c7c06f35592d1a0502",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [
-          "hdnea"
-        ],
-        "drm": false
-      }
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/lark6k1661780848.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/91xpk81742982935.png",
+      "playback_id": "ctv_c0c1a76f7d264d470b555f85dd1f3c99"
     },
     {
-      "id": "mlf-team-series-summit-cup-championship-round",
-      "name": "MLF Team Series Summit Cup Championship Round",
-      "primary_stream_key": "491c3f978fa13741be887f91636f3e418b616742e2d3c4e60ee5ea82f7aca90d",
-      "sport_type": "football",
+      "id": "uae-vs-nepal",
+      "name": "UAE Vs Nepal",
+      "primary_stream_key": "5f51233338e6078d99b676aa7288849ced8e5d7d1a13f4e2d05949efbe54c6d9",
+      "sport_type": "cricket",
       "sport_type_derived": true,
-      "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.caf35b37-9543-422e-bbd2-17488c288041/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-f8WXHBnZ_I--KDLmDvYm3nSTtxI9z9hepaQhpPg_RQ&s=10",
       "category": "today_match",
-      "header_profile": "android_tv",
+      "header_profile": "android_chrome",
       "proxy_mode": "proxy_only",
       "stream_type": "dash",
       "requires_headers": false,
@@ -356,23 +1164,84 @@
       "original_source_pipeline": "today_match",
       "content_kind": "event",
       "routing_reason": "configured_event_pipeline",
-      "source_id": "srhady-primevideo-sports",
+      "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
+      "available_link_count": 3,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Playback Unproven",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "a96aivottlinear-a.akamaihd.net",
+          "playback_unproven": true,
+          "playback_unproven_reason": "the playback proxy gets HTTP 404 for this route, so no viewer can reach it",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_c490a6a5903de54b77dff820ad4db4d0",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_09bfbb1f262a50d0f7f098f39da61b78",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
       "channels": [
         {
-          "id": "mlf-team-series-summit-cup-championship-round--prime-video",
-          "name": "Prime Video",
-          "normalized_name": "prime-video",
-          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.caf35b37-9543-422e-bbd2-17488c288041/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+          "id": "uae-vs-nepal--starzplay",
+          "name": "STARZPLAY",
+          "normalized_name": "starzplay",
+          "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-f8WXHBnZ_I--KDLmDvYm3nSTtxI9z9hepaQhpPg_RQ&s=10",
           "name_confidence": "explicit",
           "name_source": "channel_name",
-          "provider": "srhady-primevideo-sports",
+          "provider": "sm-sports-data",
           "source_ids": [
-            "srhady-primevideo-sports"
+            "sm-sports-data"
           ],
-          "primary_stream_id": "mlf-team-series-summit-cup-championship-round--prime-video--1",
+          "primary_stream_id": "uae-vs-nepal--starzplay--1",
           "stream_count": 1,
           "backup_count": 0,
           "verified": true,
@@ -383,14 +1252,63 @@
           "renderer": "native",
           "streams": [
             {
-              "id": "mlf-team-series-summit-cup-championship-round--prime-video--1",
+              "id": "uae-vs-nepal--starzplay--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_b522a5f61a74f00eac8054e9",
-              "provider": "srhady-primevideo-sports",
+              "variant_key": "sv_177c6d0f720ab30b5aec3775",
+              "provider": "sm-sports-data",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_ccdee2d103d353d48279b3d2306b3e64",
+              "playback_id": "ctv_b19e80a40fbadf0696fc449531319606",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "uae-vs-nepal--willow",
+          "name": "WILLOW",
+          "normalized_name": "willow",
+          "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-f8WXHBnZ_I--KDLmDvYm3nSTtxI9z9hepaQhpPg_RQ&s=10",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "uae-vs-nepal--willow--1",
+          "stream_count": 2,
+          "backup_count": 1,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "uae-vs-nepal--willow--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_1dd22c789631de30fd7cab58",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_c490a6a5903de54b77dff820ad4db4d0",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "uae-vs-nepal--willow--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_0a769bf63b6f132724662fb4",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_09bfbb1f262a50d0f7f098f39da61b78",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -398,26 +1316,26 @@
           ]
         }
       ],
-      "channel_count": 1,
-      "default_channel_id": "mlf-team-series-summit-cup-championship-round--prime-video",
+      "channel_count": 2,
+      "default_channel_id": "uae-vs-nepal--starzplay",
       "channel_stats": {
-        "streams_in": 1,
+        "streams_in": 3,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
+        "channels": 2,
+        "variants": 3,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
       "source_provenance": [
         {
-          "source_id": "srhady-primevideo-sports",
-          "source_name": "Prime Video Free Sports",
-          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
         }
       ],
       "source_ids": [
-        "srhady-primevideo-sports"
+        "sm-sports-data"
       ],
       "drm": {
         "type": "clearkey",
@@ -425,42 +1343,111 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-11T22:24:22+00:00",
-      "start_at": "2026-12-11T22:24:22+00:00",
-      "end_time": "2026-12-12T02:24:22+00:00",
-      "end_time_source": "assumed",
-      "fixture_id": "provider:mlf-team-series-summit-cup-championship-round",
+      "start_time": "2026-12-12T05:04:24+00:00",
+      "start_at": "2026-12-12T05:04:24+00:00",
+      "end_time": "2026-12-12T10:04:24+00:00",
+      "end_time_source": "sport",
+      "competition": "ACC Women's U19 Asia Cup 2026",
+      "fixture_id": "provider:uae-vs-nepal|acc women u19 asia cup 2026|2026-12-12",
       "status": "LIVE_NOW",
       "original_status": "LIVE",
       "schedule_status": "LIVE_NOW",
       "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "time_verification": "provider_feed",
-      "sport_class": "confirmed_football",
+      "source_category": "cricket",
+      "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
+      "sport_class_evidence": "cricket",
       "event_type": "today_match",
-      "lifecycle_state": "END_PENDING",
-      "playback_id": "ctv_ccdee2d103d353d48279b3d2306b3e64",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_b19e80a40fbadf0696fc449531319606",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
         "headers": [],
         "query_parameters": [],
         "drm": true
+      }
+    },
+    {
+      "id": "chennai-kings-vs-delhi-legends",
+      "name": "Chennai Kings vs Delhi Legends",
+      "primary_stream_key": "",
+      "sport_type": "cricket",
+      "sport_type_derived": true,
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+      "category": "today_match",
+      "url": "",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "media",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "none",
+      "verification_status": "metadata_only",
+      "verification_badge": "",
+      "verified": false,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "upcoming",
+      "content_kind": "event",
+      "routing_reason": "schedule_status_routing",
+      "source_id": "sportlive-fancode-backup",
+      "metadata_only": true,
+      "available_link_count": 0,
+      "backups": [],
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 0,
+        "variants": 0,
+        "embed_variants": 0,
+        "generic_server_channels": 0
       },
-      "lifecycle_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
-      "lifecycle_protections": [
-        "primary_playable",
-        "backup_playable"
+      "source_provenance": [
+        {
+          "source_id": "sportlive-fancode-backup",
+          "source_name": "SportLive18 FanCode Backup",
+          "source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json"
+        },
+        {
+          "source_id": "vk1817-fancode-mirror",
+          "source_name": "FanCode Auto Update (Vk1817)",
+          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
+        },
+        {
+          "source_id": "drmlive-fancode-mirror",
+          "source_name": "FanCode Live Events (drmlive)",
+          "source_url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.json"
+        }
       ],
-      "carried_forward_misses": 19,
-      "carried_forward_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
-      "carried_forward_first_missed_at": "2026-12-11T22:45:05.009259+00:00",
-      "end_pending": true,
-      "end_pending_confirmations": 19,
-      "ended_seen_at": "2026-12-12T04:04:37.518413+00:00",
-      "lifecycle_end_basis": "estimate"
+      "source_ids": [
+        "sportlive-fancode-backup",
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
+      ],
+      "start_time": "2026-12-12T05:30:00+00:00",
+      "start_at": "2026-12-12T05:30:00+00:00",
+      "end_time": "2026-12-12T08:00:00+00:00",
+      "end_time_source": "sport",
+      "competition": "Super T10 League 2026",
+      "fixture_id": "provider:chennai-kings-vs-delhi-legends|super t10 league 2026|2026-12-12",
+      "status": "LINK_UPDATING",
+      "original_status": "UPCOMING",
+      "schedule_status": "LINK_UPDATING",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "source_start_time": "2026-12-12T05:30:00+00:00",
+      "time_verification": "provider_feed",
+      "sport_class": "confirmed_cricket",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "cricket",
+      "allow_without_stream": true,
+      "event_type": "today_match",
+      "routing_changed_from": "upcoming",
+      "lifecycle_state": "STARTING"
     },
     {
       "id": "lehigh-valley-spirits-at-utica-city-fc",
@@ -709,7 +1696,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 5,
+      "carried_forward_misses": 7,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-12T03:04:37.671523+00:00"
     },
@@ -738,8 +1725,99 @@
       "routing_reason": "schedule_status_routing",
       "source_id": "sportlive-fancode-backup",
       "metadata_only": true,
-      "available_link_count": 0,
-      "backups": [],
+      "available_link_count": 1,
+      "backups": [
+        {
+          "id": "auckland-fc-vs-sydney-fc",
+          "name": "Auckland FC Vs Sydney FC",
+          "primary_stream_key": "81919bb4744c72359da6c485f2b91b1f885177b4fc174eca3bd096b3b8feea60",
+          "sport_type": "football",
+          "sport_type_derived": true,
+          "logo": "https://img.sofascore.com/api/v1/team/800224/image",
+          "category": "today_match",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_pipeline": "today_match",
+          "original_source_pipeline": "today_match",
+          "content_kind": "event",
+          "routing_reason": "configured_event_pipeline",
+          "source_id": "sm-sports-data",
+          "metadata_only": false,
+          "available_link_count": 1,
+          "channel_count": 1,
+          "default_channel_id": "auckland-fc-vs-sydney-fc--tnt-sports",
+          "channel_stats": {
+            "streams_in": 1,
+            "unresolved_channel_streams": 0,
+            "exact_duplicates_removed": 0,
+            "channels": 1,
+            "variants": 1,
+            "embed_variants": 0,
+            "generic_server_channels": 0
+          },
+          "source_provenance": [
+            {
+              "source_id": "sm-sports-data",
+              "source_name": "SM Live and Upcoming Sports Data",
+              "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+            }
+          ],
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "start_time": "2026-12-12T04:44:22+00:00",
+          "start_at": "2026-12-12T04:44:22+00:00",
+          "end_time": "2026-12-12T07:14:22+00:00",
+          "end_time_source": "sport",
+          "competition": "A-League Men",
+          "fixture_id": "provider:auckland-fc-vs-sydney-fc|a league men|2026-12-12",
+          "status": "LIVE_NOW",
+          "original_status": "LIVE",
+          "schedule_status": "LIVE_NOW",
+          "schedule_verified": true,
+          "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+          "time_verification": "provider_feed",
+          "source_category": "football",
+          "sport_class": "confirmed_football",
+          "sport_class_reason": "source sport field",
+          "sport_class_evidence": "football",
+          "authority_end_status": "UPCOMING",
+          "authority_end_confidence": "LOW",
+          "authority_end_families": [
+            "ESPN"
+          ],
+          "authority_end_evidence": [
+            "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401892126)"
+          ],
+          "authority_independent_count": 1,
+          "authority_event_ids": {
+            "espn-header": "401892126"
+          },
+          "event_type": "today_match",
+          "lifecycle_state": "LIVE",
+          "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/f36lst1730017502.png",
+          "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/utgq8z1546110747.png",
+          "playback_id": "ctv_1a3c8115988633bfefac0fa272ffe1c6",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
       "channel_stats": {
         "streams_in": 1,
         "unresolved_channel_streams": 0,
@@ -763,7 +1841,8 @@
       ],
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "sm-sports-data"
       ],
       "start_time": "2026-12-12T04:00:00+00:00",
       "start_at": "2026-12-12T04:00:00+00:00",
@@ -801,9 +1880,290 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 3,
       "carried_forward_reason": "still live: authority_live",
-      "carried_forward_first_missed_at": "2026-12-12T04:04:37.518413+00:00"
+      "carried_forward_first_missed_at": "2026-12-12T04:04:37.518413+00:00",
+      "channels": [
+        {
+          "id": "auckland-fc-vs-sydney-fc--tnt-sports",
+          "name": "TNT SPORTS",
+          "normalized_name": "tnt-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/800224/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "auckland-fc-vs-sydney-fc--tnt-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "auckland-fc-vs-sydney-fc--tnt-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_6069b6d8fe28cd5336931140",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_1a3c8115988633bfefac0fa272ffe1c6",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "united-arab-emirates-u19-vs-nepal-u19",
+      "name": "United Arab Emirates U19 vs Nepal U19",
+      "primary_stream_key": "5d362804d385ae4a3e0c6d02496314f65954cccf17fd4ac3a02a659cb19a068b",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b1cb116e-7b3d-418e-ae2a-11e02a283dd7/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "srhady-primevideo-sports",
+      "metadata_only": false,
+      "available_link_count": 4,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_9bf4a668b2fa8e962dd094bc1f7aff30",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "hls-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_583ff3269a06d1b07a5bbe3cbfc38e9c",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-3",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_23206c3529b2c5ce3b85997a4679a2d6",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
+      "channels": [
+        {
+          "id": "united-arab-emirates-u19-vs-nepal-u19--prime-video",
+          "name": "Prime Video",
+          "normalized_name": "prime-video",
+          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b1cb116e-7b3d-418e-ae2a-11e02a283dd7/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "srhady-primevideo-sports",
+          "source_ids": [
+            "srhady-primevideo-sports"
+          ],
+          "primary_stream_id": "united-arab-emirates-u19-vs-nepal-u19--prime-video--1",
+          "stream_count": 4,
+          "backup_count": 3,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "united-arab-emirates-u19-vs-nepal-u19--prime-video--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_0c9736d153aa0797d7021cd6",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_f23ae4859bc2db0df19e9bf46c12a557",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "united-arab-emirates-u19-vs-nepal-u19--prime-video--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_2dfcc2fee3a27c43d05757ff",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_9bf4a668b2fa8e962dd094bc1f7aff30",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "united-arab-emirates-u19-vs-nepal-u19--prime-video--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_e0cf251038ebfe1482d81f4d",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_583ff3269a06d1b07a5bbe3cbfc38e9c",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "united-arab-emirates-u19-vs-nepal-u19--prime-video--4",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_f2b993b7e8d5ad50a9706cbe",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_23206c3529b2c5ce3b85997a4679a2d6",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "united-arab-emirates-u19-vs-nepal-u19--prime-video",
+      "channel_stats": {
+        "streams_in": 4,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 4,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "srhady-primevideo-sports",
+          "source_name": "Prime Video Free Sports",
+          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
+        }
+      ],
+      "source_ids": [
+        "srhady-primevideo-sports"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-12T05:04:24+00:00",
+      "start_at": "2026-12-12T05:04:24+00:00",
+      "end_time": "2026-12-12T07:34:24+00:00",
+      "end_time_source": "sport",
+      "fixture_id": "provider:united-arab-emirates-u19-vs-nepal-u19|2026-12-12",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "time_verification": "provider_feed",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_f23ae4859bc2db0df19e9bf46c12a557",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
     }
   ]
 }
