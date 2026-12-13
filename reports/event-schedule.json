@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-13T10:44:27.695012+00:00",
-  "today_match_count": 10,
-  "upcoming_count": 31,
+  "generated_at": "2026-12-13T11:04:31.870494+00:00",
+  "today_match_count": 8,
+  "upcoming_count": 32,
   "today_missing_logo": [],
   "upcoming_missing_logo": [],
   "timezone": "Asia/Dhaka",
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 97,
+  "provider_fixture": 101,
   "provider_rejected": 75,
   "provider_rejected_reasons": {
     "provider_dead_status": 0,
@@ -593,12 +593,12 @@
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 97,
-    "discarded": 6,
+    "total": 101,
+    "discarded": 7,
     "examples": [
       {
         "name": "Argentina vs France",
-        "source": "sportlive-fancode-backup, vk1817-fancode-mirror, drmlive-fan",
+        "source": "sportlive-fancode-backup, drmlive-fancode-mirror, vk1817-fan",
         "competition": "FIH Pro League Men's Season 8 2026",
         "sport_type": "",
         "reason": "hockey gazetteer",
@@ -606,7 +606,7 @@
       },
       {
         "name": "Argentina Women vs Great Britain Women",
-        "source": "sportlive-fancode-backup, vk1817-fancode-mirror, drmlive-fan",
+        "source": "sportlive-fancode-backup, drmlive-fancode-mirror, vk1817-fan",
         "competition": "FIH Pro League Women's Season 8 2026",
         "sport_type": "",
         "reason": "hockey gazetteer",
@@ -614,15 +614,23 @@
       },
       {
         "name": "Featured Groups vs Naples, Florida (2026)",
-        "source": "sportlive-fancode-backup, vk1817-fancode-mirror, drmlive-fan",
+        "source": "sportlive-fancode-backup, drmlive-fancode-mirror, vk1817-fan",
         "competition": "Grant Thornton Invitational 2026",
         "sport_type": "",
         "reason": "golf gazetteer",
         "evidence": "golf"
       },
       {
+        "name": "Netherlands vs Belgium",
+        "source": "sportlive-fancode-backup, drmlive-fancode-mirror",
+        "competition": "FIH Pro League Men's Season 8 2026",
+        "sport_type": "",
+        "reason": "hockey gazetteer",
+        "evidence": "fih"
+      },
+      {
         "name": "World Feed vs Naples, Florida (2026)",
-        "source": "sportlive-fancode-backup, vk1817-fancode-mirror, drmlive-fan",
+        "source": "sportlive-fancode-backup, drmlive-fancode-mirror, vk1817-fan",
         "competition": "Grant Thornton Invitational 2026",
         "sport_type": "",
         "reason": "golf gazetteer",
@@ -630,7 +638,7 @@
       },
       {
         "name": "AfrAsia Bank Mauritius Open Day 4 13 Dec 2026",
-        "source": "drmlive-sonyliv-backup",
+        "source": "drmlive-sonyliv-backup, sayanpal-sonyliv-backup",
         "competition": "DP World Tour",
         "sport_type": "",
         "reason": "league map: golf",
@@ -638,7 +646,7 @@
       },
       {
         "name": "AfrAsia Bank Mauritius Open Day 4 13 Dec 2026",
-        "source": "sportlive-sonyliv-backup, sayanpal-sonyliv-backup",
+        "source": "sportlive-sonyliv-backup",
         "competition": "DP World Tour",
         "sport_type": "",
         "reason": "league map: golf",
@@ -671,21 +679,21 @@
   "authority_status_carried": {
     "applied": 1,
     "pending_confirmation": 0,
-    "live": 1,
+    "live": 0,
     "recorded": 1,
-    "conflict": 0,
-    "unmatched": 5,
+    "conflict": 1,
+    "unmatched": 6,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "LIVE": 1,
       "UPCOMING": 1,
       "FINISHED": 1
     },
     "by_confidence": {
-      "LOW": 3
+      "LOW": 2,
+      "CONFLICT": 1
     },
     "applied_fixtures": [
       {
@@ -702,23 +710,50 @@
         "authority_finished_seen_at": "2026-12-13T10:43:53.539962+00:00",
         "remove_after": "2026-12-13T11:03:53.539962+00:00",
         "was_playable": false,
-        "lifecycle_state_before": "LIVE"
+        "lifecycle_state_before": "END_PENDING"
       }
     ],
-    "conflicts": []
+    "conflicts": [
+      {
+        "name": "Dubai Capitals vs Mi Emirates",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1557470); LiveScore livescore=Play in progress (33, event 1903922)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      }
+    ]
   },
   "fixture_status_api": {
-    "asked": 3,
+    "asked": 2,
     "finished": 2,
     "unplayable": 0,
-    "cache_hits": 1,
+    "cache_hits": 2,
     "no_verdict": 2
   },
   "live_protection": {
-    "carried_forward": 5,
-    "released_ended": 0,
-    "released_ended_ids": [],
-    "retired_terminal": [],
+    "carried_forward": 3,
+    "released_ended": 2,
+    "released_ended_ids": [
+      "australia-vs-new-zealand",
+      "western-sydney-wanderers-vs-wellington-phoenix"
+    ],
+    "retired_terminal": [
+      {
+        "id": "australia-vs-new-zealand",
+        "name": "Australia vs New Zealand",
+        "provenance": "authority_finished",
+        "reason": "authoritative finished status"
+      },
+      {
+        "id": "western-sydney-wanderers-vs-wellington-phoenix",
+        "name": "Western Sydney Wanderers vs Wellington Phoenix",
+        "provenance": "authority_finished",
+        "reason": "authoritative finished status"
+      }
+    ],
     "released_listing_expired": 0,
     "released_dead_link": 0,
     "released_stale": 0,
@@ -727,11 +762,12 @@
     "probe_alive": 3,
     "probe_dead": 1,
     "probe_inconclusive": 0,
-    "end_pending": 3,
+    "end_pending": 1,
     "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
-      "END_PENDING": 3,
+      "END_PENDING": 1,
+      "ENDED": 2,
       "LIVE": 2
     },
     "reconciled_into_canonical": 0,
@@ -739,15 +775,15 @@
     "reconciled_playing_kept_separate": 0
   },
   "event_archive": {
-    "added": 0,
-    "total": 2474,
+    "added": 2,
+    "total": 2476,
     "refused": 0,
     "refused_names": [],
     "absence_only": 0,
     "absence_only_names": [],
     "absence_only_refused": 0,
     "never_archived_statuses": [],
-    "decided_this_scan": 0
+    "decided_this_scan": 2
   },
   "source_outage": {
     "sources_in_outage": [],
@@ -765,7 +801,7 @@
   "streamed_provider": {
     "provider": "streamed",
     "available": false,
-    "reason": "URLError: <urlopen error timed out>",
+    "reason": "malformed response: Expecting value: line 1 column 1 (char 0)",
     "calls": 2,
     "cache_hits": 0,
     "errors": 2,
@@ -788,12 +824,12 @@
     "cache_hits": 11,
     "cached_entries": 2203,
     "provider": {
-      "requests": 9,
-      "hits": 7,
+      "requests": 10,
+      "hits": 8,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 19,
+      "skipped_rate_limited": 18,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -802,7 +838,6 @@
     "upcoming": 0,
     "names": []
   },
-  "promoted_off_upcoming": 1,
   "fixture_titles_tidied": [],
   "duplicate_fixtures_folded": [],
   "home_away_corrected": [],
@@ -843,14 +878,6 @@
           "rejected": 0,
           "published": 16
         },
-        "sportlive-fancode-backup": {
-          "total": 16,
-          "cricket": 9,
-          "football": 7,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 16
-        },
         "vk1817-fancode-mirror": {
           "total": 16,
           "cricket": 9,
@@ -861,8 +888,16 @@
         },
         "drmlive-fancode-mirror": {
           "total": 16,
-          "cricket": 9,
-          "football": 7,
+          "cricket": 10,
+          "football": 6,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 16
+        },
+        "sportlive-fancode-backup": {
+          "total": 16,
+          "cricket": 10,
+          "football": 6,
           "quarantined": 0,
           "rejected": 0,
           "published": 16
@@ -882,13 +917,13 @@
       "leaks": []
     },
     "today_match": {
-      "total": 10,
-      "published": 10,
+      "total": 8,
+      "published": 8,
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_cricket": 7,
-        "confirmed_football": 3
+        "confirmed_cricket": 6,
+        "confirmed_football": 2
       },
       "by_source": {
         "sm-sports-data": {
@@ -900,28 +935,20 @@
           "published": 4
         },
         "srhady-primevideo-sports": {
-          "total": 4,
-          "cricket": 3,
+          "total": 3,
+          "cricket": 2,
           "football": 1,
           "quarantined": 0,
           "rejected": 0,
-          "published": 4
+          "published": 3
         },
         "srhady-willow-event": {
-          "total": 3,
-          "cricket": 3,
+          "total": 2,
+          "cricket": 2,
           "football": 0,
           "quarantined": 0,
           "rejected": 0,
-          "published": 3
-        },
-        "sportlive-fancode-backup": {
-          "total": 3,
-          "cricket": 1,
-          "football": 2,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 3
+          "published": 2
         },
         "vk1817-fancode-mirror": {
           "total": 1,
@@ -931,10 +958,10 @@
           "rejected": 0,
           "published": 1
         },
-        "drmlive-fancode-mirror": {
+        "sportlive-fancode-backup": {
           "total": 1,
-          "cricket": 0,
-          "football": 1,
+          "cricket": 1,
+          "football": 0,
           "quarantined": 0,
           "rejected": 0,
           "published": 1
@@ -945,12 +972,12 @@
       "leaks": []
     },
     "upcoming": {
-      "total": 31,
-      "published": 31,
+      "total": 32,
+      "published": 32,
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_cricket": 24,
+        "confirmed_cricket": 25,
         "confirmed_football": 7
       },
       "by_source": {
@@ -963,30 +990,30 @@
           "published": 3
         },
         "srhady-willow-event": {
-          "total": 14,
-          "cricket": 14,
+          "total": 15,
+          "cricket": 15,
           "football": 0,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 14
-        },
-        "sportlive-fancode-backup": {
-          "total": 15,
-          "cricket": 9,
-          "football": 6,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 15
-        },
-        "vk1817-fancode-mirror": {
-          "total": 15,
-          "cricket": 9,
-          "football": 6,
           "quarantined": 0,
           "rejected": 0,
           "published": 15
         },
         "drmlive-fancode-mirror": {
+          "total": 16,
+          "cricket": 10,
+          "football": 6,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 16
+        },
+        "sportlive-fancode-backup": {
+          "total": 16,
+          "cricket": 10,
+          "football": 6,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 16
+        },
+        "vk1817-fancode-mirror": {
           "total": 15,
           "cricket": 9,
           "football": 6,
@@ -1004,20 +1031,20 @@
   "sport_quarantined": [],
   "sport_leaks": [],
   "sport_never_dropped": {
-    "refused": 7,
+    "refused": 8,
     "wrongly_refused": []
   },
   "sport_pipeline": {
-    "raw_events": 172,
+    "raw_events": 176,
     "cricket_kept": 29,
     "football_kept": 8,
-    "other_discarded": 7,
+    "other_discarded": 8,
     "unresolved": 0,
-    "today_final": 10,
-    "upcoming_final": 31,
+    "today_final": 8,
+    "upcoming_final": 32,
     "published_states": {
       "confirmed_cricket": 31,
-      "confirmed_football": 10
+      "confirmed_football": 9
     },
     "other_sport_leak": 0,
     "ball_sport_wrongly_refused": 0
@@ -1043,24 +1070,24 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 3,
+      "provider_or_authority": 1,
       "estimate": 0,
       "none": 7
     }
   },
   "fixture_stream_health": {
-    "fixtures": 53,
-    "published_fixtures": 41,
+    "fixtures": 52,
+    "published_fixtures": 40,
     "fixtures_with_verified_stream": 7,
-    "fixtures_with_zero_verified": 46,
+    "fixtures_with_zero_verified": 45,
     "published_without_stream": 34,
-    "fallback_available": 6,
-    "targeted_fixtures": 3,
-    "targeted_attempts": 21,
+    "fallback_available": 5,
+    "targeted_fixtures": 2,
+    "targeted_attempts": 14,
     "fixtures_with_a_first_link_time": 0,
-    "candidate_routes": 74,
+    "candidate_routes": 77,
     "verified_routes": 41,
-    "failed_routes": 33,
+    "failed_routes": 36,
     "fixtures_touched_by_a_route_failure": 16,
     "fixtures_left_with_nothing": 9,
     "distinct_failure_codes": 6,
@@ -1069,24 +1096,24 @@
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
-    "fixtures": 41,
-    "verified": 10,
+    "fixtures": 40,
+    "verified": 9,
     "partial_authority": 0,
     "unverified": 29,
     "conflict": 2,
     "matched_by_two_independent_authorities": 9,
     "authority_agreements": 8,
-    "authority_disagreements": 0,
-    "card_status_conflicts": 1,
+    "authority_disagreements": 1,
+    "card_status_conflicts": 0,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 1
+    "not_published": 2
   },
   "stream_health": {
     "sources_in_outage": [],
-    "published_fixtures": 41,
+    "published_fixtures": 40,
     "fixtures_with_stream": 4,
-    "fixtures_playable_via_catalogue": 3,
+    "fixtures_playable_via_catalogue": 2,
     "fixtures_with_fresh_stream": 4,
     "fixtures_with_carried_stream": 0,
     "today_with_stream": 4,
