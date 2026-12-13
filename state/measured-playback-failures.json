@@ -13211,28 +13211,6 @@
       "evidence_report": "reports/delivery-path-check.json",
       "vantage": "delivery_path_proxy"
     },
-    "mcncdndigital.com/balleballetv/tracks-v1a1/mono.m3u8": {
-      "route_id": "mcncdndigital.com/balleballetv/tracks-v1a1/mono.m3u8",
-      "url_public_template": "mcncdndigital.com/{seg}/tracks-v1a1/{file}",
-      "reason": "the playback proxy gets HTTP 404 for this route, so no viewer can reach it; and it refuses a direct fetch too",
-      "sessions": 1,
-      "media_progress_seconds": [
-        0
-      ],
-      "window_seconds": 0.0,
-      "evidence_report": "reports/delivery-path-check.json",
-      "vantage": "delivery_path_proxy",
-      "superseded_by": {
-        "verdict": "proven",
-        "vantage": "delivery_path_proxy",
-        "sessions": 1,
-        "media_progress_seconds": [
-          0
-        ],
-        "window_seconds": 0.0,
-        "evidence_report": "reports/delivery-path-check.json"
-      }
-    },
     "mcncdndigital.com/worldpunjabitv/index.m3u8": {
       "route_id": "mcncdndigital.com/worldpunjabitv/index.m3u8",
       "url_public_template": "mcncdndigital.com/{seg}/{file}",
@@ -72947,7 +72925,17 @@
       ],
       "window_seconds": 0.0,
       "evidence_report": "reports/delivery-path-check.json",
-      "vantage": "delivery_path_proxy"
+      "vantage": "delivery_path_proxy",
+      "superseded_by": {
+        "verdict": "proven",
+        "vantage": "delivery_path_proxy",
+        "sessions": 1,
+        "media_progress_seconds": [
+          0
+        ],
+        "window_seconds": 0.0,
+        "evidence_report": "reports/delivery-path-check.json"
+      }
     },
     "dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/yksuulxyrh/out/v1/b71fa21624eb4cf084bd21ec545007ec/cenc.mpd": {
       "route_id": "dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/yksuulxyrh/out/v1/b71fa21624eb4cf084bd21ec545007ec/cenc.mpd",
@@ -73062,6 +73050,18 @@
         "window_seconds": 0.0,
         "evidence_report": "reports/delivery-path-check.json"
       }
+    },
+    "a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/yksuulxyrh/out/v1/b71fa21624eb4cf084bd21ec545007ec/cenc.mpd": {
+      "route_id": "a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/yksuulxyrh/out/v1/b71fa21624eb4cf084bd21ec545007ec/cenc.mpd",
+      "url_public_template": "{id}.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/{seg}/out/v1/{seg}/{file}",
+      "reason": "the playback proxy gets HTTP 404 for this route, so no viewer can reach it",
+      "sessions": 1,
+      "media_progress_seconds": [
+        0
+      ],
+      "window_seconds": 0.0,
+      "evidence_report": "reports/delivery-path-check.json",
+      "vantage": "delivery_path_proxy"
     }
   },
   "note": "Routes a real browser measured and could not play, each with the vantage it was measured from. Marks the card; never hides it, never changes publish_allowed, never demotes another route. Keyed by route, so a channel recovers when its route changes - or when a later measurement from any vantage passes, which supersedes the failure rather than deleting it.",
