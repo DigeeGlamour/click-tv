@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-13T21:44:48.979333+00:00",
+  "updated_at": "2026-12-13T22:04:35.579898+00:00",
   "count": 14,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -117,7 +117,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 10,
+      "carried_forward_misses": 11,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-13T19:04:23.159549+00:00"
     },
@@ -360,7 +360,7 @@
       "sport_class_reason": "league map",
       "sport_class_evidence": "Ligue 1",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_10de928605c3324ca555a6c232e2d025",
       "protected_source": true,
       "requires_credentials": true,
@@ -369,13 +369,13 @@
         "query_parameters": [],
         "drm": true
       },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 16,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_misses": 17,
+      "carried_forward_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
       "carried_forward_first_missed_at": "2026-12-13T16:04:16.170544+00:00",
       "authority_near_misses": [
         {
@@ -400,7 +400,11 @@
           "kickoff_delta_minutes": -109.0,
           "status": "FINISHED"
         }
-      ]
+      ],
+      "end_pending": true,
+      "end_pending_confirmations": 17,
+      "ended_seen_at": "2026-12-13T22:04:25.400289+00:00",
+      "lifecycle_end_basis": "estimate"
     },
     {
       "id": "tsg-hoffenheim-vs-fc-bayern-münchen",
@@ -642,7 +646,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 10,
+      "carried_forward_misses": 11,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-13T19:04:23.159549+00:00",
       "authority_near_misses": [
@@ -780,7 +784,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 7,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-13T20:04:23.893536+00:00"
     },
@@ -908,7 +912,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 7,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-13T20:04:23.893536+00:00",
       "authority_near_misses": [
@@ -1058,7 +1062,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 7,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-13T20:04:23.893536+00:00",
       "authority_near_misses": [
@@ -1147,36 +1151,36 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "league map",
       "sport_class_evidence": "LALIGA",
-      "authority_end_status": "UPCOMING",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401882769)"
+        "ESPN espn-header=HT (STATUS_HALFTIME, event 401882769)",
+        "LiveScore livescore=FT (6, event 1810776)"
       ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401882769"
-      },
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=HT (STATUS_HALFTIME, event 401882769); LiveScore livescore=FT (6, event 1810776)",
       "allow_without_stream": true,
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
       "lifecycle_state": "STARTING",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/rvspvt1473502960.png",
       "backups": [
         {
           "id": "real-madrid-vs-osasuna",
           "name": "Real Madrid Vs Osasuna",
-          "primary_stream_key": "3acb1eb3cc304dcb75913569af199aa1812e1287927ecccd5d2e531037c4f9f7",
+          "primary_stream_key": "96658883a07a1ca9f99ca54439df0b39ca617c1a09bb6e23fb9d6f04fad4903b",
           "sport_type": "football",
           "sport_type_derived": true,
           "logo": "https://img.sofascore.com/api/v1/team/2829/image",
           "category": "today_match",
-          "url": "https://hdl4.hzzdkj.cn/live/54462271.m3u8",
-          "header_profile": "android_tv",
-          "proxy_mode": "direct_first",
-          "stream_type": "hls",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
           "requires_headers": false,
           "inherit_manifest_query": false,
           "verification_mode": "global",
@@ -1191,51 +1195,17 @@
           "source_id": "sm-sports-data",
           "metadata_only": false,
           "available_link_count": 6,
-          "channel_count": 7,
-          "default_channel_id": "real-madrid-vs-osasuna--server-1",
+          "channel_count": 6,
+          "default_channel_id": "real-madrid-vs-osasuna--dazn-sports",
           "channel_stats": {
-            "streams_in": 7,
-            "unresolved_channel_streams": 1,
+            "streams_in": 6,
+            "unresolved_channel_streams": 0,
             "exact_duplicates_removed": 0,
-            "channels": 7,
-            "variants": 7,
+            "channels": 6,
+            "variants": 6,
             "embed_variants": 0,
-            "generic_server_channels": 1
+            "generic_server_channels": 0
           },
-          "standby_link_count": 1,
-          "standby": [
-            {
-              "name": "Standby-1",
-              "drm": {
-                "type": "clearkey",
-                "protected": true
-              },
-              "header_profile": "android_chrome",
-              "proxy_mode": "proxy_only",
-              "requires_headers": false,
-              "verification_status": "verified_global",
-              "verified": true,
-              "source_id": "sm-sports-data",
-              "source_provenance": [
-                {
-                  "source_id": "sm-sports-data",
-                  "source_name": "SM Live and Upcoming Sports Data",
-                  "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-                }
-              ],
-              "host": "otte.cache.aiv-cdn.net",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "playback_id": "ctv_7c8f03d7152929e09367beb36049f0e3",
-              "protected_source": true,
-              "requires_credentials": true,
-              "credential_hints": {
-                "headers": [],
-                "query_parameters": [],
-                "drm": true
-              }
-            }
-          ],
           "source_provenance": [
             {
               "source_id": "sm-sports-data",
@@ -1243,9 +1213,15 @@
               "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
             }
           ],
-          "start_time": "2026-12-13T21:44:21+00:00",
-          "start_at": "2026-12-13T21:44:21+00:00",
-          "end_time": "2026-12-14T00:14:21+00:00",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "start_time": "2026-12-13T22:04:12+00:00",
+          "start_at": "2026-12-13T22:04:12+00:00",
+          "end_time": "2026-12-14T00:34:12+00:00",
           "end_time_source": "sport",
           "competition": "LaLiga",
           "fixture_id": "provider:real-madrid-vs-osasuna|laliga|2026-12-13",
@@ -1268,8 +1244,8 @@
               "name": "Real Madrid vs Osasuna",
               "competition": "Spanish LALIGA",
               "kickoff": "2026-12-13T20:00:00+00:00",
-              "kickoff_delta_minutes": -104.3,
-              "status": "UPCOMING"
+              "kickoff_delta_minutes": -124.2,
+              "status": "LIVE"
             },
             {
               "authority": "livescore",
@@ -1279,37 +1255,15 @@
               "name": "Real Madrid vs Osasuna",
               "competition": "LaLiga",
               "kickoff": "2026-12-13T20:00:00+00:00",
-              "kickoff_delta_minutes": -104.3,
-              "status": "UNKNOWN"
+              "kickoff_delta_minutes": -124.2,
+              "status": "FINISHED"
             }
           ],
           "event_type": "today_match",
           "lifecycle_state": "LIVE",
           "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png",
           "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/rvspvt1473502960.png",
-          "playback_id": "ctv_3910ce5438fd3427ba2e19da2bb90c0e"
-        },
-        {
-          "name": "Backup-1",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_052cad0b47c32a2519966d1427fea44e",
+          "playback_id": "ctv_1cc8030bc50a13732026a348af4e6b3d",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1319,7 +1273,7 @@
           }
         },
         {
-          "name": "Backup-2",
+          "name": "Backup-1",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -1348,7 +1302,7 @@
           }
         },
         {
-          "name": "Backup-3",
+          "name": "Backup-2",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -1377,6 +1331,35 @@
           }
         },
         {
+          "name": "Backup-3",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_6bccf5efe8843c51c2dc9d589001e51a",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
           "name": "Backup-4",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
@@ -1396,7 +1379,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_1cc8030bc50a13732026a348af4e6b3d",
+          "playback_id": "ctv_052cad0b47c32a2519966d1427fea44e",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1408,9 +1391,9 @@
       ],
       "channels": [
         {
-          "id": "real-madrid-vs-osasuna--bein-english",
-          "name": "beIN ENGLISH",
-          "normalized_name": "bein-english",
+          "id": "real-madrid-vs-osasuna--dazn-sports",
+          "name": "DAZN SPORTS",
+          "normalized_name": "dazn-sports",
           "logo": "https://img.sofascore.com/api/v1/team/2829/image",
           "name_confidence": "explicit",
           "name_source": "channel_name",
@@ -1418,7 +1401,7 @@
           "source_ids": [
             "sm-sports-data"
           ],
-          "primary_stream_id": "real-madrid-vs-osasuna--bein-english--1",
+          "primary_stream_id": "real-madrid-vs-osasuna--dazn-sports--1",
           "stream_count": 1,
           "backup_count": 0,
           "verified": true,
@@ -1429,14 +1412,14 @@
           "renderer": "native",
           "streams": [
             {
-              "id": "real-madrid-vs-osasuna--bein-english--1",
+              "id": "real-madrid-vs-osasuna--dazn-sports--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_c002db260de2fe559d08ddaf",
+              "variant_key": "sv_7126f0d714dfccbabb53a641",
               "provider": "sm-sports-data",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_052cad0b47c32a2519966d1427fea44e",
+              "playback_id": "ctv_1cc8030bc50a13732026a348af4e6b3d",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1480,42 +1463,6 @@
           ]
         },
         {
-          "id": "real-madrid-vs-osasuna--dazn-sports",
-          "name": "DAZN SPORTS",
-          "normalized_name": "dazn-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/2829/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "real-madrid-vs-osasuna--dazn-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "real-madrid-vs-osasuna--dazn-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_7126f0d714dfccbabb53a641",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_1cc8030bc50a13732026a348af4e6b3d",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
           "id": "real-madrid-vs-osasuna--fancode",
           "name": "FANCODE",
           "normalized_name": "fancode",
@@ -1545,6 +1492,42 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_6bccf5efe8843c51c2dc9d589001e51a",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "real-madrid-vs-osasuna--bein-english",
+          "name": "beIN ENGLISH",
+          "normalized_name": "bein-english",
+          "logo": "https://img.sofascore.com/api/v1/team/2829/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "real-madrid-vs-osasuna--bein-english--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "real-madrid-vs-osasuna--bein-english--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_c002db260de2fe559d08ddaf",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_052cad0b47c32a2519966d1427fea44e",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1620,40 +1603,6 @@
               "resolution": "HD",
               "resolution_height": 720,
               "stream_type": "dash"
-            }
-          ]
-        },
-        {
-          "id": "real-madrid-vs-osasuna--server-1",
-          "name": "Server-1",
-          "normalized_name": "server-1",
-          "logo": "https://img.sofascore.com/api/v1/team/2829/image",
-          "name_confidence": "generic",
-          "name_source": "generic",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "real-madrid-vs-osasuna--server-1--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "real-madrid-vs-osasuna--server-1--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_5acdcaacb5f66dbeff427d55",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_3910ce5438fd3427ba2e19da2bb90c0e",
-              "stream_type": "hls"
             }
           ]
         }
@@ -1913,135 +1862,9 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 3,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-13T21:24:43.304145+00:00"
-    },
-    {
-      "id": "unc-wilmington-vs-weber-state",
-      "name": "UNC Wilmington vs Weber State",
-      "primary_stream_key": "17d0860ded37c3d895d2bb2729d0422a01f2f87b18026a8eeb9382f56db2bff1",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.e9147823-cb1a-4e16-9510-c6f97a9cc085/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "category": "today_match",
-      "header_profile": "android_tv",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "srhady-primevideo-sports",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "unc-wilmington-vs-weber-state--prime-video",
-          "name": "Prime Video",
-          "normalized_name": "prime-video",
-          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.e9147823-cb1a-4e16-9510-c6f97a9cc085/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "srhady-primevideo-sports",
-          "source_ids": [
-            "srhady-primevideo-sports"
-          ],
-          "primary_stream_id": "unc-wilmington-vs-weber-state--prime-video--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "unc-wilmington-vs-weber-state--prime-video--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_6d7e4fabb2b07c3a747ee12d",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_d0b3f95a1182b98b93ec1c5855f03907",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "unc-wilmington-vs-weber-state--prime-video",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "srhady-primevideo-sports",
-          "source_name": "Prime Video Free Sports",
-          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
-        }
-      ],
-      "source_ids": [
-        "srhady-primevideo-sports"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-13T21:24:25+00:00",
-      "start_at": "2026-12-13T21:24:25+00:00",
-      "end_time": "2026-12-14T01:24:25+00:00",
-      "end_time_source": "assumed",
-      "competition": "DII Championship Game",
-      "fixture_id": "provider:unc-wilmington-vs-weber-state|dii championship game|2026-12-13",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
-      "time_verification": "provider_feed",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_d0b3f95a1182b98b93ec1c5855f03907",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      },
-      "lifecycle_reason": "still live: authority_live, primary_playable, backup_playable",
-      "lifecycle_protections": [
-        "authority_live",
-        "primary_playable",
-        "backup_playable"
-      ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-13T21:44:42.724174+00:00"
     },
     {
       "id": "crystal-palace-vs-manchester-united",
@@ -2294,6 +2117,13 @@
         "query_parameters": [],
         "drm": true
       },
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-13T21:44:42.724174+00:00",
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-13T21:44:42.724174+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -2304,7 +2134,7 @@
           "competition": "English Premier League",
           "kickoff": "2026-12-13T19:00:00+00:00",
           "kickoff_delta_minutes": -144.4,
-          "status": "LIVE"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -2317,14 +2147,7 @@
           "kickoff_delta_minutes": -144.4,
           "status": "FINISHED"
         }
-      ],
-      "lifecycle_reason": "finished, holding for the post-match grace",
-      "end_pending": true,
-      "end_pending_confirmations": 0,
-      "ended_seen_at": "2026-12-13T21:44:42.724174+00:00",
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "finished, holding for the post-match grace",
-      "carried_forward_first_missed_at": "2026-12-13T21:44:42.724174+00:00"
+      ]
     },
     {
       "id": "afc-ajax-vs-sc-cambuur",
@@ -2445,6 +2268,14 @@
         "query_parameters": [],
         "drm": true
       },
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-13T21:44:42.724174+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -2455,7 +2286,7 @@
           "competition": "Dutch Eredivisie",
           "kickoff": "2026-12-13T19:00:00+00:00",
           "kickoff_delta_minutes": -144.4,
-          "status": "LIVE"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -2468,28 +2299,136 @@
           "kickoff_delta_minutes": -144.4,
           "status": "FINISHED"
         }
+      ]
+    },
+    {
+      "id": "unc-wilmington-vs-weber-state",
+      "name": "UNC Wilmington vs Weber State",
+      "primary_stream_key": "17d0860ded37c3d895d2bb2729d0422a01f2f87b18026a8eeb9382f56db2bff1",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.e9147823-cb1a-4e16-9510-c6f97a9cc085/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "category": "today_match",
+      "header_profile": "android_tv",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "srhady-primevideo-sports",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "unc-wilmington-vs-weber-state--prime-video",
+          "name": "Prime Video",
+          "normalized_name": "prime-video",
+          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.e9147823-cb1a-4e16-9510-c6f97a9cc085/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "srhady-primevideo-sports",
+          "source_ids": [
+            "srhady-primevideo-sports"
+          ],
+          "primary_stream_id": "unc-wilmington-vs-weber-state--prime-video--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "unc-wilmington-vs-weber-state--prime-video--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_6d7e4fabb2b07c3a747ee12d",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_d0b3f95a1182b98b93ec1c5855f03907",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
       ],
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
-      "lifecycle_protections": [
-        "primary_playable",
-        "backup_playable"
+      "channel_count": 1,
+      "default_channel_id": "unc-wilmington-vs-weber-state--prime-video",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "srhady-primevideo-sports",
+          "source_name": "Prime Video Free Sports",
+          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
+        }
       ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-13T21:44:42.724174+00:00"
+      "source_ids": [
+        "srhady-primevideo-sports"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-13T22:04:12+00:00",
+      "start_at": "2026-12-13T22:04:12+00:00",
+      "end_time": "2026-12-14T02:04:12+00:00",
+      "end_time_source": "assumed",
+      "competition": "DII Championship Game",
+      "fixture_id": "provider:unc-wilmington-vs-weber-state|dii championship game|2026-12-13",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "time_verification": "provider_feed",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_d0b3f95a1182b98b93ec1c5855f03907",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
     },
     {
       "id": "ssc-napoli-vs-ac-milan",
       "name": "SSC Napoli Vs AC Milan",
-      "primary_stream_key": "325bdbfe15042b7e93683bf6af30ad0ece20d9b9202eecfbe88c5a8a2a1d7fb6",
+      "primary_stream_key": "1fc1ee705cb6d6d133ebe40f77231e4869e3521f77452ea91625293da9505d58",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://img.sofascore.com/api/v1/team/2714/image",
       "category": "today_match",
-      "url": "https://hdl4.hzzdkj.cn/live/95148614.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "hls",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
       "requires_headers": false,
       "inherit_manifest_query": false,
       "verification_mode": "global",
@@ -2503,39 +2442,10 @@
       "routing_reason": "configured_event_pipeline",
       "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 6,
+      "available_link_count": 5,
       "backups": [
         {
           "name": "Backup-1",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_bd45275ecd23c65da697758a4cef69e9",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -2564,7 +2474,7 @@
           }
         },
         {
-          "name": "Backup-3",
+          "name": "Backup-2",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -2593,7 +2503,7 @@
           }
         },
         {
-          "name": "Backup-4",
+          "name": "Backup-3",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -2622,7 +2532,7 @@
           }
         },
         {
-          "name": "Backup-5",
+          "name": "Backup-4",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -2831,52 +2741,18 @@
               "stream_type": "dash"
             }
           ]
-        },
-        {
-          "id": "ssc-napoli-vs-ac-milan--server-1",
-          "name": "Server-1",
-          "normalized_name": "server-1",
-          "logo": "https://img.sofascore.com/api/v1/team/2714/image",
-          "name_confidence": "generic",
-          "name_source": "generic",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "ssc-napoli-vs-ac-milan--server-1--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "ssc-napoli-vs-ac-milan--server-1--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_be2d5c90b79329367382c28f",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_9e77ad868bc3d4e800fb373e97b919c1",
-              "stream_type": "hls"
-            }
-          ]
         }
       ],
-      "channel_count": 6,
-      "default_channel_id": "ssc-napoli-vs-ac-milan--server-1",
+      "channel_count": 5,
+      "default_channel_id": "ssc-napoli-vs-ac-milan--paramount",
       "channel_stats": {
-        "streams_in": 6,
-        "unresolved_channel_streams": 1,
+        "streams_in": 5,
+        "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 6,
-        "variants": 6,
+        "channels": 5,
+        "variants": 5,
         "embed_variants": 0,
-        "generic_server_channels": 1
+        "generic_server_channels": 0
       },
       "source_provenance": [
         {
@@ -2888,9 +2764,15 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "start_time": "2026-12-13T21:44:21+00:00",
-      "start_at": "2026-12-13T21:44:21+00:00",
-      "end_time": "2026-12-14T00:14:21+00:00",
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-13T22:04:12+00:00",
+      "start_at": "2026-12-13T22:04:12+00:00",
+      "end_time": "2026-12-14T00:34:12+00:00",
       "end_time_source": "sport",
       "competition": "Italian Serie A",
       "fixture_id": "provider:ssc-napoli-vs-ac-milan|serie a|2026-12-13",
@@ -2913,7 +2795,7 @@
           "name": "Napoli vs AC Milan",
           "competition": "Italian Serie A",
           "kickoff": "2026-12-13T19:45:00+00:00",
-          "kickoff_delta_minutes": -119.3,
+          "kickoff_delta_minutes": -139.2,
           "status": "LIVE"
         },
         {
@@ -2924,14 +2806,21 @@
           "name": "Napoli vs AC Milan",
           "competition": "Serie A",
           "kickoff": "2026-12-13T19:45:00+00:00",
-          "kickoff_delta_minutes": -119.3,
+          "kickoff_delta_minutes": -139.2,
           "status": "FINISHED"
         }
       ],
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "competition_from_source": "Serie A",
-      "playback_id": "ctv_9e77ad868bc3d4e800fb373e97b919c1"
+      "playback_id": "ctv_bd45275ecd23c65da697758a4cef69e9",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
     },
     {
       "id": "real-valladolid-vs-cd-tenerife",
@@ -3024,9 +2913,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-13T21:44:21+00:00",
-      "start_at": "2026-12-13T21:44:21+00:00",
-      "end_time": "2026-12-14T00:14:21+00:00",
+      "start_time": "2026-12-13T22:04:12+00:00",
+      "start_at": "2026-12-13T22:04:12+00:00",
+      "end_time": "2026-12-14T00:34:12+00:00",
       "end_time_source": "sport",
       "competition": "LaLiga 2",
       "fixture_id": "provider:real-valladolid-vs-cd-tenerife|laliga 2|2026-12-13",
@@ -3049,8 +2938,8 @@
           "name": "Real Valladolid vs Tenerife",
           "competition": "Spanish LALIGA 2",
           "kickoff": "2026-12-13T20:00:00+00:00",
-          "kickoff_delta_minutes": -104.3,
-          "status": "UPCOMING"
+          "kickoff_delta_minutes": -124.2,
+          "status": "LIVE"
         },
         {
           "authority": "livescore",
@@ -3060,12 +2949,14 @@
           "name": "Real Valladolid vs Tenerife",
           "competition": "LaLiga 2",
           "kickoff": "2026-12-13T20:00:00+00:00",
-          "kickoff_delta_minutes": -104.3,
-          "status": "UNKNOWN"
+          "kickoff_delta_minutes": -124.2,
+          "status": "FINISHED"
         }
       ],
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/bnhu8b1719983736.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/utuqys1420503958.png",
       "playback_id": "ctv_376adb6b05836b1c254c9c13eefeb6b4",
       "protected_source": true,
       "requires_credentials": true,
@@ -3078,7 +2969,7 @@
     {
       "id": "olympique-lyonnais-vs-olympique-de-marseille",
       "name": "Olympique Lyonnais Vs Olympique de Marseille",
-      "primary_stream_key": "7aa9fccb07fd01fb0f91e1c251295efaf0d36a5101a2d8ea1ba3c558845ebd60",
+      "primary_stream_key": "0ea66fcc93e3a56aa66b8e87ca7fae60e30bc83df8650bafa623a84ed5e989fa",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://img.sofascore.com/api/v1/team/1649/image",
@@ -3114,14 +3005,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "sm-sports-data",
-          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "host": "otte.cache.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_bca13f088db0b4637860ab6703134d5d",
+          "playback_id": "ctv_c83cae9b6b6f851f334629d51002e29a",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -3132,35 +3023,6 @@
         },
         {
           "name": "Backup-2",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_dd9bde439b9981ee68743cb9084840ff",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-3",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -3187,45 +3049,38 @@
             "query_parameters": [],
             "drm": true
           }
+        },
+        {
+          "name": "Backup-3",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_dd9bde439b9981ee68743cb9084840ff",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
         }
       ],
       "channels": [
-        {
-          "id": "olympique-lyonnais-vs-olympique-de-marseille--dazn-sports",
-          "name": "DAZN SPORTS",
-          "normalized_name": "dazn-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/1649/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "olympique-lyonnais-vs-olympique-de-marseille--dazn-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "olympique-lyonnais-vs-olympique-de-marseille--dazn-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_70d3fa1c7f767139e0b29247",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_dd9bde439b9981ee68743cb9084840ff",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
         {
           "id": "olympique-lyonnais-vs-olympique-de-marseille--bein-spanish",
           "name": "beIN SPANISH",
@@ -3299,6 +3154,42 @@
           ]
         },
         {
+          "id": "olympique-lyonnais-vs-olympique-de-marseille--dazn-sports",
+          "name": "DAZN SPORTS",
+          "normalized_name": "dazn-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/1649/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "olympique-lyonnais-vs-olympique-de-marseille--dazn-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "olympique-lyonnais-vs-olympique-de-marseille--dazn-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_70d3fa1c7f767139e0b29247",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_dd9bde439b9981ee68743cb9084840ff",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
           "id": "olympique-lyonnais-vs-olympique-de-marseille--server-1",
           "name": "Server-1",
           "normalized_name": "server-1",
@@ -3336,7 +3227,7 @@
         }
       ],
       "channel_count": 4,
-      "default_channel_id": "olympique-lyonnais-vs-olympique-de-marseille--server-1",
+      "default_channel_id": "olympique-lyonnais-vs-olympique-de-marseille--bein-spanish",
       "channel_stats": {
         "streams_in": 4,
         "unresolved_channel_streams": 1,
@@ -3362,9 +3253,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-13T21:44:21+00:00",
-      "start_at": "2026-12-13T21:44:21+00:00",
-      "end_time": "2026-12-14T00:14:21+00:00",
+      "start_time": "2026-12-13T22:04:12+00:00",
+      "start_at": "2026-12-13T22:04:12+00:00",
+      "end_time": "2026-12-14T00:34:12+00:00",
       "end_time_source": "sport",
       "competition": "Ligue 1",
       "fixture_id": "provider:olympique-lyonnais-vs-olympique-de-marseille|ligue 1|2026-12-13",
@@ -3380,7 +3271,7 @@
       "sport_class_evidence": "Ligue 1",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_c83cae9b6b6f851f334629d51002e29a",
+      "playback_id": "ctv_bca13f088db0b4637860ab6703134d5d",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
