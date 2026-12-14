@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:04:17.642893+00:00",
+  "generated_at": "2026-12-14T01:24:15.888504+00:00",
   "today_match_count": 8,
   "upcoming_count": 34,
   "today_missing_logo": [],
@@ -8,19 +8,18 @@
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 55,
+  "provider_fixture": 60,
   "provider_rejected": 106,
   "provider_rejected_reasons": {
-    "provider_dead_status": 4,
+    "provider_dead_status": 0,
     "status_neither_live_nor_upcoming": 1,
-    "kickoff_missing_and_not_live": 33,
+    "kickoff_missing_and_not_live": 37,
     "upcoming_kickoff_already_passed": 68
   },
   "provider_rejected_by_source": {
     "sm-sports-data": {
-      "kickoff_missing_and_not_live": 33,
+      "kickoff_missing_and_not_live": 37,
       "total": 40,
-      "provider_dead_status": 4,
       "upcoming_kickoff_already_passed": 3
     },
     "srhady-crichd-footy-live": {
@@ -594,7 +593,7 @@
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 55,
+    "total": 60,
     "discarded": 7,
     "examples": [
       {
@@ -659,64 +658,44 @@
   "authority_status": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 0,
+    "live": 1,
     "recorded": 10,
-    "conflict": 1,
+    "conflict": 0,
     "unmatched": 25,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "UPCOMING": 10
+      "UPCOMING": 10,
+      "LIVE": 1
     },
     "by_confidence": {
-      "HIGH": 9,
-      "LOW": 1,
-      "CONFLICT": 1
+      "HIGH": 10,
+      "LOW": 1
     },
     "applied_fixtures": [],
-    "conflicts": [
-      {
-        "name": "South Australian Scorpions vs Western Australia Women",
-        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1545780); LiveScore livescore=Play in progress (33, event 1834705)",
-        "status": "",
-        "confidence": "CONFLICT",
-        "upstream_families": [
-          "ESPN",
-          "LiveScore"
-        ]
-      }
-    ]
+    "conflicts": []
   },
   "authority_status_carried": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 0,
+    "live": 1,
     "recorded": 0,
-    "conflict": 1,
-    "unmatched": 8,
+    "conflict": 0,
+    "unmatched": 7,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
-    "by_status": {},
+    "by_status": {
+      "LIVE": 1
+    },
     "by_confidence": {
-      "CONFLICT": 1
+      "HIGH": 1
     },
     "applied_fixtures": [],
-    "conflicts": [
-      {
-        "name": "South Australian Scorpions vs Western Australia Women",
-        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1545780); LiveScore livescore=Play in progress (33, event 1834705)",
-        "status": "",
-        "confidence": "CONFLICT",
-        "upstream_families": [
-          "ESPN",
-          "LiveScore"
-        ]
-      }
-    ]
+    "conflicts": []
   },
   "fixture_status_api": {
     "asked": 8,
@@ -730,20 +709,20 @@
     "released_ended": 0,
     "released_ended_ids": [],
     "retired_terminal": [],
-    "released_listing_expired": 1,
+    "released_listing_expired": 0,
     "released_dead_link": 0,
-    "released_stale": 1,
+    "released_stale": 0,
     "released_unscheduled_expired": 0,
     "released_exhausted": 0,
-    "probe_alive": 8,
+    "probe_alive": 7,
     "probe_dead": 0,
     "probe_inconclusive": 0,
-    "end_pending": 0,
-    "released_confirmed": 1,
+    "end_pending": 2,
+    "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
-      "ENDED": 1,
-      "LIVE": 7
+      "END_PENDING": 2,
+      "LIVE": 5
     },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
@@ -756,7 +735,7 @@
     "refused_names": [],
     "absence_only": 0,
     "absence_only_names": [],
-    "absence_only_refused": 1,
+    "absence_only_refused": 0,
     "never_archived_statuses": [],
     "decided_this_scan": 0
   },
@@ -820,21 +799,22 @@
   "competition_labels_clarified": [],
   "sport_filter": {
     "at_merge": {
-      "total": 37,
+      "total": 38,
       "published": 36,
       "rejected": 1,
-      "quarantined": 0,
+      "quarantined": 1,
       "states": {
+        "unknown": 1,
         "confirmed_other": 1,
         "confirmed_cricket": 31,
         "confirmed_football": 5
       },
       "by_source": {
         "srhady-primevideo-sports": {
-          "total": 1,
+          "total": 2,
           "cricket": 0,
           "football": 0,
-          "quarantined": 0,
+          "quarantined": 1,
           "rejected": 1,
           "published": 0
         },
@@ -889,7 +869,15 @@
           "evidence": "hockey"
         }
       ],
-      "quarantined_events": [],
+      "quarantined_events": [
+        {
+          "name": "San Diego Sockers at Empire Strykers",
+          "source": "srhady-primevideo-sports",
+          "competition": "",
+          "sport_type": "other",
+          "reason": "no sport evidence in the record"
+        }
+      ],
       "leaks": []
     },
     "today_match": {
@@ -995,11 +983,11 @@
     "wrongly_refused": []
   },
   "sport_pipeline": {
-    "raw_events": 161,
+    "raw_events": 166,
     "cricket_kept": 31,
     "football_kept": 5,
     "other_discarded": 8,
-    "unresolved": 0,
+    "unresolved": 1,
     "today_final": 8,
     "upcoming_final": 34,
     "published_states": {
@@ -1031,22 +1019,22 @@
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
       "provider_or_authority": 0,
-      "estimate": 0,
-      "none": 8
+      "estimate": 2,
+      "none": 6
     }
   },
   "fixture_stream_health": {
-    "fixtures": 53,
+    "fixtures": 54,
     "published_fixtures": 42,
-    "fixtures_with_verified_stream": 5,
+    "fixtures_with_verified_stream": 6,
     "fixtures_with_zero_verified": 48,
     "published_without_stream": 35,
     "fallback_available": 3,
     "targeted_fixtures": 2,
     "targeted_attempts": 9,
     "fixtures_with_a_first_link_time": 0,
-    "candidate_routes": 32,
-    "verified_routes": 9,
+    "candidate_routes": 36,
+    "verified_routes": 13,
     "failed_routes": 23,
     "fixtures_touched_by_a_route_failure": 11,
     "fixtures_left_with_nothing": 8,
@@ -1057,17 +1045,17 @@
   "fixture_authority_shadow": {
     "shadow_only": true,
     "fixtures": 42,
-    "verified": 10,
+    "verified": 11,
     "partial_authority": 0,
     "unverified": 31,
-    "conflict": 1,
+    "conflict": 0,
     "matched_by_two_independent_authorities": 10,
-    "authority_agreements": 9,
-    "authority_disagreements": 1,
+    "authority_agreements": 10,
+    "authority_disagreements": 0,
     "card_status_conflicts": 0,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 2
+    "not_published": 1
   },
   "stream_health": {
     "sources_in_outage": [],
