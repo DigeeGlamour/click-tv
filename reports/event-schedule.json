@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:04:40.713998+00:00",
+  "generated_at": "2026-12-14T22:23:25.015471+00:00",
   "today_match_count": 8,
   "upcoming_count": 36,
   "today_missing_logo": [],
@@ -8,18 +8,18 @@
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 139,
-  "provider_rejected": 85,
+  "provider_fixture": 137,
+  "provider_rejected": 88,
   "provider_rejected_reasons": {
-    "provider_dead_status": 29,
+    "provider_dead_status": 32,
     "status_neither_live_nor_upcoming": 1,
     "kickoff_missing_and_not_live": 1,
     "upcoming_kickoff_already_passed": 54
   },
   "provider_rejected_by_source": {
     "sm-sports-data": {
-      "provider_dead_status": 29,
-      "total": 29
+      "provider_dead_status": 32,
+      "total": 32
     },
     "srhady-crichd-footy-live": {
       "upcoming_kickoff_already_passed": 5,
@@ -93,6 +93,15 @@
       "status": "UPCOMING",
       "reason": "upcoming_kickoff_already_passed",
       "start_time": "2026-09-23T19:00:00+00:00"
+    },
+    {
+      "name": "CD Eldense Vs FC Andorra",
+      "competition": "LaLiga 2",
+      "sport": "football",
+      "source_id": "sm-sports-data",
+      "status": "ENDED",
+      "reason": "provider_dead_status",
+      "start_time": "2026-12-14T19:30:00+00:00"
     },
     {
       "name": "Gaziantep FK Vs Beşiktaş JK",
@@ -570,30 +579,21 @@
       "status": "UPCOMING",
       "reason": "upcoming_kickoff_already_passed",
       "start_time": "2026-12-05T17:30:00+00:00"
-    },
-    {
-      "name": "Wadi Kabir Royals Women vs Danube Titans Women",
-      "competition": "Oman Women's D20, 2026",
-      "sport": "cricket",
-      "source_id": "sm-fancode",
-      "status": "UPCOMING",
-      "reason": "upcoming_kickoff_already_passed",
-      "start_time": "2026-12-06T15:00:00+00:00"
     }
   ],
   "ambiguous_suppressed": 0,
   "unverified_suppressed": 0,
   "direct_channel_kept": 0,
   "direct_channel_unusable": 0,
-  "provider_rejected_fixtures_truncated": 5,
+  "provider_rejected_fixtures_truncated": 6,
   "streams_attached": 0,
-  "fixtures_with_stream": 5,
+  "fixtures_with_stream": 4,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 139,
-    "discarded": 41,
+    "total": 137,
+    "discarded": 40,
     "examples": [
       {
         "name": "Dec 14 PTT Boca Raton Men",
@@ -618,14 +618,6 @@
         "sport_type": "",
         "reason": "table tennis / pickleball gazetteer",
         "evidence": "ptt"
-      },
-      {
-        "name": "Ottawa Senators Vs Buffalo Sabres",
-        "source": "sm-sports-data",
-        "competition": "NHL",
-        "sport_type": "",
-        "reason": "league map: hockey",
-        "evidence": "NHL"
       },
       {
         "name": "Snooker",
@@ -677,7 +669,7 @@
       },
       {
         "name": "LA vs BOS",
-        "source": "sportlive-fancode-backup, drmlive-fancode-mirror, vk1817-fan",
+        "source": "sportlive-fancode-backup, vk1817-fancode-mirror, drmlive-fan",
         "competition": "WTGL 2026",
         "sport_type": "",
         "reason": "golf gazetteer",
@@ -725,7 +717,7 @@
       },
       {
         "name": "WWE NXT",
-        "source": "sm-sports-data, sportlive-fancode-backup, drmlive-fancode-mi",
+        "source": "sm-sports-data, sportlive-fancode-backup, vk1817-fancode-mir",
         "competition": "WWE NXT",
         "sport_type": "",
         "reason": "wrestling / mma / boxing gazetteer",
@@ -927,11 +919,11 @@
   },
   "reused_event_ids": 0,
   "authority_status": {
-    "applied": 0,
+    "applied": 1,
     "pending_confirmation": 0,
-    "live": 1,
+    "live": 0,
     "recorded": 10,
-    "conflict": 5,
+    "conflict": 4,
     "unmatched": 25,
     "start_window": 0,
     "start_window_fixtures": [],
@@ -951,18 +943,37 @@
     ],
     "by_status": {
       "UPCOMING": 11,
-      "LIVE": 1
+      "FINISHED": 1
     },
     "by_confidence": {
-      "HIGH": 8,
-      "LOW": 4,
-      "CONFLICT": 5
+      "HIGH": 9,
+      "CONFLICT": 4,
+      "LOW": 3
     },
-    "applied_fixtures": [],
+    "applied_fixtures": [
+      {
+        "name": "Juventus Vs Monza",
+        "fixture_id": "provider:juventus-vs-monza|serie a|2026-12-14",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401874783)",
+          "LiveScore livescore=FT (6, event 1785446)"
+        ],
+        "authority_finished_seen_at": "2026-12-14T22:23:11.413402+00:00",
+        "remove_after": "2026-12-14T22:43:11.413402+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": ""
+      }
+    ],
     "conflicts": [
       {
-        "name": "CD Eldense Vs FC Andorra",
-        "reason": "independent authorities disagree: ESPN espn-header=HT (STATUS_HALFTIME, event 401882289); LiveScore livescore=FT (6, event 1811185)",
+        "name": "Benfica Vs Sporting Braga",
+        "reason": "independent authorities disagree: ESPN espn-header=70' (STATUS_SECOND_HALF, event 401885368); LiveScore livescore=FT (6, event 1816511)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -972,7 +983,7 @@
       },
       {
         "name": "Espanyol Vs Celta Vigo",
-        "reason": "independent authorities disagree: ESPN espn-header=22' (STATUS_FIRST_HALF, event 401882772); LiveScore livescore=FT (6, event 1810770)",
+        "reason": "independent authorities disagree: ESPN espn-header=85' (STATUS_SECOND_HALF, event 401882772); LiveScore livescore=FT (6, event 1810770)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -982,7 +993,7 @@
       },
       {
         "name": "Hull City Vs Tottenham Hotspur",
-        "reason": "independent authorities disagree: ESPN espn-header=24' (STATUS_FIRST_HALF, event 401879205); LiveScore livescore=FT (6, event 1793649)",
+        "reason": "independent authorities disagree: ESPN espn-header=84' (STATUS_SECOND_HALF, event 401879205); LiveScore livescore=FT (6, event 1793649)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -992,9 +1003,9 @@
       },
       {
         "name": "Juventus Vs Monza",
-        "reason": "independent authorities disagree: ESPN espn-header=39' (STATUS_FIRST_HALF, event 401874783); LiveScore livescore=FT (6, event 1785446)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1002,7 +1013,7 @@
       },
       {
         "name": "RCD Espanyol vs RC Celta",
-        "reason": "independent authorities disagree: ESPN espn-header=22' (STATUS_FIRST_HALF, event 401882772); LiveScore livescore=FT (6, event 1810770)",
+        "reason": "independent authorities disagree: ESPN espn-header=85' (STATUS_SECOND_HALF, event 401882772); LiveScore livescore=FT (6, event 1810770)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -1013,30 +1024,67 @@
     ]
   },
   "authority_status_carried": {
-    "applied": 0,
+    "applied": 2,
     "pending_confirmation": 0,
-    "live": 1,
+    "live": 0,
     "recorded": 0,
-    "conflict": 4,
+    "conflict": 3,
     "unmatched": 3,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "LIVE": 1
+      "FINISHED": 2
     },
     "by_confidence": {
-      "CONFLICT": 4,
-      "LOW": 1
+      "HIGH": 2,
+      "CONFLICT": 3
     },
-    "applied_fixtures": [],
+    "applied_fixtures": [
+      {
+        "name": "CD Eldense Vs FC Andorra",
+        "fixture_id": "provider:cd-eldense-vs-fc-andorra|laliga 2|2026-12-14",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401882289)",
+          "LiveScore livescore=FT (6, event 1811185)"
+        ],
+        "authority_finished_seen_at": "2026-12-14T22:23:11.413402+00:00",
+        "remove_after": "2026-12-14T22:43:11.413402+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "LIVE"
+      },
+      {
+        "name": "Juventus Vs Monza",
+        "fixture_id": "provider:juventus-vs-monza|serie a|2026-12-14",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401874783)",
+          "LiveScore livescore=FT (6, event 1785446)"
+        ],
+        "authority_finished_seen_at": "2026-12-14T22:23:11.413402+00:00",
+        "remove_after": "2026-12-14T22:43:11.413402+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "LIVE"
+      }
+    ],
     "conflicts": [
       {
         "name": "CD Eldense Vs FC Andorra",
-        "reason": "independent authorities disagree: ESPN espn-header=HT (STATUS_HALFTIME, event 401882289); LiveScore livescore=FT (6, event 1811185)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1044,9 +1092,9 @@
       },
       {
         "name": "Juventus Vs Monza",
-        "reason": "independent authorities disagree: ESPN espn-header=39' (STATUS_FIRST_HALF, event 401874783); LiveScore livescore=FT (6, event 1785446)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1054,7 +1102,7 @@
       },
       {
         "name": "Hull City Vs Tottenham Hotspur",
-        "reason": "independent authorities disagree: ESPN espn-header=24' (STATUS_FIRST_HALF, event 401879205); LiveScore livescore=FT (6, event 1793649)",
+        "reason": "independent authorities disagree: ESPN espn-header=84' (STATUS_SECOND_HALF, event 401879205); LiveScore livescore=FT (6, event 1793649)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -1064,7 +1112,17 @@
       },
       {
         "name": "Espanyol Vs Celta Vigo",
-        "reason": "independent authorities disagree: ESPN espn-header=22' (STATUS_FIRST_HALF, event 401882772); LiveScore livescore=FT (6, event 1810770)",
+        "reason": "independent authorities disagree: ESPN espn-header=85' (STATUS_SECOND_HALF, event 401882772); LiveScore livescore=FT (6, event 1810770)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      },
+      {
+        "name": "Benfica Vs Sporting Braga",
+        "reason": "independent authorities disagree: ESPN espn-header=70' (STATUS_SECOND_HALF, event 401885368); LiveScore livescore=FT (6, event 1816511)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -1075,14 +1133,14 @@
     ]
   },
   "fixture_status_api": {
-    "asked": 2,
+    "asked": 3,
     "finished": 0,
     "unplayable": 0,
     "cache_hits": 0,
-    "no_verdict": 2
+    "no_verdict": 3
   },
   "live_protection": {
-    "carried_forward": 3,
+    "carried_forward": 4,
     "released_ended": 0,
     "released_ended_ids": [],
     "retired_terminal": [],
@@ -1094,11 +1152,12 @@
     "probe_alive": 3,
     "probe_dead": 0,
     "probe_inconclusive": 0,
-    "end_pending": 0,
+    "end_pending": 1,
     "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
-      "LIVE": 3
+      "LIVE": 3,
+      "END_PENDING": 1
     },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
@@ -1125,7 +1184,7 @@
   },
   "channel_names": {
     "stamped": 0,
-    "unresolved": 58,
+    "unresolved": 57,
     "names": {}
   },
   "streamed_provider": {
@@ -1154,12 +1213,12 @@
     "cache_hits": 17,
     "cached_entries": 2236,
     "provider": {
-      "requests": 10,
-      "hits": 8,
+      "requests": 9,
+      "hits": 7,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 18,
+      "skipped_rate_limited": 19,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -1192,22 +1251,22 @@
   ],
   "sport_filter": {
     "at_merge": {
-      "total": 42,
-      "published": 42,
+      "total": 41,
+      "published": 41,
       "rejected": 0,
       "quarantined": 0,
       "states": {
         "confirmed_cricket": 31,
-        "confirmed_football": 11
+        "confirmed_football": 10
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 16,
+          "total": 15,
           "cricket": 9,
-          "football": 7,
+          "football": 6,
           "quarantined": 0,
           "rejected": 0,
-          "published": 16
+          "published": 15
         },
         "vk1817-fancode-mirror": {
           "total": 19,
@@ -1319,14 +1378,6 @@
           "rejected": 0,
           "published": 20
         },
-        "drmlive-fancode-mirror": {
-          "total": 20,
-          "cricket": 16,
-          "football": 4,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 20
-        },
         "vk1817-fancode-mirror": {
           "total": 18,
           "cricket": 14,
@@ -1334,6 +1385,14 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 18
+        },
+        "drmlive-fancode-mirror": {
+          "total": 20,
+          "cricket": 16,
+          "football": 4,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 20
         },
         "srhady-willow-event": {
           "total": 10,
@@ -1353,14 +1412,14 @@
   "sport_quarantined": [],
   "sport_leaks": [],
   "sport_never_dropped": {
-    "refused": 41,
+    "refused": 40,
     "wrongly_refused": []
   },
   "sport_pipeline": {
-    "raw_events": 224,
+    "raw_events": 225,
     "cricket_kept": 31,
-    "football_kept": 11,
-    "other_discarded": 41,
+    "football_kept": 10,
+    "other_discarded": 40,
     "unresolved": 0,
     "today_final": 8,
     "upcoming_final": 36,
@@ -1392,9 +1451,9 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 0,
+      "provider_or_authority": 2,
       "estimate": 0,
-      "none": 8
+      "none": 6
     }
   },
   "fixture_stream_health": {
@@ -1408,25 +1467,25 @@
     "targeted_attempts": 5,
     "fixtures_with_a_first_link_time": 5,
     "candidate_routes": 60,
-    "verified_routes": 34,
-    "failed_routes": 26,
-    "fixtures_touched_by_a_route_failure": 14,
+    "verified_routes": 33,
+    "failed_routes": 27,
+    "fixtures_touched_by_a_route_failure": 15,
     "fixtures_left_with_nothing": 9,
     "distinct_failure_codes": 6,
-    "unrecognised_candidate_groups": 27,
-    "unrecognised_failed_routes": 37
+    "unrecognised_candidate_groups": 28,
+    "unrecognised_failed_routes": 38
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
     "fixtures": 44,
     "verified": 10,
-    "partial_authority": 1,
+    "partial_authority": 0,
     "unverified": 28,
-    "conflict": 5,
+    "conflict": 6,
     "matched_by_two_independent_authorities": 13,
-    "authority_agreements": 8,
-    "authority_disagreements": 4,
-    "card_status_conflicts": 0,
+    "authority_agreements": 10,
+    "authority_disagreements": 3,
+    "card_status_conflicts": 2,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
     "not_published": 1
@@ -1434,11 +1493,11 @@
   "stream_health": {
     "sources_in_outage": [],
     "published_fixtures": 44,
-    "fixtures_with_stream": 5,
-    "fixtures_playable_via_catalogue": 3,
-    "fixtures_with_fresh_stream": 5,
+    "fixtures_with_stream": 4,
+    "fixtures_playable_via_catalogue": 4,
+    "fixtures_with_fresh_stream": 4,
     "fixtures_with_carried_stream": 0,
-    "today_with_stream": 5,
+    "today_with_stream": 4,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
     "state": "ok",
