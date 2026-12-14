@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-14T19:07:05.497584+00:00",
+  "updated_at": "2026-12-14T19:04:25.977966+00:00",
   "count": 7,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -221,7 +221,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_e7ffc5d29dcf3cb4a59475bebc37d657",
       "protected_source": true,
       "requires_credentials": true,
@@ -230,14 +230,18 @@
         "query_parameters": [],
         "drm": true
       },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 19,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-14T12:44:07.412195+00:00"
+      "carried_forward_misses": 20,
+      "carried_forward_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-14T12:44:07.412195+00:00",
+      "end_pending": true,
+      "end_pending_confirmations": 20,
+      "ended_seen_at": "2026-12-14T19:04:18.793357+00:00",
+      "lifecycle_end_basis": "estimate"
     },
     {
       "id": "ilt20",
@@ -263,7 +267,7 @@
       "routing_reason": "configured_event_pipeline",
       "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 4,
+      "available_link_count": 2,
       "backups": [
         {
           "name": "Backup-1",
@@ -285,65 +289,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_063e66b3fef43289164e1cb7061b855b",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": true,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
           "playback_id": "ctv_da3928381747cf101bc246eb592cdbb0",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-3",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": true,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "HD",
-          "resolution_height": 720,
-          "playback_id": "ctv_a30d376a3ed7f78881e8d790e96a9287",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -391,42 +337,6 @@
           ]
         },
         {
-          "id": "ilt20--fancode2",
-          "name": "FANCODE2",
-          "normalized_name": "fancode2",
-          "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "ilt20--fancode2--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "ilt20--fancode2--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_ce34ed8138f8e5e9c3cdcbd8",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_063e66b3fef43289164e1cb7061b855b",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
           "id": "ilt20--tnt2uk-sports",
           "name": "TNT2UK SPORTS",
           "normalized_name": "tnt2uk-sports",
@@ -461,52 +371,16 @@
               "stream_type": "dash"
             }
           ]
-        },
-        {
-          "id": "ilt20--fancode1",
-          "name": "FANCODE1",
-          "normalized_name": "fancode1",
-          "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "ilt20--fancode1--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "ilt20--fancode1--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_82d8ccd56dcc09710c46ab70",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_a30d376a3ed7f78881e8d790e96a9287",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "dash"
-            }
-          ]
         }
       ],
-      "channel_count": 4,
+      "channel_count": 2,
       "default_channel_id": "ilt20--willow-sports",
       "channel_stats": {
-        "streams_in": 4,
+        "streams_in": 2,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 4,
-        "variants": 4,
+        "channels": 2,
+        "variants": 2,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
@@ -528,7 +402,7 @@
       "resolution_height": 1080,
       "start_time": "2026-12-14T14:30:00+00:00",
       "start_at": "2026-12-14T14:30:00+00:00",
-      "end_time": "2026-12-14T19:44:01+00:00",
+      "end_time": "2026-12-14T20:04:09+00:00",
       "end_time_source": "assumed",
       "competition": "International League T20",
       "fixture_id": "provider:ilt20|international league t20|2026-12-14",
@@ -795,7 +669,15 @@
         "headers": [],
         "query_parameters": [],
         "drm": true
-      }
+      },
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-14T19:04:18.793357+00:00"
     },
     {
       "id": "abu-dhabi-knight-riders-vs-dubai-capitals",
@@ -1036,6 +918,18 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/llghxr1721480701.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/f95loc1721480695.png",
+      "playback_id": "ctv_ecf9bd4080f84041a000e5320ef1d7b1",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -1060,18 +954,14 @@
           "status": "FINISHED"
         }
       ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/llghxr1721480701.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/f95loc1721480695.png",
-      "playback_id": "ctv_ecf9bd4080f84041a000e5320ef1d7b1",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-14T19:04:18.793357+00:00"
     },
     {
       "id": "atalanta-vs-genoa",
@@ -1355,8 +1245,8 @@
       "resolution_height": 720,
       "start_time": "2026-12-14T17:30:00+00:00",
       "start_at": "2026-12-14T17:30:00+00:00",
-      "end_time": "2026-12-14T20:00:00+00:00",
-      "end_time_source": "sport",
+      "end_time": "2026-12-14T20:04:09+00:00",
+      "end_time_source": "assumed",
       "competition": "Italian Serie A",
       "fixture_id": "provider:atalanta-vs-genoa|serie a|2026-12-14",
       "status": "LIVE_NOW",
@@ -1376,7 +1266,7 @@
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=17' (STATUS_FIRST_HALF, event 401875032)"
+        "ESPN espn-header=14' (STATUS_FIRST_HALF, event 401875032)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -1388,7 +1278,7 @@
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/qix5ku1780561327.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/52s8dn1655553600.png",
       "competition_from_source": "Serie A",
-      "playback_id": "ctv_7106d79b94b2bddeba27c6383277166f"
+      "playback_id": "ctv_212aa68f09f86a0a75ec070f3231d4e4"
     },
     {
       "id": "piast-gliwice-vs-zagłębie-lubin",
