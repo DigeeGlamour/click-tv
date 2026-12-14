@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T19:04:30.631953+00:00",
+  "generated_at": "2026-12-14T19:24:35.189859+00:00",
   "today_match_count": 6,
-  "upcoming_count": 40,
+  "upcoming_count": 39,
   "today_missing_logo": [],
   "upcoming_missing_logo": [],
   "timezone": "Asia/Dhaka",
@@ -550,7 +550,7 @@
   "direct_channel_kept": 0,
   "direct_channel_unusable": 0,
   "streams_attached": 0,
-  "fixtures_with_stream": 3,
+  "fixtures_with_stream": 4,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
@@ -648,7 +648,7 @@
       },
       {
         "name": "LA vs BOS",
-        "source": "sportlive-fancode-backup, drmlive-fancode-mirror, vk1817-fan",
+        "source": "sportlive-fancode-backup, vk1817-fancode-mirror, drmlive-fan",
         "competition": "WTGL 2026",
         "sport_type": "",
         "reason": "golf gazetteer",
@@ -696,7 +696,7 @@
       },
       {
         "name": "WWE NXT",
-        "source": "sm-sports-data, sportlive-fancode-backup, drmlive-fancode-mi",
+        "source": "sm-sports-data, sportlive-fancode-backup, vk1817-fancode-mir",
         "competition": "WWE NXT",
         "sport_type": "",
         "reason": "wrestling / mma / boxing gazetteer",
@@ -900,12 +900,24 @@
   "authority_status": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 1,
-    "recorded": 15,
-    "conflict": 0,
+    "live": 0,
+    "recorded": 14,
+    "conflict": 1,
     "unmatched": 27,
-    "start_window": 0,
-    "start_window_fixtures": [],
+    "start_window": 1,
+    "start_window_fixtures": [
+      {
+        "id": "cd-eldense-vs-fc-andorra",
+        "name": "CD Eldense Vs FC Andorra",
+        "claimed": "LIVE_NOW",
+        "now_says": "STARTING_SOON",
+        "conflict": "a source called this LIVE_NOW while ESPN/LiveScore and our own schedule both put kickoff 5 minute(s) away",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      }
+    ],
     "kickoff_corrected": 1,
     "kickoff_corrections": [
       {
@@ -921,35 +933,58 @@
       }
     ],
     "by_status": {
-      "LIVE": 1,
       "UPCOMING": 16
     },
     "by_confidence": {
-      "LOW": 4,
-      "HIGH": 13
+      "CONFLICT": 1,
+      "HIGH": 13,
+      "LOW": 3
     },
     "applied_fixtures": [],
-    "conflicts": []
+    "conflicts": [
+      {
+        "name": "Atalanta Vs Genoa",
+        "reason": "independent authorities disagree: ESPN espn-header=HT (STATUS_HALFTIME, event 401875032); LiveScore livescore=FT (6, event 1785445)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      }
+    ]
   },
   "authority_status_carried": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 1,
-    "recorded": 0,
-    "conflict": 0,
+    "live": 0,
+    "recorded": 1,
+    "conflict": 1,
     "unmatched": 5,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "LIVE": 1
+      "UPCOMING": 1
     },
     "by_confidence": {
-      "LOW": 1
+      "CONFLICT": 1,
+      "HIGH": 1
     },
     "applied_fixtures": [],
-    "conflicts": []
+    "conflicts": [
+      {
+        "name": "Atalanta Vs Genoa",
+        "reason": "independent authorities disagree: ESPN espn-header=HT (STATUS_HALFTIME, event 401875032); LiveScore livescore=FT (6, event 1785445)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      }
+    ]
   },
   "fixture_status_api": {
     "asked": 2,
@@ -959,23 +994,23 @@
     "no_verdict": 2
   },
   "live_protection": {
-    "carried_forward": 3,
+    "carried_forward": 2,
     "released_ended": 0,
     "released_ended_ids": [],
     "retired_terminal": [],
-    "released_listing_expired": 0,
+    "released_listing_expired": 1,
     "released_dead_link": 0,
-    "released_stale": 0,
+    "released_stale": 1,
     "released_unscheduled_expired": 0,
     "released_exhausted": 0,
     "probe_alive": 3,
     "probe_dead": 0,
     "probe_inconclusive": 0,
-    "end_pending": 1,
-    "released_confirmed": 0,
+    "end_pending": 0,
+    "released_confirmed": 1,
     "protected_playing": 0,
     "lifecycle_states": {
-      "END_PENDING": 1,
+      "ENDED": 1,
       "LIVE": 2
     },
     "reconciled_into_canonical": 0,
@@ -989,7 +1024,7 @@
     "refused_names": [],
     "absence_only": 0,
     "absence_only_names": [],
-    "absence_only_refused": 0,
+    "absence_only_refused": 1,
     "never_archived_statuses": [],
     "decided_this_scan": 0
   },
@@ -1095,14 +1130,6 @@
           "rejected": 0,
           "published": 21
         },
-        "drmlive-fancode-mirror": {
-          "total": 21,
-          "cricket": 16,
-          "football": 5,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 21
-        },
         "vk1817-fancode-mirror": {
           "total": 19,
           "cricket": 14,
@@ -1110,6 +1137,14 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 19
+        },
+        "drmlive-fancode-mirror": {
+          "total": 21,
+          "cricket": 16,
+          "football": 5,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 21
         },
         "srhady-willow-event": {
           "total": 10,
@@ -1130,14 +1165,14 @@
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_football": 2,
-        "confirmed_cricket": 4
+        "confirmed_football": 3,
+        "confirmed_cricket": 3
       },
       "by_source": {
         "sm-sports-data": {
           "total": 4,
-          "cricket": 2,
-          "football": 2,
+          "cricket": 1,
+          "football": 3,
           "quarantined": 0,
           "rejected": 0,
           "published": 4
@@ -1164,32 +1199,24 @@
       "leaks": []
     },
     "upcoming": {
-      "total": 40,
-      "published": 40,
+      "total": 39,
+      "published": 39,
       "rejected": 0,
       "quarantined": 0,
       "states": {
         "confirmed_cricket": 31,
-        "confirmed_football": 9
+        "confirmed_football": 8
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 15,
+          "total": 14,
           "cricket": 9,
-          "football": 6,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 15
-        },
-        "sportlive-fancode-backup": {
-          "total": 21,
-          "cricket": 16,
           "football": 5,
           "quarantined": 0,
           "rejected": 0,
-          "published": 21
+          "published": 14
         },
-        "drmlive-fancode-mirror": {
+        "sportlive-fancode-backup": {
           "total": 21,
           "cricket": 16,
           "football": 5,
@@ -1204,6 +1231,14 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 19
+        },
+        "drmlive-fancode-mirror": {
+          "total": 21,
+          "cricket": 16,
+          "football": 5,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 21
         },
         "srhady-willow-event": {
           "total": 10,
@@ -1233,10 +1268,10 @@
     "other_discarded": 42,
     "unresolved": 0,
     "today_final": 6,
-    "upcoming_final": 40,
+    "upcoming_final": 39,
     "published_states": {
       "confirmed_football": 11,
-      "confirmed_cricket": 35
+      "confirmed_cricket": 34
     },
     "other_sport_leak": 0,
     "ball_sport_wrongly_refused": 0
@@ -1249,11 +1284,11 @@
     "future": 0,
     "newest_kickoff": "2026-08-27T23:00:00+00:00",
     "oldest_kickoff": "2026-07-21T13:45:00+00:00",
-    "days_since_newest": 108.8,
+    "days_since_newest": 108.9,
     "schedulable_now": 0
   },
   "undeliverable_routes_dropped": 0,
-  "early_links_held": 10,
+  "early_links_held": 9,
   "end_decisions": {
     "authority_finished": 0,
     "estimate_expired": 0,
@@ -1263,20 +1298,20 @@
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
       "provider_or_authority": 0,
-      "estimate": 1,
-      "none": 5
+      "estimate": 0,
+      "none": 6
     }
   },
   "fixture_stream_health": {
-    "fixtures": 61,
-    "published_fixtures": 46,
+    "fixtures": 60,
+    "published_fixtures": 45,
     "fixtures_with_verified_stream": 13,
-    "fixtures_with_zero_verified": 48,
-    "published_without_stream": 40,
-    "fallback_available": 5,
-    "targeted_fixtures": 3,
-    "targeted_attempts": 3,
-    "fixtures_with_a_first_link_time": 3,
+    "fixtures_with_zero_verified": 47,
+    "published_without_stream": 39,
+    "fallback_available": 4,
+    "targeted_fixtures": 4,
+    "targeted_attempts": 4,
+    "fixtures_with_a_first_link_time": 4,
     "candidate_routes": 56,
     "verified_routes": 27,
     "failed_routes": 29,
@@ -1288,27 +1323,27 @@
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
-    "fixtures": 46,
+    "fixtures": 45,
     "verified": 14,
-    "partial_authority": 2,
-    "unverified": 29,
-    "conflict": 1,
+    "partial_authority": 1,
+    "unverified": 28,
+    "conflict": 2,
     "matched_by_two_independent_authorities": 13,
     "authority_agreements": 12,
-    "authority_disagreements": 0,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 1
+    "not_published": 2
   },
   "stream_health": {
     "sources_in_outage": [],
-    "published_fixtures": 46,
-    "fixtures_with_stream": 3,
-    "fixtures_playable_via_catalogue": 3,
-    "fixtures_with_fresh_stream": 3,
+    "published_fixtures": 45,
+    "fixtures_with_stream": 4,
+    "fixtures_playable_via_catalogue": 2,
+    "fixtures_with_fresh_stream": 4,
     "fixtures_with_carried_stream": 0,
-    "today_with_stream": 3,
+    "today_with_stream": 4,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
     "state": "ok",
