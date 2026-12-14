@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T20:44:45.883443+00:00",
-  "today_match_count": 10,
+  "generated_at": "2026-12-14T21:04:43.198655+00:00",
+  "today_match_count": 8,
   "upcoming_count": 36,
   "today_missing_logo": [],
   "upcoming_missing_logo": [],
@@ -587,7 +587,7 @@
   "direct_channel_unusable": 0,
   "provider_rejected_fixtures_truncated": 5,
   "streams_attached": 0,
-  "fixtures_with_stream": 6,
+  "fixtures_with_stream": 5,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
@@ -929,8 +929,8 @@
   "authority_status": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 0,
-    "recorded": 16,
+    "live": 5,
+    "recorded": 11,
     "conflict": 0,
     "unmatched": 25,
     "start_window": 0,
@@ -950,7 +950,8 @@
       }
     ],
     "by_status": {
-      "UPCOMING": 17
+      "UPCOMING": 12,
+      "LIVE": 5
     },
     "by_confidence": {
       "HIGH": 8,
@@ -960,25 +961,44 @@
     "conflicts": []
   },
   "authority_status_carried": {
-    "applied": 1,
+    "applied": 2,
     "pending_confirmation": 0,
-    "live": 0,
-    "recorded": 5,
-    "conflict": 1,
+    "live": 4,
+    "recorded": 1,
+    "conflict": 0,
     "unmatched": 3,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "FINISHED": 1,
-      "UPCOMING": 5
+      "FINISHED": 2,
+      "LIVE": 4,
+      "UPCOMING": 1
     },
     "by_confidence": {
-      "CONFLICT": 1,
+      "HIGH": 1,
       "LOW": 6
     },
     "applied_fixtures": [
+      {
+        "name": "Atalanta Vs Genoa",
+        "fixture_id": "provider:atalanta-vs-genoa|serie a|2026-12-14",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401875032)",
+          "LiveScore livescore=FT (6, event 1785445)"
+        ],
+        "authority_finished_seen_at": "2026-12-14T20:24:20.774315+00:00",
+        "remove_after": "2026-12-14T20:44:20.774315+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "END_PENDING"
+      },
       {
         "name": "Piast Gliwice Vs Zagłębie Lubin",
         "fixture_id": "provider:piast-gliwice-vs-zagłębie-lubin|ekstraklasa|2026-12-14",
@@ -993,15 +1013,15 @@
         "authority_finished_seen_at": "2026-12-14T20:44:22.270058+00:00",
         "remove_after": "2026-12-14T21:04:22.270058+00:00",
         "was_playable": true,
-        "lifecycle_state_before": "LIVE"
+        "lifecycle_state_before": "END_PENDING"
       }
     ],
     "conflicts": [
       {
         "name": "Atalanta Vs Genoa",
-        "reason": "independent authorities disagree: ESPN espn-header=56' (STATUS_SECOND_HALF, event 401875032); LiveScore livescore=FT (6, event 1785445)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -1019,17 +1039,33 @@
     ]
   },
   "fixture_status_api": {
-    "asked": 3,
+    "asked": 2,
     "finished": 2,
     "unplayable": 0,
-    "cache_hits": 1,
+    "cache_hits": 2,
     "no_verdict": 2
   },
   "live_protection": {
-    "carried_forward": 5,
-    "released_ended": 0,
-    "released_ended_ids": [],
-    "retired_terminal": [],
+    "carried_forward": 3,
+    "released_ended": 2,
+    "released_ended_ids": [
+      "atalanta-vs-genoa",
+      "piast-gliwice-vs-zagłębie-lubin"
+    ],
+    "retired_terminal": [
+      {
+        "id": "atalanta-vs-genoa",
+        "name": "Atalanta Vs Genoa",
+        "provenance": "authority_finished",
+        "reason": "authoritative finished status"
+      },
+      {
+        "id": "piast-gliwice-vs-zagłębie-lubin",
+        "name": "Piast Gliwice Vs Zagłębie Lubin",
+        "provenance": "authority_finished",
+        "reason": "authoritative finished status"
+      }
+    ],
     "released_listing_expired": 0,
     "released_dead_link": 0,
     "released_stale": 0,
@@ -1038,27 +1074,27 @@
     "probe_alive": 3,
     "probe_dead": 0,
     "probe_inconclusive": 0,
-    "end_pending": 2,
+    "end_pending": 0,
     "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
       "LIVE": 3,
-      "END_PENDING": 2
+      "ENDED": 2
     },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
     "reconciled_playing_kept_separate": 0
   },
   "event_archive": {
-    "added": 0,
-    "total": 2505,
+    "added": 2,
+    "total": 2507,
     "refused": 0,
     "refused_names": [],
     "absence_only": 0,
     "absence_only_names": [],
     "absence_only_refused": 0,
     "never_archived_statuses": [],
-    "decided_this_scan": 0
+    "decided_this_scan": 2
   },
   "source_outage": {
     "sources_in_outage": [],
@@ -1099,12 +1135,12 @@
     "cache_hits": 17,
     "cached_entries": 2236,
     "provider": {
-      "requests": 19,
-      "hits": 17,
+      "requests": 13,
+      "hits": 11,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 9,
+      "skipped_rate_limited": 15,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -1192,22 +1228,22 @@
       "leaks": []
     },
     "today_match": {
-      "total": 10,
-      "published": 10,
+      "total": 8,
+      "published": 8,
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_football": 7,
+        "confirmed_football": 5,
         "confirmed_cricket": 3
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 8,
+          "total": 6,
           "cricket": 1,
-          "football": 7,
+          "football": 5,
           "quarantined": 0,
           "rejected": 0,
-          "published": 8
+          "published": 6
         },
         "vk1817-fancode-mirror": {
           "total": 1,
@@ -1307,10 +1343,10 @@
     "football_kept": 11,
     "other_discarded": 41,
     "unresolved": 0,
-    "today_final": 10,
+    "today_final": 8,
     "upcoming_final": 36,
     "published_states": {
-      "confirmed_football": 12,
+      "confirmed_football": 10,
       "confirmed_cricket": 34
     },
     "other_sport_leak": 0,
@@ -1337,53 +1373,53 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 2,
+      "provider_or_authority": 0,
       "estimate": 0,
       "none": 8
     }
   },
   "fixture_stream_health": {
-    "fixtures": 57,
-    "published_fixtures": 46,
-    "fixtures_with_verified_stream": 13,
-    "fixtures_with_zero_verified": 44,
+    "fixtures": 55,
+    "published_fixtures": 44,
+    "fixtures_with_verified_stream": 12,
+    "fixtures_with_zero_verified": 43,
     "published_without_stream": 36,
-    "fallback_available": 8,
-    "targeted_fixtures": 6,
-    "targeted_attempts": 6,
-    "fixtures_with_a_first_link_time": 6,
-    "candidate_routes": 62,
-    "verified_routes": 34,
-    "failed_routes": 28,
-    "fixtures_touched_by_a_route_failure": 15,
+    "fallback_available": 7,
+    "targeted_fixtures": 5,
+    "targeted_attempts": 5,
+    "fixtures_with_a_first_link_time": 5,
+    "candidate_routes": 60,
+    "verified_routes": 33,
+    "failed_routes": 27,
+    "fixtures_touched_by_a_route_failure": 14,
     "fixtures_left_with_nothing": 9,
     "distinct_failure_codes": 7,
-    "unrecognised_candidate_groups": 25,
-    "unrecognised_failed_routes": 36
+    "unrecognised_candidate_groups": 27,
+    "unrecognised_failed_routes": 37
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
-    "fixtures": 46,
+    "fixtures": 44,
     "verified": 10,
-    "partial_authority": 0,
+    "partial_authority": 4,
     "unverified": 28,
-    "conflict": 8,
-    "matched_by_two_independent_authorities": 14,
+    "conflict": 2,
+    "matched_by_two_independent_authorities": 13,
     "authority_agreements": 8,
-    "authority_disagreements": 1,
-    "card_status_conflicts": 6,
+    "authority_disagreements": 0,
+    "card_status_conflicts": 1,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 1
+    "not_published": 3
   },
   "stream_health": {
     "sources_in_outage": [],
-    "published_fixtures": 46,
-    "fixtures_with_stream": 6,
-    "fixtures_playable_via_catalogue": 4,
+    "published_fixtures": 44,
+    "fixtures_with_stream": 5,
+    "fixtures_playable_via_catalogue": 3,
     "fixtures_with_fresh_stream": 5,
-    "fixtures_with_carried_stream": 1,
-    "today_with_stream": 6,
+    "fixtures_with_carried_stream": 0,
+    "today_with_stream": 5,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
     "state": "ok",
