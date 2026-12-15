@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:44:49.534793+00:00",
+  "generated_at": "2026-12-15T06:05:25.409576+00:00",
   "today_match_count": 7,
   "upcoming_count": 29,
   "today_missing_logo": [],
@@ -917,7 +917,7 @@
       },
       {
         "name": "WWE NXT",
-        "source": "sm-sports-data, sportlive-fancode-backup, drmlive-fancode-mi",
+        "source": "sm-sports-data, drmlive-fancode-mirror, sportlive-fancode-ba",
         "competition": "WWE NXT",
         "sport_type": "",
         "reason": "wrestling / mma / boxing gazetteer",
@@ -977,9 +977,9 @@
   "authority_status": {
     "applied": 0,
     "pending_confirmation": 1,
-    "live": 2,
+    "live": 0,
     "recorded": 9,
-    "conflict": 1,
+    "conflict": 3,
     "unmatched": 23,
     "start_window": 0,
     "start_window_fixtures": [],
@@ -999,19 +999,38 @@
     ],
     "by_status": {
       "UPCOMING": 10,
-      "FINISHED": 1,
-      "LIVE": 2
+      "FINISHED": 1
     },
     "by_confidence": {
-      "HIGH": 11,
+      "HIGH": 9,
       "LOW": 2,
-      "CONFLICT": 1
+      "CONFLICT": 3
     },
     "applied_fixtures": [],
     "conflicts": [
       {
+        "name": "New Zealand Women Vs Bangladesh Women",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1539523); LiveScore livescore=Play in progress (33, event 1784550)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      },
+      {
         "name": "Sri Lanka Women vs Australia Women",
-        "reason": "independent authorities disagree: ESPN espn-header=Match delayed by a wet outfield (Match delayed by a wet outfield, event 1563431); LiveScore livescore=NS (219, event 1928216)",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1563431); LiveScore livescore=Play in progress (33, event 1928216)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      },
+      {
+        "name": "Uganda vs Italy",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1561118); LiveScore livescore=Play in progress (33, event 1916295)",
         "status": "",
         "confidence": "CONFLICT",
         "upstream_families": [
@@ -1022,43 +1041,53 @@
     ]
   },
   "authority_status_carried": {
-    "applied": 1,
+    "applied": 0,
     "pending_confirmation": 0,
-    "live": 2,
+    "live": 0,
     "recorded": 0,
-    "conflict": 0,
+    "conflict": 3,
     "unmatched": 3,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
-    "by_status": {
-      "FINISHED": 1,
-      "LIVE": 2
-    },
+    "by_status": {},
     "by_confidence": {
-      "LOW": 1,
-      "HIGH": 2
+      "CONFLICT": 3
     },
-    "applied_fixtures": [
+    "applied_fixtures": [],
+    "conflicts": [
       {
-        "name": "ACT Meteors vs New South Wales Breakers",
-        "fixture_id": "provider:act-meteors-vs-new-south-wales-breakers|women national cricket league 2026 27|2026-12-14",
-        "status": "FINISHED",
-        "confidence": "LOW",
+        "name": "New Zealand Women Vs Bangladesh Women",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1539523); LiveScore livescore=Play in progress (33, event 1784550)",
+        "status": "",
+        "confidence": "CONFLICT",
         "upstream_families": [
+          "ESPN",
           "LiveScore"
-        ],
-        "evidence": [
-          "LiveScore livescore=FT (6, event 1834704)"
-        ],
-        "authority_finished_seen_at": "2026-12-15T05:24:26.423700+00:00",
-        "remove_after": "2026-12-15T05:44:26.423700+00:00",
-        "was_playable": false,
-        "lifecycle_state_before": "END_PENDING"
+        ]
+      },
+      {
+        "name": "Uganda vs Italy",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1561118); LiveScore livescore=Play in progress (33, event 1916295)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      },
+      {
+        "name": "Sri Lanka Women vs Australia Women",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1563431); LiveScore livescore=Play in progress (33, event 1928216)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
       }
-    ],
-    "conflicts": []
+    ]
   },
   "fixture_status_api": {
     "asked": 4,
@@ -1069,18 +1098,9 @@
   },
   "live_protection": {
     "carried_forward": 0,
-    "released_ended": 1,
-    "released_ended_ids": [
-      "act-meteors-vs-new-south-wales-breakers"
-    ],
-    "retired_terminal": [
-      {
-        "id": "act-meteors-vs-new-south-wales-breakers",
-        "name": "ACT Meteors vs New South Wales Breakers",
-        "provenance": "feed_strong_end",
-        "reason": "authoritative finished status"
-      }
-    ],
+    "released_ended": 0,
+    "released_ended_ids": [],
+    "retired_terminal": [],
     "released_listing_expired": 0,
     "released_dead_link": 0,
     "released_stale": 0,
@@ -1092,15 +1112,13 @@
     "end_pending": 0,
     "released_confirmed": 0,
     "protected_playing": 0,
-    "lifecycle_states": {
-      "ENDED": 1
-    },
+    "lifecycle_states": {},
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
     "reconciled_playing_kept_separate": 0
   },
   "event_archive": {
-    "added": 1,
+    "added": 0,
     "total": 2515,
     "refused": 0,
     "refused_names": [],
@@ -1108,7 +1126,7 @@
     "absence_only_names": [],
     "absence_only_refused": 0,
     "never_archived_statuses": [],
-    "decided_this_scan": 1
+    "decided_this_scan": 0
   },
   "source_outage": {
     "sources_in_outage": [],
@@ -1171,14 +1189,14 @@
   "competition_labels_clarified": [],
   "sport_filter": {
     "at_merge": {
-      "total": 38,
+      "total": 39,
       "published": 37,
       "rejected": 0,
-      "quarantined": 1,
+      "quarantined": 2,
       "states": {
         "confirmed_cricket": 32,
         "confirmed_football": 5,
-        "unknown": 1
+        "unknown": 2
       },
       "by_source": {
         "sm-sports-data": {
@@ -1190,10 +1208,10 @@
           "published": 11
         },
         "srhady-primevideo-sports": {
-          "total": 2,
+          "total": 3,
           "cricket": 1,
           "football": 0,
-          "quarantined": 1,
+          "quarantined": 2,
           "rejected": 0,
           "published": 1
         },
@@ -1205,7 +1223,7 @@
           "rejected": 0,
           "published": 11
         },
-        "sportlive-fancode-backup": {
+        "drmlive-fancode-mirror": {
           "total": 16,
           "cricket": 12,
           "football": 4,
@@ -1213,7 +1231,7 @@
           "rejected": 0,
           "published": 16
         },
-        "drmlive-fancode-mirror": {
+        "sportlive-fancode-backup": {
           "total": 16,
           "cricket": 12,
           "football": 4,
@@ -1238,6 +1256,13 @@
           "competition": "",
           "sport_type": "other",
           "reason": "fixture lookup: no provider answered"
+        },
+        {
+          "name": "WPT Cash Game No Limit Holdem Part 3",
+          "source": "srhady-primevideo-sports",
+          "competition": "",
+          "sport_type": "other",
+          "reason": "no sport evidence in the record"
         }
       ],
       "leaks": []
@@ -1306,7 +1331,7 @@
           "rejected": 0,
           "published": 8
         },
-        "sportlive-fancode-backup": {
+        "drmlive-fancode-mirror": {
           "total": 16,
           "cricket": 12,
           "football": 4,
@@ -1314,7 +1339,7 @@
           "rejected": 0,
           "published": 16
         },
-        "drmlive-fancode-mirror": {
+        "sportlive-fancode-backup": {
           "total": 16,
           "cricket": 12,
           "football": 4,
@@ -1356,7 +1381,7 @@
     "cricket_kept": 32,
     "football_kept": 5,
     "other_discarded": 46,
-    "unresolved": 1,
+    "unresolved": 2,
     "today_final": 7,
     "upcoming_final": 29,
     "published_states": {
@@ -1395,8 +1420,8 @@
   "fixture_stream_health": {
     "fixtures": 53,
     "published_fixtures": 36,
-    "fixtures_with_verified_stream": 9,
-    "fixtures_with_zero_verified": 44,
+    "fixtures_with_verified_stream": 10,
+    "fixtures_with_zero_verified": 43,
     "published_without_stream": 33,
     "fallback_available": 1,
     "targeted_fixtures": 6,
@@ -1405,26 +1430,26 @@
     "candidate_routes": 60,
     "verified_routes": 30,
     "failed_routes": 30,
-    "fixtures_touched_by_a_route_failure": 16,
-    "fixtures_left_with_nothing": 11,
+    "fixtures_touched_by_a_route_failure": 15,
+    "fixtures_left_with_nothing": 10,
     "distinct_failure_codes": 6,
     "unrecognised_candidate_groups": 52,
-    "unrecognised_failed_routes": 95
+    "unrecognised_failed_routes": 98
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
     "fixtures": 36,
-    "verified": 12,
+    "verified": 10,
     "partial_authority": 0,
     "unverified": 23,
-    "conflict": 1,
+    "conflict": 3,
     "matched_by_two_independent_authorities": 12,
-    "authority_agreements": 11,
-    "authority_disagreements": 1,
+    "authority_agreements": 9,
+    "authority_disagreements": 3,
     "card_status_conflicts": 0,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 2
+    "not_published": 1
   },
   "stream_health": {
     "sources_in_outage": [],
