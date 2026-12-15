@@ -1,7 +1,7 @@
 {
   "category": "Bangla",
-  "updated_at": "2026-12-15T09:13:28.500359+00:00",
-  "count": 86,
+  "updated_at": "2026-12-15T14:19:49.766407+00:00",
+  "count": 87,
   "channels": [
     {
       "id": "ahsan-tv",
@@ -1066,8 +1066,8 @@
       "stream_type": "hls",
       "requires_headers": false,
       "inherit_manifest_query": false,
-      "verification_mode": "same_run_cloud_proxy",
-      "verification_status": "verified_proxy",
+      "verification_mode": "global",
+      "verification_status": "verified_global",
       "verification_badge": "Verified",
       "verified": true,
       "publish_allowed": true,
@@ -1091,8 +1091,6 @@
       ],
       "resolution": "FHD",
       "resolution_height": 1080,
-      "transient_rescue_count": 1,
-      "vantage_note": "HTTP 500 from this run's egress on a route the published catalogue was already carrying. Held for one more scan instead of being deleted; a second consecutive transient answer, or any permanent one, fails it.",
       "playback_id": "ctv_2b7ff2715e2e95fa112409dfcf6bc56f"
     },
     {
@@ -1423,6 +1421,47 @@
       "playback_id": "ctv_177bb6aa9969624761e37580d5496c4d"
     },
     {
+      "id": "desh-bangla-tv",
+      "name": "Desh Bangla TV",
+      "primary_stream_key": "3602bab306a9eccf784cc63bcd1edcc2af9a07f3296539e5cdc7264016918dff",
+      "sport_type": "",
+      "sport_type_derived": false,
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/desh-bangla-tv.png",
+      "category": "Bangla",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/tracks-v1a1/mono.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "hls",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "tv",
+      "original_source_pipeline": "tv",
+      "content_kind": "live_tv",
+      "routing_reason": "configured_tv_pipeline",
+      "source_id": "sm-iptv-combined",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "source_provenance": [
+        {
+          "source_id": "sm-iptv-combined",
+          "source_name": "SM IPTV Combined Live TV",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+        }
+      ],
+      "source_ids": [
+        "sm-iptv-combined"
+      ],
+      "resolution": "HD",
+      "resolution_height": 720,
+      "playback_id": "ctv_1a3bf9e76081d77c52f57f9a692be089"
+    },
+    {
       "id": "desh-tv-13",
       "name": "Desh TV 13",
       "primary_stream_key": "5b4b9bf861c9df9b97874552852fe96274af50acc6eb7b460a28a6a2c722e496",
@@ -1436,8 +1475,8 @@
       "stream_type": "hls",
       "requires_headers": false,
       "inherit_manifest_query": false,
-      "verification_mode": "same_run_cloud_proxy",
-      "verification_status": "verified_proxy",
+      "verification_mode": "global",
+      "verification_status": "verified_global",
       "verification_badge": "Verified",
       "verified": true,
       "publish_allowed": true,
@@ -1461,8 +1500,6 @@
       ],
       "resolution": "FHD",
       "resolution_height": 1080,
-      "transient_rescue_count": 1,
-      "vantage_note": "HTTP 500 from this run's egress on a route the published catalogue was already carrying. Held for one more scan instead of being deleted; a second consecutive transient answer, or any permanent one, fails it.",
       "playback_id": "ctv_daf465a705d810c479e894df7336c3a8"
     },
     {
@@ -1943,12 +1980,12 @@
     {
       "id": "ekushey-tv",
       "name": "Ekushey TV",
-      "primary_stream_key": "fe0ba74c425481af3ee192e8ec4c7e617cc524723fea1a8dc048035589c66741",
+      "primary_stream_key": "968125605a6db0b66617b960468c736b7b41801004e6fffeb7a14f5838e1e315",
       "sport_type": "",
       "sport_type_derived": false,
       "logo": "https://s4.gifyu.com/images/image534fa27d7683f33d.png",
       "category": "Bangla",
-      "url": "https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8",
+      "url": "https://ekusheyserver.com/etvlivesn.m3u8",
       "header_profile": "android_tv",
       "proxy_mode": "direct_first",
       "stream_type": "hls",
@@ -1992,14 +2029,20 @@
           "source_id": "manual-playlist-1",
           "source_name": "manual.m3u",
           "source_url": "manual/manual.m3u"
+        },
+        {
+          "source_id": "sm-iptv-combined",
+          "source_name": "SM IPTV Combined Live TV",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
         }
       ],
       "source_ids": [
-        "manual-playlist-1"
+        "manual-playlist-1",
+        "sm-iptv-combined"
       ],
       "quality_unknown": true,
       "quality_policy_note": "Manifest/media verification succeeded; resolution metadata was unavailable",
-      "playback_id": "ctv_f3c1b091a932a91a1dbe931345d11f0b"
+      "playback_id": "ctv_2c23437c173e861df2f7214aa3ac9655"
     },
     {
       "id": "ekushey-tv-232",
@@ -3501,12 +3544,12 @@
     {
       "id": "rajdhani-tv",
       "name": "Rajdhani TV",
-      "primary_stream_key": "218ebbd44a7c79ed2804fe2cff6823ffbb1a7d47702a1b11f06eaa4a2e8ddbe1",
+      "primary_stream_key": "ced9c64e2cb70ed942f92ce0f9bb62a0c5b2b950984d926bf1270ecdc0f1ec64",
       "sport_type": "",
       "sport_type_derived": false,
       "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rajdhani-tv.png",
       "category": "Bangla",
-      "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
+      "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8",
       "header_profile": "android_tv",
       "proxy_mode": "direct_first",
       "stream_type": "hls",
@@ -3546,7 +3589,7 @@
         },
         {
           "name": "Backup-2",
-          "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8",
+          "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
           "header_profile": "android_tv",
           "proxy_mode": "direct_first",
           "stream_type": "hls",
@@ -3561,7 +3604,7 @@
           "host": "stream.shariarsuvo.com",
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_43e798514f384369e046208f8be35d42"
+          "playback_id": "ctv_9c163d4c7fcbe4760d5f60a1a71361db"
         }
       ],
       "source_provenance": [
@@ -3582,7 +3625,7 @@
       ],
       "resolution": "FHD",
       "resolution_height": 1080,
-      "playback_id": "ctv_9c163d4c7fcbe4760d5f60a1a71361db"
+      "playback_id": "ctv_43e798514f384369e046208f8be35d42"
     },
     {
       "id": "rongeen-tv",
@@ -3643,14 +3686,14 @@
           "source_url": "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/refs/heads/main/playlist.m3u"
         },
         {
-          "source_id": "sm-aynaott-auto-update",
-          "source_name": "AynaOTT Auto Update",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u"
-        },
-        {
           "source_id": "sm-iptv-combined",
           "source_name": "SM IPTV Combined Live TV",
           "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+        },
+        {
+          "source_id": "sm-aynaott-auto-update",
+          "source_name": "AynaOTT Auto Update",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u"
         },
         {
           "source_id": "sm-aynaott-json",
@@ -3661,8 +3704,8 @@
       "source_ids": [
         "manual-playlist-1",
         "abusaeeidx-mrgify-bdix",
-        "sm-aynaott-auto-update",
         "sm-iptv-combined",
+        "sm-aynaott-auto-update",
         "sm-aynaott-json"
       ],
       "resolution": "HD",
@@ -4190,14 +4233,14 @@
           "source_url": "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/refs/heads/main/playlist.m3u"
         },
         {
-          "source_id": "sm-aynaott-auto-update",
-          "source_name": "AynaOTT Auto Update",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u"
-        },
-        {
           "source_id": "sm-iptv-combined",
           "source_name": "SM IPTV Combined Live TV",
           "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+        },
+        {
+          "source_id": "sm-aynaott-auto-update",
+          "source_name": "AynaOTT Auto Update",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u"
         },
         {
           "source_id": "sm-aynaott-json",
@@ -4207,8 +4250,8 @@
       ],
       "source_ids": [
         "abusaeeidx-mrgify-bdix",
-        "sm-aynaott-auto-update",
         "sm-iptv-combined",
+        "sm-aynaott-auto-update",
         "sm-aynaott-json"
       ],
       "resolution": "FHD",
@@ -4298,14 +4341,14 @@
       "playback_id": "ctv_fcf243b8a97e1c78772bab25ec4c5ffb"
     },
     {
-      "id": "desh-bangla-tv",
-      "name": "Desh Bangla TV",
-      "primary_stream_key": "3602bab306a9eccf784cc63bcd1edcc2af9a07f3296539e5cdc7264016918dff",
+      "id": "ntv-europe-383",
+      "name": "NTV Europe 383",
+      "primary_stream_key": "758a3ecb82ec81477f6206ff725fcc03d7641fd30dbf2f790c687affe85ee0f5",
       "sport_type": "",
       "sport_type_derived": false,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/desh-bangla-tv.png",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ntv-europe.png",
       "category": "Bangla",
-      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/tracks-v1a1/mono.m3u8",
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/live-orgin/ntvuk00332211.stream/chunks.m3u8",
       "header_profile": "android_tv",
       "proxy_mode": "direct_first",
       "stream_type": "hls",
@@ -4334,9 +4377,9 @@
       "source_ids": [
         "sm-iptv-combined"
       ],
-      "resolution": "HD",
-      "resolution_height": 720,
-      "playback_id": "ctv_1a3bf9e76081d77c52f57f9a692be089"
+      "quality_unknown": true,
+      "quality_policy_note": "Manifest/media verification succeeded; resolution metadata was unavailable",
+      "playback_id": "ctv_6b1c87da73e3924bcc8b08a8ee922731"
     }
   ]
 }
