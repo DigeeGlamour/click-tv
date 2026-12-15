@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:44:06.463183+00:00",
+  "generated_at": "2026-12-15T18:04:22.401593+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,14 +12,14 @@
       "requests_ok": 6,
       "fixtures": 255,
       "unknown_statuses": [
+        "10|HT",
         "132|Stumps - day 1",
-        "2|13'",
-        "2|14'",
-        "2|15'",
-        "2|42'",
-        "2|44'",
-        "2|45'",
-        "3|86'"
+        "2|3'",
+        "2|34'",
+        "2|35'",
+        "2|4'",
+        "3|46'",
+        "8|93'"
       ],
       "attempts": [
         {
@@ -116,13 +116,14 @@
     "fixtures": 36,
     "verdicts": {
       "PARTIAL_AUTHORITY": 1,
-      "VERIFIED": 11,
-      "UNVERIFIED": 24
+      "CONFLICT": 1,
+      "UNVERIFIED": 24,
+      "VERIFIED": 10
     },
-    "verified": 11,
+    "verified": 10,
     "partial_authority": 1,
     "unverified": 24,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
         "matched": 14,
@@ -134,10 +135,11 @@
       }
     },
     "matched_by_two_independent_authorities": 12,
-    "authority_agreements": 11,
-    "authority_disagreements": 0,
+    "authority_agreements": 10,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
     "conflict_reason_counts": {
+      "authorities disagree": 1,
       "kickoff": 4
     },
     "identity_near_misses": 0,
@@ -147,14 +149,14 @@
     },
     "unknown_authority_statuses": {
       "livescore": [
+        "10|HT",
         "132|Stumps - day 1",
-        "2|13'",
-        "2|14'",
-        "2|15'",
-        "2|42'",
-        "2|44'",
-        "2|45'",
-        "3|86'"
+        "2|3'",
+        "2|34'",
+        "2|35'",
+        "2|4'",
+        "3|46'",
+        "8|93'"
       ],
       "espn-header": []
     }
@@ -196,8 +198,8 @@
           "competition_id": "21231",
           "kickoff": "2026-12-15T17:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "7'",
-          "status_code": "STATUS_FIRST_HALF",
+          "status_raw": "HT",
+          "status_code": "STATUS_HALFTIME",
           "status": "LIVE",
           "sport": "football",
           "round": "",
@@ -205,8 +207,8 @@
           "gender": "",
           "espn_state": "in",
           "espn_status": "in",
-          "espn_status_detail": "7'",
-          "espn_status_description": "First Half",
+          "espn_status_detail": "HT",
+          "espn_status_description": "Halftime",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:21231~e:401900854~c:401900854"
@@ -226,11 +228,11 @@
           "competition_id": "403",
           "kickoff": "2026-12-15T17:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "42'",
-          "status_code": "2",
+          "status_raw": "HT",
+          "status_code": "10",
           "status": "UNKNOWN",
           "sport": "football",
-          "round": "16",
+          "round": "Regular Season",
           "format": "",
           "gender": ""
         }
@@ -315,9 +317,9 @@
           "competition_id": "26852",
           "kickoff": "2026-12-15T18:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "Play in progress",
+          "status_code": "33",
+          "status": "LIVE",
           "sport": "cricket",
           "round": "1st ODI",
           "format": "Womens ODI",
@@ -331,10 +333,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
