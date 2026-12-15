@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:56:02.735897+00:00",
+  "generated_at": "2026-12-15T08:04:15.070238+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -109,30 +109,31 @@
     "upcoming": 29,
     "fixtures": 38,
     "verdicts": {
+      "CONFLICT": 2,
       "UNVERIFIED": 24,
-      "CONFLICT": 3,
-      "VERIFIED": 11
+      "VERIFIED": 12
     },
-    "verified": 11,
+    "verified": 12,
     "partial_authority": 0,
     "unverified": 24,
-    "conflict": 3,
+    "conflict": 2,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 24,
-        "matched": 14
+        "matched": 14,
+        "unmatched": 24
       },
       "livescore": {
-        "unmatched": 25,
-        "matched": 13
+        "matched": 13,
+        "unmatched": 25
       }
     },
     "matched_by_two_independent_authorities": 13,
-    "authority_agreements": 10,
-    "authority_disagreements": 3,
-    "card_status_conflicts": 0,
+    "authority_agreements": 13,
+    "authority_disagreements": 0,
+    "card_status_conflicts": 2,
     "conflict_reason_counts": {
-      "authorities disagree": 3
+      "card says LIVE, authority says UPCOMING": 1,
+      "card says LIVE, authority says FINISHED": 1
     },
     "identity_near_misses": 0,
     "independent_authority_count_distribution": {
@@ -151,11 +152,11 @@
   "identity_near_misses": [],
   "fixtures": [
     {
-      "fixture_id": "provider:india-u19-vs-thailand-u19-women|acc women u19 asia cup 2026 9th|2026-12-15",
-      "card_id": "india-women-u19-vs-thailand-women-u19",
-      "name": "India Women U19 vs Thailand Women U19",
-      "competition": "ACC Women's U19 Asia Cup 2026 - 9th Match",
-      "kickoff": "2026-12-15T07:56:02+00:00",
+      "fixture_id": "provider:brisbane-heat-vs-sydney-sixers|big bash league 2026 27 2nd|2026-12-15",
+      "card_id": "brisbane-heat-vs-sydney-sixers",
+      "name": "Brisbane Heat vs Sydney Sixers",
+      "competition": "Big Bash League 2026-27 - 2nd Match",
+      "kickoff": "2026-12-15T08:04:15+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -171,6 +172,95 @@
         "Willow"
       ],
       "independent_witness_count": 2,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1545499",
+          "upstream_family": "ESPN",
+          "name": "Brisbane Heat vs Sydney Sixers",
+          "home": "Brisbane Heat",
+          "away": "Sydney Sixers",
+          "home_team_id": "509668",
+          "away_team_id": "509673",
+          "competition": "Big Bash League",
+          "competition_id": "8044",
+          "kickoff": "2026-12-15T08:15:00+00:00",
+          "kickoff_delta_minutes": 10.8,
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "2nd Match (D/N)",
+          "format": "T20",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
+          "espn_completed": null,
+          "espn_end_date_raw": "2026-12-16T23:59:00Z",
+          "authority_uid": "s:200~e:1545499~c:1545499"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1832822",
+          "upstream_family": "LiveScore",
+          "name": "Brisbane Heat vs Sydney Sixers",
+          "home": "Brisbane Heat",
+          "away": "Sydney Sixers",
+          "home_team_id": "86317",
+          "away_team_id": "86315",
+          "competition": "Big Bash League",
+          "competition_id": "25844",
+          "kickoff": "2026-12-15T08:15:00+00:00",
+          "kickoff_delta_minutes": 10.8,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "Match 2",
+          "format": "Domestic Twenty20",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:india-u19-vs-thailand-u19-women|acc women u19 asia cup 2026 9th|2026-12-15",
+      "card_id": "india-women-u19-vs-thailand-women-u19",
+      "name": "India Women U19 vs Thailand Women U19",
+      "competition": "ACC Women's U19 Asia Cup 2026 - 9th Match",
+      "kickoff": "2026-12-15T08:04:15+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "provider_identity": "",
+      "source_ids": [
+        "srhady-primevideo-sports"
+      ],
+      "upstream_families": [
+        "PrimeVideo"
+      ],
+      "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
           "result": "unmatched"
@@ -196,7 +286,7 @@
       "competition": "ICC Cricket World Cup Qualifiers Playoff, 2026",
       "kickoff": "2026-12-15T03:15:00+00:00",
       "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "STARTING",
+      "lifecycle_state": "LIVE",
       "card_status_normalized": "AWAITING_LINK",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
@@ -224,17 +314,17 @@
           "competition_id": "21320",
           "kickoff": "2026-12-15T03:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
+          "status_raw": "Innings break",
+          "status_code": "Innings break",
+          "status": "LIVE",
           "sport": "cricket",
           "round": "19th Match",
           "format": "ODI",
           "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "Live",
+          "espn_status_description": "Innings break",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-16T23:59:00Z",
           "authority_uid": "s:200~e:1561118~c:1561118"
@@ -270,12 +360,10 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [
-        "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
-      ],
-      "authority_agreement": "DISAGREE",
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
       "card_status_conflict": false,
-      "verdict": "CONFLICT",
+      "verdict": "VERIFIED",
       "tab": "today_match"
     },
     {
@@ -292,45 +380,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:bihar-yoddhas-vs-bengaluru-thunders|super t10 league 2026|2026-12-15",
-      "card_id": "bihar-yoddhas-vs-bengaluru-thunders",
-      "name": "Bihar Yoddhas vs Bengaluru Thunders",
-      "competition": "Super T10 League 2026",
-      "kickoff": "2026-12-15T05:30:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "AWAITING_LINK",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
-      "provider_identity": "",
-      "source_ids": [
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -361,7 +412,7 @@
       "competition": "Australia Women tour of Sri Lanka, 2026",
       "kickoff": "2026-12-15T04:30:00+00:00",
       "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "STARTING",
+      "lifecycle_state": "LIVE",
       "card_status_normalized": "AWAITING_LINK",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
@@ -389,17 +440,17 @@
           "competition_id": "24887",
           "kickoff": "2026-12-15T04:30:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
+          "status_raw": "Live",
+          "status_code": "Live",
+          "status": "LIVE",
           "sport": "cricket",
           "round": "1st ODI",
           "format": "ODI",
           "gender": "women",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "Live",
+          "espn_status_description": "Live",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-16T23:59:00Z",
           "authority_uid": "s:200~e:1563431~c:1563431"
@@ -426,97 +477,6 @@
           "round": "1st ODI",
           "format": "Womens ODI",
           "gender": "women"
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
-      ],
-      "authority_agreement": "DISAGREE",
-      "card_status_conflict": false,
-      "verdict": "CONFLICT",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:brisbane-heat-vs-sydney-sixers|big bash league 2026 27|2026-12-15",
-      "card_id": "brisbane-heat-vs-sydney-sixers",
-      "name": "Brisbane Heat vs Sydney Sixers",
-      "competition": "Big Bash League, 2026/27",
-      "kickoff": "2026-12-15T08:15:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "AWAITING_LINK",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1545499",
-          "upstream_family": "ESPN",
-          "name": "Brisbane Heat vs Sydney Sixers",
-          "home": "Brisbane Heat",
-          "away": "Sydney Sixers",
-          "home_team_id": "509668",
-          "away_team_id": "509673",
-          "competition": "Big Bash League",
-          "competition_id": "8044",
-          "kickoff": "2026-12-15T08:15:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "2nd Match (D/N)",
-          "format": "T20",
-          "gender": "",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
-          "espn_completed": null,
-          "espn_end_date_raw": "2026-12-16T23:59:00Z",
-          "authority_uid": "s:200~e:1545499~c:1545499"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1832822",
-          "upstream_family": "LiveScore",
-          "name": "Brisbane Heat vs Sydney Sixers",
-          "home": "Brisbane Heat",
-          "away": "Sydney Sixers",
-          "home_team_id": "86317",
-          "away_team_id": "86315",
-          "competition": "Big Bash League",
-          "competition_id": "25844",
-          "kickoff": "2026-12-15T08:15:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "Match 2",
-          "format": "Domestic Twenty20",
-          "gender": ""
         }
       },
       "authority_upstreams": [
@@ -578,7 +538,7 @@
       "competition": "International Women",
       "kickoff": "2026-12-15T03:00:00+00:00",
       "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "card_status_normalized": "LIVE",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
@@ -606,17 +566,17 @@
           "competition_id": "24465",
           "kickoff": "2026-12-15T03:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
+          "status_raw": "Result",
+          "status_code": "Result",
+          "status": "FINISHED",
           "sport": "cricket",
           "round": "3rd T20I (D/N)",
           "format": "T20",
           "gender": "women",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "Final",
+          "espn_status_description": "Result",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-16T23:59:00Z",
           "authority_uid": "s:200~e:1539523~c:1539523"
@@ -653,10 +613,10 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
-        "authorities disagree: espn-header=UPCOMING, livescore=FINISHED"
+        "card says LIVE, authority says FINISHED"
       ],
-      "authority_agreement": "DISAGREE",
-      "card_status_conflict": false,
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
       "verdict": "CONFLICT",
       "tab": "today_match"
     },
@@ -666,6 +626,43 @@
       "name": "Bhutan vs Maldives",
       "competition": "Gelephu Men's T20I Tri-Series 2026",
       "kickoff": "2026-12-15T03:30:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "AWAITING_LINK",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
+      "provider_identity": "",
+      "source_ids": [
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:bihar-yoddhas-vs-bengaluru-thunders|super t10 league 2026|2026-12-15",
+      "card_id": "bihar-yoddhas-vs-bengaluru-thunders",
+      "name": "Bihar Yoddhas vs Bengaluru Thunders",
+      "competition": "Super T10 League 2026",
+      "kickoff": "2026-12-15T05:30:00+00:00",
       "schedule_status": "LINK_UPDATING",
       "lifecycle_state": "END_PENDING",
       "card_status_normalized": "AWAITING_LINK",
@@ -799,8 +796,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -925,8 +922,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1001,8 +998,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1040,8 +1037,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1079,8 +1076,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1244,8 +1241,8 @@
       "source_ids": [
         "srhady-willow-event",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1335,8 +1332,8 @@
       "source_ids": [
         "srhady-willow-event",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1375,8 +1372,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1452,8 +1449,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1776,8 +1773,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1940,8 +1937,8 @@
       "source_ids": [
         "srhady-willow-event",
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2105,8 +2102,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2194,8 +2191,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2288,6 +2285,96 @@
       "card_status_conflict": false,
       "verdict": "VERIFIED",
       "tab": "upcoming"
+    }
+  ],
+  "retired_or_unpublished": [
+    {
+      "fixture_id": "provider:brisbane-heat-vs-sydney-sixers|big bash league 2026 27|2026-12-15",
+      "card_id": "brisbane-heat-vs-sydney-sixers",
+      "name": "Brisbane Heat vs Sydney Sixers",
+      "competition": "Big Bash League, 2026/27",
+      "kickoff": "2026-12-15T08:15:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "STARTING",
+      "card_status_normalized": "AWAITING_LINK",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1545499",
+          "upstream_family": "ESPN",
+          "name": "Brisbane Heat vs Sydney Sixers",
+          "home": "Brisbane Heat",
+          "away": "Sydney Sixers",
+          "home_team_id": "509668",
+          "away_team_id": "509673",
+          "competition": "Big Bash League",
+          "competition_id": "8044",
+          "kickoff": "2026-12-15T08:15:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "2nd Match (D/N)",
+          "format": "T20",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
+          "espn_completed": null,
+          "espn_end_date_raw": "2026-12-16T23:59:00Z",
+          "authority_uid": "s:200~e:1545499~c:1545499"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1832822",
+          "upstream_family": "LiveScore",
+          "name": "Brisbane Heat vs Sydney Sixers",
+          "home": "Brisbane Heat",
+          "away": "Sydney Sixers",
+          "home_team_id": "86317",
+          "away_team_id": "86315",
+          "competition": "Big Bash League",
+          "competition_id": "25844",
+          "kickoff": "2026-12-15T08:15:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "Match 2",
+          "format": "Domestic Twenty20",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED"
     }
   ]
 }
