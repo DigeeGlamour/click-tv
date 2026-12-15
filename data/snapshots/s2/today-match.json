@@ -1,7 +1,7 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-15T22:45:08.538463+00:00",
-  "count": 12,
+  "updated_at": "2026-12-15T23:34:25.476372+00:00",
+  "count": 10,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
   "items": [
@@ -72,7 +72,7 @@
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Innings break (Innings break, event 1564611)",
+        "ESPN espn-header=Live (Live, event 1564611)",
         "LiveScore livescore=Play in progress (33, event 1921343)"
       ],
       "authority_independent_count": 2,
@@ -85,7 +85,13 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "LIVE"
+      "lifecycle_state": "END_PENDING",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 2,
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-15T23:04:32.588523+00:00"
     },
     {
       "id": "wi-w-vs-pak-w",
@@ -178,9 +184,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-15T22:44:34+00:00",
-      "start_at": "2026-12-15T22:44:34+00:00",
-      "end_time": "2026-12-16T02:44:34+00:00",
+      "start_time": "2026-12-15T23:33:58+00:00",
+      "start_at": "2026-12-15T23:33:58+00:00",
+      "end_time": "2026-12-16T03:33:58+00:00",
       "end_time_source": "sport",
       "competition": "Twenty20 International Women",
       "fixture_id": "provider:wi-w-vs-pak-w|twenty20 international women|2026-12-15",
@@ -364,11 +370,11 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 11,
       "carried_forward_reason": "no authority and no usable link verdict - holding, not retiring",
       "carried_forward_first_missed_at": "2026-12-15T20:04:50.643121+00:00",
       "end_pending": true,
-      "end_pending_confirmations": 9,
+      "end_pending_confirmations": 11,
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -559,7 +565,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 8,
+      "carried_forward_misses": 10,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-15T20:24:47.956887+00:00",
       "authority_near_misses": [
@@ -694,13 +700,15 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=114' (STATUS_OVERTIME, event 401938072)"
+        "ESPN espn-header=Pens (STATUS_SHOOTOUT, event 401938072)",
+        "LiveScore livescore=AP (13, event 1925239)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -724,9 +732,10 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 7,
+      "carried_forward_misses": 9,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-15T20:44:27.122157+00:00"
+      "carried_forward_first_missed_at": "2026-12-15T20:44:27.122157+00:00",
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Pens (STATUS_SHOOTOUT, event 401938072); LiveScore livescore=AP (13, event 1925239)"
     },
     {
       "id": "doncaster-rovers-fc-vs-oxford-united-fc",
@@ -977,7 +986,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 3,
+      "carried_forward_misses": 5,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-15T22:04:23.073149+00:00",
       "authority_near_misses": [
@@ -1004,150 +1013,6 @@
           "status": "FINISHED"
         }
       ]
-    },
-    {
-      "id": "real-zaragoza-vs-barcelona",
-      "name": "Real Zaragoza vs Barcelona",
-      "primary_stream_key": "3907141d868f68641c18886f9e5ac4989a286120406ca7c8380e1cce08307cf3",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/2815/image",
-      "category": "today_match",
-      "url": "https://chatgpt.hereisman.net/playlist/62675/load-playlist-multi",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "media",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "real-zaragoza-vs-barcelona--laliga",
-          "name": "LaLiga",
-          "normalized_name": "laliga",
-          "logo": "https://img.sofascore.com/api/v1/team/2815/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "real-zaragoza-vs-barcelona--laliga--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "real-zaragoza-vs-barcelona--laliga--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_a38863c0c8997a82e0cb3b38",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_efe496c5d32bdd3d7ea122e6a61098c2",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "media"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "real-zaragoza-vs-barcelona--laliga",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "resolution": "HD",
-      "resolution_height": 720,
-      "start_time": "2026-12-15T22:04:16+00:00",
-      "start_at": "2026-12-15T22:04:16+00:00",
-      "end_time": "2026-12-16T00:34:16+00:00",
-      "end_time_source": "sport",
-      "competition": "Copa del Rey",
-      "fixture_id": "provider:real-zaragoza-vs-barcelona|copa del rey|2026-12-15",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "event_type": "today_match",
-      "lifecycle_state": "END_PENDING",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/sxpwxs1473503702.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png",
-      "playback_id": "ctv_9d6bc76887cb63133d98a34b67c2a3c4",
-      "lifecycle_reason": "finished, holding for the post-match grace",
-      "lifecycle_protections": [
-        "authority_live"
-      ],
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "finished, holding for the post-match grace",
-      "carried_forward_first_missed_at": "2026-12-15T22:24:18.593818+00:00",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401938080",
-          "upstream_family": "ESPN",
-          "name": "Real Zaragoza vs Barcelona",
-          "competition": "Spanish Copa del Rey",
-          "kickoff": "2026-12-15T20:00:00+00:00",
-          "kickoff_delta_minutes": -124.3,
-          "status": "FINISHED"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1925232",
-          "upstream_family": "LiveScore",
-          "name": "Real Zaragoza vs Barcelona",
-          "competition": "Copa del Rey: Round of 32",
-          "kickoff": "2026-12-15T20:00:00+00:00",
-          "kickoff_delta_minutes": -124.3,
-          "status": "FINISHED"
-        }
-      ],
-      "end_pending": true,
-      "end_pending_confirmations": 0,
-      "ended_seen_at": "2026-12-15T22:44:47.432781+00:00"
     },
     {
       "id": "man-city-vs-bradford",
@@ -1256,15 +1121,15 @@
       "event_type": "today_match",
       "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_645225e7721a45df4d82ebc691821215",
-      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "carried_forward_misses": 4,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-15T22:24:18.593818+00:00",
       "end_pending": true,
-      "end_pending_confirmations": 2
+      "end_pending_confirmations": 4
     },
     {
       "id": "antequera-vs-villarreal",
@@ -1479,6 +1344,14 @@
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/f7brqy1721094011.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vrypqy1473503073.png",
       "playback_id": "ctv_4b032bf0beed50caad5178010cf484a6",
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-15T22:44:47.432781+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -1489,7 +1362,7 @@
           "competition": "Spanish Copa del Rey",
           "kickoff": "2026-12-15T20:00:00+00:00",
           "kickoff_delta_minutes": -144.2,
-          "status": "LIVE"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -1502,15 +1375,7 @@
           "kickoff_delta_minutes": -144.2,
           "status": "FINISHED"
         }
-      ],
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
-      "lifecycle_protections": [
-        "primary_playable",
-        "backup_playable"
-      ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-15T22:44:47.432781+00:00"
+      ]
     },
     {
       "id": "bologna-vs-palermo",
@@ -2011,6 +1876,14 @@
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/2qi1u31655592366.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/zi1tb01579708939.png",
       "playback_id": "ctv_d854d63b845468b6f1229dfd53e584b3",
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-15T22:44:47.432781+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -2034,15 +1907,7 @@
           "kickoff_delta_minutes": -144.2,
           "status": "FINISHED"
         }
-      ],
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
-      "lifecycle_protections": [
-        "primary_playable",
-        "backup_playable"
-      ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-15T22:44:47.432781+00:00"
+      ]
     },
     {
       "id": "manchester-city-vs-bradford-city",
@@ -2229,6 +2094,14 @@
         "query_parameters": [],
         "drm": true
       },
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-15T22:44:47.432781+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -2252,140 +2125,7 @@
           "kickoff_delta_minutes": -144.2,
           "status": "FINISHED"
         }
-      ],
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
-      "lifecycle_protections": [
-        "primary_playable",
-        "backup_playable"
-      ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-15T22:44:47.432781+00:00"
-    },
-    {
-      "id": "doncaster-vs-oxford-utd",
-      "name": "Doncaster vs Oxford Utd",
-      "primary_stream_key": "2947c90e5dbfecb5e8d3aec8c9f1c091563fa90f1fb4876558a8e60735d47d82",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/84/image",
-      "category": "today_match",
-      "header_profile": "android_tv",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "doncaster-vs-oxford-utd--cbs-golazo",
-          "name": "CBS GOLAZO",
-          "normalized_name": "cbs-golazo",
-          "logo": "https://img.sofascore.com/api/v1/team/84/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "doncaster-vs-oxford-utd--cbs-golazo--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "doncaster-vs-oxford-utd--cbs-golazo--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_2e91a6f84121719872f26e6a",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_fb40253a042b77a7351441b7a953145c",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "doncaster-vs-oxford-utd--cbs-golazo",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-15T22:24:12+00:00",
-      "start_at": "2026-12-15T22:24:12+00:00",
-      "end_time": "2026-12-16T00:54:12+00:00",
-      "end_time_source": "sport",
-      "competition": "League One",
-      "fixture_id": "provider:doncaster-vs-oxford-utd|league one|2026-12-15",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "event_type": "today_match",
-      "lifecycle_state": "END_PENDING",
-      "playback_id": "ctv_fb40253a042b77a7351441b7a953145c",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      },
-      "lifecycle_reason": "finished, holding for the post-match grace",
-      "end_pending": true,
-      "end_pending_confirmations": 0,
-      "ended_seen_at": "2026-12-15T22:44:47.432781+00:00",
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "finished, holding for the post-match grace",
-      "carried_forward_first_missed_at": "2026-12-15T22:44:47.432781+00:00"
+      ]
     }
   ]
 }
