@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-15T03:44:36.475406+00:00",
+  "updated_at": "2026-12-15T04:04:25.209415+00:00",
   "count": 5,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -82,7 +82,14 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "LIVE"
+      "lifecycle_state": "LIVE",
+      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_first_missed_at": "2026-12-15T04:04:23.051474+00:00"
     },
     {
       "id": "new-zealand-women-vs-bangladesh-women",
@@ -192,18 +199,17 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
-      "authority_end_status": "UPCOMING",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (Scheduled, event 1539523)"
+        "ESPN espn-header=Scheduled (Scheduled, event 1539523)",
+        "LiveScore livescore=Play in progress (33, event 1784550)"
       ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "1539523"
-      },
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1539523); LiveScore livescore=Play in progress (33, event 1784550)",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "playback_id": "ctv_5c135b530a776e39fa0bab66dd7e2c0f",
@@ -300,7 +306,6 @@
       "sport_type_derived": true,
       "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251665_53193_BHU_MDV_fc-web.png",
       "category": "today_match",
-      "url": "",
       "header_profile": "android_tv",
       "proxy_mode": "direct_first",
       "stream_type": "media",
@@ -315,13 +320,12 @@
       "original_source_pipeline": "upcoming",
       "content_kind": "event",
       "routing_reason": "schedule_status_routing",
-      "source_id": "sportlive-fancode-backup",
+      "source_id": "vk1817-fancode-mirror",
       "metadata_only": true,
       "available_link_count": 0,
-      "backups": [],
       "channel_stats": {
         "streams_in": 1,
-        "unresolved_channel_streams": 0,
+        "unresolved_channel_streams": 1,
         "exact_duplicates_removed": 0,
         "channels": 0,
         "variants": 0,
@@ -330,24 +334,12 @@
       },
       "source_provenance": [
         {
-          "source_id": "sportlive-fancode-backup",
-          "source_name": "SportLive18 FanCode Backup",
-          "source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json"
-        },
-        {
-          "source_id": "drmlive-fancode-mirror",
-          "source_name": "FanCode Live Events (drmlive)",
-          "source_url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.json"
-        },
-        {
           "source_id": "vk1817-fancode-mirror",
           "source_name": "FanCode Auto Update (Vk1817)",
           "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
         }
       ],
       "source_ids": [
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
         "vk1817-fancode-mirror"
       ],
       "start_time": "2026-12-15T03:30:00+00:00",
@@ -360,13 +352,14 @@
       "original_status": "UPCOMING",
       "schedule_status": "LINK_UPDATING",
       "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
       "source_start_time": "2026-12-15T03:30:00+00:00",
       "time_verification": "provider_feed",
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
       "allow_without_stream": true,
+      "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
       "lifecycle_state": "STARTING"
@@ -374,7 +367,7 @@
     {
       "id": "cf-américa-w-vs-pumas-w",
       "name": "CF América W Vs Pumas W",
-      "primary_stream_key": "af60f94526b25225b29aaac87dd03c49c46b7f94a4081cfd4aa21e484c526913",
+      "primary_stream_key": "911718ecdfe9cedf3b4d0085e304760f68d9f8a2e0e5a3c085f334e1859920dd",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://img.sofascore.com/api/v1/team/1939/image",
@@ -417,7 +410,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_dc1591b229a21c0c9b17e5ed3378c8a1",
+          "playback_id": "ctv_a25161210dce50a9cbb6ea5639fc9d9c",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -428,42 +421,6 @@
         }
       ],
       "channels": [
-        {
-          "id": "cf-am-rica-w-vs-pumas-w--canal5",
-          "name": "CANAL5",
-          "normalized_name": "canal5",
-          "logo": "https://img.sofascore.com/api/v1/team/1939/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "cf-am-rica-w-vs-pumas-w--canal5--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "cf-am-rica-w-vs-pumas-w--canal5--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_81bd720e703859de3fd05603",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_a25161210dce50a9cbb6ea5639fc9d9c",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
         {
           "id": "cf-am-rica-w-vs-pumas-w--tudn-mexico",
           "name": "TUDN MEXICO",
@@ -499,10 +456,46 @@
               "stream_type": "dash"
             }
           ]
+        },
+        {
+          "id": "cf-am-rica-w-vs-pumas-w--canal5",
+          "name": "CANAL5",
+          "normalized_name": "canal5",
+          "logo": "https://img.sofascore.com/api/v1/team/1939/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "cf-am-rica-w-vs-pumas-w--canal5--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "cf-am-rica-w-vs-pumas-w--canal5--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_81bd720e703859de3fd05603",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_a25161210dce50a9cbb6ea5639fc9d9c",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
         }
       ],
       "channel_count": 2,
-      "default_channel_id": "cf-am-rica-w-vs-pumas-w--canal5",
+      "default_channel_id": "cf-am-rica-w-vs-pumas-w--tudn-mexico",
       "channel_stats": {
         "streams_in": 2,
         "unresolved_channel_streams": 0,
@@ -530,7 +523,7 @@
       "resolution_height": 1080,
       "start_time": "2026-12-15T01:00:00+00:00",
       "start_at": "2026-12-15T01:00:00+00:00",
-      "end_time": "2026-12-15T04:44:29+00:00",
+      "end_time": "2026-12-15T05:04:19+00:00",
       "end_time_source": "assumed",
       "competition": "Liga MX, Apertura Women's",
       "fixture_id": "provider:cf-américa-w-vs-pumas-w|liga mx apertura women|2026-12-15",
@@ -545,7 +538,9 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_finished_confirmations": 3,
+      "authority_finished_seen_at": "2026-12-15T03:44:29.779387+00:00",
+      "authority_finished_confirmations": 4,
+      "ended_seen_at": "2026-12-15T03:44:29.779387+00:00",
       "authority_end_status": "FINISHED",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
@@ -558,7 +553,6 @@
       "authority_event_ids": {
         "livescore": "1918798"
       },
-      "authority_finished_seen_at": "2026-12-15T03:44:29.779387+00:00",
       "authority_status": "FINISHED",
       "authority_remove_after": "2026-12-15T04:04:29.779387+00:00",
       "authority_end_conflict": "authority says FINISHED while the card still carries a route",
@@ -566,9 +560,8 @@
       "lifecycle_reason": "finished, holding for the post-match grace",
       "end_pending": true,
       "end_pending_confirmations": 0,
-      "ended_seen_at": "2026-12-15T03:44:29.779387+00:00",
       "event_type": "today_match",
-      "playback_id": "ctv_a25161210dce50a9cbb6ea5639fc9d9c",
+      "playback_id": "ctv_dc1591b229a21c0c9b17e5ed3378c8a1",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
