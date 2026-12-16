@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:45:10.105186+00:00",
+  "generated_at": "2026-12-16T21:04:48.415264+00:00",
   "today_match_count": 29,
   "upcoming_count": 27,
   "today_missing_logo": [],
@@ -42,24 +42,6 @@
     }
   },
   "provider_rejected_fixtures": [
-    {
-      "name": "Al Fateh vs Al Kholood",
-      "competition": "Saudi Pro League",
-      "sport": "football",
-      "source_id": "sm-sports-data",
-      "status": "ENDED",
-      "reason": "provider_dead_status",
-      "start_time": ""
-    },
-    {
-      "name": "Al Shabab vs Neom",
-      "competition": "Saudi Pro League",
-      "sport": "football",
-      "source_id": "sm-sports-data",
-      "status": "ENDED",
-      "reason": "provider_dead_status",
-      "start_time": ""
-    },
     {
       "name": "IPL Auction 2027",
       "competition": "IPL Auction 2027",
@@ -115,7 +97,25 @@
       "start_time": ""
     },
     {
+      "name": "Al Fateh vs Al Kholood",
+      "competition": "Saudi Pro League",
+      "sport": "football",
+      "source_id": "sm-sports-data",
+      "status": "ENDED",
+      "reason": "provider_dead_status",
+      "start_time": ""
+    },
+    {
       "name": "Al Fayha vs Al Nassr",
+      "competition": "Saudi Pro League",
+      "sport": "football",
+      "source_id": "sm-sports-data",
+      "status": "ENDED",
+      "reason": "provider_dead_status",
+      "start_time": ""
+    },
+    {
+      "name": "Al Shabab vs Neom",
       "competition": "Saudi Pro League",
       "sport": "football",
       "source_id": "sm-sports-data",
@@ -589,7 +589,7 @@
   "direct_channel_unusable": 0,
   "provider_rejected_fixtures_truncated": 108,
   "streams_attached": 0,
-  "fixtures_with_stream": 19,
+  "fixtures_with_stream": 20,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
@@ -755,49 +755,71 @@
   "authority_status": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 0,
-    "recorded": 19,
+    "live": 1,
+    "recorded": 8,
     "conflict": 0,
-    "unmatched": 25,
+    "unmatched": 36,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "UPCOMING": 19
+      "LIVE": 1,
+      "UPCOMING": 8
     },
     "by_confidence": {
-      "LOW": 12,
-      "HIGH": 7
+      "LOW": 3,
+      "HIGH": 6
     },
     "applied_fixtures": [],
     "conflicts": []
   },
   "authority_status_carried": {
-    "applied": 0,
+    "applied": 1,
     "pending_confirmation": 0,
-    "live": 0,
-    "recorded": 9,
-    "conflict": 1,
-    "unmatched": 13,
+    "live": 12,
+    "recorded": 1,
+    "conflict": 0,
+    "unmatched": 15,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "UPCOMING": 9
+      "FINISHED": 1,
+      "LIVE": 12,
+      "UPCOMING": 1
     },
     "by_confidence": {
-      "CONFLICT": 1,
-      "LOW": 9
+      "HIGH": 1,
+      "LOW": 13
     },
-    "applied_fixtures": [],
+    "applied_fixtures": [
+      {
+        "name": "Girona vs Alavé",
+        "fixture_id": "provider:girona-vs-alavé|copa del rey|2026-12-16",
+        "status": "FINISHED",
+        "confidence": "HIGH",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ],
+        "evidence": [
+          "ESPN espn-header=FT (STATUS_FULL_TIME, event 401938085)",
+          "LiveScore livescore=FT (6, event 1925235)"
+        ],
+        "authority_finished_seen_at": "2026-12-16T20:24:20.921883+00:00",
+        "remove_after": "2026-12-16T20:44:20.921883+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "END_PENDING"
+      }
+    ],
     "conflicts": [
       {
         "name": "Girona vs Alavé",
-        "reason": "independent authorities disagree: ESPN espn-header=HT (STATUS_HALFTIME, event 401938085); LiveScore livescore=FT (6, event 1925235)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
@@ -806,32 +828,31 @@
     ]
   },
   "fixture_status_api": {
-    "asked": 9,
+    "asked": 6,
     "finished": 2,
     "unplayable": 0,
-    "cache_hits": 1,
-    "no_verdict": 8
+    "cache_hits": 2,
+    "no_verdict": 6
   },
   "live_protection": {
-    "carried_forward": 13,
+    "carried_forward": 12,
     "released_ended": 0,
     "released_ended_ids": [],
     "retired_terminal": [],
-    "released_listing_expired": 2,
+    "released_listing_expired": 0,
     "released_dead_link": 0,
-    "released_stale": 2,
+    "released_stale": 0,
     "released_unscheduled_expired": 0,
     "released_exhausted": 0,
-    "probe_alive": 11,
+    "probe_alive": 9,
     "probe_dead": 1,
-    "probe_inconclusive": 2,
+    "probe_inconclusive": 1,
     "end_pending": 3,
-    "released_confirmed": 2,
+    "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
       "END_PENDING": 3,
-      "LIVE": 10,
-      "ENDED": 2
+      "LIVE": 9
     },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
@@ -844,7 +865,7 @@
     "refused_names": [],
     "absence_only": 0,
     "absence_only_names": [],
-    "absence_only_refused": 2,
+    "absence_only_refused": 0,
     "never_archived_statuses": [],
     "decided_this_scan": 0
   },
@@ -880,19 +901,19 @@
     "unmatched": 0
   },
   "sports_poster_enrichment": {
-    "attempted": 48,
+    "attempted": 49,
     "poster_filled": 0,
-    "badge_filled": 34,
+    "badge_filled": 42,
     "badge_used_as_logo": 0,
-    "cache_hits": 18,
-    "cached_entries": 2255,
+    "cache_hits": 20,
+    "cached_entries": 2258,
     "provider": {
-      "requests": 4,
-      "hits": 2,
+      "requests": 6,
+      "hits": 4,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 30,
+      "skipped_rate_limited": 27,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -911,7 +932,7 @@
     {
       "kept": "Mirandés Vs Deportivo de A Coruña",
       "folded": "Mirandés vs Deportivo",
-      "kickoff": "2026-12-16T20:44:27+00:00",
+      "kickoff": "2026-12-16T21:04:22+00:00",
       "home_away_corrected": ""
     }
   ],
@@ -919,23 +940,23 @@
   "competition_labels_clarified": [],
   "sport_filter": {
     "at_merge": {
-      "total": 46,
-      "published": 44,
+      "total": 47,
+      "published": 45,
       "rejected": 0,
       "quarantined": 2,
       "states": {
-        "confirmed_football": 20,
+        "confirmed_football": 21,
         "unknown": 2,
         "confirmed_cricket": 24
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 18,
+          "total": 19,
           "cricket": 1,
-          "football": 17,
+          "football": 18,
           "quarantined": 0,
           "rejected": 0,
-          "published": 18
+          "published": 19
         },
         "srhady-primevideo-sports": {
           "total": 2,
@@ -1126,7 +1147,7 @@
   "sport_pipeline": {
     "raw_events": 333,
     "cricket_kept": 24,
-    "football_kept": 20,
+    "football_kept": 21,
     "other_discarded": 19,
     "unresolved": 2,
     "today_final": 29,
@@ -1167,16 +1188,16 @@
   "fixture_stream_health": {
     "fixtures": 73,
     "published_fixtures": 56,
-    "fixtures_with_verified_stream": 26,
-    "fixtures_with_zero_verified": 47,
+    "fixtures_with_verified_stream": 27,
+    "fixtures_with_zero_verified": 46,
     "published_without_stream": 29,
     "fallback_available": 15,
     "targeted_fixtures": 4,
     "targeted_attempts": 16,
     "fixtures_with_a_first_link_time": 2,
     "candidate_routes": 129,
-    "verified_routes": 53,
-    "failed_routes": 76,
+    "verified_routes": 52,
+    "failed_routes": 77,
     "fixtures_touched_by_a_route_failure": 38,
     "fixtures_left_with_nothing": 13,
     "distinct_failure_codes": 7,
@@ -1188,24 +1209,24 @@
     "fixtures": 56,
     "verified": 6,
     "partial_authority": 1,
-    "unverified": 35,
-    "conflict": 14,
-    "matched_by_two_independent_authorities": 18,
+    "unverified": 45,
+    "conflict": 4,
+    "matched_by_two_independent_authorities": 10,
     "authority_agreements": 7,
-    "authority_disagreements": 1,
-    "card_status_conflicts": 12,
+    "authority_disagreements": 0,
+    "card_status_conflicts": 2,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 3
+    "not_published": 1
   },
   "stream_health": {
     "sources_in_outage": [],
     "published_fixtures": 56,
-    "fixtures_with_stream": 19,
-    "fixtures_playable_via_catalogue": 8,
-    "fixtures_with_fresh_stream": 15,
+    "fixtures_with_stream": 20,
+    "fixtures_playable_via_catalogue": 7,
+    "fixtures_with_fresh_stream": 16,
     "fixtures_with_carried_stream": 4,
-    "today_with_stream": 19,
+    "today_with_stream": 20,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
     "state": "ok",
