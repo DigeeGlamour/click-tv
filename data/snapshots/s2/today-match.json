@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-16T11:37:10.696263+00:00",
+  "updated_at": "2026-12-16T12:24:37.563325+00:00",
   "count": 16,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -166,11 +166,11 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 16,
+      "carried_forward_misses": 19,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-16T06:24:33.356113+00:00",
       "end_pending": true,
-      "end_pending_confirmations": 16
+      "end_pending_confirmations": 19
     },
     {
       "id": "ipl-auction",
@@ -285,7 +285,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 13,
+      "carried_forward_misses": 16,
       "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-16T07:24:25.418800+00:00"
     },
@@ -353,7 +353,13 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING"
+      "lifecycle_state": "END_PENDING",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
+      "end_pending": true,
+      "end_pending_confirmations": 3,
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
+      "carried_forward_first_missed_at": "2026-12-16T11:44:49.880324+00:00"
     },
     {
       "id": "delhi-legends-vs-mumbai-xtreme",
@@ -420,11 +426,11 @@
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
       "lifecycle_state": "END_PENDING",
-      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "end_pending": true,
-      "end_pending_confirmations": 2,
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "end_pending_confirmations": 5,
+      "carried_forward_misses": 5,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-16T11:04:38.957507+00:00"
     },
     {
@@ -740,134 +746,141 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 7,
+      "carried_forward_misses": 10,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-16T09:24:34.279038+00:00"
     },
     {
-      "id": "ind-vs-sl",
-      "name": "IND vs SL",
-      "primary_stream_key": "eb88528ff6f70f1d9150d1a02010ca861daec5e5e7c09ea26f524e0181d0502f",
+      "id": "majees-titans-vs-mustafa-fragrance-house-strikers",
+      "name": "Majees Titans vs Mustafa Fragrance House Strikers",
+      "primary_stream_key": "",
       "sport_type": "cricket",
       "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/187765/image",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251104_53163_MAT_MFR_fc-web.jpg",
       "category": "today_match",
       "header_profile": "android_tv",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
+      "proxy_mode": "direct_first",
+      "stream_type": "media",
       "requires_headers": false,
       "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
+      "verification_mode": "none",
+      "verification_status": "metadata_only",
+      "verification_badge": "",
+      "verified": false,
       "publish_allowed": true,
       "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
+      "original_source_pipeline": "upcoming",
       "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "ind-vs-sl--sky-sport",
-          "name": "SKY SPORT",
-          "normalized_name": "sky-sport",
-          "logo": "https://img.sofascore.com/api/v1/team/187765/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "ind-vs-sl--sky-sport--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "ind-vs-sl--sky-sport--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_2df0e7afd7417935da8734e7",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_6120ab03ca91823fcd5731900b63a1dd",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "ind-vs-sl--sky-sport",
+      "routing_reason": "schedule_status_routing",
+      "source_id": "vk1817-fancode-mirror",
+      "metadata_only": true,
+      "available_link_count": 0,
       "channel_stats": {
         "streams_in": 1,
-        "unresolved_channel_streams": 0,
+        "unresolved_channel_streams": 1,
         "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
+        "channels": 0,
+        "variants": 0,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
       "source_provenance": [
         {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+          "source_id": "vk1817-fancode-mirror",
+          "source_name": "FanCode Auto Update (Vk1817)",
+          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
         }
       ],
       "source_ids": [
-        "sm-sports-data"
+        "vk1817-fancode-mirror"
       ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-16T10:44:41+00:00",
-      "start_at": "2026-12-16T10:44:41+00:00",
-      "end_time": "2026-12-16T18:44:41+00:00",
+      "start_time": "2026-12-16T10:30:00+00:00",
+      "start_at": "2026-12-16T10:30:00+00:00",
+      "end_time": "2026-12-16T15:30:00+00:00",
       "end_time_source": "sport",
-      "competition": "One Day International",
-      "fixture_id": "provider:ind-vs-sl|one day international|2026-12-16",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
+      "competition": "Oman D20 2026",
+      "fixture_id": "provider:majees-titans-vs-mustafa-fragrance-house-strikers|oman d20 2026|2026-12-16",
+      "status": "LINK_UPDATING",
+      "original_status": "UPCOMING",
+      "schedule_status": "LINK_UPDATING",
       "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
+      "source_start_time": "2026-12-16T10:30:00+00:00",
       "time_verification": "provider_feed",
-      "source_category": "cricket",
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
+      "allow_without_stream": true,
+      "route_failed_while_live": true,
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_6120ab03ca91823fcd5731900b63a1dd",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
+      "routing_changed_from": "upcoming",
+      "lifecycle_state": "STARTING"
+    },
+    {
+      "id": "up-challengers-vs-bihar-yoddhas",
+      "name": "UP Challengers vs Bihar Yoddhas",
+      "primary_stream_key": "",
+      "sport_type": "cricket",
+      "sport_type_derived": true,
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+      "category": "today_match",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "media",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "none",
+      "verification_status": "metadata_only",
+      "verification_badge": "",
+      "verified": false,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "upcoming",
+      "content_kind": "event",
+      "routing_reason": "schedule_status_routing",
+      "source_id": "vk1817-fancode-mirror",
+      "metadata_only": true,
+      "available_link_count": 0,
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 1,
+        "exact_duplicates_removed": 0,
+        "channels": 0,
+        "variants": 0,
+        "embed_variants": 0,
+        "generic_server_channels": 0
       },
-      "lifecycle_reason": "still live: authority_live",
-      "lifecycle_protections": [
-        "authority_live"
+      "source_provenance": [
+        {
+          "source_id": "vk1817-fancode-mirror",
+          "source_name": "FanCode Auto Update (Vk1817)",
+          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
+        }
       ],
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "still live: authority_live",
-      "carried_forward_first_missed_at": "2026-12-16T11:04:38.957507+00:00"
+      "source_ids": [
+        "vk1817-fancode-mirror"
+      ],
+      "start_time": "2026-12-16T11:30:00+00:00",
+      "start_at": "2026-12-16T11:30:00+00:00",
+      "end_time": "2026-12-16T14:00:00+00:00",
+      "end_time_source": "sport",
+      "competition": "Super T10 League 2026",
+      "fixture_id": "provider:up-challengers-vs-bihar-yoddhas|super t10 league 2026|2026-12-16",
+      "status": "LINK_UPDATING",
+      "original_status": "UPCOMING",
+      "schedule_status": "LINK_UPDATING",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
+      "source_start_time": "2026-12-16T11:30:00+00:00",
+      "time_verification": "provider_feed",
+      "sport_class": "confirmed_cricket",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "cricket",
+      "allow_without_stream": true,
+      "route_failed_while_live": true,
+      "event_type": "today_match",
+      "routing_changed_from": "upcoming",
+      "lifecycle_state": "STARTING"
     },
     {
       "id": "ipl-2027-player-auction-ipl-2027-auction",
@@ -966,14 +979,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-willow-event",
-          "host": "a96aivottlinear-a.akamaihd.net",
+          "host": "ss-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_4afd01060efee811d97b0ab6c5565f02",
+          "playback_id": "ctv_3374c9f141f7dc8d1b8a0606355f0b1e",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -995,14 +1008,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-willow-event",
-          "host": "ss-ott.bia-cf.live.pv-cdn.net",
+          "host": "a96aivottlinear-a.akamaihd.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_3374c9f141f7dc8d1b8a0606355f0b1e",
+          "playback_id": "ctv_4afd01060efee811d97b0ab6c5565f02",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1100,11 +1113,11 @@
               "id": "ipl-2027-player-auction-ipl-2027-auction--willow--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_32591798831a0ac8e6107103",
+              "variant_key": "sv_0c855482fb7e110ba620b06c",
               "provider": "srhady-willow-event",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_4afd01060efee811d97b0ab6c5565f02",
+              "playback_id": "ctv_3374c9f141f7dc8d1b8a0606355f0b1e",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1113,11 +1126,11 @@
               "id": "ipl-2027-player-auction-ipl-2027-auction--willow--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_0c855482fb7e110ba620b06c",
+              "variant_key": "sv_32591798831a0ac8e6107103",
               "provider": "srhady-willow-event",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_3374c9f141f7dc8d1b8a0606355f0b1e",
+              "playback_id": "ctv_4afd01060efee811d97b0ab6c5565f02",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1158,9 +1171,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-16T11:24:25+00:00",
-      "start_at": "2026-12-16T11:24:25+00:00",
-      "end_time": "2026-12-16T15:24:25+00:00",
+      "start_time": "2026-12-16T12:24:22+00:00",
+      "start_at": "2026-12-16T12:24:22+00:00",
+      "end_time": "2026-12-16T16:24:22+00:00",
       "end_time_source": "sport",
       "fixture_id": "provider:ipl-2027-player-auction-ipl-2027-auction|2026-12-16",
       "status": "LIVE_NOW",
@@ -1186,12 +1199,12 @@
     {
       "id": "sri-lanka-women-u19-vs-nepal-women-u19",
       "name": "Sri Lanka Women U19 vs Nepal Women U19",
-      "primary_stream_key": "3d25c04b8bfb4dc90fce90155c5b37739055f4395da05e2ec554f7b65449adb6",
+      "primary_stream_key": "2ab2421cd2ba2637284066de5f9692aa90cfd6a3d7ad6a7f5b1c9b1f6f80918c",
       "sport_type": "cricket",
       "sport_type_derived": true,
       "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.86b59a83-75cf-409f-a0ee-caeaa13d8791/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
       "category": "today_match",
-      "header_profile": "android_tv",
+      "header_profile": "android_chrome",
       "proxy_mode": "proxy_only",
       "stream_type": "dash",
       "requires_headers": false,
@@ -1211,7 +1224,7 @@
       "backups": [
         {
           "name": "Backup-1",
-          "header_profile": "android_chrome",
+          "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
           "requires_headers": false,
@@ -1222,14 +1235,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "otte.cache.aiv-cdn.net",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_3e4a62cf5898a934f56f280d2e9c4161",
+          "playback_id": "ctv_eb3b3734da5149ec237a44c850f36e2b",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1352,11 +1365,11 @@
               "id": "sri-lanka-women-u19-vs-nepal-women-u19--prime-video--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_c333aa3bb3f3709440ee3fc1",
+              "variant_key": "sv_f01691781f08f50606327f11",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_eb3b3734da5149ec237a44c850f36e2b",
+              "playback_id": "ctv_3e4a62cf5898a934f56f280d2e9c4161",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1365,11 +1378,11 @@
               "id": "sri-lanka-women-u19-vs-nepal-women-u19--prime-video--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_f01691781f08f50606327f11",
+              "variant_key": "sv_c333aa3bb3f3709440ee3fc1",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_3e4a62cf5898a934f56f280d2e9c4161",
+              "playback_id": "ctv_eb3b3734da5149ec237a44c850f36e2b",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1472,9 +1485,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-16T11:24:25+00:00",
-      "start_at": "2026-12-16T11:24:25+00:00",
-      "end_time": "2026-12-16T16:24:25+00:00",
+      "start_time": "2026-12-16T12:24:22+00:00",
+      "start_at": "2026-12-16T12:24:22+00:00",
+      "end_time": "2026-12-16T17:24:22+00:00",
       "end_time_source": "sport",
       "competition": "ACC Women's U19 Asia Cup 2026 - 12th Match",
       "fixture_id": "provider:sri-lanka-u19-vs-nepal-u19-women|acc women u19 asia cup 2026 12th|2026-12-16",
@@ -1489,7 +1502,7 @@
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_eb3b3734da5149ec237a44c850f36e2b",
+      "playback_id": "ctv_3e4a62cf5898a934f56f280d2e9c4161",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
@@ -1501,12 +1514,12 @@
     {
       "id": "thu-vs-str",
       "name": "THU vs STR",
-      "primary_stream_key": "f19e9f9d825fd7707d504108c59bc24ff7d76d35b783925fc399f2b7ef814244",
+      "primary_stream_key": "b401aee157b79db0d8a372d08b37e86fb8a91314848edd6109089bec67551f8b",
       "sport_type": "cricket",
       "sport_type_derived": true,
       "logo": "https://img.sofascore.com/api/v1/team/187758/image",
       "category": "today_match",
-      "url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+      "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
       "header_profile": "android_tv",
       "proxy_mode": "direct_first",
       "stream_type": "hls",
@@ -1523,13 +1536,101 @@
       "routing_reason": "configured_event_pipeline",
       "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
+      "available_link_count": 4,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_6bccf5efe8843c51c2dc9d589001e51a",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_ef2335071b57bd825ad5de6ab3ebae01",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-3",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_9e3afeffed37d8ffa64a9693462e22e5",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
       "channels": [
         {
-          "id": "thu-vs-str--sandbrix",
-          "name": "SandBrix",
-          "normalized_name": "sandbrix",
+          "id": "thu-vs-str--ten-sports",
+          "name": "TEN SPORTS",
+          "normalized_name": "ten-sports",
           "logo": "https://img.sofascore.com/api/v1/team/187758/image",
           "name_confidence": "explicit",
           "name_source": "channel_name",
@@ -1537,7 +1638,7 @@
           "source_ids": [
             "sm-sports-data"
           ],
-          "primary_stream_id": "thu-vs-str--sandbrix--1",
+          "primary_stream_id": "thu-vs-str--ten-sports--1",
           "stream_count": 1,
           "backup_count": 0,
           "verified": true,
@@ -1548,27 +1649,114 @@
           "renderer": "native",
           "streams": [
             {
-              "id": "thu-vs-str--sandbrix--1",
+              "id": "thu-vs-str--ten-sports--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_05f280689bcc4d14f44f6cef",
+              "variant_key": "sv_eb6c4a011fe1867d04593718",
               "provider": "sm-sports-data",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_4d378b14f3f97daa7ac8d228556f9a39",
+              "playback_id": "ctv_5380f05ee263973b0ed512c675f12fe4",
+              "resolution": "HD",
+              "resolution_height": 720,
               "stream_type": "hls"
+            }
+          ]
+        },
+        {
+          "id": "thu-vs-str--fancode",
+          "name": "FANCODE",
+          "normalized_name": "fancode",
+          "logo": "https://img.sofascore.com/api/v1/team/187758/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "thu-vs-str--fancode--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "thu-vs-str--fancode--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_e36fef8847951e2d443483a2",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_6bccf5efe8843c51c2dc9d589001e51a",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "thu-vs-str--willow",
+          "name": "WILLOW",
+          "normalized_name": "willow",
+          "logo": "https://img.sofascore.com/api/v1/team/187758/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "thu-vs-str--willow--1",
+          "stream_count": 2,
+          "backup_count": 1,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "thu-vs-str--willow--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_235a6a8e0ab9fdb4e66a626c",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_ef2335071b57bd825ad5de6ab3ebae01",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "thu-vs-str--willow--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_2b5be507a5d48789dec1b94b",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_9e3afeffed37d8ffa64a9693462e22e5",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
             }
           ]
         }
       ],
-      "channel_count": 1,
-      "default_channel_id": "thu-vs-str--sandbrix",
+      "channel_count": 3,
+      "default_channel_id": "thu-vs-str--ten-sports",
       "channel_stats": {
-        "streams_in": 1,
+        "streams_in": 4,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
+        "channels": 3,
+        "variants": 4,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
@@ -1582,9 +1770,11 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "start_time": "2026-12-16T11:24:25+00:00",
-      "start_at": "2026-12-16T11:24:25+00:00",
-      "end_time": "2026-12-16T15:24:25+00:00",
+      "resolution": "HD",
+      "resolution_height": 720,
+      "start_time": "2026-12-16T12:24:22+00:00",
+      "start_at": "2026-12-16T12:24:22+00:00",
+      "end_time": "2026-12-16T16:24:22+00:00",
       "end_time_source": "sport",
       "competition": "Big Bash League",
       "fixture_id": "provider:thu-vs-str|big bash league|2026-12-16",
@@ -1600,7 +1790,7 @@
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_55c902e97350098cc1e2ae92d5b2f5f6"
+      "playback_id": "ctv_5380f05ee263973b0ed512c675f12fe4"
     },
     {
       "id": "sydney-thunder-vs-adelaide-strikers",
@@ -1641,14 +1831,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "host": "otte.cache.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_140f8a653f249ccbb8eb3e9f1577ce76",
+          "playback_id": "ctv_5e98f7fc4dbd6a63e7bf70fc58577e81",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1699,14 +1889,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "otte.cache.aiv-cdn.net",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_5e98f7fc4dbd6a63e7bf70fc58577e81",
+          "playback_id": "ctv_140f8a653f249ccbb8eb3e9f1577ce76",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1813,11 +2003,11 @@
               "id": "sydney-thunder-vs-adelaide-strikers--prime-video--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_ef835df5af63b461cffc0c9c",
+              "variant_key": "sv_5be64cd2f655290be1cab0bc",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_140f8a653f249ccbb8eb3e9f1577ce76",
+              "playback_id": "ctv_5e98f7fc4dbd6a63e7bf70fc58577e81",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1839,11 +2029,11 @@
               "id": "sydney-thunder-vs-adelaide-strikers--prime-video--4",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_5be64cd2f655290be1cab0bc",
+              "variant_key": "sv_ef835df5af63b461cffc0c9c",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_5e98f7fc4dbd6a63e7bf70fc58577e81",
+              "playback_id": "ctv_140f8a653f249ccbb8eb3e9f1577ce76",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1933,9 +2123,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-16T11:24:25+00:00",
-      "start_at": "2026-12-16T11:24:25+00:00",
-      "end_time": "2026-12-16T15:24:25+00:00",
+      "start_time": "2026-12-16T12:24:22+00:00",
+      "start_at": "2026-12-16T12:24:22+00:00",
+      "end_time": "2026-12-16T16:24:22+00:00",
       "end_time_source": "sport",
       "competition": "Big Bash League 2026-27 - 3rd Match",
       "fixture_id": "provider:sydney-thunder-vs-adelaide-strikers|big bash league 2026 27 3rd|2026-12-16",
@@ -1957,7 +2147,7 @@
           "name": "Sydney Thunder vs Adelaide Strikers",
           "competition": "Big Bash League",
           "kickoff": "2026-12-16T08:15:00+00:00",
-          "kickoff_delta_minutes": -189.4,
+          "kickoff_delta_minutes": -249.4,
           "status": "UPCOMING"
         },
         {
@@ -1968,8 +2158,8 @@
           "name": "Sydney Thunder vs Adelaide Strikers",
           "competition": "Big Bash League",
           "kickoff": "2026-12-16T08:15:00+00:00",
-          "kickoff_delta_minutes": -189.4,
-          "status": "LIVE"
+          "kickoff_delta_minutes": -249.4,
+          "status": "FINISHED"
         }
       ],
       "event_type": "today_match",
@@ -2177,9 +2367,9 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "start_time": "2026-12-16T11:24:25+00:00",
-      "start_at": "2026-12-16T11:24:25+00:00",
-      "end_time": "2026-12-16T15:24:25+00:00",
+      "start_time": "2026-12-16T12:24:22+00:00",
+      "start_at": "2026-12-16T12:24:22+00:00",
+      "end_time": "2026-12-16T16:24:22+00:00",
       "end_time_source": "sport",
       "competition": "IPL Auction 2027",
       "fixture_id": "provider:ipl-auction-2027|ipl auction 2027|2026-12-16",
@@ -2195,7 +2385,125 @@
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_2cc2a13f8076d613a2ae59f6737308d1"
+      "playback_id": "ctv_9f74c21e12e0cda8c1b5dd52728cf9ba"
+    },
+    {
+      "id": "ind-vs-sl",
+      "name": "IND vs SL",
+      "primary_stream_key": "eb88528ff6f70f1d9150d1a02010ca861daec5e5e7c09ea26f524e0181d0502f",
+      "sport_type": "cricket",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/187765/image",
+      "category": "today_match",
+      "header_profile": "android_tv",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "ind-vs-sl--sky-sport",
+          "name": "SKY SPORT",
+          "normalized_name": "sky-sport",
+          "logo": "https://img.sofascore.com/api/v1/team/187765/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "ind-vs-sl--sky-sport--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "ind-vs-sl--sky-sport--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_2df0e7afd7417935da8734e7",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_6120ab03ca91823fcd5731900b63a1dd",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "ind-vs-sl--sky-sport",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-16T12:24:22+00:00",
+      "start_at": "2026-12-16T12:24:22+00:00",
+      "end_time": "2026-12-16T20:24:22+00:00",
+      "end_time_source": "sport",
+      "competition": "One Day International",
+      "fixture_id": "provider:ind-vs-sl|one day international|2026-12-16",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "cricket",
+      "sport_class": "confirmed_cricket",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "cricket",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_6120ab03ca91823fcd5731900b63a1dd",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
     },
     {
       "id": "sa-w-vs-ind-w",
@@ -2331,9 +2639,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-16T11:24:25+00:00",
-      "start_at": "2026-12-16T11:24:25+00:00",
-      "end_time": "2026-12-16T19:24:25+00:00",
+      "start_time": "2026-12-16T12:24:22+00:00",
+      "start_at": "2026-12-16T12:24:22+00:00",
+      "end_time": "2026-12-16T20:24:22+00:00",
       "end_time_source": "sport",
       "competition": "One Day International",
       "fixture_id": "provider:sa-w-vs-ind-w|one day international|2026-12-16",
@@ -2492,9 +2800,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-16T11:24:25+00:00",
-      "start_at": "2026-12-16T11:24:25+00:00",
-      "end_time": "2026-12-16T16:24:25+00:00",
+      "start_time": "2026-12-16T12:24:22+00:00",
+      "start_at": "2026-12-16T12:24:22+00:00",
+      "end_time": "2026-12-16T17:24:22+00:00",
       "end_time_source": "sport",
       "competition": "Women's U19 Asia Cup",
       "fixture_id": "provider:asia-cup|women u19 asia cup|2026-12-16",
@@ -2715,9 +3023,9 @@
       ],
       "resolution": "HD",
       "resolution_height": 720,
-      "start_time": "2026-12-16T11:24:25+00:00",
-      "start_at": "2026-12-16T11:24:25+00:00",
-      "end_time": "2026-12-16T16:24:25+00:00",
+      "start_time": "2026-12-16T12:24:22+00:00",
+      "start_at": "2026-12-16T12:24:22+00:00",
+      "end_time": "2026-12-16T17:24:22+00:00",
       "end_time_source": "sport",
       "competition": "Women's U19 Asia Cup",
       "fixture_id": "provider:u19-asia-cup|women u19 asia cup|2026-12-16",
@@ -2733,337 +3041,7 @@
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_24b0c68fdfecc29cc0cc580244acd750"
-    },
-    {
-      "id": "up-challengers-vs-bihar-yoddhas",
-      "name": "UP Challengers vs Bihar Yoddhas",
-      "primary_stream_key": "",
-      "sport_type": "cricket",
-      "sport_type_derived": true,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-      "category": "today_match",
-      "url": "",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "media",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "none",
-      "verification_status": "metadata_only",
-      "verification_badge": "",
-      "verified": false,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "upcoming",
-      "content_kind": "event",
-      "routing_reason": "schedule_status_routing",
-      "source_id": "sportlive-fancode-backup",
-      "metadata_only": true,
-      "available_link_count": 0,
-      "backups": [],
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 0,
-        "variants": 0,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sportlive-fancode-backup",
-          "source_name": "SportLive18 FanCode Backup",
-          "source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json"
-        },
-        {
-          "source_id": "drmlive-fancode-mirror",
-          "source_name": "FanCode Live Events (drmlive)",
-          "source_url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.json"
-        },
-        {
-          "source_id": "vk1817-fancode-mirror",
-          "source_name": "FanCode Auto Update (Vk1817)",
-          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
-        }
-      ],
-      "source_ids": [
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
-      ],
-      "start_time": "2026-12-16T11:30:00+00:00",
-      "start_at": "2026-12-16T11:30:00+00:00",
-      "end_time": "2026-12-16T14:00:00+00:00",
-      "end_time_source": "sport",
-      "competition": "Super T10 League 2026",
-      "fixture_id": "provider:up-challengers-vs-bihar-yoddhas|super t10 league 2026|2026-12-16",
-      "status": "LINK_UPDATING",
-      "original_status": "UPCOMING",
-      "schedule_status": "LINK_UPDATING",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
-      "source_start_time": "2026-12-16T11:30:00+00:00",
-      "time_verification": "provider_feed",
-      "sport_class": "confirmed_cricket",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "cricket",
-      "allow_without_stream": true,
-      "event_type": "today_match",
-      "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING"
-    },
-    {
-      "id": "bangladesh-u19-vs-united-arab-emirates-u19",
-      "name": "Bangladesh U19 vs United Arab Emirates U19",
-      "primary_stream_key": "8b00251d31df2dccf77a405598f7c7b9d9408a02807ec091562cb9ca1dc66140",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c3ad3c40-dcbe-4790-80ca-8c9a42b15cff/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "srhady-primevideo-sports",
-      "metadata_only": false,
-      "available_link_count": 4,
-      "backups": [
-        {
-          "name": "Backup-1",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "dash-ott.bia-cf.live.pv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_4a947344dd295f02e94504d9ba5cc9ac",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "hls-ott.bia-cf.live.pv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_f39a925af8c1d87e49547f4ce2778456",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-3",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_4a311acd046c267f477e41191829180e",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        }
-      ],
-      "channels": [
-        {
-          "id": "bangladesh-u19-vs-united-arab-emirates-u19--prime-video",
-          "name": "Prime Video",
-          "normalized_name": "prime-video",
-          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c3ad3c40-dcbe-4790-80ca-8c9a42b15cff/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "srhady-primevideo-sports",
-          "source_ids": [
-            "srhady-primevideo-sports"
-          ],
-          "primary_stream_id": "bangladesh-u19-vs-united-arab-emirates-u19--prime-video--1",
-          "stream_count": 4,
-          "backup_count": 3,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "bangladesh-u19-vs-united-arab-emirates-u19--prime-video--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_40b5984104c08534ce93ba98",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_9437f7b847773f0c5bb05b00932d1d67",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "bangladesh-u19-vs-united-arab-emirates-u19--prime-video--2",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_69b889f788a97aa5addcd66d",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_4a947344dd295f02e94504d9ba5cc9ac",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "bangladesh-u19-vs-united-arab-emirates-u19--prime-video--3",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_64b1265d54d66528d0699925",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_f39a925af8c1d87e49547f4ce2778456",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "bangladesh-u19-vs-united-arab-emirates-u19--prime-video--4",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_491dc8b294dde630a1a3699b",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_4a311acd046c267f477e41191829180e",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "bangladesh-u19-vs-united-arab-emirates-u19--prime-video",
-      "channel_stats": {
-        "streams_in": 4,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 4,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "srhady-primevideo-sports",
-          "source_name": "Prime Video Free Sports",
-          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
-        }
-      ],
-      "source_ids": [
-        "srhady-primevideo-sports"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-16T07:44:15+00:00",
-      "start_at": "2026-12-16T07:44:15+00:00",
-      "end_time": "2026-12-16T10:14:15+00:00",
-      "end_time_source": "sport",
-      "fixture_id": "provider:bangladesh-u19-vs-united-arab-emirates-u19|2026-12-16",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
-      "time_verification": "provider_feed",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_9437f7b847773f0c5bb05b00932d1d67",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
-      "lifecycle_protections": [
-        "primary_playable",
-        "backup_playable"
-      ],
-      "carried_forward_misses": 11,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-16T08:04:46.775111+00:00"
+      "playback_id": "ctv_404984cd944f7b117e82cbdc1d11d6ec"
     }
   ]
 }
