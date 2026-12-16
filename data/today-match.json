@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-16T22:25:27.658410+00:00",
+  "updated_at": "2026-12-16T22:30:20.951498+00:00",
   "count": 26,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -280,7 +280,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 15,
+      "carried_forward_misses": 16,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-16T17:44:42.491563+00:00"
     },
@@ -449,7 +449,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 15,
+      "carried_forward_misses": 16,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-16T17:44:42.491563+00:00"
     },
@@ -780,7 +780,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 15,
+      "carried_forward_misses": 16,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-16T17:44:42.491563+00:00"
     },
@@ -1027,7 +1027,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 12,
+      "carried_forward_misses": 13,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-16T18:44:24.665654+00:00"
     },
@@ -1287,7 +1287,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 10,
+      "carried_forward_misses": 11,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-16T19:24:22.164468+00:00",
       "authority_near_misses": [
@@ -1545,7 +1545,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 10,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-16T19:44:36.496378+00:00"
     },
@@ -1656,11 +1656,11 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 8,
+      "carried_forward_misses": 9,
       "carried_forward_reason": "no authority and no usable link verdict - holding, not retiring",
       "carried_forward_first_missed_at": "2026-12-16T20:05:22.100055+00:00",
       "end_pending": true,
-      "end_pending_confirmations": 8,
+      "end_pending_confirmations": 9,
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -1727,20 +1727,20 @@
           "source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json"
         },
         {
-          "source_id": "drmlive-fancode-mirror",
-          "source_name": "FanCode Live Events (drmlive)",
-          "source_url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.json"
-        },
-        {
           "source_id": "vk1817-fancode-mirror",
           "source_name": "FanCode Auto Update (Vk1817)",
           "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
+        },
+        {
+          "source_id": "drmlive-fancode-mirror",
+          "source_name": "FanCode Live Events (drmlive)",
+          "source_url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.json"
         }
       ],
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "start_time": "2026-12-16T20:00:00+00:00",
       "start_at": "2026-12-16T20:00:00+00:00",
@@ -1758,22 +1758,34 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=86' (STATUS_SECOND_HALF, event 401916973)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401916973)",
         "LiveScore livescore=FT (6, event 1887706)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=86' (STATUS_SECOND_HALF, event 401916973); LiveScore livescore=FT (6, event 1887706)",
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "401916973",
+        "livescore": "1887706"
+      },
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-16T22:29:25.363930+00:00",
+      "authority_status": "FINISHED",
+      "authority_remove_after": "2026-12-16T22:49:25.363930+00:00",
+      "lifecycle_state": "END_PENDING",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-16T22:29:25.363930+00:00",
       "allow_without_stream": true,
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/jwro2s1760820674.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png"
     },
@@ -1950,21 +1962,22 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "FINISHED",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=84' (STATUS_SECOND_HALF, event 401916972)",
+        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401916972)",
         "LiveScore livescore=FT (6, event 1887689)"
       ],
-      "authority_independent_count": 1,
+      "authority_independent_count": 2,
       "authority_event_ids": {
-        "espn-header": "401916972"
+        "espn-header": "401916972",
+        "livescore": "1887689"
       },
-      "authority_status": "LIVE",
+      "authority_status": "FINISHED",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "playback_id": "ctv_14eaf8b087aee4d0a3340e4f4f60cc39",
@@ -1975,16 +1988,18 @@
         "query_parameters": [],
         "drm": true
       },
-      "lifecycle_reason": "still live: authority_live, primary_playable, backup_playable",
+      "lifecycle_reason": "an end signal is disputed by a trusted authority still calling this live",
       "lifecycle_protections": [
-        "authority_live",
-        "primary_playable",
-        "backup_playable"
+        "authority_live"
       ],
-      "carried_forward_misses": 6,
-      "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
+      "carried_forward_misses": 7,
+      "carried_forward_reason": "an end signal is disputed by a trusted authority still calling this live",
       "carried_forward_first_missed_at": "2026-12-16T20:44:40.274831+00:00",
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=84' (STATUS_SECOND_HALF, event 401916972); LiveScore livescore=FT (6, event 1887689)"
+      "authority_finished_confirmations": 1,
+      "authority_finished_seen_at": "2026-12-16T22:29:25.363930+00:00",
+      "authority_remove_after": "2026-12-16T22:49:25.363930+00:00",
+      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
+      "contradicted_end_confirmations": 1
     },
     {
       "id": "man-city-vs-austria-wien",
@@ -2109,7 +2124,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 7,
       "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-16T20:44:40.274831+00:00"
     },
@@ -2226,7 +2241,7 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 3,
       "carried_forward_reason": "still live: authority_live",
       "carried_forward_first_missed_at": "2026-12-16T22:04:34.998668+00:00",
       "authority_near_misses": [
@@ -2239,7 +2254,7 @@
           "competition": "Spanish Copa del Rey",
           "kickoff": "2026-12-16T20:00:00+00:00",
           "kickoff_delta_minutes": -104.4,
-          "status": "LIVE"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -2361,7 +2376,7 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 3,
       "carried_forward_reason": "still live: authority_live",
       "carried_forward_first_missed_at": "2026-12-16T22:04:34.998668+00:00"
     },
@@ -2474,7 +2489,7 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 3,
       "carried_forward_reason": "still live: authority_live",
       "carried_forward_first_missed_at": "2026-12-16T22:04:34.998668+00:00",
       "authority_near_misses": [
@@ -2487,7 +2502,7 @@
           "competition": "Spanish Copa del Rey",
           "kickoff": "2026-12-16T20:00:00+00:00",
           "kickoff_delta_minutes": -104.4,
-          "status": "LIVE"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -2609,7 +2624,7 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 3,
       "carried_forward_reason": "still live: authority_live",
       "carried_forward_first_missed_at": "2026-12-16T22:04:34.998668+00:00"
     },
@@ -2843,6 +2858,13 @@
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/xjeaa21625677345.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/62bvwv1783013156.png",
       "playback_id": "ctv_10487599c7596c41046a70dde71a4ac0",
+      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -2853,16 +2875,9 @@
           "competition": "Spanish Copa del Rey",
           "kickoff": "2026-12-16T20:00:00+00:00",
           "kickoff_delta_minutes": -124.4,
-          "status": "LIVE"
+          "status": "FINISHED"
         }
-      ],
-      "lifecycle_reason": "still live: authority_live",
-      "lifecycle_protections": [
-        "authority_live"
-      ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "still live: authority_live",
-      "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00"
+      ]
     },
     {
       "id": "sant-andreu-vs-valencia",
@@ -2973,6 +2988,13 @@
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/rbs1t11790546825.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png",
       "playback_id": "ctv_7652d70ac20fe594e351582c3953876c",
+      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -2983,7 +3005,7 @@
           "competition": "Spanish Copa del Rey",
           "kickoff": "2026-12-16T20:00:00+00:00",
           "kickoff_delta_minutes": -124.4,
-          "status": "LIVE"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -2996,14 +3018,7 @@
           "kickoff_delta_minutes": -124.4,
           "status": "FINISHED"
         }
-      ],
-      "lifecycle_reason": "still live: authority_live",
-      "lifecycle_protections": [
-        "authority_live"
-      ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "still live: authority_live",
-      "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00"
+      ]
     },
     {
       "id": "napoli-vs-fiorentina",
@@ -3114,6 +3129,13 @@
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/l8qyxv1742982541.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/hc8nhu1656098030.png",
       "playback_id": "ctv_f36ee33e1af88a0770ad7eac262c72cf",
+      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -3137,16 +3159,7 @@
           "kickoff_delta_minutes": -124.4,
           "status": "FINISHED"
         }
-      ],
-      "lifecycle_reason": "still live: authority_live, primary_playable, backup_playable",
-      "lifecycle_protections": [
-        "authority_live",
-        "primary_playable",
-        "backup_playable"
-      ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00"
+      ]
     },
     {
       "id": "crystal-palace-vs-sunderland",
@@ -3560,6 +3573,13 @@
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png",
       "playback_id": "ctv_098a973279d205a4854a3c437f737341",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-16T22:24:35.473242+00:00",
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -3583,14 +3603,7 @@
           "kickoff_delta_minutes": -154.4,
           "status": "FINISHED"
         }
-      ],
-      "lifecycle_reason": "finished, holding for the post-match grace",
-      "end_pending": true,
-      "end_pending_confirmations": 0,
-      "ended_seen_at": "2026-12-16T22:24:35.473242+00:00",
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "finished, holding for the post-match grace",
-      "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00"
+      ]
     },
     {
       "id": "liverpool-vs-bournemouth",
@@ -3757,6 +3770,13 @@
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png",
       "playback_id": "ctv_489ce9dcfcf1f0be741998be745952e6",
+      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -3767,7 +3787,7 @@
           "competition": "English Carabao Cup",
           "kickoff": "2026-12-16T20:00:00+00:00",
           "kickoff_delta_minutes": -124.4,
-          "status": "LIVE"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -3780,14 +3800,7 @@
           "kickoff_delta_minutes": -124.4,
           "status": "FINISHED"
         }
-      ],
-      "lifecycle_reason": "still live: authority_live",
-      "lifecycle_protections": [
-        "authority_live"
-      ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "still live: authority_live",
-      "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00"
+      ]
     },
     {
       "id": "the-golazo-show",
@@ -3954,7 +3967,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 1,
+      "carried_forward_misses": 2,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00"
     },
@@ -4065,6 +4078,14 @@
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "playback_id": "ctv_12e970be9001e5a27532cf72fca763ba",
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -4075,7 +4096,7 @@
           "competition": "UEFA Women's Champions League",
           "kickoff": "2026-12-16T20:00:00+00:00",
           "kickoff_delta_minutes": -124.4,
-          "status": "LIVE"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -4088,15 +4109,7 @@
           "kickoff_delta_minutes": -124.4,
           "status": "FINISHED"
         }
-      ],
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
-      "lifecycle_protections": [
-        "primary_playable",
-        "backup_playable"
-      ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00"
+      ]
     },
     {
       "id": "servette-fccf-vs-pari",
@@ -4221,7 +4234,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 1,
+      "carried_forward_misses": 2,
       "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-16T22:24:35.473242+00:00"
     },
@@ -4316,9 +4329,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-16T22:24:28+00:00",
-      "start_at": "2026-12-16T22:24:28+00:00",
-      "end_time": "2026-12-17T00:54:28+00:00",
+      "start_time": "2026-12-16T22:29:25+00:00",
+      "start_at": "2026-12-16T22:29:25+00:00",
+      "end_time": "2026-12-17T00:59:25+00:00",
       "end_time_source": "sport",
       "competition": "Eurojackpot KNVB Beker",
       "fixture_id": "provider:psv-vs-vitesse|eurojackpot knvb beker|2026-12-16",
@@ -4341,8 +4354,8 @@
           "name": "PSV Eindhoven vs Vitesse",
           "competition": "Dutch KNVB Beker",
           "kickoff": "2026-12-16T20:00:00+00:00",
-          "kickoff_delta_minutes": -144.5,
-          "status": "LIVE"
+          "kickoff_delta_minutes": -149.4,
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -4352,7 +4365,7 @@
           "name": "PSV Eindhoven vs Vitesse",
           "competition": "KNVB Beker: Round 2",
           "kickoff": "2026-12-16T20:00:00+00:00",
-          "kickoff_delta_minutes": -144.5,
+          "kickoff_delta_minutes": -149.4,
           "status": "FINISHED"
         }
       ],
@@ -4458,9 +4471,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-16T22:24:28+00:00",
-      "start_at": "2026-12-16T22:24:28+00:00",
-      "end_time": "2026-12-17T00:54:28+00:00",
+      "start_time": "2026-12-16T22:29:25+00:00",
+      "start_at": "2026-12-16T22:29:25+00:00",
+      "end_time": "2026-12-17T00:59:25+00:00",
       "end_time_source": "sport",
       "competition": "Taça de Portugal",
       "fixture_id": "provider:sporting-vs-atletico|ta a de portugal|2026-12-16",
@@ -4483,7 +4496,7 @@
           "name": "Sporting CP vs Atlético CP",
           "competition": "Taca de Portugal",
           "kickoff": "2026-12-16T20:45:00+00:00",
-          "kickoff_delta_minutes": -99.5,
+          "kickoff_delta_minutes": -104.4,
           "status": "LIVE"
         },
         {
@@ -4494,7 +4507,7 @@
           "name": "Sporting CP vs Atletico Clube de Portugal",
           "competition": "Portugal Cup: Round 5",
           "kickoff": "2026-12-16T20:45:00+00:00",
-          "kickoff_delta_minutes": -99.5,
+          "kickoff_delta_minutes": -104.4,
           "status": "UNKNOWN"
         }
       ],
@@ -4512,7 +4525,7 @@
     {
       "id": "hb-køge-vs-benfica",
       "name": "HB Køge vs Benfica",
-      "primary_stream_key": "8ae4cc54cba7ccc6672d0551ebc1a25802309c5b591ff1503895e2eb641b0e45",
+      "primary_stream_key": "c31f45fe6da5e2d837bc09fc82b73670e1f8266f5787dc9b649e20775fc0fdd2",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://img.sofascore.com/api/v1/team/333128/image",
@@ -4548,14 +4561,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_e83f6dc8002f7f2ab3a1d3a223a3b0e3",
+          "playback_id": "ctv_fadf2d3126c4b9db2e9b7c614a351337",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -4591,11 +4604,11 @@
               "id": "hb-k-ge-vs-benfica--paramount--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_d1186b5d16c4a9d535be9e30",
+              "variant_key": "sv_7179bd5dbb0769f70bc8fefb",
               "provider": "sm-sports-data",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_fadf2d3126c4b9db2e9b7c614a351337",
+              "playback_id": "ctv_e83f6dc8002f7f2ab3a1d3a223a3b0e3",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -4604,11 +4617,11 @@
               "id": "hb-k-ge-vs-benfica--paramount--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_7179bd5dbb0769f70bc8fefb",
+              "variant_key": "sv_d1186b5d16c4a9d535be9e30",
               "provider": "sm-sports-data",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_e83f6dc8002f7f2ab3a1d3a223a3b0e3",
+              "playback_id": "ctv_fadf2d3126c4b9db2e9b7c614a351337",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -4643,9 +4656,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-16T22:24:28+00:00",
-      "start_at": "2026-12-16T22:24:28+00:00",
-      "end_time": "2026-12-17T00:54:28+00:00",
+      "start_time": "2026-12-16T22:29:25+00:00",
+      "start_at": "2026-12-16T22:29:25+00:00",
+      "end_time": "2026-12-17T00:59:25+00:00",
       "end_time_source": "sport",
       "competition": "UEFA Women's Champions League",
       "fixture_id": "provider:hb-køge-vs-benfica|uefa women champions league|2026-12-16",
@@ -4668,13 +4681,13 @@
           "name": "HB Køge vs Benfica",
           "competition": "UEFA Women's Champions League",
           "kickoff": "2026-12-16T20:00:00+00:00",
-          "kickoff_delta_minutes": -144.5,
-          "status": "LIVE"
+          "kickoff_delta_minutes": -149.4,
+          "status": "FINISHED"
         }
       ],
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_fadf2d3126c4b9db2e9b7c614a351337",
+      "playback_id": "ctv_e83f6dc8002f7f2ab3a1d3a223a3b0e3",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
@@ -4817,9 +4830,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-16T22:24:28+00:00",
-      "start_at": "2026-12-16T22:24:28+00:00",
-      "end_time": "2026-12-17T00:54:28+00:00",
+      "start_time": "2026-12-16T22:29:25+00:00",
+      "start_at": "2026-12-16T22:29:25+00:00",
+      "end_time": "2026-12-17T00:59:25+00:00",
       "end_time_source": "sport",
       "competition": "UEFA Women's Champions League",
       "fixture_id": "provider:inter-vs-arsenal|uefa women champions league|2026-12-16",
@@ -4842,8 +4855,8 @@
           "name": "Internazionale vs Arsenal",
           "competition": "UEFA Women's Champions League",
           "kickoff": "2026-12-16T20:00:00+00:00",
-          "kickoff_delta_minutes": -144.5,
-          "status": "LIVE"
+          "kickoff_delta_minutes": -149.4,
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -4853,7 +4866,7 @@
           "name": "Inter W vs Arsenal W",
           "competition": "Final Stage",
           "kickoff": "2026-12-16T20:00:00+00:00",
-          "kickoff_delta_minutes": -144.5,
+          "kickoff_delta_minutes": -149.4,
           "status": "FINISHED"
         }
       ],
