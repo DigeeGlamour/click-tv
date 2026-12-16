@@ -1,41 +1,43 @@
 {
-  "generated_at": "2026-12-16T20:24:20.921883+00:00",
+  "generated_at": "2026-12-16T20:44:27.546065+00:00",
   "note": "One row per fixture. A route is not a match: a fixture carried by three feeds with backups is a dozen routes, and most of them can fail while the match plays. Route failures are counted here against the fixtures they belong to.",
   "totals": {
-    "fixtures": 69,
-    "published_fixtures": 50,
-    "fixtures_with_verified_stream": 18,
-    "fixtures_with_zero_verified": 51,
+    "fixtures": 73,
+    "published_fixtures": 56,
+    "fixtures_with_verified_stream": 26,
+    "fixtures_with_zero_verified": 47,
     "published_without_stream": 29,
-    "fallback_available": 14,
+    "fallback_available": 15,
     "targeted_fixtures": 4,
     "targeted_attempts": 16,
     "fixtures_with_a_first_link_time": 2,
-    "candidate_routes": 118,
-    "verified_routes": 45,
-    "failed_routes": 73,
-    "fixtures_touched_by_a_route_failure": 34,
-    "fixtures_left_with_nothing": 16,
-    "distinct_failure_codes": 6,
-    "unrecognised_candidate_groups": 44,
+    "candidate_routes": 129,
+    "verified_routes": 53,
+    "failed_routes": 76,
+    "fixtures_touched_by_a_route_failure": 38,
+    "fixtures_left_with_nothing": 13,
+    "distinct_failure_codes": 7,
+    "unrecognised_candidate_groups": 35,
     "unrecognised_failed_routes": 70
   },
   "failure_codes": {
-    "http_403": 60,
-    "browser_unreachable": 41,
+    "browser_unreachable": 46,
+    "http_403": 43,
     "http_404": 28,
-    "verification_failed": 7,
-    "timeout": 4,
-    "dns": 2,
+    "http_475": 15,
+    "verification_failed": 8,
+    "dns": 3,
+    "timeout": 2,
     "connection": 1
   },
   "failure_code_fixtures": {
-    "browser_unreachable": 22,
-    "http_403": 11,
-    "http_404": 8,
+    "browser_unreachable": 26,
+    "http_403": 10,
+    "http_404": 9,
+    "http_475": 4,
     "verification_failed": 4,
-    "timeout": 3,
-    "dns": 1
+    "dns": 1,
+    "timeout": 1
   },
   "fixtures": [
     {
@@ -54,6 +56,7 @@
       "failure_codes": [
         "http_403",
         "verification_failed",
+        "http_475",
         "browser_unreachable"
       ],
       "fallback_available": true,
@@ -75,12 +78,12 @@
         "sm-sports-data"
       ],
       "candidate_stream_count": 12,
-      "verified_stream_count": 0,
-      "failed_stream_count": 12,
+      "verified_stream_count": 2,
+      "failed_stream_count": 10,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "timeout",
         "http_403",
+        "http_475",
         "http_404",
         "browser_unreachable"
       ],
@@ -121,6 +124,34 @@
       "targeted": false
     },
     {
+      "fixture_id": "ilt20",
+      "fixture_key": "ilt20",
+      "fixture_name": "ILT20",
+      "recognised_fixture": true,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 9,
+      "verified_stream_count": 2,
+      "failed_stream_count": 7,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "verification_failed",
+        "http_403",
+        "http_404",
+        "browser_unreachable"
+      ],
+      "fallback_available": true,
+      "published": true,
+      "published_tab": "today",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
       "fixture_id": "nfl",
       "fixture_key": "nfl",
       "fixture_name": "NFL",
@@ -148,65 +179,10 @@
       "targeted": false
     },
     {
-      "fixture_id": "aus-vs-nz",
-      "fixture_key": "aus-vs-nz",
-      "fixture_name": "AUS vs NZ",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 6,
-      "verified_stream_count": 1,
-      "failed_stream_count": 5,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "http_404",
-        "http_403",
-        "browser_unreachable"
-      ],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
       "fixture_id": "formula-1",
       "fixture_key": "formula-1",
       "fixture_name": "Formula 1",
       "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 10,
-      "verified_stream_count": 5,
-      "failed_stream_count": 5,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "verification_failed",
-        "http_403",
-        "http_404",
-        "browser_unreachable"
-      ],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "ilt20",
-      "fixture_key": "ilt20",
-      "fixture_name": "ILT20",
-      "recognised_fixture": true,
       "source_id": "sm-sports-data",
       "source_ids": [
         "sm-sports-data"
@@ -216,40 +192,14 @@
       "failed_stream_count": 5,
       "unchecked_stream_count": 0,
       "failure_codes": [
+        "verification_failed",
         "http_403",
         "http_404",
         "browser_unreachable"
       ],
-      "fallback_available": true,
-      "published": true,
-      "published_tab": "today",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "sa-w-vs-ind-w",
-      "fixture_key": "sa-w-vs-ind-w",
-      "fixture_name": "SA W vs IND W",
-      "recognised_fixture": true,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 8,
-      "verified_stream_count": 3,
-      "failed_stream_count": 5,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "verification_failed",
-        "http_403",
-        "browser_unreachable"
-      ],
-      "fallback_available": true,
-      "published": true,
-      "published_tab": "today",
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
@@ -284,16 +234,16 @@
       "targeted": false
     },
     {
-      "fixture_id": "the-golazo-show",
-      "fixture_key": "the-golazo-show",
-      "fixture_name": "The Golazo Show",
+      "fixture_id": "aus-vs-nz",
+      "fixture_key": "aus-vs-nz",
+      "fixture_name": "AUS vs NZ",
       "recognised_fixture": false,
       "source_id": "sm-sports-data",
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 4,
-      "verified_stream_count": 0,
+      "candidate_stream_count": 6,
+      "verified_stream_count": 2,
       "failed_stream_count": 4,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -303,6 +253,32 @@
       "fallback_available": false,
       "published": false,
       "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "ilt-t20",
+      "fixture_key": "ilt-t20",
+      "fixture_name": "ILT T20",
+      "recognised_fixture": true,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 4,
+      "verified_stream_count": 0,
+      "failed_stream_count": 4,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "verification_failed",
+        "http_403"
+      ],
+      "fallback_available": true,
+      "published": true,
+      "published_tab": "today",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
@@ -369,8 +345,8 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 9,
-      "verified_stream_count": 6,
+      "candidate_stream_count": 10,
+      "verified_stream_count": 7,
       "failed_stream_count": 3,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -385,32 +361,6 @@
       "last_attempt_bucket": "2026-12-16T19:30Z",
       "first_link_at": "2026-12-16T19:32:14.808705+00:00",
       "targeted": true
-    },
-    {
-      "fixture_id": "ilt-t20",
-      "fixture_key": "ilt-t20",
-      "fixture_name": "ILT T20",
-      "recognised_fixture": true,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 4,
-      "verified_stream_count": 1,
-      "failed_stream_count": 3,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "verification_failed",
-        "http_403"
-      ],
-      "fallback_available": true,
-      "published": true,
-      "published_tab": "today",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
     },
     {
       "fixture_id": "isl",
@@ -465,10 +415,37 @@
       "targeted": false
     },
     {
+      "fixture_id": "sa-w-vs-ind-w",
+      "fixture_key": "sa-w-vs-ind-w",
+      "fixture_name": "SA W vs IND W",
+      "recognised_fixture": true,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 8,
+      "verified_stream_count": 5,
+      "failed_stream_count": 3,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_475",
+        "http_403",
+        "browser_unreachable"
+      ],
+      "fallback_available": true,
+      "published": true,
+      "published_tab": "today",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
       "fixture_id": "al-fateh-vs-al-kholood",
       "fixture_key": "al-fateh-vs-al-kholood",
       "fixture_name": "Al Fateh vs Al Kholood",
-      "recognised_fixture": true,
+      "recognised_fixture": false,
       "source_id": "sm-sports-data",
       "source_ids": [
         "sm-sports-data"
@@ -481,7 +458,33 @@
         "timeout",
         "browser_unreachable"
       ],
-      "fallback_available": true,
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "arosa-vs-atletico-madrid",
+      "fixture_key": "arosa-vs-atletico-madrid",
+      "fixture_name": "Arosa vs Atlético Madrid",
+      "recognised_fixture": true,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 2,
+      "verified_stream_count": 0,
+      "failed_stream_count": 2,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_404",
+        "browser_unreachable"
+      ],
+      "fallback_available": false,
       "published": true,
       "published_tab": "today",
       "published_without_stream": false,
@@ -519,7 +522,7 @@
       "fixture_id": "castellon-vs-albacete",
       "fixture_key": "castellon-vs-albacete",
       "fixture_name": "Castellón vs Albacete",
-      "recognised_fixture": true,
+      "recognised_fixture": false,
       "source_id": "sm-sports-data",
       "source_ids": [
         "sm-sports-data"
@@ -600,8 +603,8 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 2,
-      "verified_stream_count": 0,
+      "candidate_stream_count": 3,
+      "verified_stream_count": 1,
       "failed_stream_count": 2,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -658,11 +661,37 @@
       "unchecked_stream_count": 0,
       "failure_codes": [
         "verification_failed",
-        "http_403"
+        "http_475"
       ],
       "fallback_available": false,
       "published": false,
       "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "the-golazo-show",
+      "fixture_key": "the-golazo-show",
+      "fixture_name": "The Golazo Show",
+      "recognised_fixture": true,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 4,
+      "verified_stream_count": 2,
+      "failed_stream_count": 2,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_403",
+        "browser_unreachable"
+      ],
+      "fallback_available": true,
+      "published": true,
+      "published_tab": "today",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
@@ -854,8 +883,8 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 3,
-      "verified_stream_count": 2,
+      "candidate_stream_count": 1,
+      "verified_stream_count": 0,
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -885,31 +914,6 @@
       "unchecked_stream_count": 0,
       "failure_codes": [
         "browser_unreachable"
-      ],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "cd-castellon-vs-albacete-balompie",
-      "fixture_key": "cd-castellon-vs-albacete-balompie",
-      "fixture_name": "CD Castellón Vs Albacete Balompié",
-      "recognised_fixture": true,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 1,
-      "verified_stream_count": 0,
-      "failed_stream_count": 1,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "http_403"
       ],
       "fallback_available": false,
       "published": false,
@@ -1057,8 +1061,8 @@
         "drmlive-fancode-mirror",
         "vk1817-fancode-mirror"
       ],
-      "candidate_stream_count": 1,
-      "verified_stream_count": 0,
+      "candidate_stream_count": 2,
+      "verified_stream_count": 1,
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -1082,16 +1086,41 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 2,
-      "verified_stream_count": 1,
+      "candidate_stream_count": 3,
+      "verified_stream_count": 2,
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
         "browser_unreachable"
       ],
-      "fallback_available": false,
+      "fallback_available": true,
       "published": true,
       "published_tab": "today",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "hur-vs-hea",
+      "fixture_key": "hur-vs-hea",
+      "fixture_name": "HUR vs HEA",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 1,
+      "verified_stream_count": 0,
+      "failed_stream_count": 1,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "dns"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
@@ -1132,14 +1161,14 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 2,
-      "verified_stream_count": 1,
+      "candidate_stream_count": 3,
+      "verified_stream_count": 2,
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
         "browser_unreachable"
       ],
-      "fallback_available": false,
+      "fallback_available": true,
       "published": true,
       "published_tab": "today",
       "published_without_stream": false,
@@ -1167,6 +1196,31 @@
       "fallback_available": false,
       "published": false,
       "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "liverpool-vs-bournemouth",
+      "fixture_key": "liverpool-vs-bournemouth",
+      "fixture_name": "Liverpool vs Bournemouth",
+      "recognised_fixture": true,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 3,
+      "verified_stream_count": 2,
+      "failed_stream_count": 1,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "browser_unreachable"
+      ],
+      "fallback_available": true,
+      "published": true,
+      "published_tab": "today",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
@@ -1207,8 +1261,8 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 2,
-      "verified_stream_count": 1,
+      "candidate_stream_count": 1,
+      "verified_stream_count": 0,
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -1249,6 +1303,31 @@
       "targeted": false
     },
     {
+      "fixture_id": "mirandes-vs-deportivo",
+      "fixture_key": "mirandes-vs-deportivo",
+      "fixture_name": "Mirandés vs Deportivo",
+      "recognised_fixture": true,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 2,
+      "verified_stream_count": 1,
+      "failed_stream_count": 1,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "browser_unreachable"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
       "fixture_id": "nz-w-vs-ban-w",
       "fixture_key": "nz-w-vs-ban-w",
       "fixture_name": "NZ W vs BAN W",
@@ -1267,6 +1346,31 @@
       "fallback_available": false,
       "published": false,
       "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "napoli-vs-fiorentina",
+      "fixture_key": "napoli-vs-fiorentina",
+      "fixture_name": "Napoli vs Fiorentina",
+      "recognised_fixture": true,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 2,
+      "verified_stream_count": 1,
+      "failed_stream_count": 1,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "browser_unreachable"
+      ],
+      "fallback_available": false,
+      "published": true,
+      "published_tab": "today",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
@@ -1399,6 +1503,31 @@
       "targeted": false
     },
     {
+      "fixture_id": "r-majadahonda-vs-osasuna",
+      "fixture_key": "r-majadahonda-vs-osasuna",
+      "fixture_name": "R Majadahonda vs Osasuna",
+      "recognised_fixture": true,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 2,
+      "verified_stream_count": 1,
+      "failed_stream_count": 1,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "browser_unreachable"
+      ],
+      "fallback_available": false,
+      "published": true,
+      "published_tab": "today",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
       "fixture_id": "roma-vs-real-madrid",
       "fixture_key": "roma-vs-real-madrid",
       "fixture_name": "Roma vs Real Madrid",
@@ -1432,8 +1561,8 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 4,
-      "verified_stream_count": 3,
+      "candidate_stream_count": 3,
+      "verified_stream_count": 2,
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -1457,16 +1586,16 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 1,
-      "verified_stream_count": 0,
+      "candidate_stream_count": 2,
+      "verified_stream_count": 1,
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
         "browser_unreachable"
       ],
       "fallback_available": false,
-      "published": false,
-      "published_tab": "",
+      "published": true,
+      "published_tab": "today",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
@@ -1492,6 +1621,31 @@
       "fallback_available": false,
       "published": false,
       "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "sporting-vs-atletico",
+      "fixture_key": "sporting-vs-atletico",
+      "fixture_name": "Sporting vs Atletico",
+      "recognised_fixture": true,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 2,
+      "verified_stream_count": 1,
+      "failed_stream_count": 1,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_403"
+      ],
+      "fallback_available": false,
+      "published": true,
+      "published_tab": "today",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
@@ -1695,29 +1849,6 @@
       "targeted": false
     },
     {
-      "fixture_id": "as-roma-vs-real-madrid",
-      "fixture_key": "as-roma-vs-real-madrid",
-      "fixture_name": "AS Roma Vs Real Madrid",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 1,
-      "verified_stream_count": 1,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
       "fixture_id": "provider:adelaide-strikers-vs-sydney-thunder|big bash league 2026 27 10th|2026-12-23",
       "fixture_key": "adelaide-strikers-vs-sydney-thunder",
       "fixture_name": "Adelaide Strikers vs Sydney Thunder",
@@ -1789,75 +1920,6 @@
       "targeted": false
     },
     {
-      "fixture_id": "provider:al-shabab-vs-neom-sc|saudi pro league|2026-12-16",
-      "fixture_key": "al-shabab-vs-neom-sc",
-      "fixture_name": "Al Shabab Vs Neom SC",
-      "recognised_fixture": true,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 0,
-      "verified_stream_count": 0,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": true,
-      "published": true,
-      "published_tab": "today",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "arosa-sc-vs-atletico-madrid",
-      "fixture_key": "arosa-sc-vs-atletico-madrid",
-      "fixture_name": "Arosa SC Vs Atlético Madrid",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 2,
-      "verified_stream_count": 2,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "arosa-vs-atletico-madrid",
-      "fixture_key": "arosa-vs-atletico-madrid",
-      "fixture_name": "Arosa vs Atlético Madrid",
-      "recognised_fixture": true,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 1,
-      "verified_stream_count": 1,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": false,
-      "published": true,
-      "published_tab": "today",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
       "fixture_id": "dec-16-ptt-boca-raton-men",
       "fixture_key": "dec-16-ptt-boca-raton-men",
       "fixture_name": "Dec 16 PTT Boca Raton Men",
@@ -1914,29 +1976,6 @@
       ],
       "candidate_stream_count": 1,
       "verified_stream_count": 1,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "fc-bayern-munchen-vs-futbol-club-barcelona",
-      "fixture_key": "fc-bayern-munchen-vs-futbol-club-barcelona",
-      "fixture_name": "FC Bayern München Vs Fútbol Club Barcelona",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 2,
-      "verified_stream_count": 2,
       "failed_stream_count": 0,
       "unchecked_stream_count": 0,
       "failure_codes": [],
@@ -2070,52 +2109,6 @@
       "targeted": false
     },
     {
-      "fixture_id": "liverpool-fc-vs-bournemouth",
-      "fixture_key": "liverpool-fc-vs-bournemouth",
-      "fixture_name": "Liverpool FC Vs Bournemouth",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 5,
-      "verified_stream_count": 5,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "liverpool-vs-bournemouth",
-      "fixture_key": "liverpool-vs-bournemouth",
-      "fixture_name": "Liverpool vs Bournemouth",
-      "recognised_fixture": true,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 2,
-      "verified_stream_count": 2,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": true,
-      "published": true,
-      "published_tab": "today",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
       "fixture_id": "provider:mi-emirates-vs-dubai-capitals|dp world ilt20 2026|2026-12-17",
       "fixture_key": "mi-emirates-vs-dubai-capitals",
       "fixture_name": "MI Emirates vs Dubai Capitals",
@@ -2160,29 +2153,6 @@
       "published": true,
       "published_tab": "upcoming",
       "published_without_stream": true,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "manchester-city-vs-fk-austria-wien",
-      "fixture_key": "manchester-city-vs-fk-austria-wien",
-      "fixture_name": "Manchester City Vs FK Austria Wien",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 1,
-      "verified_stream_count": 1,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
       "first_link_at": "",
@@ -2238,7 +2208,7 @@
       "fixture_id": "mirandes-vs-deportivo-de-a-coruna",
       "fixture_key": "mirandes-vs-deportivo-de-a-coruna",
       "fixture_name": "Mirandés Vs Deportivo de A Coruña",
-      "recognised_fixture": false,
+      "recognised_fixture": true,
       "source_id": "sm-sports-data",
       "source_ids": [
         "sm-sports-data"
@@ -2248,9 +2218,9 @@
       "failed_stream_count": 0,
       "unchecked_stream_count": 0,
       "failure_codes": [],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
+      "fallback_available": true,
+      "published": true,
+      "published_tab": "today",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
@@ -2331,78 +2301,9 @@
       "targeted": false
     },
     {
-      "fixture_id": "napoli-vs-fiorentina",
-      "fixture_key": "napoli-vs-fiorentina",
-      "fixture_name": "Napoli vs Fiorentina",
-      "recognised_fixture": true,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 4,
-      "verified_stream_count": 4,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": true,
-      "published": true,
-      "published_tab": "today",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "ol-lyonnes-vs-bk-hacken-ff",
-      "fixture_key": "ol-lyonnes-vs-bk-hacken-ff",
-      "fixture_name": "OL Lyonnes Vs BK Häcken FF",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 1,
-      "verified_stream_count": 1,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
       "fixture_id": "one-friday-fights-vs-one-friday-fight",
       "fixture_key": "one-friday-fights-vs-one-friday-fight",
       "fixture_name": "One Friday Fights vs One Friday Fight",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 1,
-      "verified_stream_count": 1,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "oud-heverlee-leuven-vs-chelsea-fc",
-      "fixture_key": "oud-heverlee-leuven-vs-chelsea-fc",
-      "fixture_name": "Oud Heverlee Leuven Vs Chelsea FC",
       "recognised_fixture": false,
       "source_id": "sm-sports-data",
       "source_ids": [
@@ -2541,7 +2442,7 @@
       "fixture_id": "rayo-majadahonda-vs-osasuna",
       "fixture_key": "rayo-majadahonda-vs-osasuna",
       "fixture_name": "Rayo Majadahonda Vs Osasuna",
-      "recognised_fixture": false,
+      "recognised_fixture": true,
       "source_id": "sm-sports-data",
       "source_ids": [
         "sm-sports-data"
@@ -2552,8 +2453,8 @@
       "unchecked_stream_count": 0,
       "failure_codes": [],
       "fallback_available": false,
-      "published": false,
-      "published_tab": "",
+      "published": true,
+      "published_tab": "today",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
@@ -2586,22 +2487,22 @@
       "targeted": true
     },
     {
-      "fixture_id": "ssc-napoli-vs-fiorentina",
-      "fixture_key": "ssc-napoli-vs-fiorentina",
-      "fixture_name": "SSC Napoli Vs Fiorentina",
-      "recognised_fixture": false,
+      "fixture_id": "servette-fc-chenois-feminin-vs-paris-fc",
+      "fixture_key": "servette-fc-chenois-feminin-vs-paris-fc",
+      "fixture_name": "Servette FC Chênois Féminin Vs Paris FC",
+      "recognised_fixture": true,
       "source_id": "sm-sports-data",
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 7,
-      "verified_stream_count": 7,
+      "candidate_stream_count": 1,
+      "verified_stream_count": 1,
       "failed_stream_count": 0,
       "unchecked_stream_count": 0,
       "failure_codes": [],
       "fallback_available": false,
-      "published": false,
-      "published_tab": "",
+      "published": true,
+      "published_tab": "today",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
@@ -2752,19 +2653,19 @@
       "fixture_id": "ue-sant-andreu-vs-valencia",
       "fixture_key": "ue-sant-andreu-vs-valencia",
       "fixture_name": "UE Sant Andreu Vs Valencia",
-      "recognised_fixture": false,
+      "recognised_fixture": true,
       "source_id": "sm-sports-data",
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 2,
-      "verified_stream_count": 2,
+      "candidate_stream_count": 1,
+      "verified_stream_count": 1,
       "failed_stream_count": 0,
       "unchecked_stream_count": 0,
       "failure_codes": [],
       "fallback_available": false,
-      "published": false,
-      "published_tab": "",
+      "published": true,
+      "published_tab": "today",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
