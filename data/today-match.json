@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-17T10:44:36.456877+00:00",
+  "updated_at": "2026-12-17T11:04:15.809712+00:00",
   "count": 6,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -70,11 +70,11 @@
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
       "lifecycle_state": "END_PENDING",
-      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "end_pending": true,
-      "end_pending_confirmations": 2,
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "end_pending_confirmations": 3,
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-17T10:24:11.549945+00:00"
     },
     {
@@ -141,14 +141,16 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "LIVE",
-      "lifecycle_reason": "still live: authority_live",
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "still live: authority_live",
+      "lifecycle_state": "END_PENDING",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-17T10:24:11.549945+00:00",
       "lifecycle_protections": [
         "authority_live"
-      ]
+      ],
+      "end_pending": true,
+      "end_pending_confirmations": 3
     },
     {
       "id": "aus-vs-nz",
@@ -392,7 +394,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 7,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-17T09:12:21.147596+00:00"
     },
@@ -712,6 +714,13 @@
         "query_parameters": [],
         "drm": true
       },
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-17T10:44:33.904438+00:00",
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-17T10:44:33.904438+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -735,14 +744,7 @@
           "kickoff_delta_minutes": -594.1,
           "status": "UNKNOWN"
         }
-      ],
-      "lifecycle_reason": "finished, holding for the post-match grace",
-      "end_pending": true,
-      "end_pending_confirmations": 0,
-      "ended_seen_at": "2026-12-17T10:44:33.904438+00:00",
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "finished, holding for the post-match grace",
-      "carried_forward_first_missed_at": "2026-12-17T10:44:33.904438+00:00"
+      ]
     },
     {
       "id": "majees-titans-vs-ias-invincibles",
@@ -752,7 +754,6 @@
       "sport_type_derived": true,
       "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251107_53163_MAT_IAI_fc-web.jpg",
       "category": "today_match",
-      "url": "",
       "header_profile": "android_tv",
       "proxy_mode": "direct_first",
       "stream_type": "media",
@@ -770,7 +771,6 @@
       "source_id": "vk1817-fancode-mirror",
       "metadata_only": true,
       "available_link_count": 0,
-      "backups": [],
       "channel_stats": {
         "streams_in": 1,
         "unresolved_channel_streams": 1,
@@ -807,6 +807,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
       "allow_without_stream": true,
+      "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
       "lifecycle_state": "STARTING"
@@ -814,12 +815,12 @@
     {
       "id": "south-africa-vs-england",
       "name": "South Africa vs England",
-      "primary_stream_key": "d3f655a9388c68ba0daffce2922db0f79be43ec6fc0e8c7a7d163cdfbcee19bf",
+      "primary_stream_key": "b8ff941df12a58decdb5481df062ab8239be2c773bca9f5e02608ac2d78c46bd",
       "sport_type": "cricket",
       "sport_type_derived": true,
       "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
       "category": "today_match",
-      "header_profile": "android_tv",
+      "header_profile": "android_chrome",
       "proxy_mode": "proxy_only",
       "stream_type": "dash",
       "requires_headers": false,
@@ -850,14 +851,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "otte.cache.aiv-cdn.net",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_8ae4431758840c371f88dddf9bcbfd00",
+          "playback_id": "ctv_6b0171fd85ab5c61c1513cd0a281554c",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -868,7 +869,7 @@
         },
         {
           "name": "Backup-2",
-          "header_profile": "android_chrome",
+          "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
           "requires_headers": false,
@@ -879,14 +880,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_6b0171fd85ab5c61c1513cd0a281554c",
+          "playback_id": "ctv_eec93ff12ae0629cbc2e508e140535ca",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -937,14 +938,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-willow-event",
-          "host": "ss-ott.bia-cf.live.pv-cdn.net",
+          "host": "a96aivottlinear-a.akamaihd.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_a166cbab48df49a80dcea2e8887e1d97",
+          "playback_id": "ctv_0d3cd8d5bf0ee37fbea93f3c9b64c61f",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -966,14 +967,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-willow-event",
-          "host": "a96aivottlinear-a.akamaihd.net",
+          "host": "ss-ott.bia-cf.live.pv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_0d3cd8d5bf0ee37fbea93f3c9b64c61f",
+          "playback_id": "ctv_a166cbab48df49a80dcea2e8887e1d97",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1009,19 +1010,6 @@
               "id": "south-africa-vs-england--prime-video--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_636e22ff1c25e185068345f2",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_eec93ff12ae0629cbc2e508e140535ca",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "south-africa-vs-england--prime-video--2",
-              "role": "backup",
-              "playback_type": "native",
               "variant_key": "sv_86750ab3fde1df6b7a2279c9",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
@@ -1032,7 +1020,7 @@
               "stream_type": "dash"
             },
             {
-              "id": "south-africa-vs-england--prime-video--3",
+              "id": "south-africa-vs-england--prime-video--2",
               "role": "backup",
               "playback_type": "native",
               "variant_key": "sv_4507c180cd8dd5e391940ad1",
@@ -1040,6 +1028,19 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_6b0171fd85ab5c61c1513cd0a281554c",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "south-africa-vs-england--prime-video--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_636e22ff1c25e185068345f2",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_eec93ff12ae0629cbc2e508e140535ca",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1084,11 +1085,11 @@
               "id": "south-africa-vs-england--willow--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_1ddc49d7cd68b049673e211a",
+              "variant_key": "sv_065eac7a999b0bbf198f82c2",
               "provider": "srhady-willow-event",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_a166cbab48df49a80dcea2e8887e1d97",
+              "playback_id": "ctv_0d3cd8d5bf0ee37fbea93f3c9b64c61f",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1097,11 +1098,11 @@
               "id": "south-africa-vs-england--willow--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_065eac7a999b0bbf198f82c2",
+              "variant_key": "sv_1ddc49d7cd68b049673e211a",
               "provider": "srhady-willow-event",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_0d3cd8d5bf0ee37fbea93f3c9b64c61f",
+              "playback_id": "ctv_a166cbab48df49a80dcea2e8887e1d97",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1142,9 +1143,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-17T10:44:28+00:00",
-      "start_at": "2026-12-17T10:44:28+00:00",
-      "end_time": "2026-12-17T14:44:28+00:00",
+      "start_time": "2026-12-17T11:04:06+00:00",
+      "start_at": "2026-12-17T11:04:06+00:00",
+      "end_time": "2026-12-17T15:04:06+00:00",
       "end_time_source": "assumed",
       "competition": "England tour of South Africa 2026-27 - 1st Test",
       "fixture_id": "provider:south-africa-vs-england|england tour of south africa 2026 27 1st test|2026-12-17",
@@ -1166,7 +1167,7 @@
           "name": "South Africa vs England",
           "competition": "England tour of South Africa 2026/27",
           "kickoff": "2026-12-17T08:00:00+00:00",
-          "kickoff_delta_minutes": -164.5,
+          "kickoff_delta_minutes": -184.1,
           "status": "LIVE"
         },
         {
@@ -1177,13 +1178,13 @@
           "name": "South Africa vs England",
           "competition": "South Africa v England Test Series 26/27",
           "kickoff": "2026-12-17T08:00:00+00:00",
-          "kickoff_delta_minutes": -164.5,
+          "kickoff_delta_minutes": -184.1,
           "status": "LIVE"
         }
       ],
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_eec93ff12ae0629cbc2e508e140535ca",
+      "playback_id": "ctv_8ae4431758840c371f88dddf9bcbfd00",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
