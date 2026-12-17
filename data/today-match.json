@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-17T16:24:41.630674+00:00",
+  "updated_at": "2026-12-17T16:44:25.010119+00:00",
   "count": 7,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -72,8 +72,8 @@
       "lifecycle_state": "END_PENDING",
       "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "end_pending": true,
-      "end_pending_confirmations": 4,
-      "carried_forward_misses": 4,
+      "end_pending_confirmations": 5,
+      "carried_forward_misses": 5,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-17T15:44:27.690968+00:00"
     },
@@ -242,7 +242,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 11,
+      "carried_forward_misses": 12,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-17T13:24:30.335231+00:00"
     },
@@ -310,7 +310,13 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING"
+      "lifecycle_state": "END_PENDING",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 1,
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-17T16:44:12.088416+00:00"
     },
     {
       "id": "south-africa-vs-england",
@@ -652,6 +658,16 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_b45f3dcc574f7d98c168d8684dddb1fc",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -676,9 +692,233 @@
           "status": "UNKNOWN"
         }
       ],
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-17T16:44:12.088416+00:00"
+    },
+    {
+      "id": "sa-vs-eng",
+      "name": "SA vs ENG",
+      "primary_stream_key": "796365d15e1015e9fe0ae1706e01a58d4d0b3a76e68cb81d7cc73f2526b6be5d",
+      "sport_type": "cricket",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/187747/image",
+      "category": "today_match",
+      "header_profile": "android_tv",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 3,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_11f7ca882ee89385a65b278a28f0a213",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "HD",
+          "resolution_height": 720,
+          "playback_id": "ctv_e436974eebfb56c60c095304c8b0e1c1",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
+      "channels": [
+        {
+          "id": "sa-vs-eng--willow",
+          "name": "WILLOW",
+          "normalized_name": "willow",
+          "logo": "https://img.sofascore.com/api/v1/team/187747/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "sa-vs-eng--willow--1",
+          "stream_count": 2,
+          "backup_count": 1,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "sa-vs-eng--willow--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_385f603c0cf784074a4346ce",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_917284f5e440f3d5af8458ff594bf956",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "sa-vs-eng--willow--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_0f9a81af1cd24af7b6d315cd",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_11f7ca882ee89385a65b278a28f0a213",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "sa-vs-eng--fancode",
+          "name": "FANCODE",
+          "normalized_name": "fancode",
+          "logo": "https://img.sofascore.com/api/v1/team/187747/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "sa-vs-eng--fancode--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "sa-vs-eng--fancode--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_495dad9bb4297c93e16821a0",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_e436974eebfb56c60c095304c8b0e1c1",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 2,
+      "default_channel_id": "sa-vs-eng--willow",
+      "channel_stats": {
+        "streams_in": 3,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 2,
+        "variants": 3,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-17T16:44:05+00:00",
+      "start_at": "2026-12-17T16:44:05+00:00",
+      "end_time": "2026-12-17T21:44:05+00:00",
+      "end_time_source": "sport",
+      "competition": "Basil D'Oliveira Trophy",
+      "fixture_id": "provider:sa-vs-eng|basil d oliveira trophy|2026-12-17",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "cricket",
+      "sport_class": "confirmed_cricket",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "cricket",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_b45f3dcc574f7d98c168d8684dddb1fc",
+      "playback_id": "ctv_917284f5e440f3d5af8458ff594bf956",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
@@ -771,9 +1011,9 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "start_time": "2026-12-17T16:24:24+00:00",
-      "start_at": "2026-12-17T16:24:24+00:00",
-      "end_time": "2026-12-17T20:24:24+00:00",
+      "start_time": "2026-12-17T16:44:05+00:00",
+      "start_at": "2026-12-17T16:44:05+00:00",
+      "end_time": "2026-12-17T20:44:05+00:00",
       "end_time_source": "sport",
       "competition": "International League T20 2026",
       "fixture_id": "provider:ilt20|international league t20 2026|2026-12-17",
@@ -852,13 +1092,15 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=40' (STATUS_FIRST_HALF, event 401900848)"
+        "ESPN espn-header=70' (STATUS_SECOND_HALF, event 401900848)",
+        "LiveScore livescore=FT (6, event 1845719)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -869,7 +1111,7 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/i6fnjq1694761958.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/zrs4e11693025293.png",
       "backups": [
@@ -959,7 +1201,7 @@
           ],
           "event_type": "today_match",
           "lifecycle_state": "LIVE",
-          "playback_id": "ctv_042ed6bd0bc89ddcf42b740e803d8280"
+          "playback_id": "ctv_10487599c7596c41046a70dde71a4ac0"
         },
         {
           "name": "Backup-1",
@@ -976,7 +1218,7 @@
           "publish_allowed": true,
           "source_id": "sm-sports-data",
           "host": "live3979.zundrixmediapipeline.com",
-          "playback_id": "ctv_7b698a020f5867651f8f9a50fe9b95e2"
+          "playback_id": "ctv_0a9195dfc56b90437d56e26292de6ced"
         }
       ],
       "channels": [
@@ -1048,383 +1290,15 @@
             }
           ]
         }
-      ]
-    },
-    {
-      "id": "al-hilal-sfc-vs-abha-club",
-      "name": "Al Hilal SFC vs Abha Club",
-      "primary_stream_key": "",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4250999_53025_AHS_ABC_FC-Web_1795077036361.png",
-      "category": "today_match",
-      "url": "",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "media",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "none",
-      "verification_status": "metadata_only",
-      "verification_badge": "",
-      "verified": false,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "upcoming",
-      "content_kind": "event",
-      "routing_reason": "schedule_status_routing",
-      "source_id": "vk1817-fancode-mirror",
-      "metadata_only": true,
-      "available_link_count": 4,
-      "backups": [
-        {
-          "id": "al-hilal-vs-abha",
-          "name": "Al Hilal vs Abha",
-          "primary_stream_key": "9ae69f1f44feb657b560df3a3fda85b9fb213e96ee655c8fb55ae32a7fc39e63",
-          "sport_type": "football",
-          "sport_type_derived": true,
-          "logo": "https://img.sofascore.com/api/v1/team/21895/image",
-          "category": "today_match",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
-          "header_profile": "android_tv",
-          "proxy_mode": "direct_first",
-          "stream_type": "hls",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_pipeline": "today_match",
-          "original_source_pipeline": "today_match",
-          "content_kind": "event",
-          "routing_reason": "configured_event_pipeline",
-          "source_id": "sm-sports-data",
-          "metadata_only": false,
-          "available_link_count": 4,
-          "channel_count": 4,
-          "default_channel_id": "al-hilal-vs-abha--cricfy",
-          "channel_stats": {
-            "streams_in": 4,
-            "unresolved_channel_streams": 0,
-            "exact_duplicates_removed": 0,
-            "channels": 4,
-            "variants": 4,
-            "embed_variants": 0,
-            "generic_server_channels": 0
-          },
-          "source_provenance": [
-            {
-              "source_id": "sm-sports-data",
-              "source_name": "SM Live and Upcoming Sports Data",
-              "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-            }
-          ],
-          "start_time": "2026-12-17T16:24:24+00:00",
-          "start_at": "2026-12-17T16:24:24+00:00",
-          "end_time": "2026-12-17T18:54:24+00:00",
-          "end_time_source": "sport",
-          "competition": "Saudi Pro League",
-          "fixture_id": "provider:al-hilal-vs-abha|saudi pro league|2026-12-17",
-          "status": "LIVE_NOW",
-          "original_status": "LIVE",
-          "schedule_status": "LIVE_NOW",
-          "schedule_verified": true,
-          "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-          "time_verification": "provider_feed",
-          "source_category": "football",
-          "sport_class": "confirmed_football",
-          "sport_class_reason": "source sport field",
-          "sport_class_evidence": "football",
-          "authority_end_status": "UPCOMING",
-          "authority_end_confidence": "LOW",
-          "authority_end_families": [
-            "ESPN"
-          ],
-          "authority_end_evidence": [
-            "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401900850)"
-          ],
-          "authority_independent_count": 1,
-          "authority_event_ids": {
-            "espn-header": "401900850"
-          },
-          "event_type": "today_match",
-          "lifecycle_state": "LIVE",
-          "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/w0b80d1661656916.png",
-          "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/e00pwe1677530619.png",
-          "playback_id": "ctv_130afa972e3a03b21f54bf0f08e42124"
-        },
-        {
-          "name": "Backup-1",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "HD",
-          "resolution_height": 720,
-          "playback_id": "ctv_8070a2ce5760068df10ed58b08afb7ee",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "vi-cache02.atnicdn.com",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "HD",
-          "resolution_height": 720,
-          "playback_id": "ctv_0ee4df6a546dbb6342d3a6bcb6389022",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-3",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
-          "header_profile": "android_tv",
-          "proxy_mode": "direct_first",
-          "stream_type": "hls",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "live3979.zundrixmediapipeline.com",
-          "playback_id": "ctv_0603900ba185d575e75135e92babf745"
-        }
       ],
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 1,
-        "exact_duplicates_removed": 0,
-        "channels": 0,
-        "variants": 0,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "vk1817-fancode-mirror",
-          "source_name": "FanCode Auto Update (Vk1817)",
-          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
-        }
-      ],
-      "source_ids": [
-        "vk1817-fancode-mirror",
-        "sm-sports-data"
-      ],
-      "start_time": "2026-12-17T16:00:00+00:00",
-      "start_at": "2026-12-17T16:00:00+00:00",
-      "end_time": "2026-12-17T18:30:00+00:00",
-      "end_time_source": "sport",
-      "competition": "Roshn Saudi League 2026-2027",
-      "fixture_id": "provider:al-hilal-sfc-vs-abha-club|roshn saudi league 2026 2027|2026-12-17",
-      "status": "LINK_UPDATING",
-      "original_status": "UPCOMING",
-      "schedule_status": "LINK_UPDATING",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
-      "source_start_time": "2026-12-17T16:00:00+00:00",
-      "time_verification": "provider_feed",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
-      "authority_end_confidence": "LOW",
-      "authority_end_families": [
-        "ESPN"
-      ],
-      "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401900850)"
-      ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401900850"
-      },
-      "allow_without_stream": true,
-      "event_type": "today_match",
-      "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING",
-      "channels": [
-        {
-          "id": "al-hilal-vs-abha--cricfy",
-          "name": "CRICFy",
-          "normalized_name": "cricfy",
-          "logo": "https://img.sofascore.com/api/v1/team/21895/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "al-hilal-vs-abha--cricfy--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "al-hilal-vs-abha--cricfy--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_48e23ca70cf12be59ebda549",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_130afa972e3a03b21f54bf0f08e42124",
-              "stream_type": "hls"
-            }
-          ]
-        },
-        {
-          "id": "al-hilal-vs-abha--fox-deportes",
-          "name": "FOX DEPORTES",
-          "normalized_name": "fox-deportes",
-          "logo": "https://img.sofascore.com/api/v1/team/21895/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "al-hilal-vs-abha--fox-deportes--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "al-hilal-vs-abha--fox-deportes--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_f735739a3a8dd38feba6b45a",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_8070a2ce5760068df10ed58b08afb7ee",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
-          "id": "al-hilal-vs-abha--fox-soccer",
-          "name": "FOX SOCCER+",
-          "normalized_name": "fox-soccer",
-          "logo": "https://img.sofascore.com/api/v1/team/21895/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "al-hilal-vs-abha--fox-soccer--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "al-hilal-vs-abha--fox-soccer--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_ee6c67cd92dce37d7e53cb0f",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_0ee4df6a546dbb6342d3a6bcb6389022",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
-          "id": "al-hilal-vs-abha--quality",
-          "name": "QUALITY",
-          "normalized_name": "quality",
-          "logo": "https://img.sofascore.com/api/v1/team/21895/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "al-hilal-vs-abha--quality--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "al-hilal-vs-abha--quality--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_8975c2efeb821b7cd161406b",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_0603900ba185d575e75135e92babf745",
-              "stream_type": "hls"
-            }
-          ]
-        }
-      ]
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=70' (STATUS_SECOND_HALF, event 401900848); LiveScore livescore=FT (6, event 1845719)",
+      "lifecycle_reason": "finished, holding for the post-match grace",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-17T16:44:12.088416+00:00",
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-17T16:44:12.088416+00:00"
     }
   ]
 }
