@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-18T04:44:51.858014+00:00",
+  "updated_at": "2026-12-18T05:44:29.433028+00:00",
   "count": 10,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -127,7 +127,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 16,
+      "carried_forward_misses": 19,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-17T23:46:31.247597+00:00"
     },
@@ -277,7 +277,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_e50a154ab753f1022121f4ef68f971e2",
       "protected_source": true,
       "requires_credentials": true,
@@ -288,13 +288,15 @@
         ],
         "drm": false
       },
-      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 6,
-      "carried_forward_reason": "still live: authority_live",
-      "carried_forward_first_missed_at": "2026-12-18T03:04:27.823052+00:00"
+      "carried_forward_misses": 9,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
+      "carried_forward_first_missed_at": "2026-12-18T03:04:27.823052+00:00",
+      "end_pending": true,
+      "end_pending_confirmations": 9
     },
     {
       "id": "nepal-vs-namibia",
@@ -356,22 +358,27 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "LIVE",
+      "authority_end_confidence": "HIGH",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (Scheduled, event 1561122)",
+        "ESPN espn-header=Live (Live, event 1561122)",
         "LiveScore livescore=Play in progress (33, event 1916289)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1561122); LiveScore livescore=Play in progress (33, event 1916289)",
+      "authority_independent_count": 2,
+      "authority_event_ids": {
+        "espn-header": "1561122",
+        "livescore": "1916289"
+      },
+      "authority_status": "LIVE",
       "allow_without_stream": true,
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING"
+      "lifecycle_state": "LIVE"
     },
     {
       "id": "bhutan-vs-maldives",
@@ -447,7 +454,6 @@
       "sport_type_derived": true,
       "logo": "https://www.fancode.com/skillup-uploads/cms-media/SLvsAUSWeb.png",
       "category": "today_match",
-      "url": "",
       "header_profile": "android_tv",
       "proxy_mode": "direct_first",
       "stream_type": "media",
@@ -462,13 +468,12 @@
       "original_source_pipeline": "upcoming",
       "content_kind": "event",
       "routing_reason": "schedule_status_routing",
-      "source_id": "sportlive-fancode-backup",
+      "source_id": "vk1817-fancode-mirror",
       "metadata_only": true,
       "available_link_count": 0,
-      "backups": [],
       "channel_stats": {
         "streams_in": 1,
-        "unresolved_channel_streams": 0,
+        "unresolved_channel_streams": 1,
         "exact_duplicates_removed": 0,
         "channels": 0,
         "variants": 0,
@@ -477,24 +482,12 @@
       },
       "source_provenance": [
         {
-          "source_id": "sportlive-fancode-backup",
-          "source_name": "SportLive18 FanCode Backup",
-          "source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json"
-        },
-        {
-          "source_id": "drmlive-fancode-mirror",
-          "source_name": "FanCode Live Events (drmlive)",
-          "source_url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.json"
-        },
-        {
           "source_id": "vk1817-fancode-mirror",
           "source_name": "FanCode Auto Update (Vk1817)",
           "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
         }
       ],
       "source_ids": [
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
         "vk1817-fancode-mirror"
       ],
       "start_time": "2026-12-18T04:30:00+00:00",
@@ -507,7 +500,7 @@
       "original_status": "UPCOMING",
       "schedule_status": "LINK_UPDATING",
       "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
       "source_start_time": "2026-12-18T04:30:00+00:00",
       "time_verification": "provider_feed",
       "sport_class": "confirmed_cricket",
@@ -525,9 +518,395 @@
       ],
       "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1563432); LiveScore livescore=Play in progress (33, event 1928215)",
       "allow_without_stream": true,
+      "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
       "lifecycle_state": "STARTING"
+    },
+    {
+      "id": "new-zealand-women-vs-bangladesh-women",
+      "name": "New Zealand Women Vs Bangladesh Women",
+      "primary_stream_key": "50302c1a5eb25307d394ede4f0e9c42800f79ac4263eae5221629d49763594e2",
+      "sport_type": "cricket",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/213115/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "new-zealand-women-vs-bangladesh-women--prime-video",
+          "name": "PRIME VIDEO",
+          "normalized_name": "prime-video",
+          "logo": "https://img.sofascore.com/api/v1/team/213115/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "new-zealand-women-vs-bangladesh-women--prime-video--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "new-zealand-women-vs-bangladesh-women--prime-video--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_54974a83abfd3af3e7742522",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_eb8df1ac91022885346da046520d0b1e",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "new-zealand-women-vs-bangladesh-women--prime-video",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-18T05:24:41+00:00",
+      "start_at": "2026-12-18T05:24:41+00:00",
+      "end_time": "2026-12-18T09:24:41+00:00",
+      "end_time_source": "sport",
+      "competition": "Twenty20 International Women",
+      "fixture_id": "provider:new-zealand-vs-bangladesh-women|twenty20 international women|2026-12-18",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "cricket",
+      "sport_class": "confirmed_cricket",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "cricket",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_eb8df1ac91022885346da046520d0b1e",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1539524",
+          "upstream_family": "ESPN",
+          "name": "New Zealand Women vs Bangladesh Women",
+          "competition": "Bangladesh Women tour of New Zealand 2026/27",
+          "kickoff": "2026-12-17T22:00:00+00:00",
+          "kickoff_delta_minutes": -444.7,
+          "status": "LIVE"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1784552",
+          "upstream_family": "LiveScore",
+          "name": "New Zealand W vs Bangladesh W",
+          "competition": "New Zealand Women v Bangladesh Women",
+          "kickoff": "2026-12-17T22:00:00+00:00",
+          "kickoff_delta_minutes": -444.7,
+          "status": "FINISHED"
+        }
+      ],
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-18T05:44:27.307060+00:00"
+    },
+    {
+      "id": "u19-asia-cup",
+      "name": "U19 Asia Cup",
+      "primary_stream_key": "5f51233338e6078d99b676aa7288849ced8e5d7d1a13f4e2d05949efbe54c6d9",
+      "sport_type": "cricket",
+      "sport_type_derived": true,
+      "logo": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 3,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_4c48b76cfcb1ae6d558e66b5b25e5119",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_1651864a831c4b90d176ea303255237d",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
+      "channels": [
+        {
+          "id": "u19-asia-cup--starzplay",
+          "name": "STARZPLAY",
+          "normalized_name": "starzplay",
+          "logo": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "u19-asia-cup--starzplay--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "u19-asia-cup--starzplay--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_177c6d0f720ab30b5aec3775",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_b19e80a40fbadf0696fc449531319606",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "u19-asia-cup--willow",
+          "name": "WILLOW",
+          "normalized_name": "willow",
+          "logo": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "u19-asia-cup--willow--1",
+          "stream_count": 2,
+          "backup_count": 1,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "u19-asia-cup--willow--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_9f539d55713d5c27dffe28c3",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_4c48b76cfcb1ae6d558e66b5b25e5119",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "u19-asia-cup--willow--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_842f50e18ee1aa2bcf555681",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_1651864a831c4b90d176ea303255237d",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 2,
+      "default_channel_id": "u19-asia-cup--starzplay",
+      "channel_stats": {
+        "streams_in": 3,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 2,
+        "variants": 3,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-18T05:24:41+00:00",
+      "start_at": "2026-12-18T05:24:41+00:00",
+      "end_time": "2026-12-18T10:24:41+00:00",
+      "end_time_source": "sport",
+      "competition": "Women's U19 Asia Cup",
+      "fixture_id": "provider:u19-asia-cup|women u19 asia cup|2026-12-18",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "cricket",
+      "sport_class": "confirmed_cricket",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "cricket",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_b19e80a40fbadf0696fc449531319606",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "lifecycle_reason": "still live: authority_live, primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "authority_live",
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-18T05:44:27.307060+00:00"
     },
     {
       "id": "aus-vs-nz",
@@ -675,9 +1054,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-18T04:44:40+00:00",
-      "start_at": "2026-12-18T04:44:40+00:00",
-      "end_time": "2026-12-18T09:44:40+00:00",
+      "start_time": "2026-12-18T05:44:15+00:00",
+      "start_at": "2026-12-18T05:44:15+00:00",
+      "end_time": "2026-12-18T10:44:15+00:00",
       "end_time_source": "sport",
       "competition": "Trans-Tasman Trophy",
       "fixture_id": "provider:aus-vs-nz|trans tasman trophy|2026-12-18",
@@ -879,10 +1258,10 @@
           "id": "australia-vs-new-zealand--willow",
           "name": "WILLOW",
           "normalized_name": "willow",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/6/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "name_confidence": "explicit",
           "name_source": "channel_name",
-          "provider": "srhady-willow-event",
+          "provider": "sm-sports-data",
           "source_ids": [
             "sm-sports-data",
             "srhady-willow-event"
@@ -901,19 +1280,6 @@
               "id": "australia-vs-new-zealand--willow--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_a4400566f9d08825ddd947fc",
-              "provider": "srhady-willow-event",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_bcba80ed4760196f230f37da512668c8",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "australia-vs-new-zealand--willow--2",
-              "role": "backup",
-              "playback_type": "native",
               "variant_key": "sv_912b29073f69f352fd593764",
               "provider": "sm-sports-data",
               "verification_status": "verified_global",
@@ -924,14 +1290,27 @@
               "stream_type": "dash"
             },
             {
-              "id": "australia-vs-new-zealand--willow--3",
+              "id": "australia-vs-new-zealand--willow--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_5f11e1df5bc93e01e9dd6b30",
+              "variant_key": "sv_a4400566f9d08825ddd947fc",
               "provider": "srhady-willow-event",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_6b56c8d66a1616fcb6d634e522808b61",
+              "playback_id": "ctv_bcba80ed4760196f230f37da512668c8",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "australia-vs-new-zealand--willow--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_db9e65857b0c7233f5e95032",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_b7c313e1bd37bacbbdb714b69579d47c",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -940,11 +1319,11 @@
               "id": "australia-vs-new-zealand--willow--4",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_db9e65857b0c7233f5e95032",
-              "provider": "sm-sports-data",
+              "variant_key": "sv_5f11e1df5bc93e01e9dd6b30",
+              "provider": "srhady-willow-event",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_b7c313e1bd37bacbbdb714b69579d47c",
+              "playback_id": "ctv_6b56c8d66a1616fcb6d634e522808b61",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -976,11 +1355,11 @@
               "id": "australia-vs-new-zealand--prime-video--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_bcc29ad169e6f49b6924a3f0",
+              "variant_key": "sv_2470dcfd3f9cfdeb18adc063",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_1cf94c730ab1dac3ebc7187ee1ad7e8b",
+              "playback_id": "ctv_6e7705e8ea7f28ca3ea7e03740b093bb",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -989,11 +1368,11 @@
               "id": "australia-vs-new-zealand--prime-video--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_2470dcfd3f9cfdeb18adc063",
+              "variant_key": "sv_bcc29ad169e6f49b6924a3f0",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_6e7705e8ea7f28ca3ea7e03740b093bb",
+              "playback_id": "ctv_1cf94c730ab1dac3ebc7187ee1ad7e8b",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1080,9 +1459,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-18T04:44:40+00:00",
-      "start_at": "2026-12-18T04:44:40+00:00",
-      "end_time": "2026-12-18T09:44:40+00:00",
+      "start_time": "2026-12-18T05:44:15+00:00",
+      "start_at": "2026-12-18T05:44:15+00:00",
+      "end_time": "2026-12-18T10:44:15+00:00",
       "end_time_source": "sport",
       "competition": "Trans-Tasman Trophy",
       "fixture_id": "provider:australia-vs-new-zealand|trans tasman trophy|2026-12-18",
@@ -1105,7 +1484,7 @@
           "name": "Australia vs New Zealand",
           "competition": "New Zealand tour of Australia 2026/27",
           "kickoff": "2026-12-17T00:30:00+00:00",
-          "kickoff_delta_minutes": -1694.7,
+          "kickoff_delta_minutes": -1754.2,
           "status": "LIVE"
         },
         {
@@ -1116,8 +1495,8 @@
           "name": "Australia vs New Zealand",
           "competition": "Australia v New Zealand",
           "kickoff": "2026-12-17T00:30:00+00:00",
-          "kickoff_delta_minutes": -1694.7,
-          "status": "UNKNOWN"
+          "kickoff_delta_minutes": -1754.2,
+          "status": "LIVE"
         }
       ],
       "event_type": "today_match",
@@ -1125,266 +1504,6 @@
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/lark6k1661780848.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/91xpk81742982935.png",
       "playback_id": "ctv_a90036d380ab15856f6982f8d9b1a856",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "new-zealand-women-vs-bangladesh-women",
-      "name": "New Zealand Women Vs Bangladesh Women",
-      "primary_stream_key": "50302c1a5eb25307d394ede4f0e9c42800f79ac4263eae5221629d49763594e2",
-      "sport_type": "cricket",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/213115/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "new-zealand-women-vs-bangladesh-women--prime-video",
-          "name": "PRIME VIDEO",
-          "normalized_name": "prime-video",
-          "logo": "https://img.sofascore.com/api/v1/team/213115/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "new-zealand-women-vs-bangladesh-women--prime-video--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "new-zealand-women-vs-bangladesh-women--prime-video--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_54974a83abfd3af3e7742522",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_eb8df1ac91022885346da046520d0b1e",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "new-zealand-women-vs-bangladesh-women--prime-video",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-18T04:44:40+00:00",
-      "start_at": "2026-12-18T04:44:40+00:00",
-      "end_time": "2026-12-18T08:44:40+00:00",
-      "end_time_source": "sport",
-      "competition": "Twenty20 International Women",
-      "fixture_id": "provider:new-zealand-vs-bangladesh-women|twenty20 international women|2026-12-18",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "cricket",
-      "sport_class": "confirmed_cricket",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "cricket",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1539524",
-          "upstream_family": "ESPN",
-          "name": "New Zealand Women vs Bangladesh Women",
-          "competition": "Bangladesh Women tour of New Zealand 2026/27",
-          "kickoff": "2026-12-17T22:00:00+00:00",
-          "kickoff_delta_minutes": -404.7,
-          "status": "LIVE"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1784552",
-          "upstream_family": "LiveScore",
-          "name": "New Zealand W vs Bangladesh W",
-          "competition": "New Zealand Women v Bangladesh Women",
-          "kickoff": "2026-12-17T22:00:00+00:00",
-          "kickoff_delta_minutes": -404.7,
-          "status": "LIVE"
-        }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_eb8df1ac91022885346da046520d0b1e",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "u19-asia-cup",
-      "name": "U19 Asia Cup",
-      "primary_stream_key": "5f51233338e6078d99b676aa7288849ced8e5d7d1a13f4e2d05949efbe54c6d9",
-      "sport_type": "cricket",
-      "sport_type_derived": true,
-      "logo": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "u19-asia-cup--starzplay",
-          "name": "STARZPLAY",
-          "normalized_name": "starzplay",
-          "logo": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "u19-asia-cup--starzplay--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "u19-asia-cup--starzplay--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_177c6d0f720ab30b5aec3775",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_b19e80a40fbadf0696fc449531319606",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "u19-asia-cup--starzplay",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-18T04:44:40+00:00",
-      "start_at": "2026-12-18T04:44:40+00:00",
-      "end_time": "2026-12-18T09:44:40+00:00",
-      "end_time_source": "sport",
-      "competition": "Women's U19 Asia Cup",
-      "fixture_id": "provider:u19-asia-cup|women u19 asia cup|2026-12-18",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "cricket",
-      "sport_class": "confirmed_cricket",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "cricket",
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_b19e80a40fbadf0696fc449531319606",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
@@ -1432,6 +1551,35 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
           "host": "otte.live.fly.ww.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
@@ -1449,7 +1597,7 @@
           }
         },
         {
-          "name": "Backup-2",
+          "name": "Backup-3",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -1469,35 +1617,6 @@
           "resolution": "FHD",
           "resolution_height": 1080,
           "playback_id": "ctv_ac3792e29cacb02687085875e0fd2294",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-3",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "srhady-primevideo-sports",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1546,6 +1665,19 @@
               "id": "utica-city-fc-at-empire-strykers--prime-video--2",
               "role": "backup",
               "playback_type": "native",
+              "variant_key": "sv_c2976ef28b75526dffdfcc0a",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "utica-city-fc-at-empire-strykers--prime-video--3",
+              "role": "backup",
+              "playback_type": "native",
               "variant_key": "sv_0e638de706138f746f0f4bb0",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
@@ -1556,7 +1688,7 @@
               "stream_type": "dash"
             },
             {
-              "id": "utica-city-fc-at-empire-strykers--prime-video--3",
+              "id": "utica-city-fc-at-empire-strykers--prime-video--4",
               "role": "backup",
               "playback_type": "native",
               "variant_key": "sv_5458cc437e60a57ab38df02d",
@@ -1564,19 +1696,6 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_ac3792e29cacb02687085875e0fd2294",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "utica-city-fc-at-empire-strykers--prime-video--4",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_c2976ef28b75526dffdfcc0a",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1611,9 +1730,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-18T04:44:40+00:00",
-      "start_at": "2026-12-18T04:44:40+00:00",
-      "end_time": "2026-12-18T07:14:40+00:00",
+      "start_time": "2026-12-18T05:44:15+00:00",
+      "start_at": "2026-12-18T05:44:15+00:00",
+      "end_time": "2026-12-18T08:14:15+00:00",
       "end_time_source": "sport",
       "fixture_id": "provider:utica-city-fc-at-empire-strykers|2026-12-18",
       "status": "LIVE_NOW",
