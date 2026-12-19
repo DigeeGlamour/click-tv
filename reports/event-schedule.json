@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T21:51:45.902431+00:00",
-  "today_match_count": 16,
+  "generated_at": "2026-12-19T22:05:04.603172+00:00",
+  "today_match_count": 14,
   "upcoming_count": 35,
   "today_missing_logo": [],
   "upcoming_missing_logo": [],
@@ -663,7 +663,7 @@
       },
       {
         "name": "Spain vs Netherlands",
-        "source": "sportlive-fancode-backup, drmlive-fancode-mirror, vk1817-fan",
+        "source": "sportlive-fancode-backup, vk1817-fancode-mirror, drmlive-fan",
         "competition": "FIH Pro League Men's Season 8 2026",
         "sport_type": "",
         "reason": "hockey gazetteer",
@@ -671,7 +671,7 @@
       },
       {
         "name": "Spain Women vs Netherlands Women",
-        "source": "sportlive-fancode-backup, drmlive-fancode-mirror, vk1817-fan",
+        "source": "sportlive-fancode-backup, vk1817-fancode-mirror, drmlive-fan",
         "competition": "FIH Pro League Women's Season 8 2026",
         "sport_type": "",
         "reason": "hockey gazetteer",
@@ -752,40 +752,56 @@
   "authority_status_carried": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 1,
+    "live": 0,
     "recorded": 0,
-    "conflict": 0,
-    "unmatched": 16,
+    "conflict": 1,
+    "unmatched": 15,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
-    "by_status": {
-      "LIVE": 1
-    },
+    "by_status": {},
     "by_confidence": {
-      "LOW": 1
+      "CONFLICT": 1
     },
     "applied_fixtures": [],
-    "conflicts": []
+    "conflicts": [
+      {
+        "name": "Almería vs Real Valladolid",
+        "reason": "independent authorities disagree: ESPN espn-header=85' (STATUS_SECOND_HALF, event 401883086); LiveScore livescore=FT (6, event 1811217)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      }
+    ]
   },
   "fixture_status_api": {
     "asked": 8,
-    "finished": 3,
+    "finished": 2,
     "unplayable": 0,
-    "cache_hits": 3,
+    "cache_hits": 2,
     "no_verdict": 8
   },
   "live_protection": {
-    "carried_forward": 13,
-    "released_ended": 1,
+    "carried_forward": 11,
+    "released_ended": 2,
     "released_ended_ids": [
-      "rb-leipzig-vs-borussia-dortmund"
+      "osasuna-vs-villarreal",
+      "real-sociedad-b-vs-córdoba"
     ],
     "retired_terminal": [
       {
-        "id": "rb-leipzig-vs-borussia-dortmund",
-        "name": "RB Leipzig Vs Borussia Dortmund",
+        "id": "osasuna-vs-villarreal",
+        "name": "Osasuna vs Villarreal",
+        "provenance": "authority_finished",
+        "reason": "authoritative finished status"
+      },
+      {
+        "id": "real-sociedad-b-vs-córdoba",
+        "name": "Real Sociedad B vs Córdoba",
         "provenance": "authority_finished",
         "reason": "authoritative finished status"
       }
@@ -795,31 +811,31 @@
     "released_stale": 0,
     "released_unscheduled_expired": 0,
     "released_exhausted": 0,
-    "probe_alive": 12,
+    "probe_alive": 11,
     "probe_dead": 2,
     "probe_inconclusive": 0,
-    "end_pending": 4,
+    "end_pending": 3,
     "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
-      "LIVE": 9,
-      "END_PENDING": 4,
-      "ENDED": 1
+      "END_PENDING": 3,
+      "LIVE": 8,
+      "ENDED": 2
     },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
     "reconciled_playing_kept_separate": 0
   },
   "event_archive": {
-    "added": 1,
-    "total": 2639,
+    "added": 2,
+    "total": 2641,
     "refused": 0,
     "refused_names": [],
     "absence_only": 0,
     "absence_only_names": [],
     "absence_only_refused": 0,
     "never_archived_statuses": [],
-    "decided_this_scan": 1
+    "decided_this_scan": 2
   },
   "source_outage": {
     "sources_in_outage": [],
@@ -853,19 +869,19 @@
     "unmatched": 0
   },
   "sports_poster_enrichment": {
-    "attempted": 51,
+    "attempted": 49,
     "poster_filled": 0,
-    "badge_filled": 28,
+    "badge_filled": 30,
     "badge_used_as_logo": 0,
-    "cache_hits": 14,
-    "cached_entries": 2309,
+    "cache_hits": 15,
+    "cached_entries": 2310,
     "provider": {
       "requests": 4,
       "hits": 2,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 37,
+      "skipped_rate_limited": 34,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -887,14 +903,13 @@
   ],
   "sport_filter": {
     "at_merge": {
-      "total": 43,
+      "total": 42,
       "published": 39,
-      "rejected": 2,
-      "quarantined": 2,
+      "rejected": 3,
+      "quarantined": 0,
       "states": {
         "confirmed_football": 12,
-        "unknown": 2,
-        "confirmed_other": 2,
+        "confirmed_other": 3,
         "confirmed_cricket": 27
       },
       "by_source": {
@@ -907,11 +922,11 @@
           "published": 4
         },
         "srhady-primevideo-sports": {
-          "total": 4,
+          "total": 3,
           "cricket": 0,
           "football": 1,
-          "quarantined": 2,
-          "rejected": 1,
+          "quarantined": 0,
+          "rejected": 2,
           "published": 1
         },
         "srhady-willow-event": {
@@ -930,7 +945,7 @@
           "rejected": 0,
           "published": 21
         },
-        "drmlive-fancode-mirror": {
+        "vk1817-fancode-mirror": {
           "total": 21,
           "cricket": 13,
           "football": 8,
@@ -938,7 +953,7 @@
           "rejected": 0,
           "published": 21
         },
-        "vk1817-fancode-mirror": {
+        "drmlive-fancode-mirror": {
           "total": 21,
           "cricket": 13,
           "football": 8,
@@ -963,43 +978,36 @@
           "sport_type": "rugby",
           "reason": "rugby gazetteer",
           "evidence": "rugby"
-        }
-      ],
-      "quarantined_events": [
-        {
-          "name": "Northeastern at Central Missouri",
-          "source": "srhady-primevideo-sports",
-          "competition": "",
-          "sport_type": "other",
-          "reason": "no sport evidence in the record"
         },
         {
-          "name": "Northeastern State vs Central Missouri",
+          "name": "USHL Hockey Sioux City Musketeers vs Chicago Steel",
           "source": "srhady-primevideo-sports",
           "competition": "",
-          "sport_type": "other",
-          "reason": "fixture lookup: only one provider knows this (gridiron)"
+          "sport_type": "hockey",
+          "reason": "source sport field",
+          "evidence": "hockey"
         }
       ],
+      "quarantined_events": [],
       "leaks": []
     },
     "today_match": {
-      "total": 16,
-      "published": 16,
+      "total": 14,
+      "published": 14,
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_football": 12,
+        "confirmed_football": 10,
         "confirmed_cricket": 4
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 12,
+          "total": 10,
           "cricket": 3,
-          "football": 9,
+          "football": 7,
           "quarantined": 0,
           "rejected": 0,
-          "published": 12
+          "published": 10
         },
         "srhady-primevideo-sports": {
           "total": 4,
@@ -1080,7 +1088,7 @@
           "rejected": 0,
           "published": 21
         },
-        "drmlive-fancode-mirror": {
+        "vk1817-fancode-mirror": {
           "total": 21,
           "cricket": 13,
           "football": 8,
@@ -1088,7 +1096,7 @@
           "rejected": 0,
           "published": 21
         },
-        "vk1817-fancode-mirror": {
+        "drmlive-fancode-mirror": {
           "total": 21,
           "cricket": 13,
           "football": 8,
@@ -1106,19 +1114,19 @@
   "sport_quarantined": [],
   "sport_leaks": [],
   "sport_never_dropped": {
-    "refused": 18,
+    "refused": 19,
     "wrongly_refused": []
   },
   "sport_pipeline": {
     "raw_events": 408,
     "cricket_kept": 27,
     "football_kept": 12,
-    "other_discarded": 18,
-    "unresolved": 2,
-    "today_final": 16,
+    "other_discarded": 19,
+    "unresolved": 0,
+    "today_final": 14,
     "upcoming_final": 35,
     "published_states": {
-      "confirmed_football": 21,
+      "confirmed_football": 19,
       "confirmed_cricket": 30
     },
     "other_sport_leak": 0,
@@ -1145,50 +1153,50 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 4,
-      "estimate": 0,
-      "none": 12
+      "provider_or_authority": 2,
+      "estimate": 1,
+      "none": 11
     }
   },
   "fixture_stream_health": {
-    "fixtures": 70,
-    "published_fixtures": 51,
-    "fixtures_with_verified_stream": 18,
-    "fixtures_with_zero_verified": 52,
+    "fixtures": 68,
+    "published_fixtures": 49,
+    "fixtures_with_verified_stream": 15,
+    "fixtures_with_zero_verified": 53,
     "published_without_stream": 36,
-    "fallback_available": 8,
+    "fallback_available": 7,
     "targeted_fixtures": 1,
     "targeted_attempts": 4,
     "fixtures_with_a_first_link_time": 0,
-    "candidate_routes": 89,
-    "verified_routes": 38,
-    "failed_routes": 51,
+    "candidate_routes": 81,
+    "verified_routes": 32,
+    "failed_routes": 49,
     "fixtures_touched_by_a_route_failure": 26,
-    "fixtures_left_with_nothing": 13,
+    "fixtures_left_with_nothing": 14,
     "distinct_failure_codes": 7,
-    "unrecognised_candidate_groups": 76,
-    "unrecognised_failed_routes": 151
+    "unrecognised_candidate_groups": 78,
+    "unrecognised_failed_routes": 149
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
-    "fixtures": 51,
+    "fixtures": 49,
     "verified": 13,
-    "partial_authority": 1,
-    "unverified": 37,
-    "conflict": 0,
+    "partial_authority": 0,
+    "unverified": 35,
+    "conflict": 1,
     "matched_by_two_independent_authorities": 9,
     "authority_agreements": 8,
-    "authority_disagreements": 0,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 2
+    "not_published": 3
   },
   "stream_health": {
     "sources_in_outage": [],
-    "published_fixtures": 51,
+    "published_fixtures": 49,
     "fixtures_with_stream": 5,
-    "fixtures_playable_via_catalogue": 10,
+    "fixtures_playable_via_catalogue": 8,
     "fixtures_with_fresh_stream": 3,
     "fixtures_with_carried_stream": 2,
     "today_with_stream": 5,
