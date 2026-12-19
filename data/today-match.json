@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-19T00:45:30.762764+00:00",
+  "updated_at": "2026-12-19T01:04:53.808297+00:00",
   "count": 7,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -221,7 +221,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_986189506534f61da8887310b58de6b3",
       "protected_source": true,
       "requires_credentials": true,
@@ -230,14 +230,18 @@
         "query_parameters": [],
         "drm": true
       },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 16,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-18T19:44:37.164328+00:00"
+      "carried_forward_misses": 17,
+      "carried_forward_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-18T19:44:37.164328+00:00",
+      "end_pending": true,
+      "end_pending_confirmations": 17,
+      "ended_seen_at": "2026-12-19T01:04:49.593039+00:00",
+      "lifecycle_end_basis": "estimate"
     },
     {
       "id": "tasmania-women-vs-victoria-women",
@@ -317,8 +321,8 @@
       ],
       "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "end_pending": true,
-      "end_pending_confirmations": 4,
-      "carried_forward_misses": 4,
+      "end_pending_confirmations": 5,
+      "carried_forward_misses": 5,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-18T23:44:33.719354+00:00",
       "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1545784); LiveScore livescore=Play in progress (33, event 1834672)"
@@ -352,25 +356,6 @@
       "backups": [
         {
           "name": "Backup-1",
-          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "header_profile": "android_tv",
-          "proxy_mode": "direct_first",
-          "stream_type": "hls",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "live.msnetworks.net",
-          "resolution": "HD",
-          "resolution_height": 720,
-          "playback_id": "ctv_9e307b3ea9b22bcc7796be0716ef58b3"
-        },
-        {
-          "name": "Backup-2",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -389,7 +374,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_1ad69b0123b4c072176896030bd5c6fe",
+          "playback_id": "ctv_6bccf5efe8843c51c2dc9d589001e51a",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -397,6 +382,25 @@
             "query_parameters": [],
             "drm": true
           }
+        },
+        {
+          "name": "Backup-2",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "header_profile": "android_tv",
+          "proxy_mode": "direct_first",
+          "stream_type": "hls",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "live.msnetworks.net",
+          "resolution": "HD",
+          "resolution_height": 720,
+          "playback_id": "ctv_9e307b3ea9b22bcc7796be0716ef58b3"
         },
         {
           "name": "Backup-3",
@@ -418,7 +422,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_6bccf5efe8843c51c2dc9d589001e51a",
+          "playback_id": "ctv_1ad69b0123b4c072176896030bd5c6fe",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -466,42 +470,6 @@
           ]
         },
         {
-          "id": "aus-vs-nz--tnt-sports",
-          "name": "TNT SPORTS",
-          "normalized_name": "tnt-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "aus-vs-nz--tnt-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "aus-vs-nz--tnt-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_91f9815a00ecb0504bba57e8",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_1ad69b0123b4c072176896030bd5c6fe",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
           "id": "aus-vs-nz--fancode",
           "name": "FANCODE",
           "normalized_name": "fancode",
@@ -531,6 +499,42 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_6bccf5efe8843c51c2dc9d589001e51a",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "aus-vs-nz--tnt-sports",
+          "name": "TNT SPORTS",
+          "normalized_name": "tnt-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "aus-vs-nz--tnt-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "aus-vs-nz--tnt-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_91f9815a00ecb0504bba57e8",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_1ad69b0123b4c072176896030bd5c6fe",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -597,9 +601,9 @@
       ],
       "resolution": "HD",
       "resolution_height": 720,
-      "start_time": "2026-12-19T00:44:50+00:00",
-      "start_at": "2026-12-19T00:44:50+00:00",
-      "end_time": "2026-12-19T05:44:50+00:00",
+      "start_time": "2026-12-19T01:04:31+00:00",
+      "start_at": "2026-12-19T01:04:31+00:00",
+      "end_time": "2026-12-19T06:04:31+00:00",
       "end_time_source": "sport",
       "competition": "Trans-Tasman Trophy",
       "fixture_id": "provider:aus-vs-nz|trans tasman trophy|2026-12-19",
@@ -729,11 +733,11 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 10,
+      "carried_forward_misses": 11,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-18T21:44:55.148581+00:00",
       "end_pending": true,
-      "end_pending_confirmations": 10
+      "end_pending_confirmations": 11
     },
     {
       "id": "fc-bayern-münchen-vs-panathinaikos-aktor",
@@ -982,7 +986,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 8,
+      "carried_forward_misses": 9,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-18T22:24:29.678052+00:00"
     },
@@ -1107,7 +1111,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 7,
+      "carried_forward_misses": 8,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-18T22:44:47.962436+00:00",
       "authority_near_misses": [
@@ -1215,9 +1219,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-19T00:44:50+00:00",
-      "start_at": "2026-12-19T00:44:50+00:00",
-      "end_time": "2026-12-19T04:44:50+00:00",
+      "start_time": "2026-12-19T01:04:31+00:00",
+      "start_at": "2026-12-19T01:04:31+00:00",
+      "end_time": "2026-12-19T05:04:31+00:00",
       "end_time_source": "assumed",
       "fixture_id": "provider:global-fight-league-miami-monsters-vs-buenos-aires-gauchos-3-free-fights|2026-12-19",
       "status": "LIVE_NOW",
