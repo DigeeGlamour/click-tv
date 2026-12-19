@@ -1,8 +1,8 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-19T20:07:30.325233+00:00",
-  "count": 26,
-  "filtered_stale": 1,
+  "updated_at": "2026-12-19T20:45:00.647080+00:00",
+  "count": 23,
+  "filtered_stale": 0,
   "filtered_unplayable": 0,
   "items": [
     {
@@ -72,8 +72,8 @@
       "lifecycle_state": "END_PENDING",
       "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "end_pending": true,
-      "end_pending_confirmations": 5,
-      "carried_forward_misses": 5,
+      "end_pending_confirmations": 8,
+      "carried_forward_misses": 8,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-19T18:48:40.604133+00:00"
     },
@@ -390,7 +390,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 11,
+      "carried_forward_misses": 14,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-19T16:44:42.964799+00:00"
     },
@@ -624,7 +624,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 12,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-19T17:25:01.560128+00:00"
     },
@@ -912,7 +912,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 8,
+      "carried_forward_misses": 11,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-19T17:44:44.964977+00:00"
     },
@@ -941,8 +941,67 @@
       "routing_reason": "configured_event_pipeline",
       "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
+      "available_link_count": 3,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_479e713d85af99a75ea98a359e13940e",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_4ff1ac4f24da871ed46d4803d8d98bf6",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
       "channels": [
         {
           "id": "sa-w-vs-ind-w--a-sports",
@@ -979,16 +1038,65 @@
               "stream_type": "hls"
             }
           ]
+        },
+        {
+          "id": "sa-w-vs-ind-w--willow",
+          "name": "WILLOW",
+          "normalized_name": "willow",
+          "logo": "https://img.sofascore.com/api/v1/team/213118/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "sa-w-vs-ind-w--willow--1",
+          "stream_count": 2,
+          "backup_count": 1,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "sa-w-vs-ind-w--willow--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_658d35b9b97cfe0b366d8a1a",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_479e713d85af99a75ea98a359e13940e",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "sa-w-vs-ind-w--willow--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_2b4aa3becc2601e0e2da0c0c",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_4ff1ac4f24da871ed46d4803d8d98bf6",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
         }
       ],
-      "channel_count": 1,
+      "channel_count": 2,
       "default_channel_id": "sa-w-vs-ind-w--a-sports",
       "channel_stats": {
-        "streams_in": 1,
+        "streams_in": 3,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
+        "channels": 2,
+        "variants": 3,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
@@ -1004,9 +1112,9 @@
       ],
       "resolution": "HD",
       "resolution_height": 720,
-      "start_time": "2026-12-19T20:04:57+00:00",
-      "start_at": "2026-12-19T20:04:57+00:00",
-      "end_time": "2026-12-20T04:04:57+00:00",
+      "start_time": "2026-12-19T20:44:26+00:00",
+      "start_at": "2026-12-19T20:44:26+00:00",
+      "end_time": "2026-12-20T04:44:26+00:00",
       "end_time_source": "sport",
       "competition": "One Day International",
       "fixture_id": "provider:sa-w-vs-ind-w|one day international|2026-12-19",
@@ -1023,267 +1131,6 @@
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "playback_id": "ctv_e7ad3665226759acd52fc2a8e43d535c"
-    },
-    {
-      "id": "wrexham-vs-qpr",
-      "name": "Wrexham vs QPR",
-      "primary_stream_key": "27d226bbed8ab71f2e151798a8aa9192d9d19ddea6bfd5ce15916782157f3056",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/64/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "wrexham-vs-qpr--paramount",
-          "name": "PARAMOUNT+",
-          "normalized_name": "paramount",
-          "logo": "https://img.sofascore.com/api/v1/team/64/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "wrexham-vs-qpr--paramount--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "wrexham-vs-qpr--paramount--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_a648517a9b66e0ffc6d99f0b",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_8f065f1f06c07820591f7b64be2671f9",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "wrexham-vs-qpr--paramount",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-19T16:04:26+00:00",
-      "start_at": "2026-12-19T16:04:26+00:00",
-      "end_time": "2026-12-19T18:34:26+00:00",
-      "end_time_source": "sport",
-      "competition": "EFL Championship",
-      "fixture_id": "provider:wrexham-vs-qpr|championship|2026-12-19",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "event_type": "today_match",
-      "lifecycle_state": "END_PENDING",
-      "competition_from_source": "Championship",
-      "playback_id": "ctv_8f065f1f06c07820591f7b64be2671f9",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      },
-      "lifecycle_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
-      "lifecycle_protections": [
-        "primary_playable",
-        "backup_playable"
-      ],
-      "carried_forward_misses": 12,
-      "carried_forward_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
-      "carried_forward_first_missed_at": "2026-12-19T16:24:46.693052+00:00",
-      "authority_near_misses": [
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1802572",
-          "upstream_family": "LiveScore",
-          "name": "Wrexham vs QPR",
-          "competition": "Championship",
-          "kickoff": "2026-12-19T15:00:00+00:00",
-          "kickoff_delta_minutes": -64.4,
-          "status": "FINISHED"
-        }
-      ],
-      "end_pending": true,
-      "end_pending_confirmations": 12,
-      "ended_seen_at": "2026-12-19T20:05:20.795044+00:00",
-      "lifecycle_end_basis": "estimate"
-    },
-    {
-      "id": "man-city-vs-hull",
-      "name": "Man City vs Hull",
-      "primary_stream_key": "b0df6eda7f0b4910a6b78c5bbe1bc3bef4ad10f0eea1d1504850bd97b019833b",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/17/image",
-      "category": "today_match",
-      "url": "https://chatgpt.hereisman.net/playlist/62915/load-playlist-multi",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "media",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "man-city-vs-hull--peacock",
-          "name": "PEACOCK",
-          "normalized_name": "peacock",
-          "logo": "https://img.sofascore.com/api/v1/team/17/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "man-city-vs-hull--peacock--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "man-city-vs-hull--peacock--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_5d4661bee99dd18cb3bb50b6",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_ede06d6a13b383d3110be4db418e8011",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "media"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "man-city-vs-hull--peacock",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "resolution": "HD",
-      "resolution_height": 720,
-      "start_time": "2026-12-19T16:44:17+00:00",
-      "start_at": "2026-12-19T16:44:17+00:00",
-      "end_time": "2026-12-19T19:14:17+00:00",
-      "end_time_source": "sport",
-      "competition": "Premier League",
-      "fixture_id": "provider:man-city-vs-hull|premier league|2026-12-19",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "league map",
-      "sport_class_evidence": "Premier League",
-      "event_type": "today_match",
-      "lifecycle_state": "END_PENDING",
-      "playback_id": "ctv_c42799d054b4d9b7788248953c6c25af",
-      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
-      "lifecycle_protections": [
-        "authority_live"
-      ],
-      "carried_forward_misses": 9,
-      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
-      "carried_forward_first_missed_at": "2026-12-19T17:25:01.560128+00:00",
-      "end_pending": true,
-      "end_pending_confirmations": 9
     },
     {
       "id": "elversberg-vs-hsv",
@@ -1407,7 +1254,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 12,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-19T17:25:01.560128+00:00"
     },
@@ -1533,7 +1380,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 12,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-19T17:25:01.560128+00:00"
     },
@@ -1773,641 +1620,9 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 12,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-19T17:25:01.560128+00:00"
-    },
-    {
-      "id": "middlesbrough-vs-portsmouth",
-      "name": "Middlesbrough vs Portsmouth",
-      "primary_stream_key": "595eb3ff68c19761c4aa5b8cdef0effb55b80fe50e94c8f58b99af9529993d12",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/36/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 2,
-      "backups": [
-        {
-          "name": "Backup-1",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_e105c431e8a9136a4ce8bb192101dbbd",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        }
-      ],
-      "channels": [
-        {
-          "id": "middlesbrough-vs-portsmouth--paramount",
-          "name": "PARAMOUNT+",
-          "normalized_name": "paramount",
-          "logo": "https://img.sofascore.com/api/v1/team/36/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "middlesbrough-vs-portsmouth--paramount--1",
-          "stream_count": 2,
-          "backup_count": 1,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "middlesbrough-vs-portsmouth--paramount--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_a218b153f0a07a039f1bca78",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_64241008994aab63577ca5f72e7ab492",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            },
-            {
-              "id": "middlesbrough-vs-portsmouth--paramount--2",
-              "role": "backup",
-              "playback_type": "native",
-              "variant_key": "sv_7baa0235219ece06079f6313",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_e105c431e8a9136a4ce8bb192101dbbd",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "middlesbrough-vs-portsmouth--paramount",
-      "channel_stats": {
-        "streams_in": 2,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 2,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-19T17:24:32+00:00",
-      "start_at": "2026-12-19T17:24:32+00:00",
-      "end_time": "2026-12-19T19:54:32+00:00",
-      "end_time_source": "sport",
-      "competition": "EFL Championship",
-      "fixture_id": "provider:middlesbrough-vs-portsmouth|championship|2026-12-19",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "event_type": "today_match",
-      "lifecycle_state": "END_PENDING",
-      "competition_from_source": "Championship",
-      "playback_id": "ctv_64241008994aab63577ca5f72e7ab492",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      },
-      "lifecycle_reason": "finished, holding for the post-match grace",
-      "lifecycle_protections": [
-        "primary_playable",
-        "backup_playable"
-      ],
-      "carried_forward_misses": 8,
-      "carried_forward_reason": "finished, holding for the post-match grace",
-      "carried_forward_first_missed_at": "2026-12-19T17:44:44.964977+00:00",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/advjg71780068902.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/j13pfe1601726274.png",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401880084",
-          "upstream_family": "ESPN",
-          "name": "Middlesbrough vs Portsmouth",
-          "competition": "English League Championship",
-          "kickoff": "2026-12-19T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.5,
-          "status": "FINISHED"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1802565",
-          "upstream_family": "LiveScore",
-          "name": "Middlesbrough vs Portsmouth",
-          "competition": "Championship",
-          "kickoff": "2026-12-19T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.5,
-          "status": "FINISHED"
-        }
-      ],
-      "end_pending": true,
-      "end_pending_confirmations": 0,
-      "ended_seen_at": "2026-12-19T20:05:20.795044+00:00"
-    },
-    {
-      "id": "reading-vs-leicester",
-      "name": "Reading vs Leicester",
-      "primary_stream_key": "1b6357227e6b2c4409178c70908de01baca4c0d1c0d4b65aa165100ca0bf2909",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/28/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "reading-vs-leicester--paramount",
-          "name": "PARAMOUNT+",
-          "normalized_name": "paramount",
-          "logo": "https://img.sofascore.com/api/v1/team/28/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "reading-vs-leicester--paramount--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "reading-vs-leicester--paramount--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_cdd63e768c9e12f652c41892",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_8053054bd40dcee4ff806251cc48dc39",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "reading-vs-leicester--paramount",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-19T17:24:32+00:00",
-      "start_at": "2026-12-19T17:24:32+00:00",
-      "end_time": "2026-12-19T19:54:32+00:00",
-      "end_time_source": "sport",
-      "competition": "League One",
-      "fixture_id": "provider:reading-vs-leicester|league one|2026-12-19",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "event_type": "today_match",
-      "lifecycle_state": "END_PENDING",
-      "playback_id": "ctv_8053054bd40dcee4ff806251cc48dc39",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      },
-      "lifecycle_reason": "finished, holding for the post-match grace",
-      "lifecycle_protections": [
-        "primary_playable",
-        "backup_playable"
-      ],
-      "carried_forward_misses": 8,
-      "carried_forward_reason": "finished, holding for the post-match grace",
-      "carried_forward_first_missed_at": "2026-12-19T17:44:44.964977+00:00",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/tprvtu1448811527.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/xtxwtu1448813356.png",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401880054",
-          "upstream_family": "ESPN",
-          "name": "Reading vs Leicester City",
-          "competition": "English League One",
-          "kickoff": "2026-12-19T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.5,
-          "status": "FINISHED"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1803095",
-          "upstream_family": "LiveScore",
-          "name": "Reading vs Leicester City",
-          "competition": "League 1",
-          "kickoff": "2026-12-19T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.5,
-          "status": "FINISHED"
-        }
-      ],
-      "end_pending": true,
-      "end_pending_confirmations": 0,
-      "ended_seen_at": "2026-12-19T20:05:20.795044+00:00"
-    },
-    {
-      "id": "grimsby-vs-barnet",
-      "name": "Grimsby vs Barnet",
-      "primary_stream_key": "f79ddb3dff16869c08e4bd0445066d4953a9df78fcdb862b20d97b4dc8123aae",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/18/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "grimsby-vs-barnet--paramount",
-          "name": "PARAMOUNT+",
-          "normalized_name": "paramount",
-          "logo": "https://img.sofascore.com/api/v1/team/18/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "grimsby-vs-barnet--paramount--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "grimsby-vs-barnet--paramount--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_597943db6877657da5fa1ff9",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_b2a0ba274f3ef23eda420920ad2c9157",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "grimsby-vs-barnet--paramount",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-19T17:24:32+00:00",
-      "start_at": "2026-12-19T17:24:32+00:00",
-      "end_time": "2026-12-19T19:54:32+00:00",
-      "end_time_source": "sport",
-      "competition": "League Two",
-      "fixture_id": "provider:grimsby-vs-barnet|league two|2026-12-19",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_b2a0ba274f3ef23eda420920ad2c9157",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
-      "lifecycle_protections": [
-        "primary_playable",
-        "backup_playable"
-      ],
-      "carried_forward_misses": 8,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-19T17:44:44.964977+00:00",
-      "authority_near_misses": [
-        {
-          "authority": "espn-header",
-          "matched_by": "kickoff_lifted",
-          "event_id": "401881212",
-          "upstream_family": "ESPN",
-          "name": "Grimsby Town vs Barnet",
-          "competition": "English League Two",
-          "kickoff": "2026-12-19T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.5,
-          "status": "FINISHED"
-        },
-        {
-          "authority": "livescore",
-          "matched_by": "kickoff_lifted",
-          "event_id": "1803657",
-          "upstream_family": "LiveScore",
-          "name": "Grimsby Town vs Barnet",
-          "competition": "League 2",
-          "kickoff": "2026-12-19T15:00:00+00:00",
-          "kickoff_delta_minutes": -144.5,
-          "status": "FINISHED"
-        }
-      ]
-    },
-    {
-      "id": "excelsior-vs-az",
-      "name": "Excelsior vs AZ",
-      "primary_stream_key": "a4f38f00902918c3159cd99c5dc4aac10ffc69694527d7720716ace9200efb1b",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/2967/image",
-      "category": "today_match",
-      "header_profile": "android_tv",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "excelsior-vs-az--nova-sports",
-          "name": "NOVA SPORTS",
-          "normalized_name": "nova-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/2967/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "excelsior-vs-az--nova-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "excelsior-vs-az--nova-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_80141bf4fba14d4f07a2a7e7",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_1359c3ad645121e7f9b9f8404518bcda",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "excelsior-vs-az--nova-sports",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-19T17:24:32+00:00",
-      "start_at": "2026-12-19T17:24:32+00:00",
-      "end_time": "2026-12-19T19:54:32+00:00",
-      "end_time_source": "sport",
-      "competition": "VriendenLoterij Eredivisie",
-      "fixture_id": "provider:excelsior-vs-az|vriendenloterij eredivisie|2026-12-19",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_1359c3ad645121e7f9b9f8404518bcda",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
-      "lifecycle_protections": [
-        "primary_playable",
-        "backup_playable"
-      ],
-      "carried_forward_misses": 8,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-19T17:44:44.964977+00:00",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/bmbn9v1625172555.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wtqwvv1473534757.png"
     },
     {
       "id": "al-qadsiah-vs-al-ahli",
@@ -2727,7 +1942,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 5,
+      "carried_forward_misses": 8,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-19T18:48:40.604133+00:00",
       "authority_near_misses": [
@@ -3025,7 +2240,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_64324739d9c1ba89e1793324b0e2b59d",
       "protected_source": true,
       "requires_credentials": true,
@@ -3034,16 +2249,19 @@
         "query_parameters": [],
         "drm": true
       },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "finished, holding for the post-match grace",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 5,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_misses": 8,
+      "carried_forward_reason": "finished, holding for the post-match grace",
       "carried_forward_first_missed_at": "2026-12-19T18:48:40.604133+00:00",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/io7jk21767941298.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/8r4d531792772765.png",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-19T20:24:53.988779+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -3054,7 +2272,7 @@
           "competition": "Turkish Super Lig",
           "kickoff": "2026-12-19T16:00:00+00:00",
           "kickoff_delta_minutes": -144.5,
-          "status": "LIVE"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -3181,11 +2399,11 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 3,
+      "carried_forward_misses": 6,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-19T19:24:46.895205+00:00",
       "end_pending": true,
-      "end_pending_confirmations": 3,
+      "end_pending_confirmations": 6,
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -3196,7 +2414,7 @@
           "competition": "Italian Serie A",
           "kickoff": "2026-12-19T17:00:00+00:00",
           "kickoff_delta_minutes": -124.4,
-          "status": "LIVE"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -3316,18 +2534,20 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "competition_from_source": "Premier League",
       "playback_id": "ctv_aabaaaf6e5126f1bb904706efb026c00",
-      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_misses": 5,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-19T19:44:32.402154+00:00",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png",
+      "end_pending": true,
+      "end_pending_confirmations": 5,
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -3338,7 +2558,7 @@
           "competition": "English Premier League",
           "kickoff": "2026-12-19T17:30:00+00:00",
           "kickoff_delta_minutes": -114.5,
-          "status": "UPCOMING"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -3354,368 +2574,102 @@
       ]
     },
     {
-      "id": "winter-showcase-sioux-falls-skyforce-vs-windy-city-bulls",
-      "name": "Winter Showcase Sioux Falls Skyforce vs Windy City Bulls",
-      "primary_stream_key": "7139a1f3e4caefd34646f1aa12c9ec01deb99aba4ee0edaf6aedfd3761dcf03f",
+      "id": "almería-vs-real-valladolid",
+      "name": "Almería vs Real Valladolid",
+      "primary_stream_key": "",
       "sport_type": "football",
       "sport_type_derived": true,
-      "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.ec2aacfe-e893-4284-9e61-640820313e76/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "logo": "https://images.fancode.com/aig/match/v1797164445582/4251622_CASACARDS_APP.png",
       "category": "today_match",
+      "url": "",
       "header_profile": "android_tv",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
+      "proxy_mode": "direct_first",
+      "stream_type": "media",
       "requires_headers": false,
       "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
+      "verification_mode": "none",
+      "verification_status": "metadata_only",
+      "verification_badge": "",
+      "verified": false,
       "publish_allowed": true,
       "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
+      "original_source_pipeline": "upcoming",
       "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "srhady-primevideo-sports",
-      "metadata_only": false,
-      "available_link_count": 1,
+      "routing_reason": "schedule_status_routing",
+      "source_id": "sportlive-fancode-backup",
+      "metadata_only": true,
+      "available_link_count": 0,
       "backups": [],
-      "channels": [
-        {
-          "id": "winter-showcase-sioux-falls-skyforce-vs-windy-city-bulls--prime-video",
-          "name": "Prime Video",
-          "normalized_name": "prime-video",
-          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.ec2aacfe-e893-4284-9e61-640820313e76/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "srhady-primevideo-sports",
-          "source_ids": [
-            "srhady-primevideo-sports"
-          ],
-          "primary_stream_id": "winter-showcase-sioux-falls-skyforce-vs-windy-city-bulls--prime-video--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "winter-showcase-sioux-falls-skyforce-vs-windy-city-bulls--prime-video--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_111b690d660b20fc86e20e22",
-              "provider": "srhady-primevideo-sports",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_94a35a92f28c94ed3a37d81391fb224a",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "winter-showcase-sioux-falls-skyforce-vs-windy-city-bulls--prime-video",
       "channel_stats": {
         "streams_in": 1,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
+        "channels": 0,
+        "variants": 0,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
       "source_provenance": [
         {
-          "source_id": "srhady-primevideo-sports",
-          "source_name": "Prime Video Free Sports",
-          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
+          "source_id": "sportlive-fancode-backup",
+          "source_name": "SportLive18 FanCode Backup",
+          "source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json"
+        },
+        {
+          "source_id": "vk1817-fancode-mirror",
+          "source_name": "FanCode Auto Update (Vk1817)",
+          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
+        },
+        {
+          "source_id": "drmlive-fancode-mirror",
+          "source_name": "FanCode Live Events (drmlive)",
+          "source_url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.json"
         }
       ],
       "source_ids": [
-        "srhady-primevideo-sports"
+        "sportlive-fancode-backup",
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-19T20:04:57+00:00",
-      "start_at": "2026-12-19T20:04:57+00:00",
-      "end_time": "2026-12-19T22:34:57+00:00",
+      "start_time": "2026-12-19T20:00:00+00:00",
+      "start_at": "2026-12-19T20:00:00+00:00",
+      "end_time": "2026-12-19T22:30:00+00:00",
       "end_time_source": "sport",
-      "fixture_id": "provider:winter-showcase-sioux-falls-skyforce-vs-windy-city-bulls|2026-12-19",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
+      "competition": "LALIGA Hypermotion 2026-27",
+      "fixture_id": "provider:almería-vs-real-valladolid|laliga hypermotion 2026 27|2026-12-19",
+      "status": "LINK_UPDATING",
+      "original_status": "UPCOMING",
+      "schedule_status": "LINK_UPDATING",
       "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "source_start_time": "2026-12-19T20:00:00+00:00",
       "time_verification": "provider_feed",
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_94a35a92f28c94ed3a37d81391fb224a",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "bochum-vs-magdeburg",
-      "name": "Bochum vs Magdeburg",
-      "primary_stream_key": "29771d3303191a33c74765eb65e28ce3f6c27bf86c8a553ec26aa093ef0a68f4",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/2542/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "bochum-vs-magdeburg--sky-top-event",
-          "name": "SKY TOP EVENT",
-          "normalized_name": "sky-top-event",
-          "logo": "https://img.sofascore.com/api/v1/team/2542/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "bochum-vs-magdeburg--sky-top-event--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "bochum-vs-magdeburg--sky-top-event--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_0b0d961cd7ae9447fc18babc",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_23e3ccf67bad82c1a8ac4da160bb36ec",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "bochum-vs-magdeburg--sky-top-event",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "HD",
-      "resolution_height": 720,
-      "start_time": "2026-12-19T20:04:57+00:00",
-      "start_at": "2026-12-19T20:04:57+00:00",
-      "end_time": "2026-12-19T22:34:57+00:00",
-      "end_time_source": "sport",
-      "competition": "2. Bundesliga",
-      "fixture_id": "provider:bochum-vs-magdeburg|2 bundesliga|2026-12-19",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401885014)"
+        "ESPN espn-header=29' (STATUS_FIRST_HALF, event 401883086)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
-        "espn-header": "401885014"
+        "espn-header": "401883086"
       },
+      "allow_without_stream": true,
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_23e3ccf67bad82c1a8ac4da160bb36ec",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "saint-pierre-milizac-vs-psg",
-      "name": "Saint Pierre Milizac vs PSG",
-      "primary_stream_key": "d4e20b458c871da786c8d53e663502de3621d18f318caf1739924d79ef0ca60c",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/334258/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "channels": [
-        {
-          "id": "saint-pierre-milizac-vs-psg--bein-english",
-          "name": "beIN ENGLISH",
-          "normalized_name": "bein-english",
-          "logo": "https://img.sofascore.com/api/v1/team/334258/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "saint-pierre-milizac-vs-psg--bein-english--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "saint-pierre-milizac-vs-psg--bein-english--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_c002db260de2fe559d08ddaf",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_052cad0b47c32a2519966d1427fea44e",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 1,
-      "default_channel_id": "saint-pierre-milizac-vs-psg--bein-english",
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-19T20:04:57+00:00",
-      "start_at": "2026-12-19T20:04:57+00:00",
-      "end_time": "2026-12-19T22:34:57+00:00",
-      "end_time_source": "sport",
-      "competition": "Coupe de France",
-      "fixture_id": "provider:saint-pierre-milizac-vs-psg|coupe de france|2026-12-19",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_052cad0b47c32a2519966d1427fea44e",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
+      "routing_changed_from": "upcoming",
+      "lifecycle_state": "END_PENDING",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
+      "end_pending": true,
+      "end_pending_confirmations": 4,
+      "carried_forward_misses": 4,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
+      "carried_forward_first_missed_at": "2026-12-19T20:05:20.795044+00:00",
+      "authority_status": "LIVE"
     },
     {
       "id": "rb-leipzig-vs-borussia-dortmund",
@@ -3824,6 +2778,25 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "competition_from_source": "Bundesliga",
+      "playback_id": "ctv_b41fa279d584249c2d7e2efc40786262",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-19T20:13:58.125722+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -3834,7 +2807,7 @@
           "competition": "German Bundesliga",
           "kickoff": "2026-12-19T17:30:00+00:00",
           "kickoff_delta_minutes": -154.9,
-          "status": "UPCOMING"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -3847,18 +2820,7 @@
           "kickoff_delta_minutes": -154.9,
           "status": "FINISHED"
         }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "competition_from_source": "Bundesliga",
-      "playback_id": "ctv_b41fa279d584249c2d7e2efc40786262",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
+      ]
     },
     {
       "id": "osasuna-vs-villarreal",
@@ -4205,6 +3167,24 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "league map",
       "sport_class_evidence": "LaLiga",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_0c1dd3443d5ad31b210d0da329a9e3bc",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-19T20:13:58.125722+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -4215,7 +3195,7 @@
           "competition": "Spanish LALIGA",
           "kickoff": "2026-12-19T17:30:00+00:00",
           "kickoff_delta_minutes": -154.9,
-          "status": "UPCOMING"
+          "status": "FINISHED"
         },
         {
           "authority": "livescore",
@@ -4228,17 +3208,7 @@
           "kickoff_delta_minutes": -154.9,
           "status": "FINISHED"
         }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_0c1dd3443d5ad31b210d0da329a9e3bc",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
+      ]
     },
     {
       "id": "real-sociedad-b-vs-córdoba",
@@ -4347,6 +3317,24 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "league map",
       "sport_class_evidence": "LaLiga",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_1561603abf6bdaa8b7900bc45f078c17",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-19T20:13:58.125722+00:00",
       "authority_near_misses": [
         {
           "authority": "livescore",
@@ -4359,10 +3347,534 @@
           "kickoff_delta_minutes": -154.9,
           "status": "FINISHED"
         }
+      ]
+    },
+    {
+      "id": "bochum-vs-magdeburg",
+      "name": "Bochum vs Magdeburg",
+      "primary_stream_key": "23aff986bc13e57959c95e233bb40181261dcbbe2463633341ab39440443adde",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/2542/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "bochum-vs-magdeburg--sky",
+          "name": "SKY",
+          "normalized_name": "sky",
+          "logo": "https://img.sofascore.com/api/v1/team/2542/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "bochum-vs-magdeburg--sky--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "bochum-vs-magdeburg--sky--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_34943531f7c1c80fdbe7f1fc",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_fac387c0d8cb2e888146d14b0108c3f1",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "dash"
+            }
+          ]
+        }
       ],
+      "channel_count": 1,
+      "default_channel_id": "bochum-vs-magdeburg--sky",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "HD",
+      "resolution_height": 720,
+      "start_time": "2026-12-19T20:24:29+00:00",
+      "start_at": "2026-12-19T20:24:29+00:00",
+      "end_time": "2026-12-19T22:54:29+00:00",
+      "end_time_source": "sport",
+      "competition": "2. Bundesliga",
+      "fixture_id": "provider:bochum-vs-magdeburg|2 bundesliga|2026-12-19",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_1561603abf6bdaa8b7900bc45f078c17",
+      "playback_id": "ctv_fac387c0d8cb2e888146d14b0108c3f1",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401885014",
+          "upstream_family": "ESPN",
+          "name": "VfL Bochum vs 1. FC Magdeburg",
+          "competition": "German 2. Bundesliga",
+          "kickoff": "2026-12-19T19:30:00+00:00",
+          "kickoff_delta_minutes": -54.5,
+          "status": "LIVE"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1813431",
+          "upstream_family": "LiveScore",
+          "name": "VfL Bochum vs Magdeburg",
+          "competition": "2. Bundesliga",
+          "kickoff": "2026-12-19T19:30:00+00:00",
+          "kickoff_delta_minutes": -54.5,
+          "status": "UNKNOWN"
+        }
+      ],
+      "lifecycle_reason": "still live: authority_live, primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "authority_live",
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-19T20:44:48.917656+00:00"
+    },
+    {
+      "id": "saint-pierre-milizac-vs-psg",
+      "name": "Saint Pierre Milizac vs PSG",
+      "primary_stream_key": "d4e20b458c871da786c8d53e663502de3621d18f318caf1739924d79ef0ca60c",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/334258/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "saint-pierre-milizac-vs-psg--bein-english",
+          "name": "beIN ENGLISH",
+          "normalized_name": "bein-english",
+          "logo": "https://img.sofascore.com/api/v1/team/334258/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "saint-pierre-milizac-vs-psg--bein-english--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "saint-pierre-milizac-vs-psg--bein-english--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_c002db260de2fe559d08ddaf",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_052cad0b47c32a2519966d1427fea44e",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "saint-pierre-milizac-vs-psg--bein-english",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-19T20:24:29+00:00",
+      "start_at": "2026-12-19T20:24:29+00:00",
+      "end_time": "2026-12-19T22:54:29+00:00",
+      "end_time_source": "sport",
+      "competition": "Coupe de France",
+      "fixture_id": "provider:saint-pierre-milizac-vs-psg|coupe de france|2026-12-19",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_052cad0b47c32a2519966d1427fea44e",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "lifecycle_reason": "still live: authority_live, primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "authority_live",
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-19T20:44:48.917656+00:00"
+    },
+    {
+      "id": "almería-vs-valladolid",
+      "name": "Almería vs Valladolid",
+      "primary_stream_key": "7fb4d1ee6d22778347c0e0c2831fbd4ba9a6944c282fa3e1d2aa2572a0b31ad8",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/2858/image",
+      "category": "today_match",
+      "header_profile": "android_tv",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "almer-a-vs-valladolid--laliga-hipermotion",
+          "name": "Laliga Hipermotion",
+          "normalized_name": "laliga-hipermotion",
+          "logo": "https://img.sofascore.com/api/v1/team/2858/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "almer-a-vs-valladolid--laliga-hipermotion--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "almer-a-vs-valladolid--laliga-hipermotion--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_b1e565dc372fbcfb6fab6ebb",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_376adb6b05836b1c254c9c13eefeb6b4",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "almer-a-vs-valladolid--laliga-hipermotion",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-19T20:24:29+00:00",
+      "start_at": "2026-12-19T20:24:29+00:00",
+      "end_time": "2026-12-19T22:54:29+00:00",
+      "end_time_source": "sport",
+      "competition": "LaLiga 2",
+      "fixture_id": "provider:almería-vs-valladolid|laliga 2|2026-12-19",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "league map",
+      "sport_class_evidence": "LaLiga",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_376adb6b05836b1c254c9c13eefeb6b4",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "lifecycle_reason": "still live: authority_live, primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "authority_live",
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-19T20:44:48.917656+00:00"
+    },
+    {
+      "id": "ol-lyonnes-vs-fc-fleury-91",
+      "name": "OL Lyonnes vs FC Fleury 91",
+      "primary_stream_key": "232b86f6553c61a854276bfcbac65aff05ffb82aeb1820983b88c817cfd0cfa4",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.98c48b03-09fa-44a5-b51a-5abf9e8506c2/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "category": "today_match",
+      "header_profile": "android_tv",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "srhady-primevideo-sports",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "ol-lyonnes-vs-fc-fleury-91--prime-video",
+          "name": "Prime Video",
+          "normalized_name": "prime-video",
+          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.98c48b03-09fa-44a5-b51a-5abf9e8506c2/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "srhady-primevideo-sports",
+          "source_ids": [
+            "srhady-primevideo-sports"
+          ],
+          "primary_stream_id": "ol-lyonnes-vs-fc-fleury-91--prime-video--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "ol-lyonnes-vs-fc-fleury-91--prime-video--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_1e2c1e1e7343d626b09eab18",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_df75a98d0a7d2b66e416a8e65e340a3b",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "ol-lyonnes-vs-fc-fleury-91--prime-video",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "srhady-primevideo-sports",
+          "source_name": "Prime Video Free Sports",
+          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
+        }
+      ],
+      "source_ids": [
+        "srhady-primevideo-sports"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-19T20:44:26+00:00",
+      "start_at": "2026-12-19T20:44:26+00:00",
+      "end_time": "2026-12-19T23:14:26+00:00",
+      "end_time_source": "sport",
+      "fixture_id": "provider:ol-lyonnes-vs-fc-fleury-91|2026-12-19",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "time_verification": "provider_feed",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "authority_end_status": "LIVE",
+      "authority_end_confidence": "LOW",
+      "authority_end_families": [
+        "ESPN"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=30' (STATUS_FIRST_HALF, event 401885596)"
+      ],
+      "authority_independent_count": 1,
+      "authority_event_ids": {
+        "espn-header": "401885596"
+      },
+      "authority_status": "LIVE",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_df75a98d0a7d2b66e416a8e65e340a3b",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
@@ -4372,75 +3884,676 @@
       }
     },
     {
-      "id": "fc-barcelona-vs-real-sociedad",
-      "name": "FC Barcelona vs Real Sociedad",
-      "primary_stream_key": "",
+      "id": "winter-showcase-sioux-falls-skyforce-vs-windy-city-bulls",
+      "name": "Winter Showcase Sioux Falls Skyforce vs Windy City Bulls",
+      "primary_stream_key": "7139a1f3e4caefd34646f1aa12c9ec01deb99aba4ee0edaf6aedfd3761dcf03f",
       "sport_type": "football",
       "sport_type_derived": true,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247730_53004_BAR_RS_FC-Web.png",
+      "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.ec2aacfe-e893-4284-9e61-640820313e76/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
       "category": "today_match",
-      "url": "",
       "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "media",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
       "requires_headers": false,
       "inherit_manifest_query": false,
-      "verification_mode": "none",
-      "verification_status": "metadata_only",
-      "verification_badge": "",
-      "verified": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
       "publish_allowed": true,
       "source_pipeline": "today_match",
-      "original_source_pipeline": "upcoming",
+      "original_source_pipeline": "today_match",
       "content_kind": "event",
-      "routing_reason": "schedule_status_routing",
-      "source_id": "vk1817-fancode-mirror",
-      "metadata_only": true,
-      "available_link_count": 0,
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "srhady-primevideo-sports",
+      "metadata_only": false,
+      "available_link_count": 1,
       "backups": [],
+      "channels": [
+        {
+          "id": "winter-showcase-sioux-falls-skyforce-vs-windy-city-bulls--prime-video",
+          "name": "Prime Video",
+          "normalized_name": "prime-video",
+          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.ec2aacfe-e893-4284-9e61-640820313e76/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "srhady-primevideo-sports",
+          "source_ids": [
+            "srhady-primevideo-sports"
+          ],
+          "primary_stream_id": "winter-showcase-sioux-falls-skyforce-vs-windy-city-bulls--prime-video--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "winter-showcase-sioux-falls-skyforce-vs-windy-city-bulls--prime-video--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_111b690d660b20fc86e20e22",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_94a35a92f28c94ed3a37d81391fb224a",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "winter-showcase-sioux-falls-skyforce-vs-windy-city-bulls--prime-video",
       "channel_stats": {
         "streams_in": 1,
-        "unresolved_channel_streams": 1,
+        "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 0,
-        "variants": 0,
+        "channels": 1,
+        "variants": 1,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
       "source_provenance": [
         {
-          "source_id": "vk1817-fancode-mirror",
-          "source_name": "FanCode Auto Update (Vk1817)",
-          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
+          "source_id": "srhady-primevideo-sports",
+          "source_name": "Prime Video Free Sports",
+          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
         }
       ],
       "source_ids": [
-        "vk1817-fancode-mirror",
-        "sm-sports-data"
+        "srhady-primevideo-sports"
       ],
-      "start_time": "2026-12-19T20:00:00+00:00",
-      "start_at": "2026-12-19T20:00:00+00:00",
-      "end_time": "2026-12-19T22:30:00+00:00",
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-19T20:44:26+00:00",
+      "start_at": "2026-12-19T20:44:26+00:00",
+      "end_time": "2026-12-19T23:14:26+00:00",
       "end_time_source": "sport",
-      "competition": "LALIGA 2026-27",
-      "fixture_id": "provider:fc-barcelona-vs-real-sociedad|laliga 2026 27|2026-12-19",
-      "status": "LINK_UPDATING",
-      "original_status": "UPCOMING",
-      "schedule_status": "LINK_UPDATING",
+      "fixture_id": "provider:winter-showcase-sioux-falls-skyforce-vs-windy-city-bulls|2026-12-19",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
       "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
-      "source_start_time": "2026-12-19T20:00:00+00:00",
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
       "time_verification": "provider_feed",
       "sport_class": "confirmed_football",
-      "sport_class_reason": "league map",
-      "sport_class_evidence": "LALIGA",
-      "allow_without_stream": true,
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
       "event_type": "today_match",
-      "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vptvpr1473502986.png",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_94a35a92f28c94ed3a37d81391fb224a",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
+    },
+    {
+      "id": "as-roma-vs-juventus",
+      "name": "AS Roma Vs Juventus",
+      "primary_stream_key": "8c7171f4e23517e880481896ceb253e364c1f3bd90cd0e832ad3d5cb83c5cfb9",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/2702/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 6,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_bf3b78725f4f61359e1922ef278f7e75",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-3",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "hls-ott.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_ac3792e29cacb02687085875e0fd2294",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-4",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "srhady-primevideo-sports",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "id": "roma-vs-juventu",
+          "name": "Roma vs Juventu",
+          "primary_stream_key": "9522072254aaebfeb09bf8fbb74b6f843f98e51e92498e56e203bb65d1e1dac0",
+          "sport_type": "football",
+          "sport_type_derived": true,
+          "logo": "https://img.sofascore.com/api/v1/team/2702/image",
+          "category": "today_match",
+          "url": "https://chatgpt.hereisman.net/playlist/62944/load-playlist.m3u8",
+          "header_profile": "android_tv",
+          "proxy_mode": "direct_first",
+          "stream_type": "hls",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_pipeline": "today_match",
+          "original_source_pipeline": "today_match",
+          "content_kind": "event",
+          "routing_reason": "configured_event_pipeline",
+          "source_id": "sm-sports-data",
+          "metadata_only": false,
+          "available_link_count": 1,
+          "channel_count": 1,
+          "default_channel_id": "roma-vs-juventu--server",
+          "channel_stats": {
+            "streams_in": 1,
+            "unresolved_channel_streams": 0,
+            "exact_duplicates_removed": 0,
+            "channels": 1,
+            "variants": 1,
+            "embed_variants": 0,
+            "generic_server_channels": 0
+          },
+          "source_provenance": [
+            {
+              "source_id": "sm-sports-data",
+              "source_name": "SM Live and Upcoming Sports Data",
+              "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+            }
+          ],
+          "resolution": "HD",
+          "resolution_height": 720,
+          "start_time": "2026-12-19T20:44:26+00:00",
+          "start_at": "2026-12-19T20:44:26+00:00",
+          "end_time": "2026-12-19T23:14:26+00:00",
+          "end_time_source": "sport",
+          "competition": "Serie A",
+          "fixture_id": "provider:roma-vs-juventu|serie a|2026-12-19",
+          "status": "LIVE_NOW",
+          "original_status": "LIVE",
+          "schedule_status": "LIVE_NOW",
+          "schedule_verified": true,
+          "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+          "time_verification": "provider_feed",
+          "source_category": "football",
+          "sport_class": "confirmed_football",
+          "sport_class_reason": "league map",
+          "sport_class_evidence": "Serie A",
+          "authority_near_misses": [
+            {
+              "authority": "espn-header",
+              "matched_by": "kickoff_lifted",
+              "event_id": "401874813",
+              "upstream_family": "ESPN",
+              "name": "AS Roma vs Juventus",
+              "competition": "Italian Serie A",
+              "kickoff": "2026-12-19T19:45:00+00:00",
+              "kickoff_delta_minutes": -59.4,
+              "status": "LIVE"
+            },
+            {
+              "authority": "livescore",
+              "matched_by": "kickoff_lifted",
+              "event_id": "1785463",
+              "upstream_family": "LiveScore",
+              "name": "AS Roma vs Juventus",
+              "competition": "Serie A",
+              "kickoff": "2026-12-19T19:45:00+00:00",
+              "kickoff_delta_minutes": -59.4,
+              "status": "UNKNOWN"
+            }
+          ],
+          "event_type": "today_match",
+          "lifecycle_state": "LIVE",
+          "playback_id": "ctv_364b610969f9d1fdd373cd8ad6f01677"
+        }
+      ],
       "channels": [
+        {
+          "id": "as-roma-vs-juventus--dazn-italia",
+          "name": "DAZN ITALIA",
+          "normalized_name": "dazn-italia",
+          "logo": "https://img.sofascore.com/api/v1/team/2702/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "as-roma-vs-juventus--dazn-italia--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "as-roma-vs-juventus--dazn-italia--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_6be3f5bb8332994ec7f9e783",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_9a580a3f51eed608589b7c1a3ad1c72f",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "as-roma-vs-juventus--prime-video",
+          "name": "Prime Video",
+          "normalized_name": "prime-video",
+          "logo": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5a8329b6-1b7e-4348-ae56-93c739a4beb3/4/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "srhady-primevideo-sports",
+          "source_ids": [
+            "srhady-primevideo-sports"
+          ],
+          "primary_stream_id": "as-roma-vs-juventus--prime-video--1",
+          "stream_count": 4,
+          "backup_count": 3,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "as-roma-vs-juventus--prime-video--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_0e638de706138f746f0f4bb0",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_bf3b78725f4f61359e1922ef278f7e75",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "as-roma-vs-juventus--prime-video--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_c2976ef28b75526dffdfcc0a",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_4ab22fcc4544a61c348165bad460ead2",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "as-roma-vs-juventus--prime-video--3",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_b9a4754dd8779c45821c460d",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_4a174f6dd52c0d5b5b16143b7b65d632",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "as-roma-vs-juventus--prime-video--4",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_5458cc437e60a57ab38df02d",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_ac3792e29cacb02687085875e0fd2294",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "roma-vs-juventu--server",
+          "name": "SERVER",
+          "normalized_name": "server",
+          "logo": "https://img.sofascore.com/api/v1/team/2702/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "roma-vs-juventu--server--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "roma-vs-juventu--server--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_8656a9de55874146cd1f86af",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_364b610969f9d1fdd373cd8ad6f01677",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "hls"
+            }
+          ]
+        }
+      ],
+      "channel_count": 2,
+      "default_channel_id": "as-roma-vs-juventus--dazn-italia",
+      "channel_stats": {
+        "streams_in": 5,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 2,
+        "variants": 5,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-19T20:44:26+00:00",
+      "start_at": "2026-12-19T20:44:26+00:00",
+      "end_time": "2026-12-19T23:14:26+00:00",
+      "end_time_source": "sport",
+      "competition": "Italian Serie A",
+      "fixture_id": "provider:as-roma-vs-juventus|serie a|2026-12-19",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401874813",
+          "upstream_family": "ESPN",
+          "name": "AS Roma vs Juventus",
+          "competition": "Italian Serie A",
+          "kickoff": "2026-12-19T19:45:00+00:00",
+          "kickoff_delta_minutes": -59.4,
+          "status": "LIVE"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1785463",
+          "upstream_family": "LiveScore",
+          "name": "AS Roma vs Juventus",
+          "competition": "Serie A",
+          "kickoff": "2026-12-19T19:45:00+00:00",
+          "kickoff_delta_minutes": -59.4,
+          "status": "UNKNOWN"
+        }
+      ],
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "competition_from_source": "Serie A",
+      "playback_id": "ctv_9a580a3f51eed608589b7c1a3ad1c72f",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
+    },
+    {
+      "id": "barcelona-vs-real-sociedad",
+      "name": "Barcelona vs Real Sociedad",
+      "primary_stream_key": "265fc1612e1716ce61739671b480e2bd016b18c46059317dbe3f0f8bfe71afec",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/2817/image",
+      "category": "today_match",
+      "url": "https://chatgpt.hereisman.net/playlist/62948/load-playlist.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "hls",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 2,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "HD",
+          "resolution_height": 720,
+          "playback_id": "ctv_e436974eebfb56c60c095304c8b0e1c1",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
+      "channels": [
+        {
+          "id": "barcelona-vs-real-sociedad--espn-deportes",
+          "name": "ESPN DEPORTES",
+          "normalized_name": "espn-deportes",
+          "logo": "https://img.sofascore.com/api/v1/team/2817/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "barcelona-vs-real-sociedad--espn-deportes--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "barcelona-vs-real-sociedad--espn-deportes--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_a6fb5a0439ef5c2baf22a1f5",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_ee1fe9625fd9af673fb7167785d06082",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "hls"
+            }
+          ]
+        },
         {
           "id": "barcelona-vs-real-sociedad--fancode",
           "name": "FANCODE",
@@ -4477,104 +4590,62 @@
             }
           ]
         }
-      ]
-    },
-    {
-      "id": "almería-vs-real-valladolid",
-      "name": "Almería vs Real Valladolid",
-      "primary_stream_key": "",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://images.fancode.com/aig/match/v1797164445582/4251622_CASACARDS_APP.png",
-      "category": "today_match",
-      "url": "",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "media",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "none",
-      "verification_status": "metadata_only",
-      "verification_badge": "",
-      "verified": false,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "upcoming",
-      "content_kind": "event",
-      "routing_reason": "schedule_status_routing",
-      "source_id": "sportlive-fancode-backup",
-      "metadata_only": true,
-      "available_link_count": 0,
-      "backups": [],
+      ],
+      "channel_count": 2,
+      "default_channel_id": "barcelona-vs-real-sociedad--espn-deportes",
       "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 0,
+        "streams_in": 3,
+        "unresolved_channel_streams": 1,
         "exact_duplicates_removed": 0,
-        "channels": 0,
-        "variants": 0,
+        "channels": 2,
+        "variants": 2,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
       "source_provenance": [
         {
-          "source_id": "sportlive-fancode-backup",
-          "source_name": "SportLive18 FanCode Backup",
-          "source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json"
-        },
-        {
-          "source_id": "vk1817-fancode-mirror",
-          "source_name": "FanCode Auto Update (Vk1817)",
-          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
-        },
-        {
-          "source_id": "drmlive-fancode-mirror",
-          "source_name": "FanCode Live Events (drmlive)",
-          "source_url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.json"
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
         }
       ],
       "source_ids": [
-        "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "sm-sports-data"
       ],
-      "start_time": "2026-12-19T20:00:00+00:00",
-      "start_at": "2026-12-19T20:00:00+00:00",
-      "end_time": "2026-12-19T22:30:00+00:00",
+      "resolution": "HD",
+      "resolution_height": 720,
+      "start_time": "2026-12-19T20:44:26+00:00",
+      "start_at": "2026-12-19T20:44:26+00:00",
+      "end_time": "2026-12-19T23:14:26+00:00",
       "end_time_source": "sport",
-      "competition": "LALIGA Hypermotion 2026-27",
-      "fixture_id": "provider:almería-vs-real-valladolid|laliga hypermotion 2026 27|2026-12-19",
-      "status": "LINK_UPDATING",
-      "original_status": "UPCOMING",
-      "schedule_status": "LINK_UPDATING",
+      "competition": "LaLiga",
+      "fixture_id": "provider:barcelona-vs-real-sociedad|laliga|2026-12-19",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
       "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
-      "source_start_time": "2026-12-19T20:00:00+00:00",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "time_verification": "provider_feed",
+      "source_category": "football",
       "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
+      "sport_class_reason": "league map",
+      "sport_class_evidence": "LaLiga",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401883086)"
+        "ESPN espn-header=26' (STATUS_FIRST_HALF, event 401882762)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
-        "espn-header": "401883086"
+        "espn-header": "401882762"
       },
-      "allow_without_stream": true,
+      "authority_status": "LIVE",
       "event_type": "today_match",
-      "routing_changed_from": "upcoming",
-      "lifecycle_state": "END_PENDING",
-      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
-      "end_pending": true,
-      "end_pending_confirmations": 1,
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
-      "carried_forward_first_missed_at": "2026-12-19T20:05:20.795044+00:00"
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_ee1fe9625fd9af673fb7167785d06082"
     }
   ]
 }
