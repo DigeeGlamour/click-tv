@@ -1,7 +1,7 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-20T19:42:09.774912+00:00",
-  "count": 32,
+  "updated_at": "2026-12-20T19:57:04.284218+00:00",
+  "count": 33,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
   "items": [
@@ -352,7 +352,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_b8a5fb6d1ca2bd343b8064171c6debd0",
       "protected_source": true,
       "requires_credentials": true,
@@ -361,14 +361,16 @@
         "query_parameters": [],
         "drm": true
       },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 19,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-20T13:44:26.713469+00:00"
+      "carried_forward_misses": 20,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
+      "carried_forward_first_missed_at": "2026-12-20T13:44:26.713469+00:00",
+      "end_pending": true,
+      "end_pending_confirmations": 20
     },
     {
       "id": "ind-u19-vs-sl-u19",
@@ -655,7 +657,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 19,
+      "carried_forward_misses": 20,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T13:44:26.713469+00:00"
     },
@@ -944,7 +946,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 10,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T16:44:55.288214+00:00"
     },
@@ -1018,12 +1020,18 @@
         "ESPN espn-header=Scheduled (Scheduled, event 1564613)",
         "LiveScore livescore=Play in progress (33, event 1921342)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1564613); LiveScore livescore=Play in progress (33, event 1921342)",
       "allow_without_stream": true,
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING"
+      "lifecycle_state": "END_PENDING",
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1564613); LiveScore livescore=Play in progress (33, event 1921342)",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 1,
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-20T19:49:08.281758+00:00"
     },
     {
       "id": "ilt-t20",
@@ -1131,7 +1139,15 @@
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_c0c1a76f7d264d470b555f85dd1f3c99"
+      "playback_id": "ctv_c0c1a76f7d264d470b555f85dd1f3c99",
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-20T19:49:08.281758+00:00"
     },
     {
       "id": "ilt20",
@@ -1234,8 +1250,14 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_d1d719b17ba3c2731563936845342967"
+      "lifecycle_state": "END_PENDING",
+      "playback_id": "ctv_d1d719b17ba3c2731563936845342967",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 1,
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-20T19:49:08.281758+00:00"
     },
     {
       "id": "abu-dhabi-knight-riders-vs-gulf-giants",
@@ -1476,6 +1498,18 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/llghxr1721480701.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/y9hem51721480707.png",
+      "playback_id": "ctv_d9ebf07889bdb4f6920999a12e41a0f0",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -1500,318 +1534,14 @@
           "status": "FINISHED"
         }
       ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/llghxr1721480701.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/y9hem51721480707.png",
-      "playback_id": "ctv_d9ebf07889bdb4f6920999a12e41a0f0",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
-    },
-    {
-      "id": "rc-celta-vs-atletico-de-madrid",
-      "name": "RC Celta vs Atletico de Madrid",
-      "primary_stream_key": "",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247729_53004_CEV_ATM_FC-Web.png",
-      "category": "today_match",
-      "url": "",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "media",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "none",
-      "verification_status": "metadata_only",
-      "verification_badge": "",
-      "verified": false,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "upcoming",
-      "content_kind": "event",
-      "routing_reason": "schedule_status_routing",
-      "source_id": "vk1817-fancode-mirror",
-      "metadata_only": true,
-      "available_link_count": 2,
-      "backups": [
-        {
-          "id": "celta-vs-atlético-madrid",
-          "name": "Celta vs Atlético Madrid",
-          "primary_stream_key": "95fbb03aef6315810ba8b6a831b78487ec14f9429bf482c17382d059f3976f3b",
-          "sport_type": "football",
-          "sport_type_derived": true,
-          "logo": "https://img.sofascore.com/api/v1/team/2821/image",
-          "category": "today_match",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_pipeline": "today_match",
-          "original_source_pipeline": "today_match",
-          "content_kind": "event",
-          "routing_reason": "configured_event_pipeline",
-          "source_id": "sm-sports-data",
-          "metadata_only": false,
-          "available_link_count": 1,
-          "channel_count": 1,
-          "default_channel_id": "celta-vs-atl-tico-madrid--espn-deportes",
-          "channel_stats": {
-            "streams_in": 1,
-            "unresolved_channel_streams": 0,
-            "exact_duplicates_removed": 0,
-            "channels": 1,
-            "variants": 1,
-            "embed_variants": 0,
-            "generic_server_channels": 0
-          },
-          "source_provenance": [
-            {
-              "source_id": "sm-sports-data",
-              "source_name": "SM Live and Upcoming Sports Data",
-              "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-            }
-          ],
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "HD",
-          "resolution_height": 720,
-          "start_time": "2026-12-20T15:24:07+00:00",
-          "start_at": "2026-12-20T15:24:07+00:00",
-          "end_time": "2026-12-20T17:54:07+00:00",
-          "end_time_source": "sport",
-          "competition": "LaLiga",
-          "fixture_id": "provider:celta-vs-atlético-madrid|laliga|2026-12-20",
-          "status": "LIVE_NOW",
-          "original_status": "LIVE",
-          "schedule_status": "LIVE_NOW",
-          "schedule_verified": true,
-          "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-          "time_verification": "provider_feed",
-          "source_category": "football",
-          "sport_class": "confirmed_football",
-          "sport_class_reason": "league map",
-          "sport_class_evidence": "LaLiga",
-          "authority_end_status": "LIVE",
-          "authority_end_confidence": "LOW",
-          "authority_end_families": [
-            "ESPN"
-          ],
-          "authority_end_evidence": [
-            "ESPN espn-header=5' (STATUS_FIRST_HALF, event 401882764)"
-          ],
-          "authority_independent_count": 1,
-          "authority_event_ids": {
-            "espn-header": "401882764"
-          },
-          "authority_status": "LIVE",
-          "event_type": "today_match",
-          "lifecycle_state": "LIVE",
-          "playback_id": "ctv_579a20c4ed4b5790160094744c0d08ae",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "id": "celta-vs-atlético-madrid",
-          "name": "Celta vs Atlético Madrid",
-          "primary_stream_key": "0ed4dab487720ab0254f7fa88047799b53ecfb599cc67a8ad5fbbade40a9a837",
-          "sport_type": "football",
-          "sport_type_derived": true,
-          "logo": "https://img.sofascore.com/api/v1/team/2821/image",
-          "category": "today_match",
-          "url": "https://chatgpt.hereisman.net/playlist/63029/load-playlist-multi",
-          "header_profile": "android_tv",
-          "proxy_mode": "direct_first",
-          "stream_type": "media",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_pipeline": "today_match",
-          "original_source_pipeline": "today_match",
-          "content_kind": "event",
-          "routing_reason": "configured_event_pipeline",
-          "source_id": "sm-sports-data",
-          "metadata_only": false,
-          "available_link_count": 1,
-          "channel_count": 1,
-          "default_channel_id": "celta-vs-atl-tico-madrid--espn-deportes",
-          "channel_stats": {
-            "streams_in": 1,
-            "unresolved_channel_streams": 0,
-            "exact_duplicates_removed": 0,
-            "channels": 1,
-            "variants": 1,
-            "embed_variants": 0,
-            "generic_server_channels": 0
-          },
-          "source_provenance": [
-            {
-              "source_id": "sm-sports-data",
-              "source_name": "SM Live and Upcoming Sports Data",
-              "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-            }
-          ],
-          "resolution": "HD",
-          "resolution_height": 720,
-          "start_time": "2026-12-20T15:44:20+00:00",
-          "start_at": "2026-12-20T15:44:20+00:00",
-          "end_time": "2026-12-20T18:14:20+00:00",
-          "end_time_source": "sport",
-          "competition": "LaLiga",
-          "fixture_id": "provider:celta-vs-atlético-madrid|laliga|2026-12-20",
-          "status": "LIVE_NOW",
-          "original_status": "LIVE",
-          "schedule_status": "LIVE_NOW",
-          "schedule_verified": true,
-          "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-          "time_verification": "provider_feed",
-          "source_category": "football",
-          "sport_class": "confirmed_football",
-          "sport_class_reason": "league map",
-          "sport_class_evidence": "LaLiga",
-          "authority_end_status": "LIVE",
-          "authority_end_confidence": "LOW",
-          "authority_end_families": [
-            "ESPN"
-          ],
-          "authority_end_evidence": [
-            "ESPN espn-header=11' (STATUS_FIRST_HALF, event 401882764)"
-          ],
-          "authority_independent_count": 1,
-          "authority_event_ids": {
-            "espn-header": "401882764"
-          },
-          "authority_status": "LIVE",
-          "event_type": "today_match",
-          "lifecycle_state": "LIVE",
-          "playback_id": "ctv_fb90d4f4900bc243221f0ab4f64f2801"
-        }
-      ],
-      "channel_stats": {
-        "streams_in": 1,
-        "unresolved_channel_streams": 1,
-        "exact_duplicates_removed": 0,
-        "channels": 0,
-        "variants": 0,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "vk1817-fancode-mirror",
-          "source_name": "FanCode Auto Update (Vk1817)",
-          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
-        }
-      ],
-      "source_ids": [
-        "vk1817-fancode-mirror",
-        "sm-sports-data"
-      ],
-      "start_time": "2026-12-20T15:15:00+00:00",
-      "start_at": "2026-12-20T15:15:00+00:00",
-      "end_time": "2026-12-20T17:45:00+00:00",
-      "end_time_source": "sport",
-      "competition": "LALIGA 2026-27",
-      "fixture_id": "provider:rc-celta-vs-atletico-de-madrid|laliga 2026 27|2026-12-20",
-      "status": "LINK_UPDATING",
-      "original_status": "UPCOMING",
-      "schedule_status": "LINK_UPDATING",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
-      "source_start_time": "2026-12-20T15:15:00+00:00",
-      "time_verification": "provider_feed",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "league map",
-      "sport_class_evidence": "LALIGA",
-      "allow_without_stream": true,
-      "event_type": "today_match",
-      "routing_changed_from": "upcoming",
-      "lifecycle_state": "END_PENDING",
-      "channels": [
-        {
-          "id": "celta-vs-atl-tico-madrid--espn-deportes",
-          "name": "ESPN DEPORTES",
-          "normalized_name": "espn-deportes",
-          "logo": "https://img.sofascore.com/api/v1/team/2821/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "celta-vs-atl-tico-madrid--espn-deportes--1",
-          "stream_count": 2,
-          "backup_count": 1,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "celta-vs-atl-tico-madrid--espn-deportes--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_eec69a94f1a546ff6c592b84",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_579a20c4ed4b5790160094744c0d08ae",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "dash"
-            },
-            {
-              "id": "celta-vs-atl-tico-madrid--espn-deportes--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_5807dd5bd957afc67c47f72c",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_e2bf9ab961a7a9fc0ab1bebe496a64ab",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "media"
-            }
-          ]
-        }
-      ],
-      "lifecycle_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 13,
-      "carried_forward_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
-      "carried_forward_first_missed_at": "2026-12-20T15:44:38.431924+00:00",
-      "end_pending": true,
-      "end_pending_confirmations": 13,
-      "ended_seen_at": "2026-12-20T19:24:50.097623+00:00",
-      "lifecycle_end_basis": "estimate"
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-20T19:49:08.281758+00:00"
     },
     {
       "id": "brighton-vs-ipswich",
@@ -1925,11 +1655,11 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 11,
+      "carried_forward_misses": 12,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-20T16:04:54.683595+00:00",
       "end_pending": true,
-      "end_pending_confirmations": 11,
+      "end_pending_confirmations": 12,
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -2067,11 +1797,11 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 10,
+      "carried_forward_misses": 11,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-20T16:24:41.633978+00:00",
       "end_pending": true,
-      "end_pending_confirmations": 10
+      "end_pending_confirmations": 11
     },
     {
       "id": "odisha-fc-vs-kerala-blasters-fc",
@@ -2398,10 +2128,12 @@
       },
       "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "end_pending": true,
-      "end_pending_confirmations": 10,
-      "carried_forward_misses": 10,
+      "end_pending_confirmations": 11,
+      "carried_forward_misses": 11,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-20T16:24:41.633978+00:00",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ljpjmn1693034492.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/95t4dn1583254742.png",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -2425,9 +2157,7 @@
           "kickoff_delta_minutes": -124.6,
           "status": "FINISHED"
         }
-      ],
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ljpjmn1693034492.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/95t4dn1583254742.png"
+      ]
     },
     {
       "id": "sunderland-vs-crystal-palace",
@@ -2687,7 +2417,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "competition_from_source": "Premier League",
       "playback_id": "ctv_82946e8b7b829ddcd08ec70ffd235dcd",
       "protected_source": true,
@@ -2697,14 +2427,16 @@
         "query_parameters": [],
         "drm": true
       },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "finished, holding for the post-match grace",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_misses": 10,
+      "carried_forward_reason": "finished, holding for the post-match grace",
       "carried_forward_first_missed_at": "2026-12-20T16:44:55.288214+00:00",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -2729,8 +2461,9 @@
           "status": "FINISHED"
         }
       ],
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png"
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-20T19:49:08.281758+00:00"
     },
     {
       "id": "freiburg-vs-stuttgart",
@@ -2844,11 +2577,13 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 10,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-20T16:44:55.288214+00:00",
       "end_pending": true,
-      "end_pending_confirmations": 9,
+      "end_pending_confirmations": 10,
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/urwtup1473453288.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/yppyux1473454085.png",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -2872,9 +2607,7 @@
           "kickoff_delta_minutes": -114.3,
           "status": "FINISHED"
         }
-      ],
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/urwtup1473453288.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/yppyux1473454085.png"
+      ]
     },
     {
       "id": "torino-vs-cagliari",
@@ -3256,9 +2989,11 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 10,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T16:44:55.288214+00:00",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/xxprty1448806802.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wvsvxt1447534471.png",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -3282,9 +3017,7 @@
           "kickoff_delta_minutes": -144.3,
           "status": "FINISHED"
         }
-      ],
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/xxprty1448806802.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wvsvxt1447534471.png"
+      ]
     },
     {
       "id": "venezia-vs-monza",
@@ -3666,9 +3399,11 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 10,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T16:44:55.288214+00:00",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vbiget1781026964.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/bxearg1603170113.png",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -3692,9 +3427,7 @@
           "kickoff_delta_minutes": -144.3,
           "status": "FINISHED"
         }
-      ],
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vbiget1781026964.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/bxearg1603170113.png"
+      ]
     },
     {
       "id": "liverpool-vs-crystal-palace",
@@ -3818,9 +3551,11 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 10,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T16:44:55.288214+00:00",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -3844,9 +3579,7 @@
           "kickoff_delta_minutes": -144.3,
           "status": "FINISHED"
         }
-      ],
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png"
+      ]
     },
     {
       "id": "west-ham-vs-birmingham",
@@ -3970,7 +3703,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
+      "carried_forward_misses": 10,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T16:44:55.288214+00:00"
     },
@@ -4222,7 +3955,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 8,
+      "carried_forward_misses": 9,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T17:04:55.744726+00:00"
     },
@@ -4414,9 +4147,11 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 7,
+      "carried_forward_misses": 8,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T17:24:31.981974+00:00",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/zgrbl21788969413.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/twqvyt1447597939.png",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -4440,9 +4175,7 @@
           "kickoff_delta_minutes": -154.6,
           "status": "FINISHED"
         }
-      ],
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/zgrbl21788969413.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/twqvyt1447597939.png"
+      ]
     },
     {
       "id": "man-utd-vs-tottenham",
@@ -4632,7 +4365,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 7,
+      "carried_forward_misses": 8,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T17:24:31.981974+00:00"
     },
@@ -4697,13 +4430,15 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "league map",
       "sport_class_evidence": "LALIGA",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401882761)"
+        "ESPN espn-header=90'+4' (STATUS_SECOND_HALF, event 401882761)",
+        "LiveScore livescore=FT (6, event 1810801)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
@@ -4714,7 +4449,7 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "backups": [
         {
           "id": "getafe-vs-levante",
@@ -4844,7 +4579,16 @@
             }
           ]
         }
-      ]
+      ],
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=90'+4' (STATUS_SECOND_HALF, event 401882761); LiveScore livescore=FT (6, event 1810801)",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 1,
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-20T19:44:44.142553+00:00",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/eyh2891655594452.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/xwtxsx1473503739.png"
     },
     {
       "id": "celta-vs-atlético-madrid",
@@ -5034,7 +4778,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 4,
+      "carried_forward_misses": 5,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T18:24:52.018815+00:00",
       "authority_near_misses": [
@@ -5176,7 +4920,7 @@
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401883085)",
+        "ESPN espn-header=56' (STATUS_SECOND_HALF, event 401883085)",
         "LiveScore livescore=FT (6, event 1811218)"
       ],
       "authority_independent_count": 1,
@@ -5200,10 +4944,10 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 4,
+      "carried_forward_misses": 5,
       "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T18:24:52.018815+00:00",
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=HT (STATUS_HALFTIME, event 401883085); LiveScore livescore=FT (6, event 1811218)"
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=56' (STATUS_SECOND_HALF, event 401883085); LiveScore livescore=FT (6, event 1811218)"
     },
     {
       "id": "ga-eagles-vs-ajax",
@@ -5393,7 +5137,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 3,
+      "carried_forward_misses": 4,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T18:45:06.337110+00:00"
     },
@@ -5651,7 +5395,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 1,
+      "carried_forward_misses": 2,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T19:24:50.097623+00:00"
     },
@@ -5845,7 +5589,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 1,
+      "carried_forward_misses": 2,
       "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-20T19:24:50.097623+00:00"
     },
@@ -5967,6 +5711,14 @@
         "query_parameters": [],
         "drm": true
       },
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-20T19:24:50.097623+00:00",
       "authority_near_misses": [
         {
           "authority": "livescore",
@@ -5980,214 +5732,8 @@
           "status": "FINISHED"
         }
       ],
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
-      "lifecycle_protections": [
-        "primary_playable",
-        "backup_playable"
-      ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
-      "carried_forward_first_missed_at": "2026-12-20T19:24:50.097623+00:00"
-    },
-    {
-      "id": "atalanta-vs-napoli",
-      "name": "Atalanta vs Napoli",
-      "primary_stream_key": "6b6d708c65d2c1a2eb2476e0b927d0c908bc873ffc82dde4466e236c3cd041d4",
-      "sport_type": "football",
-      "sport_type_derived": true,
-      "logo": "https://img.sofascore.com/api/v1/team/2686/image",
-      "category": "today_match",
-      "header_profile": "android_chrome",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "today_match",
-      "original_source_pipeline": "today_match",
-      "content_kind": "event",
-      "routing_reason": "configured_event_pipeline",
-      "source_id": "sm-sports-data",
-      "metadata_only": false,
-      "available_link_count": 2,
-      "backups": [
-        {
-          "name": "Backup-1",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "dash2.antik.sk",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_e689c4103786c2c14347d902985acc7e",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        }
-      ],
-      "channels": [
-        {
-          "id": "atalanta-vs-napoli--tnt-sports",
-          "name": "TNT SPORTS",
-          "normalized_name": "tnt-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/2686/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "atalanta-vs-napoli--tnt-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "atalanta-vs-napoli--tnt-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_91f9815a00ecb0504bba57e8",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_1ad69b0123b4c072176896030bd5c6fe",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
-          "id": "atalanta-vs-napoli--sport1",
-          "name": "SPORT1",
-          "normalized_name": "sport1",
-          "logo": "https://img.sofascore.com/api/v1/team/2686/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "atalanta-vs-napoli--sport1--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "atalanta-vs-napoli--sport1--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_f3c1424fc7b2a1f340e42010",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_e689c4103786c2c14347d902985acc7e",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        }
-      ],
-      "channel_count": 2,
-      "default_channel_id": "atalanta-vs-napoli--tnt-sports",
-      "channel_stats": {
-        "streams_in": 2,
-        "unresolved_channel_streams": 0,
-        "exact_duplicates_removed": 0,
-        "channels": 2,
-        "variants": 2,
-        "embed_variants": 0,
-        "generic_server_channels": 0
-      },
-      "source_provenance": [
-        {
-          "source_id": "sm-sports-data",
-          "source_name": "SM Live and Upcoming Sports Data",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-20T19:24:27+00:00",
-      "start_at": "2026-12-20T19:24:27+00:00",
-      "end_time": "2026-12-20T21:54:27+00:00",
-      "end_time_source": "sport",
-      "competition": "Italian Serie A",
-      "fixture_id": "provider:atalanta-vs-napoli|serie a|2026-12-20",
-      "status": "LIVE_NOW",
-      "original_status": "LIVE",
-      "schedule_status": "LIVE_NOW",
-      "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "time_verification": "provider_feed",
-      "source_category": "football",
-      "sport_class": "confirmed_football",
-      "sport_class_reason": "source sport field",
-      "sport_class_evidence": "football",
-      "authority_end_status": "UPCOMING",
-      "authority_end_confidence": "HIGH",
-      "authority_end_families": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401874777)",
-        "LiveScore livescore=NS (1, event 1785461)"
-      ],
-      "authority_independent_count": 2,
-      "authority_event_ids": {
-        "espn-header": "401874777",
-        "livescore": "1785461"
-      },
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "competition_from_source": "Serie A",
-      "playback_id": "ctv_1ad69b0123b4c072176896030bd5c6fe",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/q0o5001599679795.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/9hwvb21621593919.png"
     },
     {
       "id": "genoa-vs-udinese",
@@ -6623,6 +6169,17 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "competition_from_source": "Serie A",
+      "playback_id": "ctv_27498009f13c8265ad9b0bcc28739206",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -6647,17 +6204,16 @@
           "status": "FINISHED"
         }
       ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "competition_from_source": "Serie A",
-      "playback_id": "ctv_27498009f13c8265ad9b0bcc28739206",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-20T19:49:08.281758+00:00",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/52s8dn1655553600.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vwvstr1448806811.png"
     },
     {
       "id": "alavés-vs-elche",
@@ -6763,6 +6319,9 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "league map",
       "sport_class_evidence": "LaLiga",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_b1aa06662bf7ab09bbc108da1bdf4513",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -6787,9 +6346,13 @@
           "status": "FINISHED"
         }
       ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "playback_id": "ctv_b1aa06662bf7ab09bbc108da1bdf4513"
+      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_protections": [
+        "authority_live"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_first_missed_at": "2026-12-20T19:49:08.281758+00:00"
     },
     {
       "id": "psv-eindhoven-vs-pec-zwolle",
@@ -7034,7 +6597,397 @@
       },
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_12e970be9001e5a27532cf72fca763ba"
+      "playback_id": "ctv_12e970be9001e5a27532cf72fca763ba",
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-20T19:49:08.281758+00:00",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/xfsz6i1721297428.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/qpvqwy1473534822.png"
+    },
+    {
+      "id": "winter-showcase-stockton-kings-vs-noblesville-boom",
+      "name": "Winter Showcase Stockton Kings vs Noblesville Boom",
+      "primary_stream_key": "8e4c75c1d5021dba98d4c040d264d7b54c66ed720fa3a4cc691cc8ec5157b195",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.d5ab87ab-1c20-452a-b398-edca7dca4498/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "category": "today_match",
+      "header_profile": "android_tv",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "srhady-primevideo-sports",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "winter-showcase-stockton-kings-vs-noblesville-boom--prime-video",
+          "name": "Prime Video",
+          "normalized_name": "prime-video",
+          "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.d5ab87ab-1c20-452a-b398-edca7dca4498/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "srhady-primevideo-sports",
+          "source_ids": [
+            "srhady-primevideo-sports"
+          ],
+          "primary_stream_id": "winter-showcase-stockton-kings-vs-noblesville-boom--prime-video--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "winter-showcase-stockton-kings-vs-noblesville-boom--prime-video--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_f288b3bc10573146f8419a13",
+              "provider": "srhady-primevideo-sports",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_9a84a06b8ea9df545da6026375783339",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "winter-showcase-stockton-kings-vs-noblesville-boom--prime-video",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "srhady-primevideo-sports",
+          "source_name": "Prime Video Free Sports",
+          "source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json"
+        }
+      ],
+      "source_ids": [
+        "srhady-primevideo-sports"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-20T19:48:51+00:00",
+      "start_at": "2026-12-20T19:48:51+00:00",
+      "end_time": "2026-12-20T23:48:51+00:00",
+      "end_time_source": "assumed",
+      "fixture_id": "provider:winter-showcase-stockton-kings-vs-noblesville-boom|2026-12-20",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "time_verification": "provider_feed",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_9a84a06b8ea9df545da6026375783339",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
+    },
+    {
+      "id": "atalanta-vs-napoli",
+      "name": "Atalanta vs Napoli",
+      "primary_stream_key": "6b6d708c65d2c1a2eb2476e0b927d0c908bc873ffc82dde4466e236c3cd041d4",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/2686/image",
+      "category": "today_match",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 3,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "dash2.antik.sk",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_e689c4103786c2c14347d902985acc7e",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_ac6a9460ab746ef5e2d1bbe19f9855b5",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
+      "channels": [
+        {
+          "id": "atalanta-vs-napoli--tnt-sports",
+          "name": "TNT SPORTS",
+          "normalized_name": "tnt-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/2686/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "atalanta-vs-napoli--tnt-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "atalanta-vs-napoli--tnt-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_91f9815a00ecb0504bba57e8",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_1ad69b0123b4c072176896030bd5c6fe",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "atalanta-vs-napoli--cbs-sports",
+          "name": "CBS SPORTS",
+          "normalized_name": "cbs-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/2686/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "atalanta-vs-napoli--cbs-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "atalanta-vs-napoli--cbs-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_af5224a150c3c3d1deba6ff5",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_ac6a9460ab746ef5e2d1bbe19f9855b5",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "atalanta-vs-napoli--sport1",
+          "name": "SPORT1",
+          "normalized_name": "sport1",
+          "logo": "https://img.sofascore.com/api/v1/team/2686/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "atalanta-vs-napoli--sport1--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "atalanta-vs-napoli--sport1--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_f3c1424fc7b2a1f340e42010",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_e689c4103786c2c14347d902985acc7e",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 3,
+      "default_channel_id": "atalanta-vs-napoli--tnt-sports",
+      "channel_stats": {
+        "streams_in": 3,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 3,
+        "variants": 3,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-20T19:48:51+00:00",
+      "start_at": "2026-12-20T19:48:51+00:00",
+      "end_time": "2026-12-20T22:18:51+00:00",
+      "end_time_source": "sport",
+      "competition": "Italian Serie A",
+      "fixture_id": "provider:atalanta-vs-napoli|serie a|2026-12-20",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "football",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "authority_end_status": "UPCOMING",
+      "authority_end_confidence": "LOW",
+      "authority_end_families": [
+        "ESPN"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401874777)"
+      ],
+      "authority_independent_count": 1,
+      "authority_event_ids": {
+        "espn-header": "401874777"
+      },
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "competition_from_source": "Serie A",
+      "playback_id": "ctv_1ad69b0123b4c072176896030bd5c6fe",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      },
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/qix5ku1780561327.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/l8qyxv1742982541.png"
     },
     {
       "id": "deportivo-de-la-coruna-vs-real-madrid",
@@ -7123,9 +7076,96 @@
         "espn-header": "401882763"
       },
       "event_type": "today_match",
-      "lifecycle_state": "STARTING",
+      "lifecycle_state": "END_PENDING",
       "allow_without_stream": true,
-      "routing_changed_from": "upcoming"
+      "routing_changed_from": "upcoming",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 1,
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-20T19:49:08.281758+00:00"
+    },
+    {
+      "id": "castellón-vs-granada",
+      "name": "Castellón vs Granada",
+      "primary_stream_key": "",
+      "sport_type": "football",
+      "sport_type_derived": true,
+      "logo": "https://images.fancode.com/aig/match/v1797164445600/4251623_CASACARDS_APP.png",
+      "category": "today_match",
+      "url": "",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "media",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "none",
+      "verification_status": "metadata_only",
+      "verification_badge": "",
+      "verified": false,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "upcoming",
+      "content_kind": "event",
+      "routing_reason": "schedule_status_routing",
+      "source_id": "sportlive-fancode-backup",
+      "metadata_only": true,
+      "available_link_count": 0,
+      "backups": [],
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 0,
+        "variants": 0,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sportlive-fancode-backup",
+          "source_name": "SportLive18 FanCode Backup",
+          "source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json"
+        },
+        {
+          "source_id": "drmlive-fancode-mirror",
+          "source_name": "FanCode Live Events (drmlive)",
+          "source_url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.json"
+        },
+        {
+          "source_id": "vk1817-fancode-mirror",
+          "source_name": "FanCode Auto Update (Vk1817)",
+          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
+        }
+      ],
+      "source_ids": [
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
+      ],
+      "start_time": "2026-12-20T20:00:00+00:00",
+      "start_at": "2026-12-20T20:00:00+00:00",
+      "end_time": "2026-12-20T22:30:00+00:00",
+      "end_time_source": "sport",
+      "competition": "LALIGA Hypermotion 2026-27",
+      "fixture_id": "provider:castellón-vs-granada|laliga hypermotion 2026 27|2026-12-20",
+      "status": "LINK_UPDATING",
+      "original_status": "UPCOMING",
+      "schedule_status": "LINK_UPDATING",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "source_start_time": "2026-12-20T20:00:00+00:00",
+      "time_verification": "provider_feed",
+      "sport_class": "confirmed_football",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "football",
+      "allow_without_stream": true,
+      "event_type": "today_match",
+      "routing_changed_from": "upcoming",
+      "lifecycle_state": "STARTING",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ywibjw1733456820.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/f9iss11677472689.png"
     }
   ]
 }
