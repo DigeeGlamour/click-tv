@@ -1,7 +1,7 @@
 {
   "category": "Other",
-  "updated_at": "2026-12-21T15:14:43.180444+00:00",
-  "count": 418,
+  "updated_at": "2026-12-21T15:54:19.601497+00:00",
+  "count": 416,
   "channels": [
     {
       "id": "1mus",
@@ -767,8 +767,8 @@
       "stream_type": "hls",
       "requires_headers": false,
       "inherit_manifest_query": false,
-      "verification_mode": "same_run_cloud_proxy",
-      "verification_status": "verified_proxy",
+      "verification_mode": "global",
+      "verification_status": "verified_global",
       "verification_badge": "Verified",
       "verified": true,
       "publish_allowed": true,
@@ -792,8 +792,6 @@
       ],
       "resolution": "HD",
       "resolution_height": 720,
-      "transient_rescue_count": 1,
-      "vantage_note": "HTTP 500 from this run's egress on a route the published catalogue was already carrying. Held for one more scan instead of being deleted; a second consecutive transient answer, or any permanent one, fails it.",
       "playback_id": "ctv_957af85bd01febc4bada41f6ec5fde61"
     },
     {
@@ -2031,8 +2029,8 @@
         "sm-iptv-combined",
         "tv-bd1-bestiptvpro"
       ],
-      "quality_unknown": true,
-      "quality_policy_note": "Manifest/media verification succeeded; resolution metadata was unavailable",
+      "resolution": "HD",
+      "resolution_height": 720,
       "playback_id": "ctv_5a235c17828068d6ba83639135075d01"
     },
     {
@@ -2863,8 +2861,8 @@
       "source_ids": [
         "sm-iptv-combined"
       ],
-      "resolution": "HD",
-      "resolution_height": 720,
+      "quality_unknown": true,
+      "quality_policy_note": "Manifest/media verification succeeded; resolution metadata was unavailable",
       "playback_id": "ctv_d963521fe9a5c192dc834f0de6b6a6c2"
     },
     {
@@ -3086,8 +3084,8 @@
       "stream_type": "hls",
       "requires_headers": false,
       "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
+      "verification_mode": "same_run_cloud_proxy",
+      "verification_status": "verified_proxy",
       "verification_badge": "Verified",
       "verified": true,
       "publish_allowed": true,
@@ -3111,6 +3109,8 @@
       ],
       "resolution": "HD",
       "resolution_height": 720,
+      "transient_rescue_count": 1,
+      "vantage_note": "HTTP 500 from this run's egress on a route the published catalogue was already carrying. Held for one more scan instead of being deleted; a second consecutive transient answer, or any permanent one, fails it.",
       "playback_id": "ctv_bc971f03df862057954ddc2637cc958b"
     },
     {
@@ -3856,6 +3856,79 @@
       "resolution": "FHD",
       "resolution_height": 1080,
       "playback_id": "ctv_057323718816e69be40af1dd68818c6b"
+    },
+    {
+      "id": "test-live-tv",
+      "name": "DEEPTO TV",
+      "primary_stream_key": "57ba47447f1f16c62efa0a914c5d41d591e00fcc326a835e98170eabc52d801b",
+      "sport_type": "",
+      "sport_type_derived": false,
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_ebcb173e194bfeede20303e348b80999_playmist_deepto_tv_400x400.jpg",
+      "category": "Other",
+      "url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "hls",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "tv",
+      "original_source_pipeline": "tv",
+      "content_kind": "live_tv",
+      "routing_reason": "configured_tv_pipeline",
+      "source_id": "sm-iptv-combined",
+      "metadata_only": false,
+      "available_link_count": 2,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_first",
+          "stream_type": "hls",
+          "requires_headers": true,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "smartplaytv-worker-stream",
+          "host": "byphdgllyk.gpcdn.net",
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_0d21ca6ed318a9542b758188c2e24479"
+        }
+      ],
+      "source_provenance": [
+        {
+          "source_id": "sm-iptv-combined",
+          "source_name": "SM IPTV Combined Live TV",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+        },
+        {
+          "source_id": "sm-aynaott-auto-update",
+          "source_name": "AynaOTT Auto Update",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u"
+        },
+        {
+          "source_id": "sm-aynaott-json",
+          "source_name": "AynaOTT Auto Update (JSON)",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-iptv-combined",
+        "sm-aynaott-auto-update",
+        "sm-aynaott-json"
+      ],
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "playback_id": "ctv_a8ce02a1220a67451aaca42e3b655df2"
     },
     {
       "id": "desi-channel-230",
@@ -5176,6 +5249,47 @@
       "playback_id": "ctv_5d17f9f25ab22b48c97c6081f266c166"
     },
     {
+      "id": "global-tv-290",
+      "name": "Global TV 290",
+      "primary_stream_key": "22f74066b997ef0027ede3df8783c1d28b87cc37d7fdcb8c4c4f66811415b1f2",
+      "sport_type": "",
+      "sport_type_derived": false,
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/global-tv-1080p-5ffc043912.png",
+      "category": "Other",
+      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "proxy_first",
+      "stream_type": "hls",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "tv",
+      "original_source_pipeline": "tv",
+      "content_kind": "live_tv",
+      "routing_reason": "configured_tv_pipeline",
+      "source_id": "sm-iptv-combined",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "source_provenance": [
+        {
+          "source_id": "sm-iptv-combined",
+          "source_name": "SM IPTV Combined Live TV",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+        }
+      ],
+      "source_ids": [
+        "sm-iptv-combined"
+      ],
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "playback_id": "ctv_5819c78308904f86fab36a1da9020398"
+    },
+    {
       "id": "global-tv-291",
       "name": "Global TV 291",
       "primary_stream_key": "2acca599fdb8cb8cab55912076ac6032236aafe25c8e4418fa662bf1e483012a",
@@ -5706,6 +5820,11 @@
           "source_url": "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/refs/heads/main/playlist.m3u"
         },
         {
+          "source_id": "sm-iptv-combined",
+          "source_name": "SM IPTV Combined Live TV",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+        },
+        {
           "source_id": "sm-aynaott-auto-update",
           "source_name": "AynaOTT Auto Update",
           "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u"
@@ -5714,19 +5833,14 @@
           "source_id": "sm-aynaott-json",
           "source_name": "AynaOTT Auto Update (JSON)",
           "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott_data.json"
-        },
-        {
-          "source_id": "sm-iptv-combined",
-          "source_name": "SM IPTV Combined Live TV",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
         }
       ],
       "source_ids": [
         "manual-playlist-1",
         "abusaeeidx-mrgify-bdix",
+        "sm-iptv-combined",
         "sm-aynaott-auto-update",
-        "sm-aynaott-json",
-        "sm-iptv-combined"
+        "sm-aynaott-json"
       ],
       "resolution": "HD",
       "resolution_height": 720,
@@ -6393,47 +6507,6 @@
       "resolution": "HD",
       "resolution_height": 720,
       "playback_id": "ctv_216085488381d080928d2bf9d3bb8b39"
-    },
-    {
-      "id": "jogja-tv",
-      "name": "Jogja TV",
-      "primary_stream_key": "8ec93898933b4799dc07e830e1419aeee20b0c95cd883c12acafe0d7761ded91",
-      "sport_type": "",
-      "sport_type_derived": false,
-      "logo": "",
-      "category": "Other",
-      "url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "hls",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "tv",
-      "original_source_pipeline": "tv",
-      "content_kind": "live_tv",
-      "routing_reason": "configured_tv_pipeline",
-      "source_id": "manual-playlist-1",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "source_provenance": [
-        {
-          "source_id": "manual-playlist-1",
-          "source_name": "manual.m3u",
-          "source_url": "manual/manual.m3u"
-        }
-      ],
-      "source_ids": [
-        "manual-playlist-1"
-      ],
-      "resolution": "HD",
-      "resolution_height": 720,
-      "playback_id": "ctv_7c4ba1a660cdc8d4b930b7e8e236c66c"
     },
     {
       "id": "jonack-323",
@@ -8137,8 +8210,8 @@
       "source_ids": [
         "abusaeeidx-mrgify-bdix"
       ],
-      "quality_unknown": true,
-      "quality_policy_note": "Manifest/media verification succeeded; resolution metadata was unavailable",
+      "resolution": "FHD",
+      "resolution_height": 1080,
       "playback_id": "ctv_85c3e30221d08b24792aead74b6f1858"
     },
     {
@@ -10099,6 +10172,11 @@
           "source_url": "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/refs/heads/main/playlist.m3u"
         },
         {
+          "source_id": "sm-iptv-combined",
+          "source_name": "SM IPTV Combined Live TV",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+        },
+        {
           "source_id": "sm-aynaott-auto-update",
           "source_name": "AynaOTT Auto Update",
           "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u"
@@ -10107,18 +10185,13 @@
           "source_id": "sm-aynaott-json",
           "source_name": "AynaOTT Auto Update (JSON)",
           "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott_data.json"
-        },
-        {
-          "source_id": "sm-iptv-combined",
-          "source_name": "SM IPTV Combined Live TV",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
         }
       ],
       "source_ids": [
         "abusaeeidx-mrgify-bdix",
+        "sm-iptv-combined",
         "sm-aynaott-auto-update",
-        "sm-aynaott-json",
-        "sm-iptv-combined"
+        "sm-aynaott-json"
       ],
       "resolution": "FHD",
       "resolution_height": 1080,
@@ -10819,6 +10892,47 @@
       "playback_id": "ctv_5c53542ed59fafaba173e08a10546df1"
     },
     {
+      "id": "rana-cable-movie",
+      "name": "Rana Cable Movie",
+      "primary_stream_key": "30b78645fea45f6976c0b3cebbe8045eb358038a09b03086999300b39b7faec8",
+      "sport_type": "",
+      "sport_type_derived": false,
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rana-cable-movie-110e9dc15803799c8158.png",
+      "category": "Other",
+      "url": "https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "hls",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "tv",
+      "original_source_pipeline": "tv",
+      "content_kind": "live_tv",
+      "routing_reason": "configured_tv_pipeline",
+      "source_id": "sm-iptv-combined",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "source_provenance": [
+        {
+          "source_id": "sm-iptv-combined",
+          "source_name": "SM IPTV Combined Live TV",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+        }
+      ],
+      "source_ids": [
+        "sm-iptv-combined"
+      ],
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "playback_id": "ctv_7de5eb549661abb3dd19a99eac6ba5d9"
+    },
+    {
       "id": "rds-social-tv",
       "name": "RDS Social TV",
       "primary_stream_key": "85d2d826075301406bc11cdb59b5bf8db90a35045446f11b9c77972692cf4aab",
@@ -10870,47 +10984,6 @@
       "resolution": "FHD",
       "resolution_height": 1080,
       "playback_id": "ctv_c6c6c68aa6a12f4769b371360060af57"
-    },
-    {
-      "id": "relaks-radio",
-      "name": "Relaks Radio",
-      "primary_stream_key": "8925513cf87febdee4f59acfd5a451cbfd8ad8bbd5fea107228c31f77664ce81",
-      "sport_type": "",
-      "sport_type_derived": false,
-      "logo": "https://s3.aynaott.com/storage/2127a03bd8ebe021b6bff9bdcdfb1973",
-      "category": "Other",
-      "url": "http://stream.spicefmbd.com/stream.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "proxy_first",
-      "stream_type": "hls",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "tv",
-      "original_source_pipeline": "tv",
-      "content_kind": "live_tv",
-      "routing_reason": "configured_tv_pipeline",
-      "source_id": "abusaeeidx-mrgify-bdix",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "source_provenance": [
-        {
-          "source_id": "abusaeeidx-mrgify-bdix",
-          "source_name": "Mrgify BDIX IPTV",
-          "source_url": "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/refs/heads/main/playlist.m3u"
-        }
-      ],
-      "source_ids": [
-        "abusaeeidx-mrgify-bdix"
-      ],
-      "quality_unknown": true,
-      "quality_policy_note": "Manifest/media verification succeeded; resolution metadata was unavailable",
-      "playback_id": "ctv_c231fb483ea0fe9e4532f332b95d5662"
     },
     {
       "id": "rengoni-449",
@@ -11786,6 +11859,47 @@
       "playback_id": "ctv_b96f6d37ab577321fdb664f4e16344a5"
     },
     {
+      "id": "sana-tv-465",
+      "name": "Sana TV 465",
+      "primary_stream_key": "d37947ba2fe27643dc9d15b8573c0315078fc10a3ce69040b9c3546b64f2636e",
+      "sport_type": "",
+      "sport_type_derived": false,
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sana-tv.png",
+      "category": "Other",
+      "url": "https://galaxyott.live/hls/sanatv.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "hls",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "tv",
+      "original_source_pipeline": "tv",
+      "content_kind": "live_tv",
+      "routing_reason": "configured_tv_pipeline",
+      "source_id": "sm-iptv-combined",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "source_provenance": [
+        {
+          "source_id": "sm-iptv-combined",
+          "source_name": "SM IPTV Combined Live TV",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+        }
+      ],
+      "source_ids": [
+        "sm-iptv-combined"
+      ],
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "playback_id": "ctv_dc5cdf368cb8b00ed927ee3220effcce"
+    },
+    {
       "id": "sangeet-bangla-31",
       "name": "Sangeet Bangla 31",
       "primary_stream_key": "660adf4e89cce166eace66001dacbdae9c6365ed357cc779b59860d8e1e93635",
@@ -11825,47 +11939,6 @@
       "resolution": "HD",
       "resolution_height": 720,
       "playback_id": "ctv_b1cf9d186c4f6633d75456c3b8688cb9"
-    },
-    {
-      "id": "saudia-radio",
-      "name": "Saudia Radio",
-      "primary_stream_key": "a19db939340eaad7139a589944acc537ee31046fc04c852f085f5977954f4d81",
-      "sport_type": "",
-      "sport_type_derived": false,
-      "logo": "https://s3.aynaott.com/storage/76d7d7446ee57ec14ff67c1678725d19",
-      "category": "Other",
-      "url": "https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "hls",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "tv",
-      "original_source_pipeline": "tv",
-      "content_kind": "live_tv",
-      "routing_reason": "configured_tv_pipeline",
-      "source_id": "abusaeeidx-mrgify-bdix",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "source_provenance": [
-        {
-          "source_id": "abusaeeidx-mrgify-bdix",
-          "source_name": "Mrgify BDIX IPTV",
-          "source_url": "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/refs/heads/main/playlist.m3u"
-        }
-      ],
-      "source_ids": [
-        "abusaeeidx-mrgify-bdix"
-      ],
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "playback_id": "ctv_9f4f6225636da8d79e32aee885393803"
     },
     {
       "id": "see-tv",
@@ -12317,6 +12390,47 @@
       "resolution": "HD",
       "resolution_height": 720,
       "playback_id": "ctv_04a227283dd2bdb8954399a767972788"
+    },
+    {
+      "id": "shubh-cinema-tv-491",
+      "name": "Shubh Cinema TV 491",
+      "primary_stream_key": "bb9e72147ce64d2e15c73e7b939d120f56fd8677aa23224d2ed889910d5f46bc",
+      "sport_type": "",
+      "sport_type_derived": false,
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shubh-cinema-tv.png",
+      "category": "Other",
+      "url": "https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "hls",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "tv",
+      "original_source_pipeline": "tv",
+      "content_kind": "live_tv",
+      "routing_reason": "configured_tv_pipeline",
+      "source_id": "sm-iptv-combined",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "source_provenance": [
+        {
+          "source_id": "sm-iptv-combined",
+          "source_name": "SM IPTV Combined Live TV",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+        }
+      ],
+      "source_ids": [
+        "sm-iptv-combined"
+      ],
+      "resolution": "HD",
+      "resolution_height": 720,
+      "playback_id": "ctv_78713f322e5f6c22eba029bffb493974"
     },
     {
       "id": "sky-folk-tv",
@@ -13086,6 +13200,11 @@
           "source_url": "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/refs/heads/main/playlist.m3u"
         },
         {
+          "source_id": "sm-iptv-combined",
+          "source_name": "SM IPTV Combined Live TV",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+        },
+        {
           "source_id": "sm-aynaott-auto-update",
           "source_name": "AynaOTT Auto Update",
           "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u"
@@ -13094,19 +13213,14 @@
           "source_id": "sm-aynaott-json",
           "source_name": "AynaOTT Auto Update (JSON)",
           "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott_data.json"
-        },
-        {
-          "source_id": "sm-iptv-combined",
-          "source_name": "SM IPTV Combined Live TV",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
         }
       ],
       "source_ids": [
         "manual-playlist-1",
         "abusaeeidx-mrgify-bdix",
+        "sm-iptv-combined",
         "sm-aynaott-auto-update",
-        "sm-aynaott-json",
-        "sm-iptv-combined"
+        "sm-aynaott-json"
       ],
       "resolution": "FHD",
       "resolution_height": 1080,
@@ -13151,6 +13265,11 @@
           "source_url": "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/refs/heads/main/playlist.m3u"
         },
         {
+          "source_id": "sm-iptv-combined",
+          "source_name": "SM IPTV Combined Live TV",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+        },
+        {
           "source_id": "sm-aynaott-auto-update",
           "source_name": "AynaOTT Auto Update",
           "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u"
@@ -13159,22 +13278,17 @@
           "source_id": "sm-aynaott-json",
           "source_name": "AynaOTT Auto Update (JSON)",
           "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott_data.json"
-        },
-        {
-          "source_id": "sm-iptv-combined",
-          "source_name": "SM IPTV Combined Live TV",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
         }
       ],
       "source_ids": [
         "manual-playlist-1",
         "abusaeeidx-mrgify-bdix",
+        "sm-iptv-combined",
         "sm-aynaott-auto-update",
-        "sm-aynaott-json",
-        "sm-iptv-combined"
+        "sm-aynaott-json"
       ],
-      "resolution": "FHD",
-      "resolution_height": 1080,
+      "resolution": "HD",
+      "resolution_height": 720,
       "playback_id": "ctv_43f300cec55df37c419dcd107f503190"
     },
     {
@@ -13571,79 +13685,6 @@
       "playback_id": "ctv_c7ba99a1fb668553bf098661c0605273"
     },
     {
-      "id": "test-live-tv",
-      "name": "Test Live TV",
-      "primary_stream_key": "57ba47447f1f16c62efa0a914c5d41d591e00fcc326a835e98170eabc52d801b",
-      "sport_type": "",
-      "sport_type_derived": false,
-      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_ebcb173e194bfeede20303e348b80999_playmist_deepto_tv_400x400.jpg",
-      "category": "Other",
-      "url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "hls",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "tv",
-      "original_source_pipeline": "tv",
-      "content_kind": "live_tv",
-      "routing_reason": "configured_tv_pipeline",
-      "source_id": "sm-iptv-combined",
-      "metadata_only": false,
-      "available_link_count": 2,
-      "backups": [
-        {
-          "name": "Backup-1",
-          "url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_first",
-          "stream_type": "hls",
-          "requires_headers": true,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "smartplaytv-worker-stream",
-          "host": "byphdgllyk.gpcdn.net",
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_0d21ca6ed318a9542b758188c2e24479"
-        }
-      ],
-      "source_provenance": [
-        {
-          "source_id": "sm-iptv-combined",
-          "source_name": "SM IPTV Combined Live TV",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
-        },
-        {
-          "source_id": "sm-aynaott-auto-update",
-          "source_name": "AynaOTT Auto Update",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u"
-        },
-        {
-          "source_id": "sm-aynaott-json",
-          "source_name": "AynaOTT Auto Update (JSON)",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott_data.json"
-        }
-      ],
-      "source_ids": [
-        "sm-iptv-combined",
-        "sm-aynaott-auto-update",
-        "sm-aynaott-json"
-      ],
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "playback_id": "ctv_a8ce02a1220a67451aaca42e3b655df2"
-    },
-    {
       "id": "thalaa-tv",
       "name": "Thalaa TV",
       "primary_stream_key": "ba83822eb81957e877026cdd8293ae94f8aa849abd4a7d9eae821fd0cb4b21d3",
@@ -13979,8 +14020,8 @@
       "source_ids": [
         "sm-iptv-combined"
       ],
-      "resolution": "FHD",
-      "resolution_height": 1080,
+      "quality_unknown": true,
+      "quality_policy_note": "Manifest/media verification succeeded; resolution metadata was unavailable",
       "playback_id": "ctv_e8c276570b204d90306167fa017d3841"
     },
     {
@@ -14892,47 +14933,6 @@
       "playback_id": "ctv_66b02f4e8423ea89c076caacc5688198"
     },
     {
-      "id": "tvri-jawa-barat",
-      "name": "TVRI Jawa Barat",
-      "primary_stream_key": "0cff14a237eb31b4e60b854c04c4c02cfb7f235257dc7559ddb6c8641d4ab82f",
-      "sport_type": "",
-      "sport_type_derived": false,
-      "logo": "",
-      "category": "Other",
-      "url": "https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "hls",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "tv",
-      "original_source_pipeline": "tv",
-      "content_kind": "live_tv",
-      "routing_reason": "configured_tv_pipeline",
-      "source_id": "manual-playlist-1",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "source_provenance": [
-        {
-          "source_id": "manual-playlist-1",
-          "source_name": "manual.m3u",
-          "source_url": "manual/manual.m3u"
-        }
-      ],
-      "source_ids": [
-        "manual-playlist-1"
-      ],
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "playback_id": "ctv_d429555344563cd481c00b2d26e98ad6"
-    },
-    {
       "id": "tvri-jawa-tengah",
       "name": "TVRI Jawa Tengah",
       "primary_stream_key": "f037aa02a5fd4f12c32230b8860b5272a7ed63bef3c860ed38bf63e5b01f26ca",
@@ -15192,10 +15192,10 @@
       "stream_type": "hls",
       "requires_headers": false,
       "inherit_manifest_query": false,
-      "verification_mode": "transient_rescue",
-      "verification_status": "retryable_pending",
-      "verification_badge": "Temporary",
-      "verified": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
       "publish_allowed": true,
       "source_pipeline": "tv",
       "original_source_pipeline": "tv",
@@ -15215,10 +15215,8 @@
       "source_ids": [
         "manual-playlist-1"
       ],
-      "resolution": "HD",
-      "resolution_height": 720,
-      "transient_rescue_count": 1,
-      "vantage_note": "HTTP 502 from this run's egress on a route the published catalogue was already carrying. Held for one more scan instead of being deleted; a second consecutive transient answer, or any permanent one, fails it.",
+      "resolution": "FHD",
+      "resolution_height": 1080,
       "playback_id": "ctv_cb7e951c902b7ed1bc6b1ab858e55cfe"
     },
     {
@@ -15630,6 +15628,47 @@
       "resolution": "FHD",
       "resolution_height": 1080,
       "playback_id": "ctv_b337adec7f49cfe2812a5b2f7210a725"
+    },
+    {
+      "id": "tvri-sulawesi-tenggara",
+      "name": "TVRI Sulawesi Tenggara",
+      "primary_stream_key": "39f36f8e4a38af43ccd435eefbae54deb2a78dd6d322406118bd2f3c2a501a3d",
+      "sport_type": "",
+      "sport_type_derived": false,
+      "logo": "",
+      "category": "Other",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "hls",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "tv",
+      "original_source_pipeline": "tv",
+      "content_kind": "live_tv",
+      "routing_reason": "configured_tv_pipeline",
+      "source_id": "manual-playlist-1",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "source_provenance": [
+        {
+          "source_id": "manual-playlist-1",
+          "source_name": "manual.m3u",
+          "source_url": "manual/manual.m3u"
+        }
+      ],
+      "source_ids": [
+        "manual-playlist-1"
+      ],
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "playback_id": "ctv_2c8e315560bee63a0d9b63c5f05d5093"
     },
     {
       "id": "tvri-sumatera-barat",
@@ -16889,8 +16928,8 @@
       "source_ids": [
         "manual-playlist-1"
       ],
-      "resolution": "HD",
-      "resolution_height": 720,
+      "quality_unknown": true,
+      "quality_policy_note": "Manifest/media verification succeeded; resolution metadata was unavailable",
       "playback_id": "ctv_1d8348b834eb854e7eae468e9168cdeb"
     },
     {
@@ -17181,21 +17220,82 @@
       "playback_id": "ctv_20b51c723599ccc05321a8fbf9c06673"
     },
     {
-      "id": "global-tv-290",
-      "name": "Global TV 290",
-      "primary_stream_key": "22f74066b997ef0027ede3df8783c1d28b87cc37d7fdcb8c4c4f66811415b1f2",
+      "id": "enterr10-bangla-244",
+      "name": "Enterr10 Bangla 244",
+      "primary_stream_key": "b19da726bae66745ed45d1204d5a2fd92a6ebac12c9e4922ada1c259bcec6bdb",
       "sport_type": "",
       "sport_type_derived": false,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/global-tv-1080p-5ffc043912.png",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/enter10-bangla.png",
       "category": "Other",
-      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8",
+      "url": "https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "hls",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "tv",
+      "original_source_pipeline": "tv",
+      "content_kind": "live_tv",
+      "routing_reason": "configured_tv_pipeline",
+      "source_id": "sm-iptv-combined",
+      "metadata_only": false,
+      "available_link_count": 2,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "url": "https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_first",
+          "stream_type": "hls",
+          "requires_headers": true,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "smartplaytv-worker-stream",
+          "host": "amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv",
+          "resolution": "HD",
+          "resolution_height": 720,
+          "playback_id": "ctv_46ea4ea99bf088c7ef9d22c9aaed47c8"
+        }
+      ],
+      "source_provenance": [
+        {
+          "source_id": "sm-iptv-combined",
+          "source_name": "SM IPTV Combined Live TV",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+        }
+      ],
+      "source_ids": [
+        "sm-iptv-combined"
+      ],
+      "resolution": "HD",
+      "resolution_height": 720,
+      "playback_id": "ctv_1208c3424ada08d77f0841a8d8036bac"
+    },
+    {
+      "id": "fashiontv",
+      "name": "FashionTV",
+      "primary_stream_key": "b2e918ddb49a89f964f649ba9a9008f1f6234fbc113092fff8e5446bde6af51f",
+      "sport_type": "",
+      "sport_type_derived": false,
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fashion-tv-aa7f9461cf.png",
+      "category": "Other",
+      "url": "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8",
       "header_profile": "android_tv",
       "proxy_mode": "proxy_first",
       "stream_type": "hls",
       "requires_headers": false,
       "inherit_manifest_query": false,
-      "verification_mode": "same_run_cloud_proxy",
-      "verification_status": "verified_proxy",
+      "verification_mode": "global",
+      "verification_status": "verified_global",
       "verification_badge": "Verified",
       "verified": true,
       "publish_allowed": true,
@@ -17219,9 +17319,7 @@
       ],
       "resolution": "FHD",
       "resolution_height": 1080,
-      "transient_rescue_count": 1,
-      "vantage_note": "HTTP 500 from this run's egress on a route the published catalogue was already carrying. Held for one more scan instead of being deleted; a second consecutive transient answer, or any permanent one, fails it.",
-      "playback_id": "ctv_5819c78308904f86fab36a1da9020398"
+      "playback_id": "ctv_215da9c5250402c23f8ac7a51f386a9f"
     },
     {
       "id": "mn",
@@ -17377,75 +17475,14 @@
       }
     },
     {
-      "id": "music-bangla-374",
-      "name": "Music Bangla 374",
-      "primary_stream_key": "469236c57d93a04ae93c0015ca34a4c6b245c4b5df2ee084e478d975c5b7c433",
+      "id": "number-1-damar",
+      "name": "Number 1 Damar",
+      "primary_stream_key": "cdf60bb7566a3cb76f17d6bce8f229c367e10fbbd05a19ab3cf2162bc487fa9a",
       "sport_type": "",
       "sport_type_derived": false,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/music-bangla.png",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/number-1-damar-4cc86fcabb.png",
       "category": "Other",
-      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "hls",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "tv",
-      "original_source_pipeline": "tv",
-      "content_kind": "live_tv",
-      "routing_reason": "configured_tv_pipeline",
-      "source_id": "sm-iptv-combined",
-      "metadata_only": false,
-      "available_link_count": 2,
-      "backups": [
-        {
-          "name": "Backup-1",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_first",
-          "stream_type": "hls",
-          "requires_headers": true,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "smartplaytv-worker-stream",
-          "host": "app24.jagobd.com.bd",
-          "resolution": "HD",
-          "resolution_height": 720,
-          "playback_id": "ctv_37780be8d9b3ee251c7599c46311bcfa"
-        }
-      ],
-      "source_provenance": [
-        {
-          "source_id": "sm-iptv-combined",
-          "source_name": "SM IPTV Combined Live TV",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
-        }
-      ],
-      "source_ids": [
-        "sm-iptv-combined"
-      ],
-      "resolution": "HD",
-      "resolution_height": 720,
-      "playback_id": "ctv_153f5ad2918d34a0bb9825aadf756d2e"
-    },
-    {
-      "id": "rana-cable-movie",
-      "name": "Rana Cable Movie",
-      "primary_stream_key": "30b78645fea45f6976c0b3cebbe8045eb358038a09b03086999300b39b7faec8",
-      "sport_type": "",
-      "sport_type_derived": false,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rana-cable-movie-110e9dc15803799c8158.png",
-      "category": "Other",
-      "url": "https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/chunklist.m3u8",
       "header_profile": "android_tv",
       "proxy_mode": "direct_first",
       "stream_type": "hls",
@@ -17474,9 +17511,9 @@
       "source_ids": [
         "sm-iptv-combined"
       ],
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "playback_id": "ctv_7de5eb549661abb3dd19a99eac6ba5d9"
+      "quality_unknown": true,
+      "quality_policy_note": "Manifest/media verification succeeded; resolution metadata was unavailable",
+      "playback_id": "ctv_94938457f01e69f45657e45a5b844575"
     },
     {
       "id": "romedy-now",
@@ -17528,129 +17565,6 @@
         "query_parameters": [],
         "drm": true
       }
-    },
-    {
-      "id": "sana-tv-465",
-      "name": "Sana TV 465",
-      "primary_stream_key": "d37947ba2fe27643dc9d15b8573c0315078fc10a3ce69040b9c3546b64f2636e",
-      "sport_type": "",
-      "sport_type_derived": false,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sana-tv.png",
-      "category": "Other",
-      "url": "https://galaxyott.live/hls/sanatv.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "hls",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "tv",
-      "original_source_pipeline": "tv",
-      "content_kind": "live_tv",
-      "routing_reason": "configured_tv_pipeline",
-      "source_id": "sm-iptv-combined",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "source_provenance": [
-        {
-          "source_id": "sm-iptv-combined",
-          "source_name": "SM IPTV Combined Live TV",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
-        }
-      ],
-      "source_ids": [
-        "sm-iptv-combined"
-      ],
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "playback_id": "ctv_dc5cdf368cb8b00ed927ee3220effcce"
-    },
-    {
-      "id": "shubh-cinema-tv-491",
-      "name": "Shubh Cinema TV 491",
-      "primary_stream_key": "bb9e72147ce64d2e15c73e7b939d120f56fd8677aa23224d2ed889910d5f46bc",
-      "sport_type": "",
-      "sport_type_derived": false,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shubh-cinema-tv.png",
-      "category": "Other",
-      "url": "https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "hls",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "tv",
-      "original_source_pipeline": "tv",
-      "content_kind": "live_tv",
-      "routing_reason": "configured_tv_pipeline",
-      "source_id": "sm-iptv-combined",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "source_provenance": [
-        {
-          "source_id": "sm-iptv-combined",
-          "source_name": "SM IPTV Combined Live TV",
-          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
-        }
-      ],
-      "source_ids": [
-        "sm-iptv-combined"
-      ],
-      "resolution": "HD",
-      "resolution_height": 720,
-      "playback_id": "ctv_78713f322e5f6c22eba029bffb493974"
-    },
-    {
-      "id": "tvri-sulawesi-tenggara",
-      "name": "TVRI Sulawesi Tenggara",
-      "primary_stream_key": "39f36f8e4a38af43ccd435eefbae54deb2a78dd6d322406118bd2f3c2a501a3d",
-      "sport_type": "",
-      "sport_type_derived": false,
-      "logo": "",
-      "category": "Other",
-      "url": "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "hls",
-      "requires_headers": false,
-      "inherit_manifest_query": false,
-      "verification_mode": "global",
-      "verification_status": "verified_global",
-      "verification_badge": "Verified",
-      "verified": true,
-      "publish_allowed": true,
-      "source_pipeline": "tv",
-      "original_source_pipeline": "tv",
-      "content_kind": "live_tv",
-      "routing_reason": "configured_tv_pipeline",
-      "source_id": "manual-playlist-1",
-      "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
-      "source_provenance": [
-        {
-          "source_id": "manual-playlist-1",
-          "source_name": "manual.m3u",
-          "source_url": "manual/manual.m3u"
-        }
-      ],
-      "source_ids": [
-        "manual-playlist-1"
-      ],
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "playback_id": "ctv_2c8e315560bee63a0d9b63c5f05d5093"
     }
   ]
 }
