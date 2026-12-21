@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:04:47.629636+00:00",
+  "generated_at": "2026-12-21T12:24:12.942608+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,9 +12,10 @@
       "requests_ok": 6,
       "fixtures": 479,
       "unknown_statuses": [
-        "10|HT",
-        "3|46'",
-        "3|75'"
+        "218|Play suspended",
+        "2|9'",
+        "3|64'",
+        "3|66'"
       ],
       "attempts": [
         {
@@ -106,56 +107,77 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 7,
-    "upcoming": 31,
-    "fixtures": 38,
+    "today_match": 10,
+    "upcoming": 49,
+    "fixtures": 59,
     "verdicts": {
-      "UNVERIFIED": 32,
-      "VERIFIED": 6
+      "UNVERIFIED": 44,
+      "CONFLICT": 1,
+      "VERIFIED": 14
     },
-    "verified": 6,
+    "verified": 14,
     "partial_authority": 0,
-    "unverified": 32,
-    "conflict": 0,
+    "unverified": 44,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 28,
-        "matched": 10
+        "unmatched": 43,
+        "matched": 16
       },
       "livescore": {
-        "unmatched": 29,
-        "matched": 9
+        "unmatched": 44,
+        "matched": 15
       }
     },
-    "matched_by_two_independent_authorities": 6,
-    "authority_agreements": 6,
+    "matched_by_two_independent_authorities": 13,
+    "authority_agreements": 13,
     "authority_disagreements": 0,
-    "card_status_conflicts": 0,
+    "card_status_conflicts": 1,
     "conflict_reason_counts": {
-      "kickoff": 7
+      "kickoff": 3,
+      "card says LIVE, authority says FINISHED": 1
     },
-    "identity_near_misses": 0,
+    "identity_near_misses": 2,
     "independent_authority_count_distribution": {
-      "0": 32,
-      "2": 6
+      "0": 44,
+      "1": 2,
+      "2": 13
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "10|HT",
-        "3|46'",
-        "3|75'"
+        "218|Play suspended",
+        "2|9'",
+        "3|64'",
+        "3|66'"
       ],
       "espn-header": []
     }
   },
-  "identity_near_misses": [],
+  "identity_near_misses": [
+    {
+      "fixture": "Celta Fortuna Vs CD Eldense",
+      "authority": "livescore",
+      "authority_name": "Celta Vigo B vs CD Eldense",
+      "agreed_side": "eldense",
+      "ours": "celta fortuna",
+      "theirs": "celta vigo b"
+    },
+    {
+      "fixture": "Sporting Braga Vs Académico Viseu FC",
+      "authority": "espn-header",
+      "authority_name": "Braga vs Académico de Viseu",
+      "agreed_side": "braga",
+      "ours": "academico viseu",
+      "theirs": "academico de viseu"
+    }
+  ],
   "fixtures": [
     {
-      "fixture_id": "provider:sta-vs-hea|big bash league|2026-12-21",
-      "card_id": "sta-vs-hea",
-      "name": "STA vs HEA",
+      "fixture_id": "provider:bbl|big bash league|2026-12-21",
+      "card_id": "bbl",
+      "name": "BBL",
       "competition": "Big Bash League",
-      "kickoff": "2026-12-21T12:04:47+00:00",
+      "kickoff": "2026-12-21T08:15:00+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -188,92 +210,37 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:melbourne-stars-vs-brisbane-heat|big bash league 2026 27 8th|2026-12-21",
-      "card_id": "melbourne-stars-vs-brisbane-heat",
-      "name": "Melbourne Stars vs Brisbane Heat",
-      "competition": "Big Bash League 2026-27 - 8th Match",
-      "kickoff": "2026-12-21T12:04:47+00:00",
+      "fixture_id": "provider:australia-vs-new-zealand|test trans tasman trophy|2026-12-21",
+      "card_id": "australia-vs-new-zealand",
+      "name": "Australia Vs New Zealand",
+      "competition": "Test Trans-Tasman Trophy",
+      "kickoff": "2026-12-21T00:30:00+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
       "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "srhady-primevideo-sports",
-        "srhady-willow-event"
+        "sm-sports-data"
       ],
       "upstream_families": [
-        "PrimeVideo",
-        "Willow"
+        "SM-Aggregate"
       ],
-      "independent_witness_count": 2,
+      "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "matched",
-          "matched_by": "kickoff_lifted",
-          "verified": false,
-          "event_id": "1545505",
-          "upstream_family": "ESPN",
-          "name": "Melbourne Stars vs Brisbane Heat",
-          "home": "Melbourne Stars",
-          "away": "Brisbane Heat",
-          "home_team_id": "509672",
-          "away_team_id": "509668",
-          "competition": "Big Bash League",
-          "competition_id": "8044",
-          "kickoff": "2026-12-21T08:15:00+00:00",
-          "kickoff_delta_minutes": -229.8,
-          "status_raw": "Live",
-          "status_code": "Live",
-          "status": "LIVE",
-          "sport": "cricket",
-          "round": "8th Match (D/N)",
-          "format": "T20",
-          "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "Live",
-          "espn_status_description": "Live",
-          "espn_completed": null,
-          "espn_end_date_raw": "2026-12-22T23:59:00Z",
-          "authority_uid": "s:200~e:1545505~c:1545505"
+          "result": "unmatched"
         },
         "livescore": {
-          "result": "matched",
-          "matched_by": "kickoff_lifted",
-          "verified": false,
-          "event_id": "1832794",
-          "upstream_family": "LiveScore",
-          "name": "Melbourne Stars vs Brisbane Heat",
-          "home": "Melbourne Stars",
-          "away": "Brisbane Heat",
-          "home_team_id": "86318",
-          "away_team_id": "86317",
-          "competition": "Big Bash League",
-          "competition_id": "25844",
-          "kickoff": "2026-12-21T08:15:00+00:00",
-          "kickoff_delta_minutes": -229.8,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "cricket",
-          "round": "Match 8",
-          "format": "Domestic Twenty20",
-          "gender": ""
+          "result": "unmatched"
         }
       },
       "authority_upstreams": [],
       "independent_authority_count": 0,
-      "near_miss_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "near_miss_count": 2,
-      "conflict_reasons": [
-        "kickoff: ours 2026-12-21T12:04, espn-header 2026-12-21T08:15 (-229.8 min)",
-        "kickoff: ours 2026-12-21T12:04, livescore 2026-12-21T08:15 (-229.8 min)"
-      ],
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
@@ -314,6 +281,187 @@
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:melbourne-stars-vs-brisbane-heat|big bash league 2026 27 8th|2026-12-21",
+      "card_id": "melbourne-stars-vs-brisbane-heat",
+      "name": "Melbourne Stars vs Brisbane Heat",
+      "competition": "Big Bash League 2026-27 - 8th Match",
+      "kickoff": "2026-12-21T12:24:12+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "provider_identity": "",
+      "source_ids": [
+        "srhady-primevideo-sports",
+        "srhady-willow-event"
+      ],
+      "upstream_families": [
+        "PrimeVideo",
+        "Willow"
+      ],
+      "independent_witness_count": 2,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "kickoff_lifted",
+          "verified": false,
+          "event_id": "1545505",
+          "upstream_family": "ESPN",
+          "name": "Melbourne Stars vs Brisbane Heat",
+          "home": "Melbourne Stars",
+          "away": "Brisbane Heat",
+          "home_team_id": "509672",
+          "away_team_id": "509668",
+          "competition": "Big Bash League",
+          "competition_id": "8044",
+          "kickoff": "2026-12-21T08:15:00+00:00",
+          "kickoff_delta_minutes": -249.2,
+          "status_raw": "Innings break",
+          "status_code": "Innings break",
+          "status": "LIVE",
+          "sport": "cricket",
+          "round": "8th Match (D/N)",
+          "format": "T20",
+          "gender": "",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "Live",
+          "espn_status_description": "Innings break",
+          "espn_completed": null,
+          "espn_end_date_raw": "2026-12-22T23:59:00Z",
+          "authority_uid": "s:200~e:1545505~c:1545505"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "kickoff_lifted",
+          "verified": false,
+          "event_id": "1832794",
+          "upstream_family": "LiveScore",
+          "name": "Melbourne Stars vs Brisbane Heat",
+          "home": "Melbourne Stars",
+          "away": "Brisbane Heat",
+          "home_team_id": "86318",
+          "away_team_id": "86317",
+          "competition": "Big Bash League",
+          "competition_id": "25844",
+          "kickoff": "2026-12-21T08:15:00+00:00",
+          "kickoff_delta_minutes": -249.2,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "cricket",
+          "round": "Match 8",
+          "format": "Domestic Twenty20",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "near_miss_count": 2,
+      "conflict_reasons": [
+        "kickoff: ours 2026-12-21T12:24, espn-header 2026-12-21T08:15 (-249.2 min)",
+        "kickoff: ours 2026-12-21T12:24, livescore 2026-12-21T08:15 (-249.2 min)"
+      ],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:new-zealand-vs-bangladesh-women|international women|2026-12-20",
+      "card_id": "new-zealand-women-vs-bangladesh-women",
+      "name": "New Zealand Women Vs Bangladesh Women",
+      "competition": "International Women",
+      "kickoff": "2026-12-20T22:00:00+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "LIVE",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1539525",
+          "upstream_family": "ESPN",
+          "name": "New Zealand Women vs Bangladesh Women",
+          "home": "New Zealand Women",
+          "away": "Bangladesh Women",
+          "home_team_id": "2563",
+          "away_team_id": "299037",
+          "competition": "ICC Women's Championship",
+          "competition_id": "8674",
+          "kickoff": "2026-12-20T22:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Result",
+          "status_code": "Result",
+          "status": "FINISHED",
+          "sport": "cricket",
+          "round": "2nd ODI",
+          "format": "ODI",
+          "gender": "women",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "Final",
+          "espn_status_description": "Result",
+          "espn_completed": null,
+          "espn_end_date_raw": "2026-12-22T23:59:00Z",
+          "authority_uid": "s:200~e:1539525~c:1539525"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1784553",
+          "upstream_family": "LiveScore",
+          "name": "New Zealand W vs Bangladesh W",
+          "home": "New Zealand W",
+          "away": "Bangladesh W",
+          "home_team_id": "86157",
+          "away_team_id": "86198",
+          "competition": "New Zealand Women v Bangladesh Women",
+          "competition_id": "25455",
+          "kickoff": "2026-12-20T22:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "cricket",
+          "round": "2nd ODI",
+          "format": "Womens ODI",
+          "gender": "women"
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
+        "card says LIVE, authority says FINISHED"
+      ],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -359,6 +507,43 @@
       "name": "NZ W vs BAN W",
       "competition": "One Day International Women",
       "kickoff": "2026-12-21T07:04:37+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "today_match"
+    },
+    {
+      "fixture_id": "provider:sta-vs-hea|big bash league|2026-12-21",
+      "card_id": "sta-vs-hea",
+      "name": "STA vs HEA",
+      "competition": "Big Bash League",
+      "kickoff": "2026-12-21T12:04:47+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -496,89 +681,11 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:melbourne-renegades-vs-hobart-hurricanes-11-match|big bash league 2026 27|2026-12-24",
-      "card_id": "11th-match-melbourne-renegades-vs-hobart-hurricanes",
-      "name": "11th Match Melbourne Renegades vs Hobart Hurricanes",
-      "competition": "Big Bash League 2026-27",
-      "kickoff": "2026-12-24T08:15:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
-      "provider_identity": "",
-      "source_ids": [
-        "srhady-willow-event",
-        "drmlive-fancode-mirror",
-        "sportlive-fancode-backup",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode",
-        "Willow"
-      ],
-      "independent_witness_count": 2,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
-      "tab": "upcoming"
-    },
-    {
-      "fixture_id": "provider:brisbane-heat-vs-adelaide-strikers-15-match|big bash league 2026 27|2026-12-28",
-      "card_id": "15th-match-brisbane-heat-vs-adelaide-strikers",
-      "name": "15th Match Brisbane Heat vs Adelaide Strikers",
-      "competition": "Big Bash League 2026-27",
-      "kickoff": "2026-12-28T08:15:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
-      "provider_identity": "",
-      "source_ids": [
-        "srhady-willow-event"
-      ],
-      "upstream_families": [
-        "Willow"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
-      "tab": "upcoming"
-    },
-    {
-      "fixture_id": "provider:3-odi|watch new zealand women face bangladesh women in the 3rd odi catch all the action only on sony liv|2026-12-22",
-      "card_id": "3rd-odi-23-dec-2026",
-      "name": "3rd ODI 23 Dec 2026",
-      "competition": "Watch New Zealand Women face Bangladesh Women in the 3rd ODI. Catch all the action LIVE, only on Sony LIV.",
-      "kickoff": "2026-12-22T21:30:00+00:00",
+      "fixture_id": "provider:south-africa-vs-england|international|2026-12-26",
+      "card_id": "south-africa-vs-england",
+      "name": "South Africa Vs England",
+      "competition": "International",
+      "kickoff": "2026-12-26T08:00:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
@@ -650,28 +757,104 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:adelaide-strikers-vs-sydney-thunder|big bash league 2026 27 10th|2026-12-23",
+      "fixture_id": "provider:adelaide-strikers-vs-melbourne-stars|big bash league|2026-12-31",
+      "card_id": "adelaide-strikers-vs-melbourne-stars",
+      "name": "Adelaide Strikers Vs Melbourne Stars",
+      "competition": "Big Bash League",
+      "kickoff": "2026-12-31T08:15:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:adelaide-strikers-vs-sydney-thunder|big bash league|2026-12-23",
       "card_id": "adelaide-strikers-vs-sydney-thunder",
-      "name": "Adelaide Strikers vs Sydney Thunder",
-      "competition": "Big Bash League 2026-27 - 10th Match",
+      "name": "Adelaide Strikers Vs Sydney Thunder",
+      "competition": "Big Bash League",
       "kickoff": "2026-12-23T08:15:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "srhady-willow-event",
-        "drmlive-fancode-mirror",
+        "sm-sports-data",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror",
+        "srhady-willow-event"
       ],
       "upstream_families": [
         "FanCode",
+        "SM-Aggregate",
         "Willow"
       ],
-      "independent_witness_count": 2,
+      "independent_witness_count": 3,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:adelaide-united-vs-central-coast-mariners|a league women|2026-12-27",
+      "card_id": "adelaide-united-vs-central-coast-mariners",
+      "name": "Adelaide United Vs Central Coast Mariners",
+      "competition": "A-League Women",
+      "kickoff": "2026-12-27T05:50:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
           "result": "unmatched"
@@ -804,24 +987,22 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:al-ittihad-vs-al-shabab-fc|roshn saudi league 2026 2027|2026-12-21",
-      "card_id": "al-ittihad-vs-al-shabab-fc",
-      "name": "Al Ittihad vs Al Shabab FC",
-      "competition": "Roshn Saudi League 2026-2027",
+      "fixture_id": "provider:al-ittihad-vs-al-shabab|saudi pro league|2026-12-21",
+      "card_id": "al-ittihad-vs-al-shabab",
+      "name": "Al Ittihad Vs Al Shabab",
+      "competition": "Saudi Pro League",
       "kickoff": "2026-12-21T17:00:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "sm-sports-data"
       ],
       "upstream_families": [
-        "FanCode"
+        "SM-Aggregate"
       ],
       "independent_witness_count": 1,
       "authorities": {
@@ -893,26 +1074,28 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:al-riyadh-sc-vs-al-hilal-sfc|roshn saudi league 2026 2027|2026-12-21",
-      "card_id": "al-riyadh-sc-vs-al-hilal-sfc",
-      "name": "Al Riyadh SC vs Al Hilal SFC",
-      "competition": "Roshn Saudi League 2026-2027",
+      "fixture_id": "provider:al-riyadh-vs-al-hilal|saudi pro league|2026-12-21",
+      "card_id": "al-riyadh-vs-al-hilal",
+      "name": "Al Riyadh Vs Al Hilal",
+      "competition": "Saudi Pro League",
       "kickoff": "2026-12-21T14:45:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
+        "sm-sports-data",
         "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
-        "FanCode"
+        "FanCode",
+        "SM-Aggregate"
       ],
-      "independent_witness_count": 1,
+      "independent_witness_count": 2,
       "authorities": {
         "espn-header": {
           "result": "matched",
@@ -982,24 +1165,62 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:athletic-club-vs-real-betis|laliga 2026 27|2026-12-21",
+      "fixture_id": "provider:aston-villa-vs-leeds-united|premier league|2026-12-26",
+      "card_id": "aston-villa-vs-leeds-united",
+      "name": "Aston Villa Vs Leeds United",
+      "competition": "English Premier League",
+      "kickoff": "2026-12-26T12:30:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data",
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode",
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 2,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:athletic-club-vs-real-betis|laliga|2026-12-21",
       "card_id": "athletic-club-vs-real-betis",
-      "name": "Athletic Club vs Real Betis",
-      "competition": "LALIGA 2026-27",
+      "name": "Athletic Club Vs Real Betis",
+      "competition": "LaLiga",
       "kickoff": "2026-12-21T20:00:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "sm-sports-data"
       ],
       "upstream_families": [
-        "FanCode"
+        "SM-Aggregate"
       ],
       "independent_witness_count": 1,
       "authorities": {
@@ -1071,23 +1292,61 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:auction-vs-mca-lounge-2027|maharashtra tennis cricket cl auction 2027|2026-12-22",
-      "card_id": "auction-vs-mca-lounge-2027",
-      "name": "Auction vs MCA Lounge (2027)",
-      "competition": "Maharashtra Tennis Cricket CL Auction 2027",
-      "kickoff": "2026-12-22T03:30:00+00:00",
+      "fixture_id": "provider:brisbane-heat-vs-adelaide-strikers|big bash league|2026-12-28",
+      "card_id": "brisbane-heat-vs-adelaide-strikers",
+      "name": "Brisbane Heat Vs Adelaide Strikers",
+      "competition": "Big Bash League",
+      "kickoff": "2026-12-28T08:15:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror"
+        "sm-sports-data",
+        "srhady-willow-event"
       ],
       "upstream_families": [
-        "FanCode"
+        "SM-Aggregate",
+        "Willow"
+      ],
+      "independent_witness_count": 2,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:brisbane-heat-vs-hobart-hurricanes|big bash league|2027-01-01",
+      "card_id": "brisbane-heat-vs-hobart-hurricanes",
+      "name": "Brisbane Heat Vs Hobart Hurricanes",
+      "competition": "Big Bash League",
+      "kickoff": "2027-01-01T08:15:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
       ],
       "independent_witness_count": 1,
       "authorities": {
@@ -1109,11 +1368,11 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:bengaluru-fc-vs-punjab-fc|watch bengaluru fc take on punjab fc in the isl 2026 27 as both teams clash in a battle for crucial points and momentum|2026-12-22",
-      "card_id": "bengaluru-fc-vs-punjab-fc",
-      "name": "Bengaluru FC vs Punjab FC",
-      "competition": "Watch Bengaluru FC take on Punjab FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
-      "kickoff": "2026-12-22T10:30:00+00:00",
+      "fixture_id": "provider:celta-fortuna-vs-cd-eldense|laliga 2|2026-12-21",
+      "card_id": "celta-fortuna-vs-cd-eldense",
+      "name": "Celta Fortuna Vs CD Eldense",
+      "competition": "LaLiga 2",
+      "kickoff": "2026-12-21T19:30:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
@@ -1121,32 +1380,28 @@
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "sm-sports-data",
-        "drmlive-fancode-mirror",
-        "sportlive-fancode-backup",
-        "vk1817-fancode-mirror"
+        "sm-sports-data"
       ],
       "upstream_families": [
-        "FanCode",
         "SM-Aggregate"
       ],
-      "independent_witness_count": 2,
+      "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
           "result": "matched",
-          "matched_by": "kickoff_lifted",
-          "verified": false,
-          "event_id": "401925379",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401883300",
           "upstream_family": "ESPN",
-          "name": "Bengaluru FC vs Punjab FC",
-          "home": "Bengaluru FC",
-          "away": "Punjab FC",
-          "home_team_id": "18851",
-          "away_team_id": "18894",
-          "competition": "Indian Super League",
-          "competition_id": "8316",
-          "kickoff": "2026-12-22T11:30:00+00:00",
-          "kickoff_delta_minutes": 60.0,
+          "name": "RC Celta Fortuna vs Eldense",
+          "home": "RC Celta Fortuna",
+          "away": "Eldense",
+          "home_team_id": "131858",
+          "away_team_id": "7320",
+          "competition": "Spanish LALIGA 2",
+          "competition_id": "3921",
+          "kickoff": "2026-12-21T19:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
           "status_raw": "Scheduled",
           "status_code": "STATUS_SCHEDULED",
           "status": "UPCOMING",
@@ -1156,50 +1411,122 @@
           "gender": "",
           "espn_state": "pre",
           "espn_status": "pre",
-          "espn_status_detail": "Tue, December 22nd at 6:30 AM EST",
+          "espn_status_detail": "Mon, December 21st at 2:30 PM EST",
           "espn_status_description": "Scheduled",
           "espn_completed": false,
           "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:8316~e:401925379~c:401925379"
+          "authority_uid": "s:600~l:3921~e:401883300~c:401883300"
+        },
+        "livescore": {
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Celta Vigo B vs CD Eldense",
+              "event_id": "1811220",
+              "agreed_side": "eldense",
+              "ours": "celta fortuna",
+              "theirs": "celta vigo b"
+            }
+          ]
+        }
+      },
+      "authority_upstreams": [
+        "ESPN"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:chelsea-vs-aston-villa|premier league|2026-12-21",
+      "card_id": "chelsea-vs-aston-villa",
+      "name": "Chelsea Vs Aston Villa",
+      "competition": "English Premier League",
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401879202",
+          "upstream_family": "ESPN",
+          "name": "Chelsea vs Aston Villa",
+          "home": "Chelsea",
+          "away": "Aston Villa",
+          "home_team_id": "363",
+          "away_team_id": "362",
+          "competition": "English Premier League",
+          "competition_id": "700",
+          "kickoff": "2026-12-21T20:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Mon, December 21st at 3:00 PM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:700~e:401879202~c:401879202"
         },
         "livescore": {
           "result": "matched",
-          "matched_by": "kickoff_lifted",
-          "verified": false,
-          "event_id": "1900692",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1793722",
           "upstream_family": "LiveScore",
-          "name": "Bengaluru FC vs Punjab FC",
-          "home": "Bengaluru FC",
-          "away": "Punjab FC",
-          "home_team_id": "3439",
-          "away_team_id": "478",
-          "competition": "Super League",
-          "competition_id": "175",
-          "kickoff": "2026-12-22T11:30:00+00:00",
-          "kickoff_delta_minutes": 60.0,
+          "name": "Chelsea vs Aston Villa",
+          "home": "Chelsea",
+          "away": "Aston Villa",
+          "home_team_id": "2881",
+          "away_team_id": "3863",
+          "competition": "Premier League",
+          "competition_id": "65",
+          "kickoff": "2026-12-21T20:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
           "status_raw": "NS",
           "status_code": "1",
           "status": "UPCOMING",
           "sport": "football",
-          "round": "1",
+          "round": "16",
           "format": "",
           "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [
+      "authority_upstreams": [
         "ESPN",
         "LiveScore"
       ],
-      "near_miss_count": 2,
-      "conflict_reasons": [
-        "kickoff: ours 2026-12-22T10:30, espn-header 2026-12-22T11:30 (+60.0 min)",
-        "kickoff: ours 2026-12-22T10:30, livescore 2026-12-22T11:30 (+60.0 min)"
-      ],
-      "authority_agreement": "NONE",
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -1242,11 +1569,48 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:fc-goa-vs-mohun-bagan-super-giant|watch fc goa take on mohun bagan super giant in the isl 2026 27 as both teams clash in a battle for crucial points and momentum|2026-12-22",
-      "card_id": "fc-goa-vs-mohun-bagan-super-giant",
-      "name": "FC Goa vs Mohun Bagan Super Giant",
-      "competition": "Watch FC Goa take on Mohun Bagan Super Giant in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
-      "kickoff": "2026-12-22T13:00:00+00:00",
+      "fixture_id": "provider:east-bengal-fc-vs-northeast-united-fc|indian super league|2026-12-21",
+      "card_id": "east-bengal-fc-vs-northeast-united-fc",
+      "name": "East Bengal FC Vs NorthEast United FC",
+      "competition": "Indian Super League",
+      "kickoff": "2026-12-21T14:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:everton-vs-sunderland|premier league|2026-12-26",
+      "card_id": "everton-vs-sunderland",
+      "name": "Everton Vs Sunderland",
+      "competition": "English Premier League",
+      "kickoff": "2026-12-26T15:00:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
@@ -1255,9 +1619,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "drmlive-fancode-mirror",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror"
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1266,20 +1629,57 @@
       "independent_witness_count": 2,
       "authorities": {
         "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:famalicão-vs-fc-porto|liga portugal betclic|2026-12-21",
+      "card_id": "famalicão-vs-fc-porto",
+      "name": "Famalicão Vs FC Porto",
+      "competition": "Liga Portugal Betclic",
+      "kickoff": "2026-12-21T20:45:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
           "result": "matched",
-          "matched_by": "kickoff_lifted",
-          "verified": false,
-          "event_id": "401925378",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401885362",
           "upstream_family": "ESPN",
-          "name": "FC GOA vs Mohun Bagan Super Giant",
-          "home": "FC GOA",
-          "away": "Mohun Bagan Super Giant",
-          "home_team_id": "18003",
-          "away_team_id": "20774",
-          "competition": "Indian Super League",
-          "competition_id": "8316",
-          "kickoff": "2026-12-22T14:00:00+00:00",
-          "kickoff_delta_minutes": 60.0,
+          "name": "FC Famalicao vs FC Porto",
+          "home": "FC Famalicao",
+          "away": "FC Porto",
+          "home_team_id": "12698",
+          "away_team_id": "437",
+          "competition": "Portuguese Primeira Liga",
+          "competition_id": "715",
+          "kickoff": "2026-12-21T20:45:00+00:00",
+          "kickoff_delta_minutes": 0.0,
           "status_raw": "Scheduled",
           "status_code": "STATUS_SCHEDULED",
           "status": "UPCOMING",
@@ -1289,50 +1689,47 @@
           "gender": "",
           "espn_state": "pre",
           "espn_status": "pre",
-          "espn_status_detail": "Tue, December 22nd at 9:00 AM EST",
+          "espn_status_detail": "Mon, December 21st at 3:45 PM EST",
           "espn_status_description": "Scheduled",
           "espn_completed": false,
           "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:8316~e:401925378~c:401925378"
+          "authority_uid": "s:600~l:715~e:401885362~c:401885362"
         },
         "livescore": {
           "result": "matched",
-          "matched_by": "kickoff_lifted",
-          "verified": false,
-          "event_id": "1900685",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1816489",
           "upstream_family": "LiveScore",
-          "name": "FC Goa vs Mohun Bagan Super Giant",
-          "home": "FC Goa",
-          "away": "Mohun Bagan Super Giant",
-          "home_team_id": "4215",
-          "away_team_id": "3599",
-          "competition": "Super League",
-          "competition_id": "175",
-          "kickoff": "2026-12-22T14:00:00+00:00",
-          "kickoff_delta_minutes": 60.0,
+          "name": "Famalicao vs FC Porto",
+          "home": "Famalicao",
+          "away": "FC Porto",
+          "home_team_id": "3324",
+          "away_team_id": "262",
+          "competition": "Primeira Liga",
+          "competition_id": "79",
+          "kickoff": "2026-12-21T20:45:00+00:00",
+          "kickoff_delta_minutes": 0.0,
           "status_raw": "NS",
           "status_code": "1",
           "status": "UPCOMING",
           "sport": "football",
-          "round": "1",
+          "round": "15",
           "format": "",
           "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [
+      "authority_upstreams": [
         "ESPN",
         "LiveScore"
       ],
-      "near_miss_count": 2,
-      "conflict_reasons": [
-        "kickoff: ours 2026-12-22T13:00, espn-header 2026-12-22T14:00 (+60.0 min)",
-        "kickoff: ours 2026-12-22T13:00, livescore 2026-12-22T14:00 (+60.0 min)"
-      ],
-      "authority_agreement": "NONE",
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -1374,22 +1771,61 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:hobart-hurricanes-vs-melbourne-stars|big bash league 2026 27 16th|2026-12-29",
+      "fixture_id": "provider:hobart-hurricanes-vs-melbourne-stars|big bash league|2026-12-29",
       "card_id": "hobart-hurricanes-vs-melbourne-stars",
-      "name": "Hobart Hurricanes vs Melbourne Stars",
-      "competition": "Big Bash League 2026-27 - 16th Match",
+      "name": "Hobart Hurricanes Vs Melbourne Stars",
+      "competition": "Big Bash League",
       "kickoff": "2026-12-29T08:15:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
+        "sm-sports-data",
         "srhady-willow-event"
       ],
       "upstream_families": [
+        "SM-Aggregate",
         "Willow"
+      ],
+      "independent_witness_count": 2,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:hull-city-vs-liverpool-fc|premier league|2026-12-26",
+      "card_id": "hull-city-vs-liverpool-fc",
+      "name": "Hull City Vs Liverpool FC",
+      "competition": "English Premier League",
+      "kickoff": "2026-12-26T17:30:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
       ],
       "independent_witness_count": 1,
       "authorities": {
@@ -1411,27 +1847,596 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:perth-scorchers-vs-melbourne-stars|big bash league 2026 27 13th|2026-12-26",
+      "fixture_id": "provider:india-vs-sri-lanka|t20 international|2026-12-22",
+      "card_id": "india-vs-sri-lanka",
+      "name": "India Vs Sri Lanka",
+      "competition": "T20 International",
+      "kickoff": "2026-12-22T13:30:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data",
+        "srhady-willow-event"
+      ],
+      "upstream_families": [
+        "SM-Aggregate",
+        "Willow"
+      ],
+      "independent_witness_count": 2,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1529238",
+          "upstream_family": "ESPN",
+          "name": "India vs Sri Lanka",
+          "home": "India",
+          "away": "Sri Lanka",
+          "home_team_id": "6",
+          "away_team_id": "8",
+          "competition": "Sri Lanka tour of India 2026/27",
+          "competition_id": "24286",
+          "kickoff": "2026-12-22T13:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "1st T20I (D/N)",
+          "format": "T20",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
+          "espn_completed": null,
+          "espn_end_date_raw": "2026-12-23T23:59:00Z",
+          "authority_uid": "s:200~e:1529238~c:1529238"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1759402",
+          "upstream_family": "LiveScore",
+          "name": "India vs Sri Lanka",
+          "home": "India",
+          "away": "Sri Lanka",
+          "home_team_id": "86102",
+          "away_team_id": "86129",
+          "competition": "India v Sri Lanka",
+          "competition_id": "24928",
+          "kickoff": "2026-12-22T13:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "1st T20I",
+          "format": "Twenty20",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:inter-vs-lazio|supercoppa italiana|2026-12-22",
+      "card_id": "inter-vs-lazio",
+      "name": "Inter Vs Lazio",
+      "competition": "Supercoppa Italiana",
+      "kickoff": "2026-12-22T20:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401928184",
+          "upstream_family": "ESPN",
+          "name": "Internazionale vs Lazio",
+          "home": "Internazionale",
+          "away": "Lazio",
+          "home_team_id": "110",
+          "away_team_id": "112",
+          "competition": "Italian Supercoppa",
+          "competition_id": "8103",
+          "kickoff": "2026-12-22T20:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Tue, December 22nd at 3:00 PM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:8103~e:401928184~c:401928184"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1903921",
+          "upstream_family": "LiveScore",
+          "name": "Inter vs Lazio",
+          "home": "Inter",
+          "away": "Lazio",
+          "home_team_id": "3415",
+          "away_team_id": "3459",
+          "competition": "Super Cup",
+          "competition_id": "26585",
+          "kickoff": "2026-12-22T20:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "final",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:kilmarnock-vs-rangers|scottish premiership|2026-12-26",
+      "card_id": "kilmarnock-vs-rangers",
+      "name": "Kilmarnock Vs Rangers",
+      "competition": "Scottish Premiership",
+      "kickoff": "2026-12-26T17:45:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:majees-titans-vs-royal-oman-stallions|oman d20 2026|2026-12-22",
+      "card_id": "majees-titans-vs-royal-oman-stallions",
+      "name": "Majees Titans vs Royal Oman Stallions",
+      "competition": "Oman D20 2026",
+      "kickoff": "2026-12-22T10:30:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:mansfield-town-vs-leyton-orient|league one|2026-12-22",
+      "card_id": "mansfield-town-vs-leyton-orient",
+      "name": "Mansfield Town Vs Leyton Orient",
+      "competition": "League One",
+      "kickoff": "2026-12-22T19:45:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401880833",
+          "upstream_family": "ESPN",
+          "name": "Mansfield Town vs Leyton Orient",
+          "home": "Mansfield Town",
+          "away": "Leyton Orient",
+          "home_team_id": "304",
+          "away_team_id": "309",
+          "competition": "English League One",
+          "competition_id": "3915",
+          "kickoff": "2026-12-22T19:45:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Tue, December 22nd at 2:45 PM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3915~e:401880833~c:401880833"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1802987",
+          "upstream_family": "LiveScore",
+          "name": "Mansfield Town vs Leyton Orient",
+          "home": "Mansfield Town",
+          "away": "Leyton Orient",
+          "home_team_id": "2837",
+          "away_team_id": "2749",
+          "competition": "League 1",
+          "competition_id": "71",
+          "kickoff": "2026-12-22T19:45:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "8",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:melbourne-city-vs-auckland-fc|a league men|2026-12-27",
+      "card_id": "melbourne-city-vs-auckland-fc",
+      "name": "Melbourne City Vs Auckland FC",
+      "competition": "A-League Men",
+      "kickoff": "2026-12-27T07:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:melbourne-city-vs-sydney-fc|a league women|2026-12-27",
+      "card_id": "melbourne-city-vs-sydney-fc",
+      "name": "Melbourne City Vs Sydney FC",
+      "competition": "A-League Women",
+      "kickoff": "2026-12-27T04:15:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:melbourne-renegades-vs-hobart-hurricanes|big bash league|2026-12-24",
+      "card_id": "melbourne-renegades-vs-hobart-hurricanes",
+      "name": "Melbourne Renegades Vs Hobart Hurricanes",
+      "competition": "Big Bash League",
+      "kickoff": "2026-12-24T08:15:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data",
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror",
+        "srhady-willow-event"
+      ],
+      "upstream_families": [
+        "FanCode",
+        "SM-Aggregate",
+        "Willow"
+      ],
+      "independent_witness_count": 3,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:melbourne-renegades-vs-sydney-sixers|big bash league|2027-01-01",
+      "card_id": "melbourne-renegades-vs-sydney-sixers",
+      "name": "Melbourne Renegades Vs Sydney Sixers",
+      "competition": "Big Bash League",
+      "kickoff": "2027-01-01T05:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:newcastle-united-vs-manchester-city|premier league|2026-12-26",
+      "card_id": "newcastle-united-vs-manchester-city",
+      "name": "Newcastle United Vs Manchester City",
+      "competition": "English Premier League",
+      "kickoff": "2026-12-26T20:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:perth-scorchers-vs-melbourne-stars|big bash league|2026-12-26",
       "card_id": "perth-scorchers-vs-melbourne-stars",
-      "name": "Perth Scorchers vs Melbourne Stars",
-      "competition": "Big Bash League 2026-27 - 13th Match",
+      "name": "Perth Scorchers Vs Melbourne Stars",
+      "competition": "Big Bash League",
       "kickoff": "2026-12-26T10:15:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "srhady-willow-event",
+        "sm-sports-data",
+        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "sportlive-fancode-backup"
+        "srhady-willow-event"
       ],
       "upstream_families": [
         "FanCode",
+        "SM-Aggregate",
         "Willow"
       ],
-      "independent_witness_count": 2,
+      "independent_witness_count": 3,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:perth-scorchers-vs-sydney-thunder|big bash league|2026-12-30",
+      "card_id": "perth-scorchers-vs-sydney-thunder",
+      "name": "Perth Scorchers Vs Sydney Thunder",
+      "competition": "Big Bash League",
+      "kickoff": "2026-12-30T08:15:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
           "result": "unmatched"
@@ -1489,62 +2494,185 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:sheffield-united-f-c-vs-middlesbrough-f-c|efl championship 2026 27|2026-12-26",
-      "card_id": "sheffield-united-f-c-vs-middlesbrough-f-c",
-      "name": "Sheffield United F C vs Middlesbrough F C",
-      "competition": "EFL Championship 2026-27",
-      "kickoff": "2026-12-26T12:30:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
-      "tab": "upcoming"
-    },
-    {
-      "fixture_id": "provider:sydney-sixers-vs-brisbane-heat|big bash league 2026 27 12th|2026-12-26",
-      "card_id": "sydney-sixers-vs-brisbane-heat",
-      "name": "Sydney Sixers vs Brisbane Heat",
-      "competition": "Big Bash League 2026-27 - 12th Match",
-      "kickoff": "2026-12-26T07:00:00+00:00",
+      "fixture_id": "provider:south-africa-vs-india-women|icc women championship|2026-12-22",
+      "card_id": "south-africa-women-vs-india-women",
+      "name": "South Africa Women Vs India Women",
+      "competition": "ICC Women's Championship",
+      "kickoff": "2026-12-22T12:00:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
+        "sm-sports-data",
         "srhady-willow-event"
       ],
       "upstream_families": [
+        "SM-Aggregate",
         "Willow"
       ],
+      "independent_witness_count": 2,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1543895",
+          "upstream_family": "ESPN",
+          "name": "South Africa Women vs India Women",
+          "home": "South Africa Women",
+          "away": "India Women",
+          "home_team_id": "3328",
+          "away_team_id": "1812",
+          "competition": "India Women tour of South Africa 2026/27",
+          "competition_id": "24559",
+          "kickoff": "2026-12-22T12:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "3rd ODI (D/N)",
+          "format": "ODI",
+          "gender": "women",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
+          "espn_completed": null,
+          "espn_end_date_raw": "2026-12-24T23:59:00Z",
+          "authority_uid": "s:200~e:1543895~c:1543895"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1756329",
+          "upstream_family": "LiveScore",
+          "name": "South Africa W vs India W",
+          "home": "South Africa W",
+          "away": "India W",
+          "home_team_id": "86163",
+          "away_team_id": "86118",
+          "competition": "South Africa Women v India Women ODI Series",
+          "competition_id": "24865",
+          "kickoff": "2026-12-22T12:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "3rd ODI",
+          "format": "Womens ODI",
+          "gender": "women"
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:sporting-braga-vs-académico-viseu-fc|liga portugal betclic|2026-12-22",
+      "card_id": "sporting-braga-vs-académico-viseu-fc",
+      "name": "Sporting Braga Vs Académico Viseu FC",
+      "competition": "Liga Portugal Betclic",
+      "kickoff": "2026-12-22T18:45:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
       "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Braga vs Académico de Viseu",
+              "event_id": "401885363",
+              "agreed_side": "braga",
+              "ours": "academico viseu",
+              "theirs": "academico de viseu"
+            }
+          ]
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1816486",
+          "upstream_family": "LiveScore",
+          "name": "SC Braga vs Academico Viseu",
+          "home": "SC Braga",
+          "away": "Academico Viseu",
+          "home_team_id": "4270",
+          "away_team_id": "270",
+          "competition": "Primeira Liga",
+          "competition_id": "79",
+          "kickoff": "2026-12-22T18:45:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "15",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:sydney-sixers-vs-brisbane-heat|big bash league|2026-12-26",
+      "card_id": "sydney-sixers-vs-brisbane-heat",
+      "name": "Sydney Sixers Vs Brisbane Heat",
+      "competition": "Big Bash League",
+      "kickoff": "2026-12-26T07:05:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data",
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode",
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 2,
       "authorities": {
         "espn-header": {
           "result": "unmatched"
@@ -1564,28 +2692,30 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:sydney-sixers-vs-melbourne-renegades|big bash league 2026 27 9th|2026-12-22",
+      "fixture_id": "provider:sydney-sixers-vs-melbourne-renegades|big bash league|2026-12-22",
       "card_id": "sydney-sixers-vs-melbourne-renegades",
-      "name": "Sydney Sixers vs Melbourne Renegades",
-      "competition": "Big Bash League 2026-27 - 9th Match",
+      "name": "Sydney Sixers Vs Melbourne Renegades",
+      "competition": "Big Bash League",
       "kickoff": "2026-12-22T08:15:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "srhady-willow-event",
-        "drmlive-fancode-mirror",
+        "sm-sports-data",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror",
+        "srhady-willow-event"
       ],
       "upstream_families": [
         "FanCode",
+        "SM-Aggregate",
         "Willow"
       ],
-      "independent_witness_count": 2,
+      "independent_witness_count": 3,
       "authorities": {
         "espn-header": {
           "result": "matched",
@@ -1655,24 +2785,26 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:sydney-thunder-vs-melbourne-renegades|big bash league 2026 27 14th|2026-12-27",
+      "fixture_id": "provider:sydney-thunder-vs-melbourne-renegades|big bash league|2026-12-27",
       "card_id": "sydney-thunder-vs-melbourne-renegades",
-      "name": "Sydney Thunder vs Melbourne Renegades",
-      "competition": "Big Bash League 2026-27 - 14th Match",
+      "name": "Sydney Thunder Vs Melbourne Renegades",
+      "competition": "Big Bash League",
       "kickoff": "2026-12-27T08:15:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
+        "sm-sports-data",
         "srhady-willow-event"
       ],
       "upstream_families": [
+        "SM-Aggregate",
         "Willow"
       ],
-      "independent_witness_count": 1,
+      "independent_witness_count": 2,
       "authorities": {
         "espn-header": {
           "result": "unmatched"
@@ -1747,6 +2879,130 @@
       ],
       "upstream_families": [
         "Willow"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:trabzonspor-vs-kocaelispor|trendyol s per lig|2026-12-21",
+      "card_id": "trabzonspor-vs-kocaelispor",
+      "name": "Trabzonspor Vs Kocaelispor",
+      "competition": "Trendyol Süper Lig",
+      "kickoff": "2026-12-21T17:00:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401888220",
+          "upstream_family": "ESPN",
+          "name": "Trabzonspor vs Kocaelispor",
+          "home": "Trabzonspor",
+          "away": "Kocaelispor",
+          "home_team_id": "997",
+          "away_team_id": "995",
+          "competition": "Turkish Super Lig",
+          "competition_id": "3946",
+          "kickoff": "2026-12-21T17:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Mon, December 21st at 12:00 PM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3946~e:401888220~c:401888220"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1821087",
+          "upstream_family": "LiveScore",
+          "name": "Trabzonspor vs Kocaelispor",
+          "home": "Trabzonspor",
+          "away": "Kocaelispor",
+          "home_team_id": "378",
+          "away_team_id": "3700",
+          "competition": "Süper Lig",
+          "competition_id": "32",
+          "kickoff": "2026-12-21T17:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "16",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED",
+      "tab": "upcoming"
+    },
+    {
+      "fixture_id": "provider:us-avellino-1912-vs-juve-stabia|serie b|2026-12-26",
+      "card_id": "us-avellino-1912-vs-juve-stabia",
+      "name": "US Avellino 1912 Vs Juve Stabia",
+      "competition": "Serie B",
+      "kickoff": "2026-12-26T16:15:00+00:00",
+      "schedule_status": "UPCOMING",
+      "lifecycle_state": "UPCOMING",
+      "card_status_normalized": "UPCOMING",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
       ],
       "independent_witness_count": 1,
       "authorities": {
@@ -1846,26 +3102,25 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:south-africa-vs-england|england tour of south africa 2026 27 2nd test|2026-12-26",
-      "card_id": "south-africa-vs-england",
-      "name": "South Africa vs England",
-      "competition": "England tour of South Africa 2026-27 - 2nd Test",
-      "kickoff": "2026-12-26T08:00:00+00:00",
+      "fixture_id": "provider:western-sydney-wanderers-vs-newcastle-jets|a league men|2026-12-26",
+      "card_id": "western-sydney-wanderers-vs-newcastle-jets",
+      "name": "Western Sydney Wanderers Vs Newcastle Jets",
+      "competition": "A-League Men",
+      "kickoff": "2026-12-26T08:40:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "srhady-willow-event",
-        "drmlive-fancode-mirror",
+        "sm-sports-data",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror"
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
-        "Willow"
+        "SM-Aggregate"
       ],
       "independent_witness_count": 2,
       "authorities": {
@@ -1887,22 +3142,22 @@
       "tab": "upcoming"
     },
     {
-      "fixture_id": "provider:south-africa-vs-india-women|2026-12-22",
-      "card_id": "south-africa-women-vs-india-women",
-      "name": "South Africa Women vs India Women",
-      "competition": "",
-      "kickoff": "2026-12-22T12:00:00+00:00",
+      "fixture_id": "provider:wycombe-wanderers-vs-arsenal-u21|football league trophy|2026-12-22",
+      "card_id": "wycombe-wanderers-vs-arsenal-u21",
+      "name": "Wycombe Wanderers Vs Arsenal U21",
+      "competition": "Football League Trophy",
+      "kickoff": "2026-12-22T19:00:00+00:00",
       "schedule_status": "UPCOMING",
       "lifecycle_state": "UPCOMING",
       "card_status_normalized": "UPCOMING",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "srhady-willow-event"
+        "sm-sports-data"
       ],
       "upstream_families": [
-        "Willow"
+        "SM-Aggregate"
       ],
       "independent_witness_count": 1,
       "authorities": {
@@ -1910,140 +3165,53 @@
           "result": "matched",
           "matched_by": "same_fixture",
           "verified": true,
-          "event_id": "1543895",
+          "event_id": "401936555",
           "upstream_family": "ESPN",
-          "name": "South Africa Women vs India Women",
-          "home": "South Africa Women",
-          "away": "India Women",
-          "home_team_id": "3328",
-          "away_team_id": "1812",
-          "competition": "India Women tour of South Africa 2026/27",
-          "competition_id": "24559",
-          "kickoff": "2026-12-22T12:00:00+00:00",
+          "name": "Wycombe Wanderers vs Arsenal U21",
+          "home": "Wycombe Wanderers",
+          "away": "Arsenal U21",
+          "home_team_id": "344",
+          "away_team_id": "19299",
+          "competition": "English EFL Trophy",
+          "competition_id": "18481",
+          "kickoff": "2026-12-22T19:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
           "status_raw": "Scheduled",
-          "status_code": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
           "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "3rd ODI (D/N)",
-          "format": "ODI",
-          "gender": "women",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
-          "espn_status_description": "Scheduled",
-          "espn_completed": null,
-          "espn_end_date_raw": "2026-12-24T23:59:00Z",
-          "authority_uid": "s:200~e:1543895~c:1543895"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1756329",
-          "upstream_family": "LiveScore",
-          "name": "South Africa W vs India W",
-          "home": "South Africa W",
-          "away": "India W",
-          "home_team_id": "86163",
-          "away_team_id": "86118",
-          "competition": "South Africa Women v India Women ODI Series",
-          "competition_id": "24865",
-          "kickoff": "2026-12-22T12:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "3rd ODI",
-          "format": "Womens ODI",
-          "gender": "women"
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "upcoming"
-    },
-    {
-      "fixture_id": "provider:india-vs-sri-lanka|sri lanka tour of india 2026 1st t20i|2026-12-22",
-      "card_id": "india-vs-sri-lanka",
-      "name": "India vs Sri Lanka",
-      "competition": "Sri Lanka tour of India 2026 - 1st T20I",
-      "kickoff": "2026-12-22T13:30:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
-      "provider_identity": "",
-      "source_ids": [
-        "srhady-willow-event"
-      ],
-      "upstream_families": [
-        "Willow"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1529238",
-          "upstream_family": "ESPN",
-          "name": "India vs Sri Lanka",
-          "home": "India",
-          "away": "Sri Lanka",
-          "home_team_id": "6",
-          "away_team_id": "8",
-          "competition": "Sri Lanka tour of India 2026/27",
-          "competition_id": "24286",
-          "kickoff": "2026-12-22T13:30:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "Scheduled",
-          "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "1st T20I (D/N)",
-          "format": "T20",
+          "sport": "football",
+          "round": "",
+          "format": "",
           "gender": "",
           "espn_state": "pre",
           "espn_status": "pre",
-          "espn_status_detail": "Scheduled",
+          "espn_status_detail": "Tue, December 22nd at 2:00 PM EST",
           "espn_status_description": "Scheduled",
-          "espn_completed": null,
-          "espn_end_date_raw": "2026-12-23T23:59:00Z",
-          "authority_uid": "s:200~e:1529238~c:1529238"
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:18481~e:401936555~c:401936555"
         },
         "livescore": {
           "result": "matched",
           "matched_by": "same_fixture",
           "verified": true,
-          "event_id": "1759402",
+          "event_id": "1922414",
           "upstream_family": "LiveScore",
-          "name": "India vs Sri Lanka",
-          "home": "India",
-          "away": "Sri Lanka",
-          "home_team_id": "86102",
-          "away_team_id": "86129",
-          "competition": "India v Sri Lanka",
-          "competition_id": "24928",
-          "kickoff": "2026-12-22T13:30:00+00:00",
+          "name": "Wycombe Wanderers vs Arsenal U21",
+          "home": "Wycombe Wanderers",
+          "away": "Arsenal U21",
+          "home_team_id": "2950",
+          "away_team_id": "83839",
+          "competition": "EFL Trophy: Knockout Stage",
+          "competition_id": "118",
+          "kickoff": "2026-12-22T19:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
           "status_raw": "NS",
           "status_code": "1",
           "status": "UPCOMING",
-          "sport": "cricket",
-          "round": "1st T20I",
-          "format": "Twenty20",
+          "sport": "football",
+          "round": "1/16",
+          "format": "",
           "gender": ""
         }
       },
@@ -2058,47 +3226,6 @@
       "authority_agreement": "AGREE",
       "card_status_conflict": false,
       "verdict": "VERIFIED",
-      "tab": "upcoming"
-    },
-    {
-      "fixture_id": "provider:australia-vs-new-zealand|new zealand tour of australia 2026 27 3rd test|2026-12-25",
-      "card_id": "australia-vs-new-zealand",
-      "name": "Australia vs New Zealand",
-      "competition": "New Zealand tour of Australia 2026-27 - 3rd Test",
-      "kickoff": "2026-12-25T23:30:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
-      "provider_identity": "",
-      "source_ids": [
-        "srhady-willow-event",
-        "drmlive-fancode-mirror",
-        "sportlive-fancode-backup",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode",
-        "Willow"
-      ],
-      "independent_witness_count": 2,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
-      "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
       "tab": "upcoming"
     }
   ]
