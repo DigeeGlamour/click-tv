@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T05:44:53.097218+00:00",
-  "today_match_count": 10,
+  "generated_at": "2026-12-21T06:04:30.213892+00:00",
+  "today_match_count": 9,
   "upcoming_count": 31,
   "today_missing_logo": [],
   "upcoming_missing_logo": [],
@@ -9,11 +9,11 @@
   "corrected": 0,
   "catalogue": 0,
   "provider_fixture": 71,
-  "provider_rejected": 167,
+  "provider_rejected": 166,
   "provider_rejected_reasons": {
     "provider_dead_status": 27,
     "status_neither_live_nor_upcoming": 1,
-    "kickoff_missing_and_not_live": 85,
+    "kickoff_missing_and_not_live": 84,
     "upcoming_kickoff_already_passed": 54
   },
   "provider_rejected_by_source": {
@@ -25,10 +25,6 @@
     "srhady-crichd-footy-live": {
       "upcoming_kickoff_already_passed": 5,
       "total": 5
-    },
-    "kajju-sonyliv-backup": {
-      "kickoff_missing_and_not_live": 1,
-      "total": 1
     },
     "sm-fancode": {
       "upcoming_kickoff_already_passed": 28,
@@ -129,15 +125,6 @@
       "source_id": "sm-sports-data",
       "status": "ENDED",
       "reason": "provider_dead_status",
-      "start_time": ""
-    },
-    {
-      "name": "2nd ODI",
-      "competition": "Bangladesh Women's Tour of New Zealand 2026",
-      "sport": "cricket",
-      "source_id": "kajju-sonyliv-backup",
-      "status": "UPCOMING",
-      "reason": "kickoff_missing_and_not_live",
       "start_time": ""
     },
     {
@@ -580,15 +567,24 @@
       "status": "UPCOMING",
       "reason": "upcoming_kickoff_already_passed",
       "start_time": "2026-10-29T05:30:00+00:00"
+    },
+    {
+      "name": "Viettel FC vs Seoul",
+      "competition": "AFC Champions League Two 2026-27",
+      "sport": "football",
+      "source_id": "dartv-fancode-mirror",
+      "status": "UPCOMING",
+      "reason": "upcoming_kickoff_already_passed",
+      "start_time": "2026-10-28T12:15:00+00:00"
     }
   ],
   "ambiguous_suppressed": 0,
   "unverified_suppressed": 0,
   "direct_channel_kept": 0,
   "direct_channel_unusable": 0,
-  "provider_rejected_fixtures_truncated": 50,
+  "provider_rejected_fixtures_truncated": 49,
   "streams_attached": 0,
-  "fixtures_with_stream": 4,
+  "fixtures_with_stream": 3,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
@@ -690,44 +686,74 @@
   "authority_status": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 1,
+    "live": 0,
     "recorded": 8,
-    "conflict": 0,
-    "unmatched": 26,
+    "conflict": 1,
+    "unmatched": 25,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "UPCOMING": 8,
-      "LIVE": 1
+      "UPCOMING": 8
     },
     "by_confidence": {
-      "HIGH": 8,
+      "HIGH": 7,
+      "CONFLICT": 1,
       "LOW": 1
     },
     "applied_fixtures": [],
-    "conflicts": []
+    "conflicts": [
+      {
+        "name": "Canada vs Uganda",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1561127); LiveScore livescore=Play in progress (33, event 1916298)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      }
+    ]
   },
   "authority_status_carried": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 2,
+    "live": 0,
     "recorded": 0,
-    "conflict": 0,
+    "conflict": 2,
     "unmatched": 8,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
-    "by_status": {
-      "LIVE": 2
-    },
+    "by_status": {},
     "by_confidence": {
-      "HIGH": 2
+      "CONFLICT": 2
     },
     "applied_fixtures": [],
-    "conflicts": []
+    "conflicts": [
+      {
+        "name": "Tasmania Women vs Victoria Women",
+        "reason": "independent authorities disagree: ESPN espn-header=Live (Live, event 1545785); LiveScore livescore=FT (6, event 1834694)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      },
+      {
+        "name": "Canada vs Uganda",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1561127); LiveScore livescore=Play in progress (33, event 1916298)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      }
+    ]
   },
   "fixture_status_api": {
     "asked": 3,
@@ -740,36 +766,43 @@
     "carried_forward": 6,
     "released_ended": 0,
     "released_ended_ids": [],
-    "retired_terminal": [],
+    "retired_terminal": [
+      {
+        "id": "tasmania-women-vs-victoria-women",
+        "name": "Tasmania Women vs Victoria Women",
+        "provenance": "multi_signal_confirmed",
+        "reason": "multi-signal confirmation: estimated end passed, every link dead, and 15 consecutive scans with no live signal"
+      }
+    ],
     "released_listing_expired": 0,
     "released_dead_link": 0,
-    "released_stale": 0,
+    "released_stale": 1,
     "released_unscheduled_expired": 0,
     "released_exhausted": 0,
-    "probe_alive": 5,
+    "probe_alive": 6,
     "probe_dead": 1,
     "probe_inconclusive": 0,
-    "end_pending": 1,
-    "released_confirmed": 0,
+    "end_pending": 0,
+    "released_confirmed": 1,
     "protected_playing": 0,
     "lifecycle_states": {
-      "LIVE": 5,
-      "END_PENDING": 1
+      "LIVE": 6,
+      "ENDED": 1
     },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
     "reconciled_playing_kept_separate": 0
   },
   "event_archive": {
-    "added": 0,
-    "total": 2690,
+    "added": 1,
+    "total": 2691,
     "refused": 0,
     "refused_names": [],
     "absence_only": 0,
     "absence_only_names": [],
     "absence_only_refused": 0,
     "never_archived_statuses": [],
-    "decided_this_scan": 0
+    "decided_this_scan": 1
   },
   "source_outage": {
     "sources_in_outage": [],
@@ -803,7 +836,7 @@
     "unmatched": 0
   },
   "sports_poster_enrichment": {
-    "attempted": 36,
+    "attempted": 35,
     "poster_filled": 0,
     "badge_filled": 20,
     "badge_used_as_logo": 0,
@@ -815,7 +848,7 @@
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 22,
+      "skipped_rate_limited": 21,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -835,13 +868,13 @@
   "competition_labels_clarified": [],
   "sport_filter": {
     "at_merge": {
-      "total": 35,
-      "published": 35,
+      "total": 34,
+      "published": 34,
       "rejected": 0,
       "quarantined": 0,
       "states": {
         "confirmed_cricket": 27,
-        "confirmed_football": 8
+        "confirmed_football": 7
       },
       "by_source": {
         "sm-sports-data": {
@@ -853,12 +886,12 @@
           "published": 4
         },
         "srhady-primevideo-sports": {
-          "total": 2,
+          "total": 1,
           "cricket": 1,
-          "football": 1,
+          "football": 0,
           "quarantined": 0,
           "rejected": 0,
-          "published": 2
+          "published": 1
         },
         "srhady-willow-event": {
           "total": 15,
@@ -898,12 +931,12 @@
       "leaks": []
     },
     "today_match": {
-      "total": 10,
-      "published": 10,
+      "total": 9,
+      "published": 9,
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_cricket": 7,
+        "confirmed_cricket": 6,
         "confirmed_football": 3
       },
       "by_source": {
@@ -932,12 +965,12 @@
           "published": 1
         },
         "vk1817-fancode-mirror": {
-          "total": 2,
-          "cricket": 2,
+          "total": 1,
+          "cricket": 1,
           "football": 0,
           "quarantined": 0,
           "rejected": 0,
-          "published": 2
+          "published": 1
         }
       },
       "rejected_examples": [],
@@ -1008,15 +1041,15 @@
     "wrongly_refused": []
   },
   "sport_pipeline": {
-    "raw_events": 238,
+    "raw_events": 237,
     "cricket_kept": 27,
-    "football_kept": 8,
+    "football_kept": 7,
     "other_discarded": 11,
     "unresolved": 0,
-    "today_final": 10,
+    "today_final": 9,
     "upcoming_final": 31,
     "published_states": {
-      "confirmed_cricket": 31,
+      "confirmed_cricket": 30,
       "confirmed_football": 10
     },
     "other_sport_leak": 0,
@@ -1043,23 +1076,23 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 1,
+      "provider_or_authority": 0,
       "estimate": 0,
       "none": 9
     }
   },
   "fixture_stream_health": {
-    "fixtures": 52,
-    "published_fixtures": 41,
-    "fixtures_with_verified_stream": 4,
+    "fixtures": 51,
+    "published_fixtures": 40,
+    "fixtures_with_verified_stream": 3,
     "fixtures_with_zero_verified": 48,
-    "published_without_stream": 33,
+    "published_without_stream": 32,
     "fallback_available": 4,
-    "targeted_fixtures": 2,
-    "targeted_attempts": 14,
+    "targeted_fixtures": 1,
+    "targeted_attempts": 7,
     "fixtures_with_a_first_link_time": 0,
-    "candidate_routes": 29,
-    "verified_routes": 11,
+    "candidate_routes": 28,
+    "verified_routes": 10,
     "failed_routes": 18,
     "fixtures_touched_by_a_route_failure": 15,
     "fixtures_left_with_nothing": 10,
@@ -1069,27 +1102,27 @@
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
-    "fixtures": 41,
-    "verified": 10,
+    "fixtures": 40,
+    "verified": 8,
     "partial_authority": 0,
     "unverified": 31,
-    "conflict": 0,
-    "matched_by_two_independent_authorities": 9,
-    "authority_agreements": 9,
-    "authority_disagreements": 0,
+    "conflict": 1,
+    "matched_by_two_independent_authorities": 8,
+    "authority_agreements": 7,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 0
+    "not_published": 1
   },
   "stream_health": {
     "sources_in_outage": [],
-    "published_fixtures": 41,
-    "fixtures_with_stream": 4,
-    "fixtures_playable_via_catalogue": 4,
-    "fixtures_with_fresh_stream": 3,
+    "published_fixtures": 40,
+    "fixtures_with_stream": 3,
+    "fixtures_playable_via_catalogue": 5,
+    "fixtures_with_fresh_stream": 2,
     "fixtures_with_carried_stream": 1,
-    "today_with_stream": 4,
+    "today_with_stream": 3,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
     "state": "ok",
