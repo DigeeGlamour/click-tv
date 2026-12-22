@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-22T21:24:40.717946+00:00",
+  "updated_at": "2026-12-22T21:44:53.631379+00:00",
   "count": 9,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -117,7 +117,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 12,
+      "carried_forward_misses": 13,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-22T17:44:43.140295+00:00"
     },
@@ -361,7 +361,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_e089390201ab6124c72667120868d74f",
       "protected_source": true,
       "requires_credentials": true,
@@ -370,12 +370,12 @@
         "query_parameters": [],
         "drm": true
       },
-      "lifecycle_reason": "an end signal is disputed by a trusted authority still calling this live",
+      "lifecycle_reason": "finished, holding for the post-match grace",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 6,
-      "carried_forward_reason": "an end signal is disputed by a trusted authority still calling this live",
+      "carried_forward_misses": 7,
+      "carried_forward_reason": "finished, holding for the post-match grace",
       "carried_forward_first_missed_at": "2026-12-22T19:47:52.860647+00:00",
       "authority_end_status": "FINISHED",
       "authority_end_confidence": "LOW",
@@ -389,12 +389,14 @@
       "authority_event_ids": {
         "livescore": "1816486"
       },
-      "authority_finished_confirmations": 3,
+      "authority_finished_confirmations": 4,
       "authority_finished_seen_at": "2026-12-22T21:24:31.642988+00:00",
       "authority_status": "FINISHED",
       "authority_remove_after": "2026-12-22T21:44:31.642988+00:00",
       "authority_end_conflict": "authority says FINISHED while the card still carries a route",
-      "contradicted_end_confirmations": 1
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-22T21:44:48.185996+00:00"
     },
     {
       "id": "luton-town-vs-crystal-palace-u21",
@@ -500,18 +502,18 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "FINISHED",
-      "authority_end_confidence": "HIGH",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401936573)",
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401936573)",
         "LiveScore livescore=FT (6, event 1922413)"
       ],
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/v977eh1681319466.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/3ddytn1626550106.png",
       "playback_id": "ctv_2be07e1b436bc37cdaaf9aed22fa5486",
@@ -533,15 +535,17 @@
       "authority_finished_seen_at": "2026-12-22T21:24:31.642988+00:00",
       "authority_status": "FINISHED",
       "authority_remove_after": "2026-12-22T21:44:31.642988+00:00",
-      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
-      "lifecycle_reason": "an end signal is disputed by a trusted authority still calling this live",
-      "contradicted_end_confirmations": 1,
+      "lifecycle_reason": "finished, holding for the post-match grace",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "an end signal is disputed by a trusted authority still calling this live",
-      "carried_forward_first_missed_at": "2026-12-22T21:24:36.602561+00:00"
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-22T21:24:36.602561+00:00",
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401936573); LiveScore livescore=FT (6, event 1922413)",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-22T21:44:48.185996+00:00"
     },
     {
       "id": "notts-county-vs-blackpool",
@@ -651,7 +655,7 @@
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Pens (STATUS_SHOOTOUT, event 401936575)",
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401936575)",
         "LiveScore livescore=AP (13, event 1922406)"
       ],
       "authority_independent_count": 1,
@@ -659,19 +663,21 @@
         "espn-header": "401936575"
       },
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/utqwvp1424032678.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/utywru1448754934.png",
       "playback_id": "ctv_138877c33e167c8618fa98b89ee9fbbc",
       "authority_status": "LIVE",
-      "lifecycle_reason": "still live: authority_live",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "still live: authority_live",
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-22T21:04:34.548273+00:00",
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Pens (STATUS_SHOOTOUT, event 401936575); LiveScore livescore=AP (13, event 1922406)"
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401936575); LiveScore livescore=AP (13, event 1922406)",
+      "end_pending": true,
+      "end_pending_confirmations": 3
     },
     {
       "id": "wycombe-wanderers-vs-arsenal-u21",
@@ -777,18 +783,18 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "FINISHED",
-      "authority_end_confidence": "HIGH",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
         "ESPN",
         "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=FT (STATUS_FULL_TIME, event 401936555)",
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401936555)",
         "LiveScore livescore=FT (6, event 1922414)"
       ],
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/avi3bu1688678934.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/0l60011588514201.png",
       "playback_id": "ctv_5393f36f1891cfb6d519ee3e8a3908d2",
@@ -810,15 +816,17 @@
       "authority_finished_seen_at": "2026-12-22T21:24:31.642988+00:00",
       "authority_status": "FINISHED",
       "authority_remove_after": "2026-12-22T21:44:31.642988+00:00",
-      "authority_end_conflict": "authority says FINISHED while the card still carries a route",
-      "lifecycle_reason": "an end signal is disputed by a trusted authority still calling this live",
-      "contradicted_end_confirmations": 1,
+      "lifecycle_reason": "finished, holding for the post-match grace",
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 1,
-      "carried_forward_reason": "an end signal is disputed by a trusted authority still calling this live",
-      "carried_forward_first_missed_at": "2026-12-22T21:24:36.602561+00:00"
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "finished, holding for the post-match grace",
+      "carried_forward_first_missed_at": "2026-12-22T21:24:36.602561+00:00",
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401936555); LiveScore livescore=FT (6, event 1922414)",
+      "end_pending": true,
+      "end_pending_confirmations": 0,
+      "ended_seen_at": "2026-12-22T21:44:48.185996+00:00"
     },
     {
       "id": "mansfield-town-vs-leyton-orient",
@@ -909,7 +917,7 @@
       "resolution_height": 480,
       "start_time": "2026-12-22T19:45:00+00:00",
       "start_at": "2026-12-22T19:45:00+00:00",
-      "end_time": "2026-12-22T22:24:31+00:00",
+      "end_time": "2026-12-22T22:44:42+00:00",
       "end_time_source": "assumed",
       "competition": "League One",
       "fixture_id": "provider:mansfield-town-vs-leyton-orient|league one|2026-12-22",
@@ -924,19 +932,17 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=63' (STATUS_SECOND_HALF, event 401880833)"
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401880833)",
+        "LiveScore livescore=FT (6, event 1802987)"
       ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401880833"
-      },
-      "authority_status": "LIVE",
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401880833); LiveScore livescore=FT (6, event 1802987)",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/c1fpes1761709071.png",
@@ -1169,42 +1175,6 @@
           ]
         },
         {
-          "id": "lazio-vs-inter--italia1-sports",
-          "name": "ITALIA1 SPORTS",
-          "normalized_name": "italia1-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/2699/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "lazio-vs-inter--italia1-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "lazio-vs-inter--italia1-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_4e2b0944e993ef9b68d4e470",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_c249bf8b48453f9aeaa9a377eed07ac1",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
           "id": "lazio-vs-inter--premier-sports",
           "name": "PREMIER SPORTS",
           "normalized_name": "premier-sports",
@@ -1234,6 +1204,42 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_b35c9b10ef2375937f74d6c31abc57a3",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "lazio-vs-inter--italia1-sports",
+          "name": "ITALIA1 SPORTS",
+          "normalized_name": "italia1-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/2699/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "lazio-vs-inter--italia1-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "lazio-vs-inter--italia1-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_4e2b0944e993ef9b68d4e470",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_c249bf8b48453f9aeaa9a377eed07ac1",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1302,8 +1308,8 @@
       "resolution_height": 480,
       "start_time": "2026-12-22T20:00:00+00:00",
       "start_at": "2026-12-22T20:00:00+00:00",
-      "end_time": "2026-12-22T22:30:00+00:00",
-      "end_time_source": "sport",
+      "end_time": "2026-12-22T22:44:42+00:00",
+      "end_time_source": "assumed",
       "competition": "Supercoppa Italiana",
       "fixture_id": "provider:lazio-vs-inter|supercoppa italiana|2026-12-22",
       "status": "LIVE_NOW",
@@ -1317,19 +1323,18 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "LIVE",
+      "authority_end_status": "UPCOMING",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401928184)"
+        "ESPN espn-header=Scheduled (STATUS_SCHEDULED, event 401928184)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
         "espn-header": "401928184"
       },
-      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/rwqyvs1448806608.png",
@@ -1348,12 +1353,12 @@
     {
       "id": "virtus-bologna-vs-real-madrid",
       "name": "Virtus Bologna vs Real Madrid",
-      "primary_stream_key": "ab31a22551d6fca300f5d095e11c951d945722f8070701c348c3fd96c9c16d7b",
+      "primary_stream_key": "92852c6fe00173d8ce0f0373dee8fd8d1482756024916b53a7350addd3d18058",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.d4c1f2c7-b09d-415f-bd25-ea0801405d29/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
       "category": "today_match",
-      "header_profile": "android_chrome",
+      "header_profile": "android_tv",
       "proxy_mode": "proxy_only",
       "stream_type": "dash",
       "requires_headers": false,
@@ -1384,14 +1389,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "otte.cache.aiv-cdn.net",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_ba67c3a30010e7b740787eddec72041a",
+          "playback_id": "ctv_61b6951452d75d15640f76259c7d6d21",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1431,7 +1436,7 @@
         },
         {
           "name": "Backup-3",
-          "header_profile": "android_tv",
+          "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
           "requires_headers": false,
@@ -1442,14 +1447,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "srhady-primevideo-sports",
-          "host": "dash-ott.bia-cf.live.pv-cdn.net",
+          "host": "otte.cache.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_5b5c003470a03891db12c5a46eb53c10",
+          "playback_id": "ctv_ba67c3a30010e7b740787eddec72041a",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1485,11 +1490,11 @@
               "id": "virtus-bologna-vs-real-madrid--prime-video--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_3f666439a55387aacb9b2356",
+              "variant_key": "sv_fd6efc192644a174848f273a",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_61b6951452d75d15640f76259c7d6d21",
+              "playback_id": "ctv_5b5c003470a03891db12c5a46eb53c10",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1498,11 +1503,11 @@
               "id": "virtus-bologna-vs-real-madrid--prime-video--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_2c85761f3648038a9237fd6e",
+              "variant_key": "sv_3f666439a55387aacb9b2356",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_ba67c3a30010e7b740787eddec72041a",
+              "playback_id": "ctv_61b6951452d75d15640f76259c7d6d21",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1524,11 +1529,11 @@
               "id": "virtus-bologna-vs-real-madrid--prime-video--4",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_fd6efc192644a174848f273a",
+              "variant_key": "sv_2c85761f3648038a9237fd6e",
               "provider": "srhady-primevideo-sports",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_5b5c003470a03891db12c5a46eb53c10",
+              "playback_id": "ctv_ba67c3a30010e7b740787eddec72041a",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -1563,9 +1568,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-22T21:24:31+00:00",
-      "start_at": "2026-12-22T21:24:31+00:00",
-      "end_time": "2026-12-22T23:54:31+00:00",
+      "start_time": "2026-12-22T21:44:42+00:00",
+      "start_at": "2026-12-22T21:44:42+00:00",
+      "end_time": "2026-12-23T00:14:42+00:00",
       "end_time_source": "sport",
       "fixture_id": "provider:virtus-bologna-vs-real-madrid|2026-12-22",
       "status": "LIVE_NOW",
@@ -1579,7 +1584,7 @@
       "sport_class_evidence": "football",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_61b6951452d75d15640f76259c7d6d21",
+      "playback_id": "ctv_5b5c003470a03891db12c5a46eb53c10",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
@@ -1591,7 +1596,7 @@
     {
       "id": "sporting-vs-estoril",
       "name": "Sporting vs Estoril",
-      "primary_stream_key": "0ea66fcc93e3a56aa66b8e87ca7fae60e30bc83df8650bafa623a84ed5e989fa",
+      "primary_stream_key": "b6deeae0e62f0cf510c2ca1168206ea426cd8e3e56b863264e49a3cc4f5593a7",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://img.sofascore.com/api/v1/team/3001/image",
@@ -1612,9 +1617,104 @@
       "routing_reason": "configured_event_pipeline",
       "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 1,
-      "backups": [],
+      "available_link_count": 3,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_a728d53c7382c88791a799075ed845f0",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_bca13f088db0b4637860ab6703134d5d",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
       "channels": [
+        {
+          "id": "sporting-vs-estoril--bein-sports",
+          "name": "beIN SPORTS",
+          "normalized_name": "bein-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/3001/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "sporting-vs-estoril--bein-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "sporting-vs-estoril--bein-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_cf38ddfc17ccf5d043298dd2",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_2125630d1afc2668600f3f0360b0badb",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
         {
           "id": "sporting-vs-estoril--bein-espa-ol",
           "name": "beIN Español",
@@ -1650,16 +1750,52 @@
               "stream_type": "dash"
             }
           ]
+        },
+        {
+          "id": "sporting-vs-estoril--sportdigital-fussball",
+          "name": "SportDigital FussBall",
+          "normalized_name": "sportdigital-fussball",
+          "logo": "https://img.sofascore.com/api/v1/team/3001/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "sporting-vs-estoril--sportdigital-fussball--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "sporting-vs-estoril--sportdigital-fussball--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_d01639e8473ac9c8fc4abd73",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_a728d53c7382c88791a799075ed845f0",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
         }
       ],
-      "channel_count": 1,
-      "default_channel_id": "sporting-vs-estoril--bein-espa-ol",
+      "channel_count": 3,
+      "default_channel_id": "sporting-vs-estoril--bein-sports",
       "channel_stats": {
-        "streams_in": 1,
+        "streams_in": 3,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 1,
+        "channels": 3,
+        "variants": 3,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
@@ -1679,9 +1815,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-22T21:24:31+00:00",
-      "start_at": "2026-12-22T21:24:31+00:00",
-      "end_time": "2026-12-22T23:54:31+00:00",
+      "start_time": "2026-12-22T21:44:42+00:00",
+      "start_at": "2026-12-22T21:44:42+00:00",
+      "end_time": "2026-12-23T00:14:42+00:00",
       "end_time_source": "sport",
       "competition": "Liga Portugal Betclic",
       "fixture_id": "provider:sporting-vs-estoril|liga portugal betclic|2026-12-22",
@@ -1695,22 +1831,33 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
-      "authority_end_families": [
-        "ESPN"
+      "authority_near_misses": [
+        {
+          "authority": "espn-header",
+          "matched_by": "kickoff_lifted",
+          "event_id": "401885358",
+          "upstream_family": "ESPN",
+          "name": "Sporting CP vs Estoril",
+          "competition": "Portuguese Primeira Liga",
+          "kickoff": "2026-12-22T20:45:00+00:00",
+          "kickoff_delta_minutes": -59.7,
+          "status": "UPCOMING"
+        },
+        {
+          "authority": "livescore",
+          "matched_by": "kickoff_lifted",
+          "event_id": "1816497",
+          "upstream_family": "LiveScore",
+          "name": "Sporting CP vs Estoril",
+          "competition": "Primeira Liga",
+          "kickoff": "2026-12-22T20:45:00+00:00",
+          "kickoff_delta_minutes": -59.7,
+          "status": "UNKNOWN"
+        }
       ],
-      "authority_end_evidence": [
-        "ESPN espn-header=14' (STATUS_FIRST_HALF, event 401885358)"
-      ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401885358"
-      },
-      "authority_status": "LIVE",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_bca13f088db0b4637860ab6703134d5d",
+      "playback_id": "ctv_2125630d1afc2668600f3f0360b0badb",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
