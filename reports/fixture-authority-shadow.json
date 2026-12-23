@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:24:13.741819+00:00",
+  "generated_at": "2026-12-23T08:44:17.923875+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -11,7 +11,9 @@
       "requests": 6,
       "requests_ok": 6,
       "fixtures": 168,
-      "unknown_statuses": [],
+      "unknown_statuses": [
+        "2|15'"
+      ],
       "attempts": [
         {
           "sport": "cricket",
@@ -129,6 +131,7 @@
     "authority_disagreements": 1,
     "card_status_conflicts": 0,
     "conflict_reason_counts": {
+      "kickoff": 2,
       "authorities disagree": 1
     },
     "identity_near_misses": 0,
@@ -138,31 +141,35 @@
       "2": 3
     },
     "unknown_authority_statuses": {
-      "livescore": [],
+      "livescore": [
+        "2|15'"
+      ],
       "espn-header": []
     }
   },
   "identity_near_misses": [],
   "fixtures": [
     {
-      "fixture_id": "provider:adelaide-strikers-vs-sydney-thunder|big bash league 2026 27|2026-12-23",
+      "fixture_id": "provider:adelaide-strikers-vs-sydney-thunder|big bash league 2026 27 10th|2026-12-23",
       "card_id": "adelaide-strikers-vs-sydney-thunder",
       "name": "Adelaide Strikers vs Sydney Thunder",
-      "competition": "Big Bash League, 2026-27",
-      "kickoff": "2026-12-23T08:15:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "AWAITING_LINK",
+      "competition": "Big Bash League 2026-27 - 10th Match",
+      "kickoff": "2026-12-23T08:44:17+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
       "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
       "provider_identity": "",
       "source_ids": [
-        "vk1817-fancode-mirror"
+        "srhady-primevideo-sports",
+        "srhady-willow-event"
       ],
       "upstream_families": [
-        "FanCode"
+        "PrimeVideo",
+        "Willow"
       ],
-      "independent_witness_count": 1,
+      "independent_witness_count": 2,
       "authorities": {
         "espn-header": {
           "result": "matched",
@@ -178,7 +185,7 @@
           "competition": "Big Bash League",
           "competition_id": "8044",
           "kickoff": "2026-12-23T08:15:00+00:00",
-          "kickoff_delta_minutes": 0.0,
+          "kickoff_delta_minutes": -29.3,
           "status_raw": "Scheduled",
           "status_code": "Scheduled",
           "status": "UPCOMING",
@@ -208,7 +215,7 @@
           "competition": "Big Bash League",
           "competition_id": "25844",
           "kickoff": "2026-12-23T08:15:00+00:00",
-          "kickoff_delta_minutes": 0.0,
+          "kickoff_delta_minutes": -29.3,
           "status_raw": "Play in progress",
           "status_code": "33",
           "status": "LIVE",
@@ -226,6 +233,8 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
+        "kickoff: ours 2026-12-23T08:44, espn-header 2026-12-23T08:15 (-29.3 min)",
+        "kickoff: ours 2026-12-23T08:44, livescore 2026-12-23T08:15 (-29.3 min)",
         "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
       ],
       "authority_agreement": "DISAGREE",
@@ -240,7 +249,7 @@
       "competition": "Watch New Zealand Women face Bangladesh Women in the 3rd ODI. Catch all the action LIVE, only on Sony LIV.",
       "kickoff": "2026-12-22T21:30:00+00:00",
       "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "card_status_normalized": "LIVE",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
@@ -1914,21 +1923,19 @@
   ],
   "retired_or_unpublished": [
     {
-      "fixture_id": "provider:sydney-thunder-vs-adelaide-strikers|big bash league 2026 27|2026-12-23",
-      "card_id": "sydney-thunder-vs-adelaide-strikers",
-      "name": "Sydney Thunder vs Adelaide Strikers",
+      "fixture_id": "provider:adelaide-strikers-vs-sydney-thunder|big bash league 2026 27|2026-12-23",
+      "card_id": "adelaide-strikers-vs-sydney-thunder",
+      "name": "Adelaide Strikers vs Sydney Thunder",
       "competition": "Big Bash League, 2026-27",
       "kickoff": "2026-12-23T08:15:00+00:00",
       "schedule_status": "LINK_UPDATING",
       "lifecycle_state": "STARTING",
       "card_status_normalized": "AWAITING_LINK",
       "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
       "provider_identity": "",
       "source_ids": [
-        "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
