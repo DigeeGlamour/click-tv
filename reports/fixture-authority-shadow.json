@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:04:11.044347+00:00",
+  "generated_at": "2026-12-23T08:24:13.741819+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -106,13 +106,14 @@
     "upcoming": 39,
     "fixtures": 41,
     "verdicts": {
-      "VERIFIED": 4,
-      "UNVERIFIED": 37
+      "CONFLICT": 1,
+      "UNVERIFIED": 37,
+      "VERIFIED": 3
     },
-    "verified": 4,
+    "verified": 3,
     "partial_authority": 0,
     "unverified": 37,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
         "matched": 3,
@@ -124,10 +125,12 @@
       }
     },
     "matched_by_two_independent_authorities": 3,
-    "authority_agreements": 3,
-    "authority_disagreements": 0,
+    "authority_agreements": 2,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
-    "conflict_reason_counts": {},
+    "conflict_reason_counts": {
+      "authorities disagree": 1
+    },
     "identity_near_misses": 0,
     "independent_authority_count_distribution": {
       "0": 37,
@@ -142,20 +145,18 @@
   "identity_near_misses": [],
   "fixtures": [
     {
-      "fixture_id": "provider:sydney-thunder-vs-adelaide-strikers|big bash league 2026 27|2026-12-23",
-      "card_id": "sydney-thunder-vs-adelaide-strikers",
-      "name": "Sydney Thunder vs Adelaide Strikers",
+      "fixture_id": "provider:adelaide-strikers-vs-sydney-thunder|big bash league 2026 27|2026-12-23",
+      "card_id": "adelaide-strikers-vs-sydney-thunder",
+      "name": "Adelaide Strikers vs Sydney Thunder",
       "competition": "Big Bash League, 2026-27",
       "kickoff": "2026-12-23T08:15:00+00:00",
       "schedule_status": "LINK_UPDATING",
       "lifecycle_state": "STARTING",
       "card_status_normalized": "AWAITING_LINK",
       "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
       "provider_identity": "",
       "source_ids": [
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -208,9 +209,9 @@
           "competition_id": "25844",
           "kickoff": "2026-12-23T08:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "Play in progress",
+          "status_code": "33",
+          "status": "LIVE",
           "sport": "cricket",
           "round": "Match 10",
           "format": "Domestic Twenty20",
@@ -224,10 +225,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -1173,12 +1176,15 @@
       "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
       "provider_identity": "",
       "source_ids": [
-        "srhady-willow-event"
+        "srhady-willow-event",
+        "sportlive-fancode-backup",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
+        "FanCode",
         "Willow"
       ],
-      "independent_witness_count": 1,
+      "independent_witness_count": 2,
       "authorities": {
         "espn-header": {
           "result": "unmatched"
@@ -1908,21 +1914,21 @@
   ],
   "retired_or_unpublished": [
     {
-      "fixture_id": "provider:adelaide-strikers-vs-sydney-thunder|big bash league 2026 27|2026-12-23",
-      "card_id": "adelaide-strikers-vs-sydney-thunder",
-      "name": "Adelaide Strikers vs Sydney Thunder",
+      "fixture_id": "provider:sydney-thunder-vs-adelaide-strikers|big bash league 2026 27|2026-12-23",
+      "card_id": "sydney-thunder-vs-adelaide-strikers",
+      "name": "Sydney Thunder vs Adelaide Strikers",
       "competition": "Big Bash League, 2026-27",
       "kickoff": "2026-12-23T08:15:00+00:00",
-      "schedule_status": "STARTING_SOON",
+      "schedule_status": "LINK_UPDATING",
       "lifecycle_state": "STARTING",
-      "card_status_normalized": "UPCOMING",
+      "card_status_normalized": "AWAITING_LINK",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "drmlive-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1974,9 +1980,9 @@
           "competition_id": "25844",
           "kickoff": "2026-12-23T08:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "Play in progress",
+          "status_code": "33",
+          "status": "LIVE",
           "sport": "cricket",
           "round": "Match 10",
           "format": "Domestic Twenty20",
@@ -1990,10 +1996,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED"
+      "verdict": "CONFLICT"
     }
   ]
 }
