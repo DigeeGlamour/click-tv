@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-23T17:25:07.056352+00:00",
+  "updated_at": "2026-12-23T17:44:44.346186+00:00",
   "count": 6,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -72,8 +72,8 @@
       "lifecycle_state": "END_PENDING",
       "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "end_pending": true,
-      "end_pending_confirmations": 3,
-      "carried_forward_misses": 3,
+      "end_pending_confirmations": 4,
+      "carried_forward_misses": 4,
       "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-23T16:44:32.899352+00:00"
     },
@@ -142,11 +142,11 @@
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
       "lifecycle_state": "END_PENDING",
-      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
       "end_pending": true,
-      "end_pending_confirmations": 2,
-      "carried_forward_misses": 2,
-      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "end_pending_confirmations": 3,
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
       "carried_forward_first_missed_at": "2026-12-23T17:04:47.664456+00:00"
     },
     {
@@ -261,7 +261,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 3,
+      "carried_forward_misses": 4,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-23T16:44:32.899352+00:00"
     },
@@ -377,7 +377,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 6,
+      "carried_forward_misses": 7,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-23T15:44:45.532082+00:00",
       "authority_near_misses": [
@@ -951,7 +951,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 2,
+      "carried_forward_misses": 3,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-23T17:04:47.664456+00:00"
     },
@@ -1051,10 +1051,9 @@
         },
         {
           "name": "Backup-4",
-          "url": "http://high-plasma4k-extraali4k.b-cdn.net/order/sh3_stream.m3u8",
-          "header_profile": "android_tv",
-          "proxy_mode": "proxy_first",
-          "stream_type": "hls",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
           "requires_headers": false,
           "inherit_manifest_query": false,
           "verification_mode": "global",
@@ -1063,10 +1062,21 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "sm-sports-data",
-          "host": "high-plasma4k-extraali4k.b-cdn.net",
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_22de5256fbb4ad84a069a04b11b34aaf"
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "HD",
+          "resolution_height": 720,
+          "playback_id": "ctv_8070a2ce5760068df10ed58b08afb7ee",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
         },
         {
           "name": "Backup-5",
@@ -1088,7 +1098,7 @@
           },
           "resolution": "HD",
           "resolution_height": 720,
-          "playback_id": "ctv_8070a2ce5760068df10ed58b08afb7ee",
+          "playback_id": "ctv_4593d40e0c3cfdb900f71d518c3ea558",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -1181,42 +1191,6 @@
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
-            }
-          ]
-        },
-        {
-          "id": "al-ahli-vs-al-nassr--thmanyah",
-          "name": "THMANYAH",
-          "normalized_name": "thmanyah",
-          "logo": "https://img.sofascore.com/api/v1/team/34469/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "al-ahli-vs-al-nassr--thmanyah--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "al-ahli-vs-al-nassr--thmanyah--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_5de2217df48a371e7d7dc006",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_22de5256fbb4ad84a069a04b11b34aaf",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "hls"
             }
           ]
         },
@@ -1329,51 +1303,17 @@
           ]
         }
       ],
-      "channel_count": 6,
+      "channel_count": 5,
       "default_channel_id": "al-ahli-vs-al-nassr--arabic",
       "channel_stats": {
-        "streams_in": 7,
+        "streams_in": 6,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 6,
-        "variants": 7,
+        "channels": 5,
+        "variants": 6,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
-      "standby_link_count": 1,
-      "standby": [
-        {
-          "name": "Standby-1",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "requires_headers": false,
-          "verification_status": "verified_global",
-          "verified": true,
-          "source_id": "sm-sports-data",
-          "source_provenance": [
-            {
-              "source_id": "sm-sports-data",
-              "source_name": "SM Live and Upcoming Sports Data",
-              "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-            }
-          ],
-          "host": "otte.cache.aiv-cdn.net",
-          "resolution": "HD",
-          "resolution_height": 720,
-          "playback_id": "ctv_369e2c9dc783cfe90ec2dc5adc495713",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        }
-      ],
       "source_provenance": [
         {
           "source_id": "sm-sports-data",
@@ -1386,9 +1326,9 @@
       ],
       "resolution": "HD",
       "resolution_height": 720,
-      "start_time": "2026-12-23T17:24:57+00:00",
-      "start_at": "2026-12-23T17:24:57+00:00",
-      "end_time": "2026-12-23T19:54:57+00:00",
+      "start_time": "2026-12-23T17:44:34+00:00",
+      "start_at": "2026-12-23T17:44:34+00:00",
+      "end_time": "2026-12-23T20:14:34+00:00",
       "end_time_source": "sport",
       "competition": "Saudi Super Cup",
       "fixture_id": "provider:al-ahli-vs-al-nassr|saudi super cup|2026-12-23",
@@ -1411,7 +1351,7 @@
           "name": "Al Nassr vs Al Ahli",
           "competition": "Super Cup",
           "kickoff": "2026-12-23T16:00:00+00:00",
-          "kickoff_delta_minutes": -85.0,
+          "kickoff_delta_minutes": -104.6,
           "status": "UNKNOWN"
         }
       ],
