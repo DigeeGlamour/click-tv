@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:04:34.493136+00:00",
+  "generated_at": "2026-12-23T02:24:23.614794+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -11,7 +11,9 @@
       "requests": 6,
       "requests_ok": 6,
       "fixtures": 168,
-      "unknown_statuses": [],
+      "unknown_statuses": [
+        "2|17'"
+      ],
       "attempts": [
         {
           "sport": "cricket",
@@ -89,13 +91,13 @@
           "sport": "football",
           "date": "2026-12-23",
           "result": "ok",
-          "fixtures": 15
+          "fixtures": 16
         },
         {
           "sport": "football",
           "date": "2026-12-24",
           "result": "ok",
-          "fixtures": 1
+          "fixtures": 0
         }
       ]
     }
@@ -106,14 +108,14 @@
     "upcoming": 46,
     "fixtures": 50,
     "verdicts": {
-      "CONFLICT": 1,
+      "PARTIAL_AUTHORITY": 1,
       "UNVERIFIED": 46,
       "VERIFIED": 3
     },
     "verified": 3,
-    "partial_authority": 0,
+    "partial_authority": 1,
     "unverified": 46,
-    "conflict": 1,
+    "conflict": 0,
     "matched_by_authority": {
       "espn-header": {
         "unmatched": 47,
@@ -127,9 +129,8 @@
     "matched_by_two_independent_authorities": 2,
     "authority_agreements": 2,
     "authority_disagreements": 0,
-    "card_status_conflicts": 1,
+    "card_status_conflicts": 0,
     "conflict_reason_counts": {
-      "card says LIVE, authority says UPCOMING": 1,
       "kickoff": 2
     },
     "identity_near_misses": 0,
@@ -139,7 +140,9 @@
       "2": 2
     },
     "unknown_authority_statuses": {
-      "livescore": [],
+      "livescore": [
+        "2|17'"
+      ],
       "espn-header": []
     }
   },
@@ -183,9 +186,9 @@
           "competition_id": "732",
           "kickoff": "2026-12-23T02:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "17'",
+          "status_code": "2",
+          "status": "UNKNOWN",
           "sport": "football",
           "round": "final",
           "format": "",
@@ -198,49 +201,10 @@
       "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says LIVE, authority says UPCOMING"
-      ],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:virtus-bologna-vs-real-madrid|2026-12-22",
-      "card_id": "virtus-bologna-vs-real-madrid",
-      "name": "Virtus Bologna vs Real Madrid",
-      "competition": "",
-      "kickoff": "2026-12-22T22:24:28+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
-      "provider_identity": "",
-      "source_ids": [
-        "srhady-primevideo-sports"
-      ],
-      "upstream_families": [
-        "PrimeVideo"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
       "conflict_reasons": [],
       "authority_agreement": "NONE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "PARTIAL_AUTHORITY",
       "tab": "today_match"
     },
     {
@@ -371,6 +335,43 @@
       "tab": "today_match"
     },
     {
+      "fixture_id": "provider:virtus-bologna-vs-real-madrid|2026-12-22",
+      "card_id": "virtus-bologna-vs-real-madrid",
+      "name": "Virtus Bologna vs Real Madrid",
+      "competition": "",
+      "kickoff": "2026-12-22T22:24:28+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json",
+      "provider_identity": "",
+      "source_ids": [
+        "srhady-primevideo-sports"
+      ],
+      "upstream_families": [
+        "PrimeVideo"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "today_match"
+    },
+    {
       "fixture_id": "provider:australia-vs-new-zealand|trans tasman trophy|2026-12-25",
       "card_id": "australia-vs-new-zealand",
       "name": "Australia Vs New Zealand",
@@ -458,8 +459,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -497,8 +498,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -536,8 +537,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -760,8 +761,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -821,8 +822,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -861,8 +862,8 @@
       "source_ids": [
         "sm-sports-data",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -938,8 +939,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -979,8 +980,8 @@
         "sm-sports-data",
         "srhady-willow-event",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1057,8 +1058,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1097,8 +1098,8 @@
       "source_ids": [
         "sm-sports-data",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1137,8 +1138,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1176,8 +1177,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1215,8 +1216,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1256,8 +1257,8 @@
         "sm-sports-data",
         "srhady-willow-event",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1498,8 +1499,8 @@
       "source_ids": [
         "sm-sports-data",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1577,8 +1578,8 @@
         "sm-sports-data",
         "srhady-willow-event",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1705,8 +1706,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1783,8 +1784,8 @@
         "sm-sports-data",
         "srhady-willow-event",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1863,8 +1864,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1902,8 +1903,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -1942,8 +1943,8 @@
       "source_ids": [
         "sm-sports-data",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -1984,8 +1985,8 @@
         "sm-sports-data",
         "srhady-willow-event",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2099,8 +2100,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2138,8 +2139,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2178,8 +2179,8 @@
       "source_ids": [
         "sm-sports-data",
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2218,8 +2219,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
@@ -2257,8 +2258,8 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
+        "drmlive-fancode-mirror",
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode"
