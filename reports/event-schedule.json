@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:44:55.733086+00:00",
+  "generated_at": "2026-12-24T20:04:43.084973+00:00",
   "today_match_count": 5,
   "upcoming_count": 38,
   "today_missing_logo": [],
@@ -37,15 +37,6 @@
     }
   },
   "provider_rejected_fixtures": [
-    {
-      "name": "Al Nasr Dubai vs Khor Fakkan",
-      "competition": "UAE Pro League",
-      "sport": "football",
-      "source_id": "sm-sports-data",
-      "status": "FINISHED",
-      "reason": "provider_dead_status",
-      "start_time": ""
-    },
     {
       "name": "Beşiktaş JK vs Eskişehirspor",
       "competition": "Türkiye Kupası",
@@ -152,6 +143,15 @@
       "source_id": "sm-sports-data",
       "status": "UPCOMING",
       "reason": "kickoff_missing_and_not_live",
+      "start_time": ""
+    },
+    {
+      "name": "Al Nasr Dubai vs Khor Fakkan",
+      "competition": "UAE Pro League",
+      "sport": "football",
+      "source_id": "sm-sports-data",
+      "status": "FINISHED",
+      "reason": "provider_dead_status",
       "start_time": ""
     },
     {
@@ -688,12 +688,12 @@
     "conflicts": []
   },
   "authority_status_carried": {
-    "applied": 0,
-    "pending_confirmation": 1,
+    "applied": 1,
+    "pending_confirmation": 0,
     "live": 0,
     "recorded": 0,
     "conflict": 0,
-    "unmatched": 5,
+    "unmatched": 4,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
@@ -704,44 +704,61 @@
     "by_confidence": {
       "LOW": 1
     },
-    "applied_fixtures": [],
-    "conflicts": []
+    "applied_fixtures": [
+      {
+        "name": "Beşiktaş JK vs Eskişehirspor",
+        "fixture_id": "provider:beşiktaş-jk-vs-eskişehirspor|t rkiye kupas|2026-12-24",
+        "status": "FINISHED",
+        "confidence": "LOW",
+        "upstream_families": [
+          "LiveScore"
+        ],
+        "evidence": [
+          "LiveScore livescore=FT (6, event 1925336)"
+        ],
+        "authority_finished_seen_at": "2026-12-24T20:04:17.747582+00:00",
+        "remove_after": "2026-12-24T20:24:17.747582+00:00",
+        "was_playable": true,
+        "lifecycle_state_before": "END_PENDING"
+      }
+    ],
+    "conflicts": [
+      {
+        "name": "Beşiktaş JK vs Eskişehirspor",
+        "reason": "authority says FINISHED while the card still carries a route",
+        "status": "FINISHED",
+        "confidence": "LOW",
+        "upstream_families": [
+          "LiveScore"
+        ]
+      }
+    ]
   },
   "fixture_status_api": {
-    "asked": 5,
+    "asked": 4,
     "finished": 0,
     "unplayable": 0,
     "cache_hits": 0,
-    "no_verdict": 5
+    "no_verdict": 4
   },
   "live_protection": {
     "carried_forward": 5,
     "released_ended": 0,
-    "released_ended_ids": [
-      "al-nasr-dubai-vs-khor-fakkan"
-    ],
-    "retired_terminal": [
-      {
-        "id": "al-nasr-dubai-vs-khor-fakkan",
-        "name": "Al Nasr Dubai vs Khor Fakkan",
-        "provenance": "post_match_grace_expired",
-        "reason": "multi-signal confirmation: estimated end passed, every link dead, and 16 consecutive scans with no live signal"
-      }
-    ],
+    "released_ended_ids": [],
+    "retired_terminal": [],
     "released_listing_expired": 0,
     "released_dead_link": 0,
-    "released_stale": 1,
+    "released_stale": 0,
     "released_unscheduled_expired": 0,
     "released_exhausted": 0,
     "probe_alive": 3,
-    "probe_dead": 2,
+    "probe_dead": 0,
     "probe_inconclusive": 1,
     "end_pending": 2,
-    "released_confirmed": 1,
+    "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
       "LIVE": 3,
-      "ENDED": 1,
       "END_PENDING": 2
     },
     "reconciled_into_canonical": 0,
@@ -749,7 +766,7 @@
     "reconciled_playing_kept_separate": 0
   },
   "event_archive": {
-    "added": 1,
+    "added": 0,
     "total": 2731,
     "refused": 0,
     "refused_names": [],
@@ -757,7 +774,7 @@
     "absence_only_names": [],
     "absence_only_refused": 0,
     "never_archived_statuses": [],
-    "decided_this_scan": 1
+    "decided_this_scan": 0
   },
   "source_outage": {
     "sources_in_outage": [
@@ -801,12 +818,12 @@
     "cache_hits": 20,
     "cached_entries": 2365,
     "provider": {
-      "requests": 7,
-      "hits": 5,
+      "requests": 8,
+      "hits": 6,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 18,
+      "skipped_rate_limited": 17,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -1037,7 +1054,7 @@
     "card_status_conflicts": 1,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 2
+    "not_published": 1
   },
   "stream_health": {
     "sources_in_outage": [
