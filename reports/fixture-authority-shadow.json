@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:56:44.661616+00:00",
+  "generated_at": "2026-12-24T00:04:18.013705+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -10,15 +10,9 @@
       "state": "ok",
       "requests": 6,
       "requests_ok": 6,
-      "fixtures": 171,
+      "fixtures": 159,
       "unknown_statuses": [],
       "attempts": [
-        {
-          "sport": "cricket",
-          "date": "2026-12-22",
-          "result": "ok",
-          "fixtures": 5
-        },
         {
           "sport": "cricket",
           "date": "2026-12-23",
@@ -32,10 +26,10 @@
           "fixtures": 2
         },
         {
-          "sport": "football",
-          "date": "2026-12-22",
+          "sport": "cricket",
+          "date": "2026-12-25",
           "result": "ok",
-          "fixtures": 41
+          "fixtures": 1
         },
         {
           "sport": "football",
@@ -48,6 +42,12 @@
           "date": "2026-12-24",
           "result": "ok",
           "fixtures": 51
+        },
+        {
+          "sport": "football",
+          "date": "2026-12-25",
+          "result": "ok",
+          "fixtures": 33
         }
       ]
     },
@@ -58,15 +58,9 @@
       "state": "ok",
       "requests": 6,
       "requests_ok": 6,
-      "fixtures": 80,
+      "fixtures": 61,
       "unknown_statuses": [],
       "attempts": [
-        {
-          "sport": "cricket",
-          "date": "2026-12-22",
-          "result": "ok",
-          "fixtures": 11
-        },
         {
           "sport": "cricket",
           "date": "2026-12-23",
@@ -80,10 +74,10 @@
           "fixtures": 29
         },
         {
-          "sport": "football",
-          "date": "2026-12-22",
+          "sport": "cricket",
+          "date": "2026-12-25",
           "result": "ok",
-          "fixtures": 13
+          "fixtures": 5
         },
         {
           "sport": "football",
@@ -96,6 +90,12 @@
           "date": "2026-12-24",
           "result": "ok",
           "fixtures": 0
+        },
+        {
+          "sport": "football",
+          "date": "2026-12-25",
+          "result": "ok",
+          "fixtures": 0
         }
       ]
     }
@@ -106,21 +106,21 @@
     "upcoming": 36,
     "fixtures": 37,
     "verdicts": {
-      "UNVERIFIED": 36,
-      "VERIFIED": 1
+      "UNVERIFIED": 35,
+      "VERIFIED": 2
     },
-    "verified": 1,
+    "verified": 2,
     "partial_authority": 0,
-    "unverified": 36,
+    "unverified": 35,
     "conflict": 0,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 34,
-        "matched": 3
+        "unmatched": 33,
+        "matched": 4
       },
       "livescore": {
-        "unmatched": 36,
-        "matched": 1
+        "unmatched": 35,
+        "matched": 2
       }
     },
     "matched_by_two_independent_authorities": 1,
@@ -128,11 +128,12 @@
     "authority_disagreements": 0,
     "card_status_conflicts": 0,
     "conflict_reason_counts": {
-      "kickoff": 2
+      "kickoff": 3
     },
     "identity_near_misses": 0,
     "independent_authority_count_distribution": {
-      "0": 36,
+      "0": 35,
+      "1": 1,
       "2": 1
     },
     "unknown_authority_statuses": {
@@ -1286,7 +1287,34 @@
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "kickoff_lifted",
+          "verified": false,
+          "event_id": "1568160",
+          "upstream_family": "ESPN",
+          "name": "Blue Star vs Walton",
+          "home": "Blue Star",
+          "away": "Walton",
+          "home_team_id": "1568154",
+          "away_team_id": "1568156",
+          "competition": "BCB D3 Trophy T20 2026/27",
+          "competition_id": "1568149",
+          "kickoff": "2026-12-25T09:30:00+00:00",
+          "kickoff_delta_minutes": -180.0,
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "4th Match (D/N)",
+          "format": "T20",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
+          "espn_completed": null,
+          "espn_end_date_raw": "2026-12-26T23:59:00Z",
+          "authority_uid": "s:200~e:1568160~c:1568160"
         },
         "livescore": {
           "result": "unmatched"
@@ -1294,9 +1322,13 @@
       },
       "authority_upstreams": [],
       "independent_authority_count": 0,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
+      "near_miss_upstreams": [
+        "ESPN"
+      ],
+      "near_miss_count": 1,
+      "conflict_reasons": [
+        "kickoff: ours 2026-12-25T12:30, espn-header 2026-12-25T09:30 (-180.0 min)"
+      ],
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
@@ -1556,17 +1588,39 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1758330",
+          "upstream_family": "LiveScore",
+          "name": "Australia vs New Zealand",
+          "home": "Australia",
+          "away": "New Zealand",
+          "home_team_id": "86103",
+          "away_team_id": "86122",
+          "competition": "Australia v New Zealand",
+          "competition_id": "24906",
+          "kickoff": "2026-12-25T23:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "3rd Test",
+          "format": "Test",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
