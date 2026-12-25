@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:24:51.453478+00:00",
+  "generated_at": "2026-12-25T10:47:20.890301+00:00",
   "today_match_count": 1,
   "upcoming_count": 41,
   "today_missing_logo": [],
@@ -594,7 +594,7 @@
     "examples": [
       {
         "name": "BOS vs DET",
-        "source": "sportlive-fancode-backup, drmlive-fancode-mirror, vk1817-fan",
+        "source": "sportlive-fancode-backup, vk1817-fancode-mirror, drmlive-fan",
         "competition": "TGL Season 3",
         "sport_type": "",
         "reason": "golf gazetteer",
@@ -602,7 +602,7 @@
       },
       {
         "name": "JUP vs LA",
-        "source": "sportlive-fancode-backup, drmlive-fancode-mirror, vk1817-fan",
+        "source": "sportlive-fancode-backup, vk1817-fancode-mirror, drmlive-fan",
         "competition": "TGL Season 3",
         "sport_type": "",
         "reason": "golf gazetteer",
@@ -617,7 +617,7 @@
     "live": 0,
     "recorded": 8,
     "conflict": 0,
-    "unmatched": 33,
+    "unmatched": 32,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 1,
@@ -668,7 +668,7 @@
     "no_verdict": 0
   },
   "live_protection": {
-    "carried_forward": 0,
+    "carried_forward": 1,
     "released_ended": 0,
     "released_ended_ids": [],
     "retired_terminal": [],
@@ -679,11 +679,13 @@
     "released_exhausted": 0,
     "probe_alive": 0,
     "probe_dead": 0,
-    "probe_inconclusive": 0,
+    "probe_inconclusive": 1,
     "end_pending": 0,
     "released_confirmed": 0,
     "protected_playing": 0,
-    "lifecycle_states": {},
+    "lifecycle_states": {
+      "LIVE": 1
+    },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
     "reconciled_playing_kept_separate": 0
@@ -760,23 +762,15 @@
   "competition_labels_clarified": [],
   "sport_filter": {
     "at_merge": {
-      "total": 42,
-      "published": 42,
+      "total": 41,
+      "published": 41,
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_football": 15,
-        "confirmed_cricket": 27
+        "confirmed_cricket": 27,
+        "confirmed_football": 14
       },
       "by_source": {
-        "sm-sports-data": {
-          "total": 1,
-          "cricket": 0,
-          "football": 1,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 1
-        },
         "srhady-willow-event": {
           "total": 16,
           "cricket": 16,
@@ -793,14 +787,6 @@
           "rejected": 0,
           "published": 34
         },
-        "drmlive-fancode-mirror": {
-          "total": 34,
-          "cricket": 21,
-          "football": 13,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 34
-        },
         "vk1817-fancode-mirror": {
           "total": 33,
           "cricket": 19,
@@ -808,6 +794,14 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 33
+        },
+        "drmlive-fancode-mirror": {
+          "total": 34,
+          "cricket": 21,
+          "football": 13,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 34
         }
       },
       "rejected_examples": [],
@@ -862,14 +856,6 @@
           "rejected": 0,
           "published": 34
         },
-        "drmlive-fancode-mirror": {
-          "total": 34,
-          "cricket": 21,
-          "football": 13,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 34
-        },
         "vk1817-fancode-mirror": {
           "total": 33,
           "cricket": 19,
@@ -877,6 +863,14 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 33
+        },
+        "drmlive-fancode-mirror": {
+          "total": 34,
+          "cricket": 21,
+          "football": 13,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 34
         }
       },
       "rejected_examples": [],
@@ -894,7 +888,7 @@
   "sport_pipeline": {
     "raw_events": 287,
     "cricket_kept": 27,
-    "football_kept": 15,
+    "football_kept": 14,
     "other_discarded": 2,
     "unresolved": 0,
     "today_final": 1,
@@ -935,16 +929,16 @@
   "fixture_stream_health": {
     "fixtures": 53,
     "published_fixtures": 42,
-    "fixtures_with_verified_stream": 5,
-    "fixtures_with_zero_verified": 48,
+    "fixtures_with_verified_stream": 4,
+    "fixtures_with_zero_verified": 49,
     "published_without_stream": 41,
     "fallback_available": 0,
     "targeted_fixtures": 0,
     "targeted_attempts": 0,
     "fixtures_with_a_first_link_time": 0,
     "candidate_routes": 61,
-    "verified_routes": 13,
-    "failed_routes": 48,
+    "verified_routes": 12,
+    "failed_routes": 49,
     "fixtures_touched_by_a_route_failure": 15,
     "fixtures_left_with_nothing": 10,
     "distinct_failure_codes": 6,
@@ -973,13 +967,15 @@
     "published_fixtures": 42,
     "fixtures_with_stream": 1,
     "fixtures_playable_via_catalogue": 0,
-    "fixtures_with_fresh_stream": 1,
-    "fixtures_with_carried_stream": 0,
+    "fixtures_with_fresh_stream": 0,
+    "fixtures_with_carried_stream": 1,
     "today_with_stream": 1,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
-    "state": "ok",
-    "warnings": []
+    "state": "degraded",
+    "warnings": [
+      "every playable route was carried from an earlier scan: 1 card(s), 0 found by this scan; source(s) that produced nothing this scan: kajju-sonyliv-backup"
+    ]
   },
   "fixtures_with_attached_stream": 0
 }
