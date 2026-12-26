@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T15:44:35.244946+00:00",
-  "today_match_count": 22,
+  "generated_at": "2026-12-26T16:04:50.103324+00:00",
+  "today_match_count": 21,
   "upcoming_count": 35,
   "today_missing_logo": [],
   "upcoming_missing_logo": [],
@@ -8,11 +8,11 @@
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 118,
-  "provider_rejected": 236,
+  "provider_fixture": 120,
+  "provider_rejected": 237,
   "provider_rejected_reasons": {
     "provider_dead_status": 102,
-    "status_neither_live_nor_upcoming": 2,
+    "status_neither_live_nor_upcoming": 3,
     "kickoff_missing_and_not_live": 77,
     "upcoming_kickoff_already_passed": 55
   },
@@ -37,6 +37,10 @@
     },
     "vk1817-fancode-mirror": {
       "upcoming_kickoff_already_passed": 1,
+      "total": 1
+    },
+    "drmlive-fancode-mirror": {
+      "status_neither_live_nor_upcoming": 1,
       "total": 1
     },
     "sportlive-fancode-backup": {
@@ -559,6 +563,15 @@
       "start_time": "2026-10-27T08:30:00+00:00"
     },
     {
+      "name": "South Africa vs England",
+      "competition": "England tour of South Africa, 2026-27",
+      "sport": "cricket",
+      "source_id": "drmlive-fancode-mirror",
+      "status": "PAUSED",
+      "reason": "status_neither_live_nor_upcoming",
+      "start_time": "2026-12-26T08:00:00+00:00"
+    },
+    {
       "name": "Sydney FC vs Melbourne Victory",
       "competition": "A-League 2026-27",
       "sport": "football",
@@ -575,29 +588,20 @@
       "status": "UPCOMING",
       "reason": "upcoming_kickoff_already_passed",
       "start_time": "2026-12-05T08:20:00+00:00"
-    },
-    {
-      "name": "United Arab Emirates vs Oman",
-      "competition": "ICC CWC League 2 UAE, 2026",
-      "sport": "cricket",
-      "source_id": "dartv-fancode-mirror",
-      "status": "UPCOMING",
-      "reason": "upcoming_kickoff_already_passed",
-      "start_time": "2026-10-29T05:30:00+00:00"
     }
   ],
   "ambiguous_suppressed": 0,
   "unverified_suppressed": 0,
   "direct_channel_kept": 0,
   "direct_channel_unusable": 0,
-  "provider_rejected_fixtures_truncated": 43,
+  "provider_rejected_fixtures_truncated": 44,
   "streams_attached": 0,
   "fixtures_with_stream": 16,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 118,
+    "total": 120,
     "discarded": 7,
     "examples": [
       {
@@ -662,57 +666,96 @@
   "authority_status": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 12,
-    "recorded": 5,
-    "conflict": 0,
-    "unmatched": 34,
+    "live": 0,
+    "recorded": 4,
+    "conflict": 1,
+    "unmatched": 46,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "LIVE": 12,
-      "UPCOMING": 5
+      "UPCOMING": 4
     },
     "by_confidence": {
-      "LOW": 14,
-      "HIGH": 3
+      "CONFLICT": 1,
+      "LOW": 2,
+      "HIGH": 2
     },
     "applied_fixtures": [],
-    "conflicts": []
+    "conflicts": [
+      {
+        "name": "South Africa Women vs India Women",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1548868); LiveScore livescore=Play in progress (33, event 1861463)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      }
+    ]
   },
   "authority_status_carried": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 10,
-    "recorded": 0,
-    "conflict": 0,
+    "live": 0,
+    "recorded": 11,
+    "conflict": 1,
     "unmatched": 10,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "LIVE": 10
+      "UPCOMING": 11
     },
     "by_confidence": {
-      "LOW": 10
+      "CONFLICT": 1,
+      "LOW": 11
     },
     "applied_fixtures": [],
-    "conflicts": []
+    "conflicts": [
+      {
+        "name": "South Africa Women vs India Women",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1548868); LiveScore livescore=Play in progress (33, event 1861463)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      }
+    ]
   },
   "fixture_status_api": {
-    "asked": 6,
+    "asked": 5,
     "finished": 2,
     "unplayable": 0,
     "cache_hits": 2,
-    "no_verdict": 6
+    "no_verdict": 5
   },
   "live_protection": {
-    "carried_forward": 8,
-    "released_ended": 0,
-    "released_ended_ids": [],
-    "retired_terminal": [],
+    "carried_forward": 6,
+    "released_ended": 2,
+    "released_ended_ids": [
+      "sheffield-united-vs-middlesbrough",
+      "aston-villa-vs-leeds-united"
+    ],
+    "retired_terminal": [
+      {
+        "id": "sheffield-united-vs-middlesbrough",
+        "name": "Sheffield United vs Middlesbrough",
+        "provenance": "authority_finished",
+        "reason": "authoritative finished status"
+      },
+      {
+        "id": "aston-villa-vs-leeds-united",
+        "name": "Aston Villa vs Leeds United",
+        "provenance": "authority_finished",
+        "reason": "authoritative finished status"
+      }
+    ],
     "released_listing_expired": 0,
     "released_dead_link": 0,
     "released_stale": 0,
@@ -721,27 +764,28 @@
     "probe_alive": 7,
     "probe_dead": 1,
     "probe_inconclusive": 0,
-    "end_pending": 3,
+    "end_pending": 1,
     "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
       "LIVE": 5,
-      "END_PENDING": 3
+      "END_PENDING": 1,
+      "ENDED": 2
     },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
     "reconciled_playing_kept_separate": 0
   },
   "event_archive": {
-    "added": 0,
-    "total": 2737,
+    "added": 2,
+    "total": 2739,
     "refused": 0,
     "refused_names": [],
     "absence_only": 0,
     "absence_only_names": [],
     "absence_only_refused": 0,
     "never_archived_statuses": [],
-    "decided_this_scan": 0
+    "decided_this_scan": 2
   },
   "source_outage": {
     "sources_in_outage": [
@@ -754,9 +798,11 @@
     "hold_expired": 0
   },
   "channel_names": {
-    "stamped": 0,
-    "unresolved": 38,
-    "names": {}
+    "stamped": 2,
+    "unresolved": 39,
+    "names": {
+      "Star": 2
+    }
   },
   "streamed_provider": {
     "provider": "streamed",
@@ -779,17 +825,17 @@
   "sports_poster_enrichment": {
     "attempted": 53,
     "poster_filled": 0,
-    "badge_filled": 54,
+    "badge_filled": 56,
     "badge_used_as_logo": 0,
-    "cache_hits": 25,
-    "cached_entries": 2377,
+    "cache_hits": 29,
+    "cached_entries": 2378,
     "provider": {
-      "requests": 6,
-      "hits": 4,
+      "requests": 7,
+      "hits": 5,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 25,
+      "skipped_rate_limited": 20,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -800,17 +846,14 @@
   },
   "promoted_off_upcoming": 1,
   "fixture_titles_tidied": [],
-  "duplicate_fixtures_folded": [
-    {
-      "kept": "Blackburn Rovers F C vs Birmingham City F C",
-      "folded": "Blackburn Rovers vs Birmingham City",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "home_away_corrected": "",
-      "rule": "both clubs named more briefly, one candidate"
-    }
-  ],
+  "duplicate_fixtures_folded": [],
   "home_away_corrected": [],
   "competition_labels_clarified": [
+    {
+      "name": "Blackburn Rovers vs Birmingham City",
+      "was": "Championship",
+      "now": "EFL Championship"
+    },
     {
       "name": "Charlton Athletic vs Southampton",
       "was": "Championship",
@@ -881,18 +924,10 @@
           "rejected": 0,
           "published": 14
         },
-        "srhady-willow-event": {
-          "total": 14,
-          "cricket": 14,
-          "football": 0,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 14
-        },
         "sportlive-fancode-backup": {
           "total": 29,
-          "cricket": 16,
-          "football": 13,
+          "cricket": 15,
+          "football": 14,
           "quarantined": 0,
           "rejected": 0,
           "published": 29
@@ -904,6 +939,14 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 30
+        },
+        "srhady-willow-event": {
+          "total": 14,
+          "cricket": 14,
+          "football": 0,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 14
         },
         "drmlive-fancode-mirror": {
           "total": 29,
@@ -919,22 +962,30 @@
       "leaks": []
     },
     "today_match": {
-      "total": 22,
-      "published": 22,
+      "total": 21,
+      "published": 21,
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_football": 16,
+        "confirmed_football": 15,
         "confirmed_cricket": 6
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 21,
+          "total": 19,
           "cricket": 6,
-          "football": 15,
+          "football": 13,
           "quarantined": 0,
           "rejected": 0,
-          "published": 21
+          "published": 19
+        },
+        "sportlive-fancode-backup": {
+          "total": 1,
+          "cricket": 0,
+          "football": 1,
+          "quarantined": 0,
+          "rejected": 0,
+          "published": 1
         },
         "vk1817-fancode-mirror": {
           "total": 2,
@@ -968,12 +1019,12 @@
           "published": 13
         },
         "sportlive-fancode-backup": {
-          "total": 29,
-          "cricket": 16,
+          "total": 28,
+          "cricket": 15,
           "football": 13,
           "quarantined": 0,
           "rejected": 0,
-          "published": 29
+          "published": 28
         },
         "vk1817-fancode-mirror": {
           "total": 29,
@@ -1005,15 +1056,15 @@
     "wrongly_refused": []
   },
   "sport_pipeline": {
-    "raw_events": 354,
+    "raw_events": 357,
     "cricket_kept": 25,
     "football_kept": 26,
     "other_discarded": 7,
     "unresolved": 0,
-    "today_final": 22,
+    "today_final": 21,
     "upcoming_final": 35,
     "published_states": {
-      "confirmed_football": 29,
+      "confirmed_football": 28,
       "confirmed_cricket": 28
     },
     "other_sport_leak": 0,
@@ -1040,54 +1091,54 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 3,
+      "provider_or_authority": 1,
       "estimate": 0,
-      "none": 19
+      "none": 20
     }
   },
   "fixture_stream_health": {
-    "fixtures": 69,
-    "published_fixtures": 57,
+    "fixtures": 67,
+    "published_fixtures": 56,
     "fixtures_with_verified_stream": 18,
-    "fixtures_with_zero_verified": 51,
+    "fixtures_with_zero_verified": 49,
     "published_without_stream": 37,
-    "fallback_available": 12,
+    "fallback_available": 11,
     "targeted_fixtures": 6,
     "targeted_attempts": 35,
     "fixtures_with_a_first_link_time": 2,
     "candidate_routes": 107,
-    "verified_routes": 35,
-    "failed_routes": 72,
+    "verified_routes": 36,
+    "failed_routes": 71,
     "fixtures_touched_by_a_route_failure": 28,
     "fixtures_left_with_nothing": 10,
-    "distinct_failure_codes": 8,
+    "distinct_failure_codes": 7,
     "unrecognised_candidate_groups": 36,
-    "unrecognised_failed_routes": 96
+    "unrecognised_failed_routes": 97
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
-    "fixtures": 57,
+    "fixtures": 56,
     "verified": 3,
     "partial_authority": 0,
-    "unverified": 42,
-    "conflict": 12,
-    "matched_by_two_independent_authorities": 12,
-    "authority_agreements": 2,
-    "authority_disagreements": 0,
-    "card_status_conflicts": 1,
+    "unverified": 52,
+    "conflict": 1,
+    "matched_by_two_independent_authorities": 2,
+    "authority_agreements": 1,
+    "authority_disagreements": 1,
+    "card_status_conflicts": 0,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 2
+    "not_published": 3
   },
   "stream_health": {
     "sources_in_outage": [
       "kajju-sonyliv-backup"
     ],
-    "published_fixtures": 57,
+    "published_fixtures": 56,
     "fixtures_with_stream": 16,
-    "fixtures_playable_via_catalogue": 4,
-    "fixtures_with_fresh_stream": 13,
-    "fixtures_with_carried_stream": 3,
+    "fixtures_playable_via_catalogue": 3,
+    "fixtures_with_fresh_stream": 14,
+    "fixtures_with_carried_stream": 2,
     "today_with_stream": 16,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
