@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:44:31.145068+00:00",
+  "generated_at": "2026-12-26T00:04:16.264174+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -10,15 +10,9 @@
       "state": "ok",
       "requests": 6,
       "requests_ok": 6,
-      "fixtures": 332,
+      "fixtures": 356,
       "unknown_statuses": [],
       "attempts": [
-        {
-          "sport": "cricket",
-          "date": "2026-12-24",
-          "result": "ok",
-          "fixtures": 2
-        },
         {
           "sport": "cricket",
           "date": "2026-12-25",
@@ -32,10 +26,10 @@
           "fixtures": 8
         },
         {
-          "sport": "football",
-          "date": "2026-12-24",
+          "sport": "cricket",
+          "date": "2026-12-27",
           "result": "ok",
-          "fixtures": 52
+          "fixtures": 10
         },
         {
           "sport": "football",
@@ -48,6 +42,12 @@
           "date": "2026-12-26",
           "result": "ok",
           "fixtures": 235
+        },
+        {
+          "sport": "football",
+          "date": "2026-12-27",
+          "result": "ok",
+          "fixtures": 68
         }
       ]
     },
@@ -57,16 +57,10 @@
       "shadow_only": true,
       "state": "ok",
       "requests": 6,
-      "requests_ok": 6,
-      "fixtures": 116,
+      "requests_ok": 5,
+      "fixtures": 110,
       "unknown_statuses": [],
       "attempts": [
-        {
-          "sport": "cricket",
-          "date": "2026-12-24",
-          "result": "ok",
-          "fixtures": 29
-        },
         {
           "sport": "cricket",
           "date": "2026-12-25",
@@ -80,10 +74,10 @@
           "fixtures": 10
         },
         {
-          "sport": "football",
-          "date": "2026-12-24",
-          "result": "ok",
-          "fixtures": 0
+          "sport": "cricket",
+          "date": "2026-12-27",
+          "result": "INCONCLUSIVE",
+          "reason": "http 502"
         },
         {
           "sport": "football",
@@ -96,6 +90,12 @@
           "date": "2026-12-26",
           "result": "ok",
           "fixtures": 72
+        },
+        {
+          "sport": "football",
+          "date": "2026-12-27",
+          "result": "ok",
+          "fixtures": 23
         }
       ]
     }
@@ -107,12 +107,13 @@
     "fixtures": 40,
     "verdicts": {
       "CONFLICT": 1,
-      "UNVERIFIED": 33,
-      "VERIFIED": 6
+      "UNVERIFIED": 29,
+      "VERIFIED": 9,
+      "PARTIAL_AUTHORITY": 1
     },
-    "verified": 6,
-    "partial_authority": 0,
-    "unverified": 33,
+    "verified": 9,
+    "partial_authority": 1,
+    "unverified": 29,
     "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
@@ -120,22 +121,23 @@
         "unmatched": 34
       },
       "livescore": {
-        "matched": 5,
-        "unmatched": 35
+        "matched": 9,
+        "unmatched": 31
       }
     },
-    "matched_by_two_independent_authorities": 3,
-    "authority_agreements": 3,
+    "matched_by_two_independent_authorities": 2,
+    "authority_agreements": 2,
     "authority_disagreements": 0,
     "card_status_conflicts": 1,
     "conflict_reason_counts": {
+      "kickoff": 2,
       "card says LIVE, authority says UPCOMING": 1
     },
-    "identity_near_misses": 2,
+    "identity_near_misses": 4,
     "independent_authority_count_distribution": {
-      "0": 33,
-      "1": 4,
-      "2": 3
+      "0": 29,
+      "1": 9,
+      "2": 2
     },
     "unknown_authority_statuses": {
       "livescore": [],
@@ -143,6 +145,22 @@
     }
   },
   "identity_near_misses": [
+    {
+      "fixture": "Al Nassr FC vs Al Wasl F C",
+      "authority": "espn-header",
+      "authority_name": "Al Nassr vs Al Wasl",
+      "agreed_side": "al nassr",
+      "ours": "al wasl f c",
+      "theirs": "al wasl"
+    },
+    {
+      "fixture": "Al Nassr FC vs Al Wasl F C",
+      "authority": "livescore",
+      "authority_name": "Al Nassr vs Al-Wasl",
+      "agreed_side": "al nassr",
+      "ours": "al wasl f c",
+      "theirs": "al wasl"
+    },
     {
       "fixture": "Sheffield United F C vs Middlesbrough F C",
       "authority": "espn-header",
@@ -162,11 +180,11 @@
   ],
   "fixtures": [
     {
-      "fixture_id": "provider:australia-vs-new-zealand|trans tasman trophy|2026-12-25",
+      "fixture_id": "provider:australia-vs-new-zealand|trans tasman trophy|2026-12-26",
       "card_id": "australia-vs-new-zealand",
       "name": "Australia vs New Zealand",
       "competition": "Trans-Tasman Trophy",
-      "kickoff": "2026-12-25T23:44:31+00:00",
+      "kickoff": "2026-12-26T00:04:16+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -195,7 +213,7 @@
           "competition": "New Zealand tour of Australia 2026/27",
           "competition_id": "24270",
           "kickoff": "2026-12-25T23:30:00+00:00",
-          "kickoff_delta_minutes": -14.5,
+          "kickoff_delta_minutes": -34.3,
           "status_raw": "Scheduled",
           "status_code": "Scheduled",
           "status": "UPCOMING",
@@ -225,7 +243,7 @@
           "competition": "Australia v New Zealand",
           "competition_id": "24906",
           "kickoff": "2026-12-25T23:30:00+00:00",
-          "kickoff_delta_minutes": -14.5,
+          "kickoff_delta_minutes": -34.3,
           "status_raw": "Play in progress",
           "status_code": "33",
           "status": "LIVE",
@@ -244,6 +262,8 @@
       ],
       "near_miss_count": 1,
       "conflict_reasons": [
+        "kickoff: ours 2026-12-26T00:04, espn-header 2026-12-25T23:30 (-34.3 min)",
+        "kickoff: ours 2026-12-26T00:04, livescore 2026-12-25T23:30 (-34.3 min)",
         "card says LIVE, authority says UPCOMING"
       ],
       "authority_agreement": "SINGLE",
@@ -437,17 +457,39 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1843531",
+          "upstream_family": "LiveScore",
+          "name": "Adelaide United vs Central Coast Mariners",
+          "home": "Adelaide United",
+          "away": "Central Coast Mariners",
+          "home_team_id": "410",
+          "away_team_id": "3627",
+          "competition": "A-League",
+          "competition_id": "128",
+          "kickoff": "2026-12-27T09:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "10",
+          "format": "",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -512,10 +554,28 @@
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "unmatched"
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Al Nassr vs Al Wasl",
+              "event_id": "401912622",
+              "agreed_side": "al nassr",
+              "ours": "al wasl f c",
+              "theirs": "al wasl"
+            }
+          ]
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Al Nassr vs Al-Wasl",
+              "event_id": "1873572",
+              "agreed_side": "al nassr",
+              "ours": "al wasl f c",
+              "theirs": "al wasl"
+            }
+          ]
         }
       },
       "authority_upstreams": [],
@@ -1092,17 +1152,39 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1843529",
+          "upstream_family": "LiveScore",
+          "name": "Melbourne City FC vs Auckland FC",
+          "home": "Melbourne City FC",
+          "away": "Auckland FC",
+          "home_team_id": "436",
+          "away_team_id": "335031",
+          "competition": "A-League",
+          "competition_id": "128",
+          "kickoff": "2026-12-27T07:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "10",
+          "format": "",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -1622,17 +1704,39 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1832796",
+          "upstream_family": "LiveScore",
+          "name": "Sydney Thunder vs Melbourne Renegades",
+          "home": "Sydney Thunder",
+          "away": "Melbourne Renegades",
+          "home_team_id": "86313",
+          "away_team_id": "86312",
+          "competition": "Big Bash League",
+          "competition_id": "25844",
+          "kickoff": "2026-12-27T08:15:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "Match 14",
+          "format": "Domestic Twenty20",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -1826,8 +1930,8 @@
         },
         "livescore": {
           "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
+          "matched_by": "ambiguous",
+          "verified": false,
           "event_id": "1743147",
           "upstream_family": "LiveScore",
           "name": "South Africa vs England",
@@ -1849,16 +1953,17 @@
         }
       },
       "authority_upstreams": [
-        "ESPN",
+        "ESPN"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [
         "LiveScore"
       ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
+      "near_miss_count": 1,
       "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "PARTIAL_AUTHORITY",
       "tab": "upcoming"
     },
     {
@@ -2011,18 +2116,131 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1759404",
+          "upstream_family": "LiveScore",
+          "name": "India vs Sri Lanka",
+          "home": "India",
+          "away": "Sri Lanka",
+          "home_team_id": "86102",
+          "away_team_id": "86129",
+          "competition": "India v Sri Lanka",
+          "competition_id": "24928",
+          "kickoff": "2026-12-27T13:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "3rd T20I",
+          "format": "Twenty20",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
+    }
+  ],
+  "retired_or_unpublished": [
+    {
+      "fixture_id": "provider:australia-vs-new-zealand|trans tasman trophy|2026-12-25",
+      "card_id": "australia-vs-new-zealand",
+      "name": "Australia vs New Zealand",
+      "competition": "Trans-Tasman Trophy",
+      "kickoff": "2026-12-25T23:44:31+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1528713",
+          "upstream_family": "ESPN",
+          "name": "Australia vs New Zealand",
+          "home": "Australia",
+          "away": "New Zealand",
+          "home_team_id": "2",
+          "away_team_id": "5",
+          "competition": "New Zealand tour of Australia 2026/27",
+          "competition_id": "24270",
+          "kickoff": "2026-12-25T23:30:00+00:00",
+          "kickoff_delta_minutes": -14.5,
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "3rd Test",
+          "format": "Test",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
+          "espn_completed": null,
+          "espn_end_date_raw": "2026-12-30T23:59:00Z",
+          "authority_uid": "s:200~e:1528713~c:1528713"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "ambiguous",
+          "verified": false,
+          "event_id": "1758330",
+          "upstream_family": "LiveScore",
+          "name": "Australia vs New Zealand",
+          "home": "Australia",
+          "away": "New Zealand",
+          "home_team_id": "86103",
+          "away_team_id": "86122",
+          "competition": "Australia v New Zealand",
+          "competition_id": "24906",
+          "kickoff": "2026-12-25T23:30:00+00:00",
+          "kickoff_delta_minutes": -14.5,
+          "status_raw": "Play in progress",
+          "status_code": "33",
+          "status": "LIVE",
+          "sport": "cricket",
+          "round": "3rd Test",
+          "format": "Test",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "ESPN"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [
+        "LiveScore"
+      ],
+      "near_miss_count": 1,
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT"
     }
   ]
 }
