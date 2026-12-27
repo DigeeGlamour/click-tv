@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-27T13:24:33.718237+00:00",
+  "generated_at": "2026-12-27T13:45:43.445062+00:00",
   "note": "One row per fixture. A route is not a match: a fixture carried by three feeds with backups is a dozen routes, and most of them can fail while the match plays. Route failures are counted here against the fixtures they belong to.",
   "totals": {
-    "fixtures": 54,
-    "published_fixtures": 46,
-    "fixtures_with_verified_stream": 8,
-    "fixtures_with_zero_verified": 46,
+    "fixtures": 55,
+    "published_fixtures": 45,
+    "fixtures_with_verified_stream": 6,
+    "fixtures_with_zero_verified": 49,
     "published_without_stream": 39,
     "fallback_available": 4,
-    "targeted_fixtures": 2,
-    "targeted_attempts": 14,
-    "fixtures_with_a_first_link_time": 1,
-    "candidate_routes": 62,
+    "targeted_fixtures": 1,
+    "targeted_attempts": 7,
+    "fixtures_with_a_first_link_time": 0,
+    "candidate_routes": 70,
     "verified_routes": 23,
-    "failed_routes": 39,
-    "fixtures_touched_by_a_route_failure": 16,
-    "fixtures_left_with_nothing": 8,
+    "failed_routes": 47,
+    "fixtures_touched_by_a_route_failure": 17,
+    "fixtures_left_with_nothing": 10,
     "distinct_failure_codes": 9,
-    "unrecognised_candidate_groups": 50,
+    "unrecognised_candidate_groups": 51,
     "unrecognised_failed_routes": 79
   },
   "failure_codes": {
-    "http_403": 54,
-    "http_404": 19,
-    "browser_unreachable": 16,
-    "http_475": 9,
+    "http_403": 55,
+    "http_404": 20,
+    "browser_unreachable": 15,
+    "http_475": 14,
+    "timeout": 8,
     "invalid_content": 8,
-    "verification_failed": 5,
     "dns": 2,
-    "timeout": 2,
     "http_429": 1,
+    "verification_failed": 1,
     "http_400": 1,
     "http_410": 1
   },
   "failure_code_fixtures": {
-    "http_403": 7,
+    "http_403": 8,
     "browser_unreachable": 6,
-    "http_404": 5,
+    "http_404": 6,
     "dns": 2,
-    "http_475": 1,
+    "timeout": 2,
     "http_400": 1,
     "verification_failed": 1,
-    "http_410": 1,
-    "timeout": 1
+    "http_475": 1,
+    "http_410": 1
   },
   "fixtures": [
     {
@@ -54,16 +54,16 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 15,
-      "verified_stream_count": 1,
-      "failed_stream_count": 14,
+      "candidate_stream_count": 24,
+      "verified_stream_count": 4,
+      "failed_stream_count": 20,
       "unchecked_stream_count": 0,
       "failure_codes": [
         "http_403",
-        "http_475",
-        "browser_unreachable"
+        "timeout",
+        "http_475"
       ],
-      "fallback_available": false,
+      "fallback_available": true,
       "published": true,
       "published_tab": "today",
       "published_without_stream": false,
@@ -238,33 +238,6 @@
       "targeted": false
     },
     {
-      "fixture_id": "sydney-thunder-vs-melbourne-renegades",
-      "fixture_key": "sydney-thunder-vs-melbourne-renegades",
-      "fixture_name": "Sydney Thunder vs Melbourne Renegades",
-      "recognised_fixture": true,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 8,
-      "verified_stream_count": 4,
-      "failed_stream_count": 4,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "http_403",
-        "dns",
-        "browser_unreachable"
-      ],
-      "fallback_available": true,
-      "published": true,
-      "published_tab": "today",
-      "published_without_stream": false,
-      "target_attempt_count": 7,
-      "last_attempt_bucket": "2026-12-27T08:20Z",
-      "first_link_at": "",
-      "targeted": true
-    },
-    {
       "fixture_id": "bkfc",
       "fixture_key": "bkfc",
       "fixture_name": "BKFC",
@@ -327,8 +300,8 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 4,
-      "verified_stream_count": 1,
+      "candidate_stream_count": 3,
+      "verified_stream_count": 0,
       "failed_stream_count": 3,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -370,6 +343,33 @@
       "last_attempt_bucket": "",
       "first_link_at": "",
       "targeted": false
+    },
+    {
+      "fixture_id": "sydney-thunder-vs-melbourne-renegades",
+      "fixture_key": "sydney-thunder-vs-melbourne-renegades",
+      "fixture_name": "Sydney Thunder vs Melbourne Renegades",
+      "recognised_fixture": true,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 7,
+      "verified_stream_count": 4,
+      "failed_stream_count": 3,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_403",
+        "dns",
+        "browser_unreachable"
+      ],
+      "fallback_available": true,
+      "published": true,
+      "published_tab": "today",
+      "published_without_stream": false,
+      "target_attempt_count": 7,
+      "last_attempt_bucket": "2026-12-27T08:20Z",
+      "first_link_at": "",
+      "targeted": true
     },
     {
       "fixture_id": "atp",
@@ -501,6 +501,58 @@
       "targeted": false
     },
     {
+      "fixture_id": "modena-vs-palermo",
+      "fixture_key": "modena-vs-palermo",
+      "fixture_name": "Modena vs Palermo",
+      "recognised_fixture": true,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 3,
+      "verified_stream_count": 1,
+      "failed_stream_count": 2,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "timeout",
+        "browser_unreachable"
+      ],
+      "fallback_available": false,
+      "published": true,
+      "published_tab": "today",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "rsc-anderlecht-vs-sint-truidense-vv",
+      "fixture_key": "rsc-anderlecht-vs-sint-truidense-vv",
+      "fixture_name": "RSC Anderlecht vs Sint Truidense VV",
+      "recognised_fixture": true,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 2,
+      "verified_stream_count": 0,
+      "failed_stream_count": 2,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_403",
+        "browser_unreachable"
+      ],
+      "fallback_available": false,
+      "published": true,
+      "published_tab": "today",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
       "fixture_id": "smackdown",
       "fixture_key": "smackdown",
       "fixture_name": "SmackDown",
@@ -580,7 +632,7 @@
       "fixture_id": "adelaide-united-vs-central-coast-mariners",
       "fixture_key": "adelaide-united-vs-central-coast-mariners",
       "fixture_name": "Adelaide United vs Central Coast Mariners",
-      "recognised_fixture": true,
+      "recognised_fixture": false,
       "source_id": "sm-sports-data",
       "source_ids": [
         "sm-sports-data"
@@ -593,8 +645,8 @@
         "timeout"
       ],
       "fallback_available": false,
-      "published": true,
-      "published_tab": "today",
+      "published": false,
+      "published_tab": "",
       "published_without_stream": false,
       "target_attempt_count": 7,
       "last_attempt_bucket": "2026-12-27T09:05Z",
@@ -740,7 +792,7 @@
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "verification_failed"
+        "timeout"
       ],
       "fallback_available": false,
       "published": false,
@@ -755,7 +807,7 @@
       "fixture_id": "coventry-city-vs-chelsea",
       "fixture_key": "coventry-city-vs-chelsea",
       "fixture_name": "Coventry City vs Chelsea",
-      "recognised_fixture": false,
+      "recognised_fixture": true,
       "source_id": "sm-sports-data",
       "source_ids": [
         "sm-sports-data"
@@ -765,7 +817,7 @@
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "http_403"
+        "http_404"
       ],
       "fallback_available": false,
       "published": false,
@@ -780,7 +832,7 @@
       "fixture_id": "cremonese-vs-ascoli",
       "fixture_key": "cremonese-vs-ascoli",
       "fixture_name": "Cremonese vs Ascoli",
-      "recognised_fixture": false,
+      "recognised_fixture": true,
       "source_id": "sm-sports-data",
       "source_ids": [
         "sm-sports-data"
@@ -1127,6 +1179,31 @@
       "targeted": false
     },
     {
+      "fixture_id": "manchester-united-vs-nottingham-forest",
+      "fixture_key": "manchester-united-vs-nottingham-forest",
+      "fixture_name": "Manchester United vs Nottingham Forest",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 1,
+      "verified_stream_count": 0,
+      "failed_stream_count": 1,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_403"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
       "fixture_id": "miami-dolphins-vs-los-angeles-chargers",
       "fixture_key": "miami-dolphins-vs-los-angeles-chargers",
       "fixture_name": "Miami Dolphins vs Los Angeles Chargers",
@@ -1177,31 +1254,6 @@
       "targeted": false
     },
     {
-      "fixture_id": "modena-vs-palermo",
-      "fixture_key": "modena-vs-palermo",
-      "fixture_name": "Modena vs Palermo",
-      "recognised_fixture": true,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 3,
-      "verified_stream_count": 2,
-      "failed_stream_count": 1,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "browser_unreachable"
-      ],
-      "fallback_available": true,
-      "published": true,
-      "published_tab": "today",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
       "fixture_id": "montreal-canadiens-vs-dallas-stars",
       "fixture_key": "montreal-canadiens-vs-dallas-stars",
       "fixture_name": "Montréal Canadiens vs Dallas Stars",
@@ -1215,7 +1267,7 @@
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "verification_failed"
+        "timeout"
       ],
       "fallback_available": false,
       "published": false,
@@ -1265,7 +1317,7 @@
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "verification_failed"
+        "timeout"
       ],
       "fallback_available": false,
       "published": false,
@@ -1315,7 +1367,7 @@
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "verification_failed"
+        "timeout"
       ],
       "fallback_available": false,
       "published": false,
@@ -1420,31 +1472,6 @@
       "fallback_available": false,
       "published": false,
       "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "rsc-anderlecht-vs-sint-truidense-vv",
-      "fixture_key": "rsc-anderlecht-vs-sint-truidense-vv",
-      "fixture_name": "RSC Anderlecht vs Sint Truidense VV",
-      "recognised_fixture": true,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 2,
-      "verified_stream_count": 1,
-      "failed_stream_count": 1,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "browser_unreachable"
-      ],
-      "fallback_available": false,
-      "published": true,
-      "published_tab": "today",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
@@ -2047,6 +2074,29 @@
       "published": true,
       "published_tab": "upcoming",
       "published_without_stream": true,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "chinnor-vs-rotherham-titans",
+      "fixture_key": "chinnor-vs-rotherham-titans",
+      "fixture_name": "Chinnor vs Rotherham Titans",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 1,
+      "verified_stream_count": 1,
+      "failed_stream_count": 0,
+      "unchecked_stream_count": 0,
+      "failure_codes": [],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
       "first_link_at": "",
