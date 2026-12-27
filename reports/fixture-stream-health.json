@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:04:39.068588+00:00",
+  "generated_at": "2026-12-27T15:24:44.086345+00:00",
   "note": "One row per fixture. A route is not a match: a fixture carried by three feeds with backups is a dozen routes, and most of them can fail while the match plays. Route failures are counted here against the fixtures they belong to.",
   "totals": {
     "fixtures": 56,
@@ -11,25 +11,27 @@
     "targeted_fixtures": 1,
     "targeted_attempts": 7,
     "fixtures_with_a_first_link_time": 0,
-    "candidate_routes": 76,
-    "verified_routes": 25,
-    "failed_routes": 51,
+    "candidate_routes": 79,
+    "verified_routes": 24,
+    "failed_routes": 55,
     "fixtures_touched_by_a_route_failure": 16,
     "fixtures_left_with_nothing": 9,
-    "distinct_failure_codes": 9,
-    "unrecognised_candidate_groups": 46,
-    "unrecognised_failed_routes": 75
+    "distinct_failure_codes": 11,
+    "unrecognised_candidate_groups": 47,
+    "unrecognised_failed_routes": 76
   },
   "failure_codes": {
     "http_403": 56,
     "http_404": 19,
-    "browser_unreachable": 17,
+    "browser_unreachable": 19,
     "http_475": 14,
     "invalid_content": 8,
-    "timeout": 5,
+    "http_451": 4,
+    "timeout": 3,
     "dns": 2,
     "verification_failed": 2,
     "http_429": 1,
+    "ssl": 1,
     "http_400": 1,
     "http_410": 1
   },
@@ -37,12 +39,14 @@
     "http_403": 8,
     "browser_unreachable": 7,
     "http_404": 5,
-    "timeout": 3,
     "dns": 2,
-    "http_400": 1,
-    "http_410": 1,
+    "timeout": 2,
     "verification_failed": 1,
-    "http_475": 1
+    "http_475": 1,
+    "http_400": 1,
+    "http_451": 1,
+    "http_410": 1,
+    "ssl": 1
   },
   "fixtures": [
     {
@@ -54,14 +58,15 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 25,
+      "candidate_stream_count": 29,
       "verified_stream_count": 4,
-      "failed_stream_count": 21,
+      "failed_stream_count": 25,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "timeout",
         "http_403",
+        "timeout",
         "http_475",
+        "http_451",
         "browser_unreachable"
       ],
       "fallback_available": true,
@@ -227,7 +232,7 @@
       "unchecked_stream_count": 0,
       "failure_codes": [
         "http_403",
-        "timeout",
+        "ssl",
         "browser_unreachable"
       ],
       "fallback_available": true,
@@ -355,8 +360,8 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 6,
-      "verified_stream_count": 3,
+      "candidate_stream_count": 5,
+      "verified_stream_count": 2,
       "failed_stream_count": 3,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -367,33 +372,6 @@
       "fallback_available": true,
       "published": true,
       "published_tab": "today",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "melbourne-city-vs-auckland-fc",
-      "fixture_key": "melbourne-city-vs-auckland-fc",
-      "fixture_name": "Melbourne City vs Auckland FC",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 3,
-      "verified_stream_count": 0,
-      "failed_stream_count": 3,
-      "unchecked_stream_count": 0,
-      "failure_codes": [
-        "timeout",
-        "http_403",
-        "browser_unreachable"
-      ],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
       "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
@@ -530,6 +508,32 @@
       "targeted": false
     },
     {
+      "fixture_id": "melbourne-city-vs-auckland-fc",
+      "fixture_key": "melbourne-city-vs-auckland-fc",
+      "fixture_name": "Melbourne City vs Auckland FC",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 3,
+      "verified_stream_count": 1,
+      "failed_stream_count": 2,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "http_403",
+        "browser_unreachable"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
       "fixture_id": "smackdown",
       "fixture_key": "smackdown",
       "fixture_name": "SmackDown",
@@ -614,8 +618,8 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "candidate_stream_count": 2,
-      "verified_stream_count": 1,
+      "candidate_stream_count": 1,
+      "verified_stream_count": 0,
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -916,6 +920,31 @@
       ],
       "candidate_stream_count": 1,
       "verified_stream_count": 0,
+      "failed_stream_count": 1,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "browser_unreachable"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "exeter-chiefs-vs-saracens",
+      "fixture_key": "exeter-chiefs-vs-saracens",
+      "fixture_name": "Exeter Chiefs vs Saracens",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 3,
+      "verified_stream_count": 2,
       "failed_stream_count": 1,
       "unchecked_stream_count": 0,
       "failure_codes": [
@@ -1356,6 +1385,31 @@
       "targeted": false
     },
     {
+      "fixture_id": "rc-vannes-vs-stade-rochelais",
+      "fixture_key": "rc-vannes-vs-stade-rochelais",
+      "fixture_name": "RC Vannes vs Stade Rochelais",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 2,
+      "verified_stream_count": 1,
+      "failed_stream_count": 1,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "browser_unreachable"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
       "fixture_id": "sacramento-kings-vs-utah-jazz",
       "fixture_key": "sacramento-kings-vs-utah-jazz",
       "fixture_name": "Sacramento Kings vs Utah Jazz",
@@ -1777,29 +1831,6 @@
       "published": true,
       "published_tab": "upcoming",
       "published_without_stream": true,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
-    },
-    {
-      "fixture_id": "benetton-treviso-vs-zebre-rugby",
-      "fixture_key": "benetton-treviso-vs-zebre-rugby",
-      "fixture_name": "Benetton Treviso vs Zebre Rugby",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 1,
-      "verified_stream_count": 1,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
       "target_attempt_count": 0,
       "last_attempt_bucket": "",
       "first_link_at": "",
