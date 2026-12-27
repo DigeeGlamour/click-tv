@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T18:04:52.378909+00:00",
+  "generated_at": "2026-12-27T18:24:55.583507+00:00",
   "configured_source_count": 22,
   "content_states": {
     "FRESH": 4,
     "STALE": 10,
-    "EMPTY": 5,
-    "UNREACHABLE": 3
+    "EMPTY": 4,
+    "UNREACHABLE": 4
   },
   "source_count": 22,
   "unconfigured_source_count": 0,
@@ -14,12 +14,12 @@
     "parsed_events": 292,
     "sport_allowed_events": 77,
     "deduped_events": 111,
-    "published_unique_fixtures": 117,
-    "published_today": 9,
+    "published_unique_fixtures": 115,
+    "published_today": 7,
     "published_upcoming": 108,
     "dropped_count": 0,
-    "verified_streams": 64,
-    "failed_streams": 131
+    "verified_streams": 61,
+    "failed_streams": 134
   },
   "unconfigured_totals": {
     "raw_items": 0,
@@ -129,8 +129,8 @@
     {
       "source_id": "0matbank-trysports-cricket-live",
       "configured": true,
-      "fetch_status": "success_empty",
-      "http_status": 200,
+      "fetch_status": "error",
+      "http_status": 503,
       "raw_items": 0,
       "parsed_events": 0,
       "sport_allowed_events": 0,
@@ -140,11 +140,11 @@
       "published_upcoming": 0,
       "dropped_count": 0,
       "drop_reasons": [
-        "nothing fetched from this source"
+        "fetch failed: HTTP Error 503: Backend.max_conn reached"
       ],
       "newest_fixture_start": "",
       "future_fixture_count": 0,
-      "content_state": "EMPTY",
+      "content_state": "UNREACHABLE",
       "verified_streams": 0,
       "failed_streams": 0,
       "registry": "today_match"
@@ -200,30 +200,30 @@
       "source_id": "sm-sports-data",
       "configured": true,
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 503,
       "raw_items": 243,
       "parsed_events": 182,
       "sport_allowed_events": 26,
       "deduped_events": 3,
-      "published_unique_fixtures": 8,
-      "published_today": 8,
+      "published_unique_fixtures": 6,
+      "published_today": 6,
       "published_upcoming": 0,
       "dropped_count": 0,
       "drop_reasons": [
         "every fixture this source carries has already kicked off"
       ],
-      "newest_fixture_start": "2026-12-27T18:04:38+00:00",
+      "newest_fixture_start": "2026-12-27T18:24:39+00:00",
       "future_fixture_count": 0,
       "content_state": "STALE",
-      "verified_streams": 64,
-      "failed_streams": 116,
+      "verified_streams": 61,
+      "failed_streams": 119,
       "registry": "today_match"
     },
     {
       "source_id": "sm-fancode",
       "configured": true,
       "fetch_status": "success",
-      "http_status": 304,
+      "http_status": 503,
       "raw_items": 40,
       "parsed_events": 33,
       "sport_allowed_events": 5,
@@ -458,7 +458,7 @@
       "source_id": "vk1817-fancode-mirror",
       "configured": true,
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "raw_items": 36,
       "parsed_events": 1,
       "sport_allowed_events": 0,
@@ -550,7 +550,7 @@
   ],
   "unconfigured_sources": [],
   "invariants": {
-    "checked_at": "2026-12-27T18:04:52.379873+00:00",
+    "checked_at": "2026-12-27T18:24:55.584488+00:00",
     "passed": 10,
     "failed": 0,
     "failures": [],
@@ -603,7 +603,7 @@
       {
         "name": "every published card is credited to a source in the report",
         "passed": true,
-        "detail": "0 of 48 uncredited: []"
+        "detail": "0 of 46 uncredited: []"
       }
     ]
   }

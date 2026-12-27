@@ -1,8 +1,19 @@
 {
-  "timestamp": "2026-12-27T18:04:56.181430+00:00",
+  "timestamp": "2026-12-27T18:24:59.308639+00:00",
   "mode": "today",
-  "count": 114,
+  "count": 120,
   "errors": [
+    {
+      "type": "source_fetch_error",
+      "source_id": "0matbank-trysports-cricket-live",
+      "source_name": "TrySports Cricket Live",
+      "pipeline": "today_match",
+      "status": "failed",
+      "http_status": 503,
+      "attempts": 2,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "timestamp": "2026-12-27T18:24:09.617719+00:00"
+    },
     {
       "type": "source_fetch_error",
       "source_id": "iptvflixbd-fancode-data",
@@ -12,7 +23,7 @@
       "http_status": 404,
       "attempts": 1,
       "error": "HTTP Error 404: Not Found",
-      "timestamp": "2026-12-27T18:04:11.880242+00:00"
+      "timestamp": "2026-12-27T18:24:09.968959+00:00"
     },
     {
       "type": "source_fetch_error",
@@ -23,7 +34,29 @@
       "http_status": 404,
       "attempts": 1,
       "error": "HTTP Error 404: Not Found",
-      "timestamp": "2026-12-27T18:04:11.816091+00:00"
+      "timestamp": "2026-12-27T18:24:09.788839+00:00"
+    },
+    {
+      "type": "source_fetch_error",
+      "source_id": "sm-fancode",
+      "source_name": "SM FanCode Auto Update",
+      "pipeline": "today_match",
+      "status": "stale_cache",
+      "http_status": 503,
+      "attempts": 2,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "timestamp": "2026-12-27T18:24:09.619315+00:00"
+    },
+    {
+      "type": "source_fetch_error",
+      "source_id": "sm-sports-data",
+      "source_name": "SM Live and Upcoming Sports Data",
+      "pipeline": "today_match",
+      "status": "stale_cache",
+      "http_status": 503,
+      "attempts": 2,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "timestamp": "2026-12-27T18:24:09.618898+00:00"
     },
     {
       "type": "source_fetch_error",
@@ -32,9 +65,9 @@
       "pipeline": "direct_channel",
       "status": "failed",
       "http_status": 404,
-      "attempts": 1,
+      "attempts": 2,
       "error": "HTTP Error 404: Not Found",
-      "timestamp": "2026-12-27T18:04:11.906186+00:00"
+      "timestamp": "2026-12-27T18:24:10.005981+00:00"
     },
     {
       "type": "source_fetch_error",
@@ -43,9 +76,39 @@
       "pipeline": "today_match",
       "status": "failed",
       "http_status": 404,
-      "attempts": 1,
+      "attempts": 2,
       "error": "HTTP Error 404: Not Found",
-      "timestamp": "2026-12-27T18:04:11.766242+00:00"
+      "timestamp": "2026-12-27T18:24:09.616468+00:00"
+    },
+    {
+      "id": "al-nassr-vs-al-wasl",
+      "name": "Al Nassr vs Al Wasl",
+      "source_id": "sm-sports-data",
+      "source_pipeline": "today_match",
+      "category": "today_match",
+      "verification_status": "failed",
+      "verification_mode": "global",
+      "http_status": 404,
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "verification_error": "HTTP 404: Not Found",
+      "url": "https://streams.thefoxhole.app/live/203759/master.m3u8",
+      "failure_class": "permanent",
+      "type": "stream_verification_error"
+    },
+    {
+      "id": "al-nassr-vs-al-wasl",
+      "name": "Al Nassr vs Al Wasl",
+      "source_id": "sm-sports-data",
+      "source_pipeline": "today_match",
+      "category": "today_match",
+      "verification_status": "failed",
+      "verification_mode": "global",
+      "http_status": 404,
+      "verification_error": "HTTP 404: Not Found",
+      "url": "https://chatgpt.hereisman.net/playlist/63461/load-playlist-multi",
+      "failure_class": "permanent",
+      "type": "stream_verification_error"
     },
     {
       "id": "2026-ballon-dor",
@@ -768,10 +831,10 @@
       "category": "today_match",
       "verification_status": "failed",
       "verification_mode": "global",
-      "http_status": 404,
-      "verification_error": "HTTP 404: Not Found",
+      "http_status": 0,
+      "verification_error": "Request timed out",
       "url": "https://live1080.nyxelledgepipeline.com/live/channel6.flv",
-      "failure_class": "permanent",
+      "failure_class": "transient",
       "type": "stream_verification_error"
     },
     {
@@ -832,6 +895,20 @@
       "verification_error": "HTTP 403: Forbidden",
       "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zywvfxxglk/out/v1/d22072d1eb754cf3bab56a1c1efb43e4/cenc.mpd",
       "failure_class": "vantage_shaped",
+      "type": "stream_verification_error"
+    },
+    {
+      "id": "melbourne-city-vs-auckland-fc",
+      "name": "Melbourne City vs Auckland FC",
+      "source_id": "sm-sports-data",
+      "source_pipeline": "today_match",
+      "category": "today_match",
+      "verification_status": "failed",
+      "verification_mode": "global",
+      "http_status": 404,
+      "verification_error": "HTTP 404: Not Found",
+      "url": "https://live1080.nyxelledgepipeline.com/live/channel19.flv",
+      "failure_class": "permanent",
       "type": "stream_verification_error"
     },
     {
@@ -1139,13 +1216,12 @@
       "source_pipeline": "today_match",
       "category": "today_match",
       "verification_status": "failed",
-      "verification_mode": "global",
-      "http_status": 260,
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "verification_error": "Stream verification failed",
+      "verification_mode": "same_run_player_gate",
+      "verification_note": "Retained in verification reports but hidden from Click TV: neither the browser-style direct retry nor the configured proxy proved playable media in this run.",
+      "http_status": 403,
+      "verification_error": "HTTP 403: Forbidden",
       "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
-      "failure_class": "unknown",
+      "failure_class": "vantage_shaped",
       "type": "stream_verification_error"
     },
     {
@@ -1452,13 +1528,12 @@
       "source_pipeline": "today_match",
       "category": "today_match",
       "verification_status": "failed",
-      "verification_mode": "global",
-      "http_status": 260,
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "verification_error": "Stream verification failed",
+      "verification_mode": "same_run_player_gate",
+      "verification_note": "Retained in verification reports but hidden from Click TV: neither the browser-style direct retry nor the configured proxy proved playable media in this run.",
+      "http_status": 403,
+      "verification_error": "HTTP 403: Forbidden",
       "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
-      "failure_class": "unknown",
+      "failure_class": "vantage_shaped",
       "type": "stream_verification_error"
     },
     {
