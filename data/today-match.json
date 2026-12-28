@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-28T15:45:11.555813+00:00",
+  "updated_at": "2026-12-28T16:04:32.832122+00:00",
   "count": 5,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -82,7 +82,13 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "LIVE"
+      "lifecycle_state": "END_PENDING",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 1,
+      "carried_forward_misses": 1,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 1 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-28T16:04:29.673070+00:00"
     },
     {
       "id": "south-africa-vs-england",
@@ -425,7 +431,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 12,
+      "carried_forward_misses": 13,
       "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-28T12:24:43.659014+00:00"
     },
@@ -512,9 +518,9 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "start_time": "2026-12-28T15:44:59+00:00",
-      "start_at": "2026-12-28T15:44:59+00:00",
-      "end_time": "2026-12-28T18:14:59+00:00",
+      "start_time": "2026-12-28T16:04:24+00:00",
+      "start_at": "2026-12-28T16:04:24+00:00",
+      "end_time": "2026-12-28T18:34:24+00:00",
       "end_time_source": "sport",
       "competition": "Egyptian Premier League",
       "fixture_id": "provider:arab-contractors-fc-vs-abu-qir-fertilizers-sc|egyptian premier league|2026-12-28",
@@ -629,9 +635,9 @@
       ],
       "resolution": "HD",
       "resolution_height": 720,
-      "start_time": "2026-12-28T15:44:59+00:00",
-      "start_at": "2026-12-28T15:44:59+00:00",
-      "end_time": "2026-12-28T18:14:59+00:00",
+      "start_time": "2026-12-28T16:04:24+00:00",
+      "start_at": "2026-12-28T16:04:24+00:00",
+      "end_time": "2026-12-28T18:34:24+00:00",
       "end_time_source": "sport",
       "competition": "Egyptian Premier League",
       "fixture_id": "provider:el-gouna-fc-vs-ghazl-el-mahalla-fc|egyptian premier league|2026-12-28",
@@ -654,7 +660,7 @@
     {
       "id": "globe-soccer-awards",
       "name": "Globe Soccer Awards",
-      "primary_stream_key": "2cdd09bae0ee628e1cceb3eda5b85ca1878ba1243f0235d50fd2a64c5354e23e",
+      "primary_stream_key": "22cd9669753055d776fa7d975e4ac6f2ac53b95dda80c0cae889d35aa57dbbe0",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://pbs.twimg.com/profile_images/1856754302624124928/zp7Y_XR5.jpg",
@@ -690,14 +696,14 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
+          "host": "otte.live.fly.ww.aiv-cdn.net",
           "drm": {
             "type": "clearkey",
             "protected": true
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_39cda6b9c48e7bb4f5be88073bd20b62",
+          "playback_id": "ctv_2d6595152648be0893206a5330d71a3d",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -796,6 +802,42 @@
       ],
       "channels": [
         {
+          "id": "globe-soccer-awards--dazn-por",
+          "name": "DAZN POR",
+          "normalized_name": "dazn-por",
+          "logo": "https://pbs.twimg.com/profile_images/1856754302624124928/zp7Y_XR5.jpg",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "globe-soccer-awards--dazn-por--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "globe-soccer-awards--dazn-por--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_d033c9bcd8b7cc94d656d7b3",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_39cda6b9c48e7bb4f5be88073bd20b62",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
           "id": "globe-soccer-awards--bein-sports",
           "name": "beIN SPORTS",
           "normalized_name": "bein-sports",
@@ -858,42 +900,6 @@
           ]
         },
         {
-          "id": "globe-soccer-awards--dazn-por",
-          "name": "DAZN POR",
-          "normalized_name": "dazn-por",
-          "logo": "https://pbs.twimg.com/profile_images/1856754302624124928/zp7Y_XR5.jpg",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "globe-soccer-awards--dazn-por--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "globe-soccer-awards--dazn-por--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_d033c9bcd8b7cc94d656d7b3",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_39cda6b9c48e7bb4f5be88073bd20b62",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
           "id": "globe-soccer-awards--sky-top-event",
           "name": "SKY TOP EVENT",
           "normalized_name": "sky-top-event",
@@ -931,7 +937,7 @@
         }
       ],
       "channel_count": 3,
-      "default_channel_id": "globe-soccer-awards--bein-sports",
+      "default_channel_id": "globe-soccer-awards--dazn-por",
       "channel_stats": {
         "streams_in": 5,
         "unresolved_channel_streams": 0,
@@ -957,9 +963,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-28T15:44:59+00:00",
-      "start_at": "2026-12-28T15:44:59+00:00",
-      "end_time": "2026-12-28T18:14:59+00:00",
+      "start_time": "2026-12-28T16:04:24+00:00",
+      "start_at": "2026-12-28T16:04:24+00:00",
+      "end_time": "2026-12-28T18:34:24+00:00",
       "end_time_source": "sport",
       "competition": "Globe Soccer Awards",
       "fixture_id": "provider:globe-soccer-awards|globe soccer awards|2026-12-28",
@@ -975,7 +981,7 @@
       "sport_class_evidence": "football",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_2d6595152648be0893206a5330d71a3d",
+      "playback_id": "ctv_39cda6b9c48e7bb4f5be88073bd20b62",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
