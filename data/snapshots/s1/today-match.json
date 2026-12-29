@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-29T08:22:46.769575+00:00",
+  "updated_at": "2026-12-29T08:37:36.253840+00:00",
   "count": 5,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -65,23 +65,24 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
-      "authority_end_status": "UPCOMING",
+      "authority_end_status": "LIVE",
       "authority_end_confidence": "LOW",
       "authority_end_families": [
         "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (Scheduled, event 1568165)"
+        "ESPN espn-header=Live (Live, event 1568165)"
       ],
       "authority_independent_count": 1,
       "authority_event_ids": {
         "espn-header": "1568165"
       },
+      "authority_status": "LIVE",
       "allow_without_stream": true,
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING"
+      "lifecycle_state": "LIVE"
     },
     {
       "id": "d3-trophy-t20",
@@ -196,7 +197,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 4,
+      "carried_forward_misses": 5,
       "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-29T07:04:39.681302+00:00"
     },
@@ -225,7 +226,7 @@
       "routing_reason": "configured_event_pipeline",
       "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 4,
+      "available_link_count": 5,
       "backups": [
         {
           "name": "Backup-1",
@@ -248,10 +249,9 @@
         },
         {
           "name": "Backup-2",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "header_profile": "android_tv",
-          "proxy_mode": "direct_first",
-          "stream_type": "hls",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
           "requires_headers": false,
           "inherit_manifest_query": false,
           "verification_mode": "global",
@@ -260,13 +260,53 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "sm-sports-data",
-          "host": "drk6xq0vhn.gpcdn.net",
-          "resolution": "HD",
-          "resolution_height": 720,
-          "playback_id": "ctv_a9c0d0540e50d569db165da7501d7c76"
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_3d1ae0064f6e723fe9d7a5cfe024dc8f",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
         },
         {
           "name": "Backup-3",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_ab17c4fa1f5848635c444e5784240c16",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-4",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -329,6 +369,55 @@
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "hls"
+            }
+          ]
+        },
+        {
+          "id": "south-africa-vs-england--willow",
+          "name": "WILLOW",
+          "normalized_name": "willow",
+          "logo": "https://img.sofascore.com/api/v1/team/187747/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "south-africa-vs-england--willow--1",
+          "stream_count": 2,
+          "backup_count": 1,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "south-africa-vs-england--willow--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_acbf11850ddf914cd2786af7",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_3d1ae0064f6e723fe9d7a5cfe024dc8f",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            },
+            {
+              "id": "south-africa-vs-england--willow--2",
+              "role": "backup",
+              "playback_type": "native",
+              "variant_key": "sv_799795f883831e7db0bdf62e",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_ab17c4fa1f5848635c444e5784240c16",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
             }
           ]
         },
@@ -403,52 +492,16 @@
               "stream_type": "hls"
             }
           ]
-        },
-        {
-          "id": "south-africa-vs-england--eurosport",
-          "name": "EUROSPORT",
-          "normalized_name": "eurosport",
-          "logo": "https://img.sofascore.com/api/v1/team/187747/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "south-africa-vs-england--eurosport--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "south-africa-vs-england--eurosport--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_799141c969d7216e1ace6681",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_c67351e2253153c0080f4167a46999a8",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "hls"
-            }
-          ]
         }
       ],
       "channel_count": 4,
       "default_channel_id": "south-africa-vs-england--sky-cricket",
       "channel_stats": {
-        "streams_in": 4,
+        "streams_in": 5,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
         "channels": 4,
-        "variants": 4,
+        "variants": 5,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
@@ -464,9 +517,9 @@
       ],
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-29T08:04:49+00:00",
-      "start_at": "2026-12-29T08:04:49+00:00",
-      "end_time": "2026-12-29T13:04:49+00:00",
+      "start_time": "2026-12-29T08:24:55+00:00",
+      "start_at": "2026-12-29T08:24:55+00:00",
+      "end_time": "2026-12-29T13:24:55+00:00",
       "end_time_source": "sport",
       "competition": "Basil D'Oliveira Trophy",
       "fixture_id": "provider:south-africa-vs-england|basil d oliveira trophy|2026-12-29",
@@ -487,15 +540,14 @@
     {
       "id": "hobart-hurricanes-vs-melbourne-stars",
       "name": "Hobart Hurricanes vs Melbourne Stars",
-      "primary_stream_key": "b401aee157b79db0d8a372d08b37e86fb8a91314848edd6109089bec67551f8b",
+      "primary_stream_key": "4306705a87ea4317a0c5ad4947ffb6fcfa4713fe508953c26c6b8dea274e4c5b",
       "sport_type": "cricket",
       "sport_type_derived": true,
       "logo": "https://img.sofascore.com/api/v1/team/187759/image",
       "category": "today_match",
-      "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-      "header_profile": "android_tv",
-      "proxy_mode": "direct_first",
-      "stream_type": "hls",
+      "header_profile": "android_chrome",
+      "proxy_mode": "proxy_only",
+      "stream_type": "dash",
       "requires_headers": false,
       "inherit_manifest_query": false,
       "verification_mode": "global",
@@ -509,39 +561,10 @@
       "routing_reason": "configured_event_pipeline",
       "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 4,
+      "available_link_count": 2,
       "backups": [
         {
           "name": "Backup-1",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_b4e2832edd9ef108d1a3c142b63da412",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-2",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -568,64 +591,9 @@
             "query_parameters": [],
             "drm": true
           }
-        },
-        {
-          "name": "Backup-3",
-          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "header_profile": "android_tv",
-          "proxy_mode": "direct_first",
-          "stream_type": "hls",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "live.msnetworks.net",
-          "resolution": "HD",
-          "resolution_height": 720,
-          "playback_id": "ctv_d3db77d4731aed5d105acd5a6d14dad7"
         }
       ],
       "channels": [
-        {
-          "id": "hobart-hurricanes-vs-melbourne-stars--ten-sports",
-          "name": "TEN SPORTS",
-          "normalized_name": "ten-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/187759/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "hobart-hurricanes-vs-melbourne-stars--ten-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "hobart-hurricanes-vs-melbourne-stars--ten-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_eb6c4a011fe1867d04593718",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_5380f05ee263973b0ed512c675f12fe4",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "hls"
-            }
-          ]
-        },
         {
           "id": "hobart-hurricanes-vs-melbourne-stars--willow",
           "name": "WILLOW",
@@ -674,52 +642,16 @@
               "stream_type": "dash"
             }
           ]
-        },
-        {
-          "id": "hobart-hurricanes-vs-melbourne-stars--ptv-sports",
-          "name": "PTV SPORTS",
-          "normalized_name": "ptv-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/187759/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "hobart-hurricanes-vs-melbourne-stars--ptv-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "hobart-hurricanes-vs-melbourne-stars--ptv-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_4e122b2d316eb8cd9466d4d5",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_9e307b3ea9b22bcc7796be0716ef58b3",
-              "resolution": "HD",
-              "resolution_height": 720,
-              "stream_type": "hls"
-            }
-          ]
         }
       ],
-      "channel_count": 3,
-      "default_channel_id": "hobart-hurricanes-vs-melbourne-stars--ten-sports",
+      "channel_count": 1,
+      "default_channel_id": "hobart-hurricanes-vs-melbourne-stars--willow",
       "channel_stats": {
-        "streams_in": 4,
+        "streams_in": 2,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 3,
-        "variants": 4,
+        "channels": 1,
+        "variants": 2,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
@@ -733,11 +665,15 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "resolution": "HD",
-      "resolution_height": 720,
-      "start_time": "2026-12-29T08:07:27+00:00",
-      "start_at": "2026-12-29T08:07:27+00:00",
-      "end_time": "2026-12-29T12:07:27+00:00",
+      "drm": {
+        "type": "clearkey",
+        "protected": true
+      },
+      "resolution": "FHD",
+      "resolution_height": 1080,
+      "start_time": "2026-12-29T08:24:55+00:00",
+      "start_at": "2026-12-29T08:24:55+00:00",
+      "end_time": "2026-12-29T12:24:55+00:00",
       "end_time_source": "sport",
       "competition": "Big Bash League",
       "fixture_id": "provider:hobart-hurricanes-vs-melbourne-stars|big bash league|2026-12-29",
@@ -751,92 +687,201 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
+      "authority_end_families": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=Scheduled (Scheduled, event 1545513)",
+        "LiveScore livescore=Play in progress (33, event 1832799)"
+      ],
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1545513); LiveScore livescore=Play in progress (33, event 1832799)",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vdcla41492606553.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/l0t7v31715269757.png",
-      "playback_id": "ctv_c0c1a76f7d264d470b555f85dd1f3c99"
+      "playback_id": "ctv_b4e2832edd9ef108d1a3c142b63da412",
+      "protected_source": true,
+      "requires_credentials": true,
+      "credential_hints": {
+        "headers": [],
+        "query_parameters": [],
+        "drm": true
+      }
     },
     {
       "id": "melbourne-victory-vs-wellington-phoenix",
       "name": "Melbourne Victory vs Wellington Phoenix",
-      "primary_stream_key": "",
+      "primary_stream_key": "8b3daef6eb1043de588fc4ebade3abef8e991ac8efa523ede8e1451a7c02eb4e",
       "sport_type": "football",
       "sport_type_derived": true,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249884_53101_MLV_WEL_fc-Web_1792223293273.jpg",
+      "logo": "https://img.sofascore.com/api/v1/team/5970/image",
       "category": "today_match",
-      "url": "",
+      "url": "https://live1080.nyxelledgepipeline.com/live/channel1.flv",
       "header_profile": "android_tv",
       "proxy_mode": "direct_first",
-      "stream_type": "media",
+      "stream_type": "mpegts",
       "requires_headers": false,
       "inherit_manifest_query": false,
-      "verification_mode": "none",
-      "verification_status": "metadata_only",
-      "verification_badge": "",
-      "verified": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
       "publish_allowed": true,
       "source_pipeline": "today_match",
-      "original_source_pipeline": "upcoming",
+      "original_source_pipeline": "today_match",
       "content_kind": "event",
-      "routing_reason": "schedule_status_routing",
-      "source_id": "sportlive-fancode-backup",
-      "metadata_only": true,
-      "available_link_count": 0,
-      "backups": [],
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 2,
+      "backups": [
+        {
+          "name": "Backup-1",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_7106c70c5c1d35dff4ca768575eb1803",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        }
+      ],
+      "channels": [
+        {
+          "id": "melbourne-victory-vs-wellington-phoenix--server",
+          "name": "SERVER",
+          "normalized_name": "server",
+          "logo": "https://img.sofascore.com/api/v1/team/5970/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "melbourne-victory-vs-wellington-phoenix--server--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "melbourne-victory-vs-wellington-phoenix--server--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_5763b32156e2259ebc280737",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_2ed974237dbe8f553f701ad4b541172b",
+              "stream_type": "mpegts"
+            }
+          ]
+        },
+        {
+          "id": "melbourne-victory-vs-wellington-phoenix--tnt-sports",
+          "name": "TNT SPORTS",
+          "normalized_name": "tnt-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/5970/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "melbourne-victory-vs-wellington-phoenix--tnt-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "melbourne-victory-vs-wellington-phoenix--tnt-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_fe15e1589ff0d12eb58bb1b6",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_7106c70c5c1d35dff4ca768575eb1803",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        }
+      ],
+      "channel_count": 2,
+      "default_channel_id": "melbourne-victory-vs-wellington-phoenix--server",
       "channel_stats": {
-        "streams_in": 1,
+        "streams_in": 2,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 0,
-        "variants": 0,
+        "channels": 2,
+        "variants": 2,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
       "source_provenance": [
         {
-          "source_id": "sportlive-fancode-backup",
-          "source_name": "SportLive18 FanCode Backup",
-          "source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json"
-        },
-        {
-          "source_id": "drmlive-fancode-mirror",
-          "source_name": "FanCode Live Events (drmlive)",
-          "source_url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.json"
-        },
-        {
-          "source_id": "vk1817-fancode-mirror",
-          "source_name": "FanCode Auto Update (Vk1817)",
-          "source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json"
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
         }
       ],
       "source_ids": [
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "sm-sports-data"
       ],
-      "start_time": "2026-12-29T08:45:00+00:00",
-      "start_at": "2026-12-29T08:45:00+00:00",
-      "end_time": "2026-12-29T11:15:00+00:00",
+      "start_time": "2026-12-29T08:37:33+00:00",
+      "start_at": "2026-12-29T08:37:33+00:00",
+      "end_time": "2026-12-29T11:07:33+00:00",
       "end_time_source": "sport",
-      "competition": "A-League 2026-27",
-      "fixture_id": "provider:melbourne-victory-vs-wellington-phoenix|a league 2026 27|2026-12-29",
-      "status": "STARTING_SOON",
-      "original_status": "UPCOMING",
-      "schedule_status": "STARTING_SOON",
+      "competition": "A-League Men",
+      "fixture_id": "provider:melbourne-victory-vs-wellington-phoenix|a league men|2026-12-29",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
       "schedule_verified": true,
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
-      "source_start_time": "2026-12-29T08:45:00+00:00",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "time_verification": "provider_feed",
+      "source_category": "football",
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "allow_without_stream": true,
       "event_type": "today_match",
-      "routing_changed_from": "upcoming",
-      "lifecycle_state": "STARTING",
+      "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/wwvsqx1473454564.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/4uj8271759632738.png"
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/4uj8271759632738.png",
+      "playback_id": "ctv_2ed974237dbe8f553f701ad4b541172b"
     }
   ]
 }
