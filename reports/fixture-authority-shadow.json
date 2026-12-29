@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:24:55.084889+00:00",
+  "generated_at": "2026-12-29T08:44:35.145322+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -110,29 +110,31 @@
     "upcoming": 39,
     "fixtures": 44,
     "verdicts": {
+      "CONFLICT": 2,
       "UNVERIFIED": 36,
-      "CONFLICT": 1,
-      "VERIFIED": 7
+      "VERIFIED": 6
     },
-    "verified": 7,
+    "verified": 6,
     "partial_authority": 0,
     "unverified": 36,
-    "conflict": 1,
+    "conflict": 2,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 38,
-        "matched": 6
+        "matched": 7,
+        "unmatched": 37
       },
       "livescore": {
-        "unmatched": 39,
-        "matched": 5
+        "unmatched": 40,
+        "matched": 4
       }
     },
     "matched_by_two_independent_authorities": 3,
     "authority_agreements": 2,
     "authority_disagreements": 1,
-    "card_status_conflicts": 0,
+    "card_status_conflicts": 1,
     "conflict_reason_counts": {
+      "card says LIVE, authority says UPCOMING": 1,
+      "kickoff": 2,
       "authorities disagree": 1
     },
     "identity_near_misses": 2,
@@ -170,11 +172,79 @@
   ],
   "fixtures": [
     {
+      "fixture_id": "provider:melbourne-victory-vs-wellington-phoenix|a league men|2026-12-29",
+      "card_id": "melbourne-victory-vs-wellington-phoenix",
+      "name": "Melbourne Victory vs Wellington Phoenix",
+      "competition": "A-League Men",
+      "kickoff": "2026-12-29T08:44:35+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401892112",
+          "upstream_family": "ESPN",
+          "name": "Melbourne Victory vs Wellington Phoenix",
+          "home": "Melbourne Victory",
+          "away": "Wellington Phoenix",
+          "home_team_id": "5328",
+          "away_team_id": "8352",
+          "competition": "Australian A-League Men",
+          "competition_id": "3906",
+          "kickoff": "2026-12-29T08:45:00+00:00",
+          "kickoff_delta_minutes": 0.4,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Tue, December 29th at 3:45 AM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3906~e:401892112~c:401892112"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [
+        "ESPN"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
+        "card says LIVE, authority says UPCOMING"
+      ],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
+      "tab": "today_match"
+    },
+    {
       "fixture_id": "provider:south-africa-vs-england|basil d oliveira trophy|2026-12-29",
       "card_id": "south-africa-vs-england",
       "name": "South Africa vs England",
       "competition": "Basil D'Oliveira Trophy",
-      "kickoff": "2026-12-29T08:24:55+00:00",
+      "kickoff": "2026-12-29T08:44:35+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -211,7 +281,7 @@
       "card_id": "hobart-hurricanes-vs-melbourne-stars",
       "name": "Hobart Hurricanes vs Melbourne Stars",
       "competition": "Big Bash League",
-      "kickoff": "2026-12-29T08:24:55+00:00",
+      "kickoff": "2026-12-29T08:44:35+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -240,7 +310,7 @@
           "competition": "Big Bash League",
           "competition_id": "8044",
           "kickoff": "2026-12-29T08:15:00+00:00",
-          "kickoff_delta_minutes": -9.9,
+          "kickoff_delta_minutes": -29.6,
           "status_raw": "Scheduled",
           "status_code": "Scheduled",
           "status": "UPCOMING",
@@ -270,7 +340,7 @@
           "competition": "Big Bash League",
           "competition_id": "25844",
           "kickoff": "2026-12-29T08:15:00+00:00",
-          "kickoff_delta_minutes": -9.9,
+          "kickoff_delta_minutes": -29.6,
           "status_raw": "Play in progress",
           "status_code": "33",
           "status": "LIVE",
@@ -288,6 +358,8 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
+        "kickoff: ours 2026-12-29T08:44, espn-header 2026-12-29T08:15 (-29.6 min)",
+        "kickoff: ours 2026-12-29T08:44, livescore 2026-12-29T08:15 (-29.6 min)",
         "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
       ],
       "authority_agreement": "DISAGREE",
@@ -351,67 +423,6 @@
       },
       "authority_upstreams": [
         "ESPN"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:melbourne-victory-vs-wellington-phoenix|a league 2026 27|2026-12-29",
-      "card_id": "melbourne-victory-vs-wellington-phoenix",
-      "name": "Melbourne Victory vs Wellington Phoenix",
-      "competition": "A-League 2026-27",
-      "kickoff": "2026-12-29T08:45:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1843536",
-          "upstream_family": "LiveScore",
-          "name": "Melbourne Victory vs Wellington Phoenix",
-          "home": "Melbourne Victory",
-          "away": "Wellington Phoenix",
-          "home_team_id": "3628",
-          "away_team_id": "403",
-          "competition": "A-League",
-          "competition_id": "128",
-          "kickoff": "2026-12-29T08:45:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "10",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "LiveScore"
       ],
       "independent_authority_count": 1,
       "near_miss_upstreams": [],
