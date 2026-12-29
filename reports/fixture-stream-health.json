@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:44:34.433525+00:00",
+  "generated_at": "2026-12-29T11:04:37.041958+00:00",
   "note": "One row per fixture. A route is not a match: a fixture carried by three feeds with backups is a dozen routes, and most of them can fail while the match plays. Route failures are counted here against the fixtures they belong to.",
   "totals": {
     "fixtures": 52,
@@ -16,22 +16,25 @@
     "failed_routes": 21,
     "fixtures_touched_by_a_route_failure": 14,
     "fixtures_left_with_nothing": 8,
-    "distinct_failure_codes": 4,
+    "distinct_failure_codes": 5,
     "unrecognised_candidate_groups": 39,
-    "unrecognised_failed_routes": 78
+    "unrecognised_failed_routes": 80
   },
   "failure_codes": {
     "http_403": 48,
-    "http_404": 26,
+    "http_404": 25,
     "browser_unreachable": 15,
     "invalid_content": 7,
     "dns": 2,
+    "timeout": 2,
+    "verification_failed": 1,
     "http_429": 1
   },
   "failure_code_fixtures": {
     "http_403": 8,
-    "http_404": 7,
+    "http_404": 6,
     "browser_unreachable": 3,
+    "timeout": 1,
     "dns": 1
   },
   "fixtures": [
@@ -45,10 +48,11 @@
         "sm-sports-data"
       ],
       "candidate_stream_count": 12,
-      "verified_stream_count": 5,
-      "failed_stream_count": 7,
+      "verified_stream_count": 4,
+      "failed_stream_count": 8,
       "unchecked_stream_count": 0,
       "failure_codes": [
+        "verification_failed",
         "http_404",
         "browser_unreachable"
       ],
@@ -345,7 +349,7 @@
       "failed_stream_count": 3,
       "unchecked_stream_count": 0,
       "failure_codes": [
-        "http_404",
+        "timeout",
         "http_403",
         "browser_unreachable"
       ],
@@ -679,6 +683,31 @@
       "unchecked_stream_count": 0,
       "failure_codes": [
         "http_403"
+      ],
+      "fallback_available": false,
+      "published": false,
+      "published_tab": "",
+      "published_without_stream": false,
+      "target_attempt_count": 0,
+      "last_attempt_bucket": "",
+      "first_link_at": "",
+      "targeted": false
+    },
+    {
+      "fixture_id": "boston-celtics-vs-cleveland-cavaliers",
+      "fixture_key": "boston-celtics-vs-cleveland-cavaliers",
+      "fixture_name": "Boston Celtics vs Cleveland Cavaliers",
+      "recognised_fixture": false,
+      "source_id": "sm-sports-data",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "candidate_stream_count": 4,
+      "verified_stream_count": 3,
+      "failed_stream_count": 1,
+      "unchecked_stream_count": 0,
+      "failure_codes": [
+        "timeout"
       ],
       "fallback_available": false,
       "published": false,
@@ -1534,29 +1563,6 @@
       "last_attempt_bucket": "2026-12-29T06:35Z",
       "first_link_at": "",
       "targeted": true
-    },
-    {
-      "fixture_id": "boston-celtics-vs-cleveland-cavaliers",
-      "fixture_key": "boston-celtics-vs-cleveland-cavaliers",
-      "fixture_name": "Boston Celtics vs Cleveland Cavaliers",
-      "recognised_fixture": false,
-      "source_id": "sm-sports-data",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "candidate_stream_count": 4,
-      "verified_stream_count": 4,
-      "failed_stream_count": 0,
-      "unchecked_stream_count": 0,
-      "failure_codes": [],
-      "fallback_available": false,
-      "published": false,
-      "published_tab": "",
-      "published_without_stream": false,
-      "target_attempt_count": 0,
-      "last_attempt_bucket": "",
-      "first_link_at": "",
-      "targeted": false
     },
     {
       "fixture_id": "provider:brisbane-heat-vs-hobart-hurricanes|big bash league 2026 27 20th|2027-01-01",
