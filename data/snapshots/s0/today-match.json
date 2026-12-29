@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-29T02:04:28.889604+00:00",
+  "updated_at": "2026-12-29T03:05:19.278087+00:00",
   "count": 2,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -346,7 +346,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 44,
+      "carried_forward_misses": 47,
       "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2026-12-28T12:24:43.659014+00:00"
     },
@@ -375,7 +375,7 @@
       "routing_reason": "configured_event_pipeline",
       "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 4,
+      "available_link_count": 6,
       "backups": [
         {
           "name": "Backup-1",
@@ -437,6 +437,54 @@
         },
         {
           "name": "Backup-3",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "header_profile": "android_tv",
+          "proxy_mode": "direct_first",
+          "stream_type": "hls",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "live.msnetworks.net",
+          "resolution": "HD",
+          "resolution_height": 720,
+          "playback_id": "ctv_5380f05ee263973b0ed512c675f12fe4"
+        },
+        {
+          "name": "Backup-4",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_1f72bba0ca4ba1b8de51b61e0b335226",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-5",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -539,9 +587,9 @@
           ]
         },
         {
-          "id": "australia-vs-new-zealand--fancode",
-          "name": "FANCODE",
-          "normalized_name": "fancode",
+          "id": "australia-vs-new-zealand--willow",
+          "name": "WILLOW",
+          "normalized_name": "willow",
           "logo": "https://img.sofascore.com/api/v1/team/187746/image",
           "name_confidence": "explicit",
           "name_source": "channel_name",
@@ -549,7 +597,7 @@
           "source_ids": [
             "sm-sports-data"
           ],
-          "primary_stream_id": "australia-vs-new-zealand--fancode--1",
+          "primary_stream_id": "australia-vs-new-zealand--willow--1",
           "stream_count": 1,
           "backup_count": 0,
           "verified": true,
@@ -560,14 +608,14 @@
           "renderer": "native",
           "streams": [
             {
-              "id": "australia-vs-new-zealand--fancode--1",
+              "id": "australia-vs-new-zealand--willow--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_a868cabf5daba9984c70ba6d",
+              "variant_key": "sv_2017a48717ee38692a8b5ff1",
               "provider": "sm-sports-data",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_d8121b174242db69dea8e58c561ddb9d",
+              "playback_id": "ctv_1f72bba0ca4ba1b8de51b61e0b335226",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -609,16 +657,88 @@
               "stream_type": "dash"
             }
           ]
+        },
+        {
+          "id": "australia-vs-new-zealand--fancode",
+          "name": "FANCODE",
+          "normalized_name": "fancode",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "australia-vs-new-zealand--fancode--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "australia-vs-new-zealand--fancode--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_a868cabf5daba9984c70ba6d",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_d8121b174242db69dea8e58c561ddb9d",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "australia-vs-new-zealand--ten-sports",
+          "name": "TEN SPORTS",
+          "normalized_name": "ten-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/187746/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "australia-vs-new-zealand--ten-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "australia-vs-new-zealand--ten-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_eb6c4a011fe1867d04593718",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_5380f05ee263973b0ed512c675f12fe4",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "hls"
+            }
+          ]
         }
       ],
-      "channel_count": 4,
+      "channel_count": 6,
       "default_channel_id": "australia-vs-new-zealand--ptv-sports",
       "channel_stats": {
-        "streams_in": 4,
+        "streams_in": 6,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 4,
-        "variants": 4,
+        "channels": 6,
+        "variants": 6,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
@@ -634,9 +754,9 @@
       ],
       "resolution": "HD",
       "resolution_height": 720,
-      "start_time": "2026-12-29T02:04:21+00:00",
-      "start_at": "2026-12-29T02:04:21+00:00",
-      "end_time": "2026-12-29T07:04:21+00:00",
+      "start_time": "2026-12-29T03:05:09+00:00",
+      "start_at": "2026-12-29T03:05:09+00:00",
+      "end_time": "2026-12-29T08:05:09+00:00",
       "end_time_source": "sport",
       "competition": "Trans-Tasman Trophy",
       "fixture_id": "provider:australia-vs-new-zealand|trans tasman trophy|2026-12-29",
