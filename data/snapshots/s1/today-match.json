@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-29T12:07:54.293604+00:00",
+  "updated_at": "2026-12-29T13:05:02.810137+00:00",
   "count": 5,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -110,18 +110,16 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
-      "lifecycle_state": "END_PENDING",
+      "lifecycle_state": "LIVE",
       "playback_id": "ctv_45c97abe90ccac0bb5f940be0bf23799",
-      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed",
+      "lifecycle_reason": "still live: primary_playable, backup_playable",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 5,
-      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed",
-      "carried_forward_first_missed_at": "2026-12-29T10:44:40.867702+00:00",
-      "end_pending": true,
-      "end_pending_confirmations": 5
+      "carried_forward_misses": 8,
+      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-29T10:44:40.867702+00:00"
     },
     {
       "id": "acme-vs-fortune",
@@ -131,7 +129,6 @@
       "sport_type_derived": true,
       "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251694_53196_ACM_FRT_fc-Web.jpg",
       "category": "today_match",
-      "url": "",
       "header_profile": "android_tv",
       "proxy_mode": "direct_first",
       "stream_type": "media",
@@ -149,7 +146,6 @@
       "source_id": "vk1817-fancode-mirror",
       "metadata_only": true,
       "available_link_count": 0,
-      "backups": [],
       "channel_stats": {
         "streams_in": 1,
         "unresolved_channel_streams": 1,
@@ -185,7 +181,20 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
+      "authority_end_status": "UPCOMING",
+      "authority_end_confidence": "LOW",
+      "authority_end_families": [
+        "ESPN"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=Scheduled (Scheduled, event 1568166)"
+      ],
+      "authority_independent_count": 1,
+      "authority_event_ids": {
+        "espn-header": "1568166"
+      },
       "allow_without_stream": true,
+      "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
       "lifecycle_state": "STARTING"
@@ -524,19 +533,29 @@
       "sport_class_evidence": "cricket",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
-      "playback_id": "ctv_b33a4dbcf7c11877ddef7ef9685f87a2"
+      "playback_id": "ctv_b33a4dbcf7c11877ddef7ef9685f87a2",
+      "lifecycle_reason": "still live: authority_live, primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "authority_live",
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 3,
+      "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-29T12:24:43.518567+00:00"
     },
     {
       "id": "hobart-hurricanes-vs-melbourne-stars",
       "name": "Hobart Hurricanes vs Melbourne Stars",
-      "primary_stream_key": "c86ba577d11c8bf5ff29f9ff5b9e8ad9471119f859c389605c4f29895c55ca3d",
+      "primary_stream_key": "b401aee157b79db0d8a372d08b37e86fb8a91314848edd6109089bec67551f8b",
       "sport_type": "cricket",
       "sport_type_derived": true,
       "logo": "https://img.sofascore.com/api/v1/team/187759/image",
       "category": "today_match",
+      "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
       "header_profile": "android_tv",
-      "proxy_mode": "proxy_only",
-      "stream_type": "dash",
+      "proxy_mode": "direct_first",
+      "stream_type": "hls",
       "requires_headers": false,
       "inherit_manifest_query": false,
       "verification_mode": "global",
@@ -550,10 +569,39 @@
       "routing_reason": "configured_event_pipeline",
       "source_id": "sm-sports-data",
       "metadata_only": false,
-      "available_link_count": 2,
+      "available_link_count": 4,
       "backups": [
         {
           "name": "Backup-1",
+          "header_profile": "android_tv",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_0cbd74c385aeb4ced19a014fca9c688a",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-2",
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -580,9 +628,64 @@
             "query_parameters": [],
             "drm": true
           }
+        },
+        {
+          "name": "Backup-3",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "header_profile": "android_tv",
+          "proxy_mode": "direct_first",
+          "stream_type": "hls",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "live.msnetworks.net",
+          "resolution": "HD",
+          "resolution_height": 720,
+          "playback_id": "ctv_d3db77d4731aed5d105acd5a6d14dad7"
         }
       ],
       "channels": [
+        {
+          "id": "hobart-hurricanes-vs-melbourne-stars--ten-sports",
+          "name": "TEN SPORTS",
+          "normalized_name": "ten-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/187759/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "hobart-hurricanes-vs-melbourne-stars--ten-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "hobart-hurricanes-vs-melbourne-stars--ten-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_eb6c4a011fe1867d04593718",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_5380f05ee263973b0ed512c675f12fe4",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "hls"
+            }
+          ]
+        },
         {
           "id": "hobart-hurricanes-vs-melbourne-stars--willow",
           "name": "WILLOW",
@@ -631,16 +734,52 @@
               "stream_type": "dash"
             }
           ]
+        },
+        {
+          "id": "hobart-hurricanes-vs-melbourne-stars--ptv-sports",
+          "name": "PTV SPORTS",
+          "normalized_name": "ptv-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/187759/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "hobart-hurricanes-vs-melbourne-stars--ptv-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "hobart-hurricanes-vs-melbourne-stars--ptv-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_4e122b2d316eb8cd9466d4d5",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_9e307b3ea9b22bcc7796be0716ef58b3",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "hls"
+            }
+          ]
         }
       ],
-      "channel_count": 1,
-      "default_channel_id": "hobart-hurricanes-vs-melbourne-stars--willow",
+      "channel_count": 3,
+      "default_channel_id": "hobart-hurricanes-vs-melbourne-stars--ten-sports",
       "channel_stats": {
-        "streams_in": 2,
+        "streams_in": 4,
         "unresolved_channel_streams": 0,
         "exact_duplicates_removed": 0,
-        "channels": 1,
-        "variants": 2,
+        "channels": 3,
+        "variants": 4,
         "embed_variants": 0,
         "generic_server_channels": 0
       },
@@ -654,15 +793,11 @@
       "source_ids": [
         "sm-sports-data"
       ],
-      "drm": {
-        "type": "clearkey",
-        "protected": true
-      },
-      "resolution": "FHD",
-      "resolution_height": 1080,
-      "start_time": "2026-12-29T12:04:30+00:00",
-      "start_at": "2026-12-29T12:04:30+00:00",
-      "end_time": "2026-12-29T16:04:30+00:00",
+      "resolution": "HD",
+      "resolution_height": 720,
+      "start_time": "2026-12-29T12:24:35+00:00",
+      "start_at": "2026-12-29T12:24:35+00:00",
+      "end_time": "2026-12-29T16:24:35+00:00",
       "end_time_source": "sport",
       "competition": "Big Bash League",
       "fixture_id": "provider:hobart-hurricanes-vs-melbourne-stars|big bash league|2026-12-29",
@@ -676,6 +811,20 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vdcla41492606553.png",
+      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/l0t7v31715269757.png",
+      "playback_id": "ctv_c0c1a76f7d264d470b555f85dd1f3c99",
+      "lifecycle_reason": "still live: authority_live, primary_playable, backup_playable",
+      "lifecycle_protections": [
+        "authority_live",
+        "primary_playable",
+        "backup_playable"
+      ],
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "still live: authority_live, primary_playable, backup_playable",
+      "carried_forward_first_missed_at": "2026-12-29T12:45:08.998513+00:00",
       "authority_near_misses": [
         {
           "authority": "espn-header",
@@ -685,8 +834,8 @@
           "name": "Hobart Hurricanes vs Melbourne Stars",
           "competition": "Big Bash League",
           "kickoff": "2026-12-29T08:15:00+00:00",
-          "kickoff_delta_minutes": -229.5,
-          "status": "LIVE"
+          "kickoff_delta_minutes": -249.6,
+          "status": "UPCOMING"
         },
         {
           "authority": "livescore",
@@ -696,22 +845,10 @@
           "name": "Hobart Hurricanes vs Melbourne Stars",
           "competition": "Big Bash League",
           "kickoff": "2026-12-29T08:15:00+00:00",
-          "kickoff_delta_minutes": -229.5,
+          "kickoff_delta_minutes": -249.6,
           "status": "FINISHED"
         }
-      ],
-      "event_type": "today_match",
-      "lifecycle_state": "LIVE",
-      "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/vdcla41492606553.png",
-      "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/l0t7v31715269757.png",
-      "playback_id": "ctv_0cbd74c385aeb4ced19a014fca9c688a",
-      "protected_source": true,
-      "requires_credentials": true,
-      "credential_hints": {
-        "headers": [],
-        "query_parameters": [],
-        "drm": true
-      }
+      ]
     },
     {
       "id": "melbourne-victory-vs-wellington-phoenix",
@@ -804,9 +941,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2026-12-29T12:04:30+00:00",
-      "start_at": "2026-12-29T12:04:30+00:00",
-      "end_time": "2026-12-29T14:34:30+00:00",
+      "start_time": "2026-12-29T13:04:45+00:00",
+      "start_at": "2026-12-29T13:04:45+00:00",
+      "end_time": "2026-12-29T15:34:45+00:00",
       "end_time_source": "sport",
       "competition": "A-League Men",
       "fixture_id": "provider:melbourne-victory-vs-wellington-phoenix|a league men|2026-12-29",
@@ -829,8 +966,8 @@
           "name": "Melbourne Victory vs Wellington Phoenix",
           "competition": "Australian A-League Men",
           "kickoff": "2026-12-29T08:45:00+00:00",
-          "kickoff_delta_minutes": -199.5,
-          "status": "FINISHED"
+          "kickoff_delta_minutes": -259.8,
+          "status": "LIVE"
         }
       ],
       "event_type": "today_match",
