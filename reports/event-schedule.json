@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T13:04:48.421045+00:00",
-  "today_match_count": 3,
-  "upcoming_count": 38,
+  "generated_at": "2026-12-30T13:24:33.577576+00:00",
+  "today_match_count": 2,
+  "upcoming_count": 39,
   "today_missing_logo": [],
   "upcoming_missing_logo": [],
   "timezone": "Asia/Dhaka",
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 53,
+  "provider_fixture": 54,
   "provider_rejected": 58,
   "provider_rejected_reasons": {
     "provider_dead_status": 0,
@@ -525,7 +525,7 @@
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 53,
+    "total": 54,
     "discarded": 0,
     "examples": []
   },
@@ -533,16 +533,17 @@
   "authority_status": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 0,
-    "recorded": 7,
+    "live": 1,
+    "recorded": 6,
     "conflict": 0,
-    "unmatched": 32,
+    "unmatched": 33,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "UPCOMING": 7
+      "UPCOMING": 6,
+      "LIVE": 1
     },
     "by_confidence": {
       "HIGH": 3,
@@ -552,36 +553,45 @@
     "conflicts": []
   },
   "authority_status_carried": {
-    "applied": 0,
+    "applied": 1,
     "pending_confirmation": 0,
-    "live": 0,
-    "recorded": 1,
-    "conflict": 1,
+    "live": 1,
+    "recorded": 0,
+    "conflict": 0,
     "unmatched": 1,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "UPCOMING": 1
+      "FINISHED": 1,
+      "LIVE": 1
     },
     "by_confidence": {
-      "CONFLICT": 1,
+      "HIGH": 1,
       "LOW": 1
     },
-    "applied_fixtures": [],
-    "conflicts": [
+    "applied_fixtures": [
       {
         "name": "Perth Scorchers vs Sydney Thunder",
-        "reason": "independent authorities disagree: ESPN espn-header=Live (Live, event 1545514); LiveScore livescore=FT (6, event 1832788)",
-        "status": "",
-        "confidence": "CONFLICT",
+        "fixture_id": "provider:perth-scorchers-vs-sydney-thunder|big bash league 2026 27 17th|2026-12-30",
+        "status": "FINISHED",
+        "confidence": "HIGH",
         "upstream_families": [
           "ESPN",
           "LiveScore"
-        ]
+        ],
+        "evidence": [
+          "ESPN espn-header=Result (Result, event 1545514)",
+          "LiveScore livescore=FT (6, event 1832788)"
+        ],
+        "authority_finished_seen_at": "2026-12-30T12:47:32.041609+00:00",
+        "remove_after": "2026-12-30T13:07:32.041609+00:00",
+        "was_playable": false,
+        "lifecycle_state_before": "END_PENDING"
       }
-    ]
+    ],
+    "conflicts": []
   },
   "fixture_status_api": {
     "asked": 2,
@@ -591,10 +601,19 @@
     "no_verdict": 2
   },
   "live_protection": {
-    "carried_forward": 2,
-    "released_ended": 0,
-    "released_ended_ids": [],
-    "retired_terminal": [],
+    "carried_forward": 1,
+    "released_ended": 1,
+    "released_ended_ids": [
+      "perth-scorchers-vs-sydney-thunder"
+    ],
+    "retired_terminal": [
+      {
+        "id": "perth-scorchers-vs-sydney-thunder",
+        "name": "Perth Scorchers vs Sydney Thunder",
+        "provenance": "feed_strong_end",
+        "reason": "authoritative finished status"
+      }
+    ],
     "released_listing_expired": 0,
     "released_dead_link": 0,
     "released_stale": 0,
@@ -603,11 +622,11 @@
     "probe_alive": 0,
     "probe_dead": 1,
     "probe_inconclusive": 0,
-    "end_pending": 1,
+    "end_pending": 0,
     "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
-      "END_PENDING": 1,
+      "ENDED": 1,
       "LIVE": 1
     },
     "reconciled_into_canonical": 0,
@@ -615,15 +634,15 @@
     "reconciled_playing_kept_separate": 0
   },
   "event_archive": {
-    "added": 0,
-    "total": 2796,
+    "added": 1,
+    "total": 2797,
     "refused": 0,
     "refused_names": [],
     "absence_only": 0,
     "absence_only_names": [],
     "absence_only_refused": 0,
     "never_archived_statuses": [],
-    "decided_this_scan": 0
+    "decided_this_scan": 1
   },
   "source_outage": {
     "sources_in_outage": [
@@ -659,7 +678,7 @@
     "unmatched": 0
   },
   "sports_poster_enrichment": {
-    "attempted": 38,
+    "attempted": 39,
     "poster_filled": 0,
     "badge_filled": 34,
     "badge_used_as_logo": 0,
@@ -671,7 +690,7 @@
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 20,
+      "skipped_rate_limited": 22,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -691,13 +710,13 @@
   "competition_labels_clarified": [],
   "sport_filter": {
     "at_merge": {
-      "total": 39,
-      "published": 39,
+      "total": 40,
+      "published": 40,
       "rejected": 0,
       "quarantined": 0,
       "states": {
         "confirmed_cricket": 19,
-        "confirmed_football": 20
+        "confirmed_football": 21
       },
       "by_source": {
         "srhady-willow-event": {
@@ -709,20 +728,20 @@
           "published": 13
         },
         "sportlive-fancode-backup": {
-          "total": 31,
+          "total": 32,
           "cricket": 11,
-          "football": 20,
+          "football": 21,
           "quarantined": 0,
           "rejected": 0,
-          "published": 31
+          "published": 32
         },
         "drmlive-fancode-mirror": {
-          "total": 31,
+          "total": 32,
           "cricket": 11,
-          "football": 20,
+          "football": 21,
           "quarantined": 0,
           "rejected": 0,
-          "published": 31
+          "published": 32
         },
         "vk1817-fancode-mirror": {
           "total": 31,
@@ -738,12 +757,12 @@
       "leaks": []
     },
     "today_match": {
-      "total": 3,
-      "published": 3,
+      "total": 2,
+      "published": 2,
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_cricket": 3
+        "confirmed_cricket": 2
       },
       "by_source": {
         "vk1817-fancode-mirror": {
@@ -761,14 +780,6 @@
           "quarantined": 0,
           "rejected": 0,
           "published": 1
-        },
-        "srhady-willow-event": {
-          "total": 1,
-          "cricket": 1,
-          "football": 0,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 1
         }
       },
       "rejected_examples": [],
@@ -776,13 +787,13 @@
       "leaks": []
     },
     "upcoming": {
-      "total": 38,
-      "published": 38,
+      "total": 39,
+      "published": 39,
       "rejected": 0,
       "quarantined": 0,
       "states": {
         "confirmed_cricket": 18,
-        "confirmed_football": 20
+        "confirmed_football": 21
       },
       "by_source": {
         "srhady-willow-event": {
@@ -794,20 +805,20 @@
           "published": 13
         },
         "sportlive-fancode-backup": {
-          "total": 31,
+          "total": 32,
           "cricket": 11,
-          "football": 20,
+          "football": 21,
           "quarantined": 0,
           "rejected": 0,
-          "published": 31
+          "published": 32
         },
         "drmlive-fancode-mirror": {
-          "total": 31,
+          "total": 32,
           "cricket": 11,
-          "football": 20,
+          "football": 21,
           "quarantined": 0,
           "rejected": 0,
-          "published": 31
+          "published": 32
         },
         "vk1817-fancode-mirror": {
           "total": 30,
@@ -831,16 +842,16 @@
     "wrongly_refused": []
   },
   "sport_pipeline": {
-    "raw_events": 111,
+    "raw_events": 112,
     "cricket_kept": 19,
-    "football_kept": 20,
+    "football_kept": 21,
     "other_discarded": 0,
     "unresolved": 0,
-    "today_final": 3,
-    "upcoming_final": 38,
+    "today_final": 2,
+    "upcoming_final": 39,
     "published_states": {
-      "confirmed_cricket": 21,
-      "confirmed_football": 20
+      "confirmed_cricket": 20,
+      "confirmed_football": 21
     },
     "other_sport_leak": 0,
     "ball_sport_wrongly_refused": 0
@@ -866,7 +877,7 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 1,
+      "provider_or_authority": 0,
       "estimate": 0,
       "none": 2
     }
@@ -878,8 +889,8 @@
     "fixtures_with_zero_verified": 49,
     "published_without_stream": 40,
     "fallback_available": 0,
-    "targeted_fixtures": 2,
-    "targeted_attempts": 14,
+    "targeted_fixtures": 1,
+    "targeted_attempts": 7,
     "fixtures_with_a_first_link_time": 0,
     "candidate_routes": 9,
     "verified_routes": 0,
@@ -895,15 +906,15 @@
     "fixtures": 41,
     "verified": 7,
     "partial_authority": 0,
-    "unverified": 33,
-    "conflict": 1,
-    "matched_by_two_independent_authorities": 4,
+    "unverified": 34,
+    "conflict": 0,
+    "matched_by_two_independent_authorities": 3,
     "authority_agreements": 3,
-    "authority_disagreements": 1,
+    "authority_disagreements": 0,
     "card_status_conflicts": 0,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 0
+    "not_published": 1
   },
   "stream_health": {
     "sources_in_outage": [
