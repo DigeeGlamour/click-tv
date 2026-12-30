@@ -1,7 +1,7 @@
 {
   "type": "today_match",
-  "updated_at": "2026-12-30T16:02:46.449998+00:00",
-  "count": 3,
+  "updated_at": "2026-12-30T16:25:02.271224+00:00",
+  "count": 4,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
   "items": [
@@ -126,7 +126,7 @@
       "lifecycle_protections": [
         "authority_live"
       ],
-      "carried_forward_misses": 23,
+      "carried_forward_misses": 25,
       "carried_forward_reason": "still live: authority_live",
       "carried_forward_first_missed_at": "2026-12-30T08:44:38.238626+00:00"
     },
@@ -207,7 +207,13 @@
       "route_failed_while_live": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
-      "lifecycle_state": "LIVE"
+      "lifecycle_state": "END_PENDING",
+      "lifecycle_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "end_pending": true,
+      "end_pending_confirmations": 2,
+      "carried_forward_misses": 2,
+      "carried_forward_reason": "END_PENDING, not ENDED: estimated end not passed; only 2 of 3 confirming scans",
+      "carried_forward_first_missed_at": "2026-12-30T16:12:23.374912+00:00"
     },
     {
       "id": "south-africa-women-vs-india-women",
@@ -271,10 +277,129 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
+      "authority_end_families": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "authority_end_evidence": [
+        "ESPN espn-header=Scheduled (Scheduled, event 1548870)",
+        "LiveScore livescore=Play in progress (33, event 1861461)"
+      ],
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1548870); LiveScore livescore=Play in progress (33, event 1861461)",
       "allow_without_stream": true,
       "event_type": "today_match",
       "routing_changed_from": "upcoming",
       "lifecycle_state": "STARTING"
+    },
+    {
+      "id": "sa-w-vs-ind-w",
+      "name": "SA W vs IND W",
+      "primary_stream_key": "a1bb7b50af38cee517dcea074c715883e3c2a720b4c6868fa484183dc5e4cca2",
+      "sport_type": "cricket",
+      "sport_type_derived": true,
+      "logo": "https://img.sofascore.com/api/v1/team/213118/image",
+      "category": "today_match",
+      "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+      "header_profile": "android_tv",
+      "proxy_mode": "direct_first",
+      "stream_type": "hls",
+      "requires_headers": false,
+      "inherit_manifest_query": false,
+      "verification_mode": "global",
+      "verification_status": "verified_global",
+      "verification_badge": "Verified",
+      "verified": true,
+      "publish_allowed": true,
+      "source_pipeline": "today_match",
+      "original_source_pipeline": "today_match",
+      "content_kind": "event",
+      "routing_reason": "configured_event_pipeline",
+      "source_id": "sm-sports-data",
+      "metadata_only": false,
+      "available_link_count": 1,
+      "backups": [],
+      "channels": [
+        {
+          "id": "sa-w-vs-ind-w--a-sports",
+          "name": "A SPORTS",
+          "normalized_name": "a-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/213118/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "sa-w-vs-ind-w--a-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "sa-w-vs-ind-w--a-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_7f8547d993f81dc68efbc1f1",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_e7ad3665226759acd52fc2a8e43d535c",
+              "resolution": "HD",
+              "resolution_height": 720,
+              "stream_type": "hls"
+            }
+          ]
+        }
+      ],
+      "channel_count": 1,
+      "default_channel_id": "sa-w-vs-ind-w--a-sports",
+      "channel_stats": {
+        "streams_in": 1,
+        "unresolved_channel_streams": 0,
+        "exact_duplicates_removed": 0,
+        "channels": 1,
+        "variants": 1,
+        "embed_variants": 0,
+        "generic_server_channels": 0
+      },
+      "source_provenance": [
+        {
+          "source_id": "sm-sports-data",
+          "source_name": "SM Live and Upcoming Sports Data",
+          "source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
+        }
+      ],
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "resolution": "HD",
+      "resolution_height": 720,
+      "start_time": "2026-12-30T16:24:54+00:00",
+      "start_at": "2026-12-30T16:24:54+00:00",
+      "end_time": "2026-12-30T20:24:54+00:00",
+      "end_time_source": "sport",
+      "competition": "T20 International Women",
+      "fixture_id": "provider:sa-w-vs-ind-w|t20 international women|2026-12-30",
+      "status": "LIVE_NOW",
+      "original_status": "LIVE",
+      "schedule_status": "LIVE_NOW",
+      "schedule_verified": true,
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "time_verification": "provider_feed",
+      "source_category": "cricket",
+      "sport_class": "confirmed_cricket",
+      "sport_class_reason": "source sport field",
+      "sport_class_evidence": "cricket",
+      "event_type": "today_match",
+      "lifecycle_state": "LIVE",
+      "playback_id": "ctv_e7ad3665226759acd52fc2a8e43d535c"
     }
   ]
 }
