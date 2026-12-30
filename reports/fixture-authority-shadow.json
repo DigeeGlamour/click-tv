@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:47:32.041609+00:00",
+  "generated_at": "2026-12-30T13:04:38.445230+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,9 +12,10 @@
       "requests_ok": 6,
       "fixtures": 191,
       "unknown_statuses": [
-        "2|32'",
-        "3|86'",
-        "3|90'"
+        "10|HT",
+        "183|Tea - day 4",
+        "2|10'",
+        "2|5'"
       ],
       "attempts": [
         {
@@ -110,13 +111,14 @@
     "upcoming": 38,
     "fixtures": 41,
     "verdicts": {
-      "VERIFIED": 8,
-      "UNVERIFIED": 33
+      "VERIFIED": 7,
+      "UNVERIFIED": 33,
+      "CONFLICT": 1
     },
-    "verified": 8,
+    "verified": 7,
     "partial_authority": 0,
     "unverified": 33,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
         "matched": 7,
@@ -128,10 +130,12 @@
       }
     },
     "matched_by_two_independent_authorities": 4,
-    "authority_agreements": 4,
-    "authority_disagreements": 0,
+    "authority_agreements": 3,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
-    "conflict_reason_counts": {},
+    "conflict_reason_counts": {
+      "authorities disagree": 1
+    },
     "identity_near_misses": 0,
     "independent_authority_count_distribution": {
       "0": 33,
@@ -140,9 +144,10 @@
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "2|32'",
-        "3|86'",
-        "3|90'"
+        "10|HT",
+        "183|Tea - day 4",
+        "2|10'",
+        "2|5'"
       ],
       "espn-header": []
     }
@@ -287,17 +292,17 @@
           "competition_id": "8044",
           "kickoff": "2026-12-30T08:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Result",
-          "status_code": "Result",
-          "status": "FINISHED",
+          "status_raw": "Live",
+          "status_code": "Live",
+          "status": "LIVE",
           "sport": "cricket",
           "round": "17th Match",
           "format": "T20",
           "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "Final",
-          "espn_status_description": "Result",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "Live",
+          "espn_status_description": "Live",
           "espn_completed": null,
           "espn_end_date_raw": "2026-12-31T23:59:00Z",
           "authority_uid": "s:200~e:1545514~c:1545514"
@@ -333,10 +338,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
