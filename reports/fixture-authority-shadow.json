@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:04:37.182089+00:00",
+  "generated_at": "2026-12-31T07:24:47.401465+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -11,9 +11,7 @@
       "requests": 6,
       "requests_ok": 6,
       "fixtures": 170,
-      "unknown_statuses": [
-        "3|90+2'"
-      ],
+      "unknown_statuses": [],
       "attempts": [
         {
           "sport": "cricket",
@@ -104,42 +102,44 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 1,
+    "today_match": 2,
     "upcoming": 38,
-    "fixtures": 39,
+    "fixtures": 40,
     "verdicts": {
+      "CONFLICT": 1,
       "VERIFIED": 13,
       "UNVERIFIED": 26
     },
     "verified": 13,
     "partial_authority": 0,
     "unverified": 26,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
-        "matched": 10,
+        "matched": 11,
         "unmatched": 29
       },
       "livescore": {
-        "unmatched": 30,
+        "unmatched": 31,
         "matched": 9
       }
     },
     "matched_by_two_independent_authorities": 6,
     "authority_agreements": 6,
     "authority_disagreements": 0,
-    "card_status_conflicts": 0,
-    "conflict_reason_counts": {},
+    "card_status_conflicts": 1,
+    "conflict_reason_counts": {
+      "kickoff": 1,
+      "card says LIVE, authority says UPCOMING": 1
+    },
     "identity_near_misses": 4,
     "independent_authority_count_distribution": {
       "0": 26,
-      "1": 7,
+      "1": 8,
       "2": 6
     },
     "unknown_authority_statuses": {
-      "livescore": [
-        "3|90+2'"
-      ],
+      "livescore": [],
       "espn-header": []
     }
   },
@@ -178,6 +178,75 @@
     }
   ],
   "fixtures": [
+    {
+      "fixture_id": "provider:central-coast-vs-melbourne-city|a league men|2026-12-31",
+      "card_id": "central-coast-vs-melbourne-city",
+      "name": "Central Coast vs Melbourne City",
+      "competition": "A-League Men",
+      "kickoff": "2026-12-31T07:24:47+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401892110",
+          "upstream_family": "ESPN",
+          "name": "Central Coast Mariners FC vs Melbourne City FC",
+          "home": "Central Coast Mariners FC",
+          "away": "Melbourne City FC",
+          "home_team_id": "5325",
+          "away_team_id": "11143",
+          "competition": "Australian A-League Men",
+          "competition_id": "3906",
+          "kickoff": "2026-12-31T08:00:00+00:00",
+          "kickoff_delta_minutes": 35.2,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Thu, December 31st at 3:00 AM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3906~e:401892110~c:401892110"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [
+        "ESPN"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
+        "kickoff: ours 2026-12-31T07:24, espn-header 2026-12-31T08:00 (+35.2 min)",
+        "card says LIVE, authority says UPCOMING"
+      ],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
+      "tab": "today_match"
+    },
     {
       "fixture_id": "provider:citizens-bank-vs-fortune|bcb d3 trophy t20 2026 27|2026-12-31",
       "card_id": "citizens-bank-vs-fortune",
@@ -287,16 +356,16 @@
       "name": "Adelaide Strikers vs Melbourne Stars",
       "competition": "Big Bash League 2026-27 - 18th Match",
       "kickoff": "2026-12-31T08:15:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "STARTING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -732,8 +801,8 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -1085,8 +1154,8 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -1165,8 +1234,8 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -1875,8 +1944,8 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -1916,8 +1985,8 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
+        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
