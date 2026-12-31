@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:29:47.848207+00:00",
+  "generated_at": "2026-12-31T10:45:09.635260+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -107,12 +107,13 @@
     "fixtures": 41,
     "verdicts": {
       "UNVERIFIED": 28,
-      "VERIFIED": 13
+      "CONFLICT": 1,
+      "VERIFIED": 12
     },
-    "verified": 13,
+    "verified": 12,
     "partial_authority": 0,
     "unverified": 28,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
         "unmatched": 30,
@@ -124,10 +125,11 @@
       }
     },
     "matched_by_two_independent_authorities": 6,
-    "authority_agreements": 6,
-    "authority_disagreements": 0,
+    "authority_agreements": 5,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
     "conflict_reason_counts": {
+      "authorities disagree": 1,
       "kickoff": 1
     },
     "identity_near_misses": 4,
@@ -181,7 +183,7 @@
       "card_id": "str-vs-sta",
       "name": "STR vs STA",
       "competition": "Big Bash League",
-      "kickoff": "2026-12-31T10:29:47+00:00",
+      "kickoff": "2026-12-31T10:45:09+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -220,7 +222,7 @@
       "competition": "Big Bash League 2026-27 - 18th Match",
       "kickoff": "2026-12-31T08:15:00+00:00",
       "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "STARTING",
       "card_status_normalized": "AWAITING_LINK",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
@@ -250,17 +252,17 @@
           "competition_id": "8044",
           "kickoff": "2026-12-31T08:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Live",
-          "status_code": "Live",
-          "status": "LIVE",
+          "status_raw": "Scheduled",
+          "status_code": "Scheduled",
+          "status": "UPCOMING",
           "sport": "cricket",
           "round": "18th Match (D/N)",
           "format": "T20",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "Live",
-          "espn_status_description": "Live",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Scheduled",
+          "espn_status_description": "Scheduled",
           "espn_completed": null,
           "espn_end_date_raw": "2027-01-01T23:59:00Z",
           "authority_uid": "s:200~e:1545515~c:1545515"
@@ -296,69 +298,80 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:central-coast-mariners-vs-melbourne-city|a league 2026 27|2026-12-31",
-      "card_id": "central-coast-mariners-vs-melbourne-city",
-      "name": "Central Coast Mariners vs Melbourne City",
-      "competition": "A-League 2026-27",
-      "kickoff": "2026-12-31T08:00:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "AWAITING_LINK",
+      "fixture_id": "provider:central-coast-vs-melbourne-city|a league men|2026-12-31",
+      "card_id": "central-coast-vs-melbourne-city",
+      "name": "Central Coast vs Melbourne City",
+      "competition": "A-League Men",
+      "kickoff": "2026-12-31T10:04:47+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
       "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
       "provider_identity": "",
       "source_ids": [
-        "vk1817-fancode-mirror"
+        "sm-sports-data"
       ],
       "upstream_families": [
-        "FanCode"
+        "SM-Aggregate"
       ],
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "kickoff_lifted",
+          "verified": false,
+          "event_id": "401892110",
+          "upstream_family": "ESPN",
+          "name": "Central Coast Mariners FC vs Melbourne City FC",
+          "home": "Central Coast Mariners FC",
+          "away": "Melbourne City FC",
+          "home_team_id": "5325",
+          "away_team_id": "11143",
+          "competition": "Australian A-League Men",
+          "competition_id": "3906",
+          "kickoff": "2026-12-31T08:00:00+00:00",
+          "kickoff_delta_minutes": -124.8,
+          "status_raw": "25'",
+          "status_code": "STATUS_FIRST_HALF",
+          "status": "LIVE",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "25'",
+          "espn_status_description": "First Half",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3906~e:401892110~c:401892110"
         },
         "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1843526",
-          "upstream_family": "LiveScore",
-          "name": "Central Coast Mariners vs Melbourne City FC",
-          "home": "Central Coast Mariners",
-          "away": "Melbourne City FC",
-          "home_team_id": "3627",
-          "away_team_id": "436",
-          "competition": "A-League",
-          "competition_id": "128",
-          "kickoff": "2026-12-31T08:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "11",
-          "format": "",
-          "gender": ""
+          "result": "unmatched"
         }
       },
-      "authority_upstreams": [
-        "LiveScore"
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [
+        "ESPN"
       ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
+      "near_miss_count": 1,
+      "conflict_reasons": [
+        "kickoff: ours 2026-12-31T10:04, espn-header 2026-12-31T08:00 (-124.8 min)"
+      ],
+      "authority_agreement": "NONE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "UNVERIFIED",
       "tab": "today_match"
     },
     {
@@ -368,7 +381,7 @@
       "competition": "BCB D3 Trophy T20 2026-27",
       "kickoff": "2026-12-31T06:30:00+00:00",
       "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "card_status_normalized": "AWAITING_LINK",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
@@ -428,71 +441,62 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:central-coast-vs-melbourne-city|a league men|2026-12-31",
-      "card_id": "central-coast-vs-melbourne-city",
-      "name": "Central Coast vs Melbourne City",
-      "competition": "A-League Men",
-      "kickoff": "2026-12-31T10:04:47+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "LIVE",
+      "fixture_id": "provider:central-coast-mariners-vs-melbourne-city|a league 2026 27|2026-12-31",
+      "card_id": "central-coast-mariners-vs-melbourne-city",
+      "name": "Central Coast Mariners vs Melbourne City",
+      "competition": "A-League 2026-27",
+      "kickoff": "2026-12-31T08:00:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "AWAITING_LINK",
       "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
       "provider_identity": "",
       "source_ids": [
-        "sm-sports-data"
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
-        "SM-Aggregate"
+        "FanCode"
       ],
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "matched",
-          "matched_by": "kickoff_lifted",
-          "verified": false,
-          "event_id": "401892110",
-          "upstream_family": "ESPN",
-          "name": "Central Coast Mariners FC vs Melbourne City FC",
-          "home": "Central Coast Mariners FC",
-          "away": "Melbourne City FC",
-          "home_team_id": "5325",
-          "away_team_id": "11143",
-          "competition": "Australian A-League Men",
-          "competition_id": "3906",
-          "kickoff": "2026-12-31T08:00:00+00:00",
-          "kickoff_delta_minutes": -124.8,
-          "status_raw": "FT",
-          "status_code": "STATUS_FULL_TIME",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "FT",
-          "espn_status_description": "Full Time",
-          "espn_completed": true,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:3906~e:401892110~c:401892110"
+          "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1843526",
+          "upstream_family": "LiveScore",
+          "name": "Central Coast Mariners vs Melbourne City FC",
+          "home": "Central Coast Mariners",
+          "away": "Melbourne City FC",
+          "home_team_id": "3627",
+          "away_team_id": "436",
+          "competition": "A-League",
+          "competition_id": "128",
+          "kickoff": "2026-12-31T08:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "11",
+          "format": "",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
-      "near_miss_upstreams": [
-        "ESPN"
+      "authority_upstreams": [
+        "LiveScore"
       ],
-      "near_miss_count": 1,
-      "conflict_reasons": [
-        "kickoff: ours 2026-12-31T10:04, espn-header 2026-12-31T08:00 (-124.8 min)"
-      ],
-      "authority_agreement": "NONE",
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "today_match"
     },
     {
