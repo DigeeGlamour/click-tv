@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:04:29.617277+00:00",
+  "generated_at": "2026-12-31T11:24:40.128679+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,7 +12,8 @@
       "requests_ok": 6,
       "fixtures": 170,
       "unknown_statuses": [
-        "2|3'"
+        "2|24'",
+        "2|8'"
       ],
       "attempts": [
         {
@@ -104,43 +105,46 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 5,
+    "today_match": 4,
     "upcoming": 36,
-    "fixtures": 41,
+    "fixtures": 40,
     "verdicts": {
       "UNVERIFIED": 28,
-      "VERIFIED": 13
+      "CONFLICT": 1,
+      "VERIFIED": 11
     },
-    "verified": 13,
+    "verified": 11,
     "partial_authority": 0,
     "unverified": 28,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 30,
+        "unmatched": 29,
         "matched": 11
       },
       "livescore": {
         "unmatched": 32,
-        "matched": 9
+        "matched": 8
       }
     },
     "matched_by_two_independent_authorities": 6,
-    "authority_agreements": 6,
-    "authority_disagreements": 0,
+    "authority_agreements": 5,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
     "conflict_reason_counts": {
+      "authorities disagree": 1,
       "kickoff": 1
     },
     "identity_near_misses": 4,
     "independent_authority_count_distribution": {
       "0": 28,
-      "1": 7,
+      "1": 6,
       "2": 6
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "2|3'"
+        "2|24'",
+        "2|8'"
       ],
       "espn-header": []
     }
@@ -185,7 +189,7 @@
       "card_id": "str-vs-sta",
       "name": "STR vs STA",
       "competition": "Big Bash League",
-      "kickoff": "2026-12-31T11:04:29+00:00",
+      "kickoff": "2026-12-31T11:24:40+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -224,7 +228,7 @@
       "competition": "Big Bash League 2026-27 - 18th Match",
       "kickoff": "2026-12-31T08:15:00+00:00",
       "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "STARTING",
       "card_status_normalized": "AWAITING_LINK",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
@@ -284,9 +288,9 @@
           "competition_id": "25844",
           "kickoff": "2026-12-31T08:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Play in progress",
-          "status_code": "33",
-          "status": "LIVE",
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
           "sport": "cricket",
           "round": "Match 18",
           "format": "Domestic Twenty20",
@@ -300,10 +304,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -430,65 +436,6 @@
       },
       "authority_upstreams": [
         "ESPN"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:central-coast-mariners-vs-melbourne-city|a league 2026 27|2026-12-31",
-      "card_id": "central-coast-mariners-vs-melbourne-city",
-      "name": "Central Coast Mariners vs Melbourne City",
-      "competition": "A-League 2026-27",
-      "kickoff": "2026-12-31T08:00:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "AWAITING_LINK",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
-      "provider_identity": "",
-      "source_ids": [
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1843526",
-          "upstream_family": "LiveScore",
-          "name": "Central Coast Mariners vs Melbourne City FC",
-          "home": "Central Coast Mariners",
-          "away": "Melbourne City FC",
-          "home_team_id": "3627",
-          "away_team_id": "436",
-          "competition": "A-League",
-          "competition_id": "128",
-          "kickoff": "2026-12-31T08:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "11",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "LiveScore"
       ],
       "independent_authority_count": 1,
       "near_miss_upstreams": [],
@@ -828,7 +775,6 @@
       "provider_identity": "",
       "source_ids": [
         "sportlive-fancode-backup",
-        "drmlive-fancode-mirror",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -2320,6 +2266,66 @@
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
       "tab": "upcoming"
+    }
+  ],
+  "retired_or_unpublished": [
+    {
+      "fixture_id": "provider:central-coast-mariners-vs-melbourne-city|a league 2026 27|2026-12-31",
+      "card_id": "central-coast-mariners-vs-melbourne-city",
+      "name": "Central Coast Mariners vs Melbourne City",
+      "competition": "A-League 2026-27",
+      "kickoff": "2026-12-31T08:00:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "AWAITING_LINK",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
+      "provider_identity": "",
+      "source_ids": [
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "unmatched"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1843526",
+          "upstream_family": "LiveScore",
+          "name": "Central Coast Mariners vs Melbourne City FC",
+          "home": "Central Coast Mariners",
+          "away": "Melbourne City FC",
+          "home_team_id": "3627",
+          "away_team_id": "436",
+          "competition": "A-League",
+          "competition_id": "128",
+          "kickoff": "2026-12-31T08:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "FT",
+          "status_code": "6",
+          "status": "FINISHED",
+          "sport": "football",
+          "round": "11",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED"
     }
   ]
 }
