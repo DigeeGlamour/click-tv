@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:04:43.062445+00:00",
+  "generated_at": "2026-12-31T08:24:46.325989+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,7 +12,7 @@
       "requests_ok": 6,
       "fixtures": 170,
       "unknown_statuses": [
-        "2|5'"
+        "2|25'"
       ],
       "attempts": [
         {
@@ -109,14 +109,14 @@
     "fixtures": 41,
     "verdicts": {
       "UNVERIFIED": 27,
-      "CONFLICT": 1,
-      "VERIFIED": 12,
-      "PARTIAL_AUTHORITY": 1
+      "CONFLICT": 2,
+      "PARTIAL_AUTHORITY": 1,
+      "VERIFIED": 11
     },
-    "verified": 12,
+    "verified": 11,
     "partial_authority": 1,
     "unverified": 27,
-    "conflict": 1,
+    "conflict": 2,
     "matched_by_authority": {
       "espn-header": {
         "unmatched": 30,
@@ -128,11 +128,13 @@
       }
     },
     "matched_by_two_independent_authorities": 6,
-    "authority_agreements": 6,
-    "authority_disagreements": 0,
+    "authority_agreements": 5,
+    "authority_disagreements": 1,
     "card_status_conflicts": 1,
     "conflict_reason_counts": {
-      "card says LIVE, authority says UPCOMING": 1
+      "kickoff": 1,
+      "card says LIVE, authority says UPCOMING": 1,
+      "authorities disagree": 1
     },
     "identity_near_misses": 4,
     "independent_authority_count_distribution": {
@@ -142,7 +144,7 @@
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "2|5'"
+        "2|25'"
       ],
       "espn-header": []
     }
@@ -187,7 +189,7 @@
       "card_id": "str-vs-sta",
       "name": "STR vs STA",
       "competition": "Big Bash League",
-      "kickoff": "2026-12-31T08:04:43+00:00",
+      "kickoff": "2026-12-31T08:24:46+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -224,7 +226,7 @@
       "card_id": "central-coast-vs-melbourne-city",
       "name": "Central Coast vs Melbourne City",
       "competition": "A-League Men",
-      "kickoff": "2026-12-31T08:04:43+00:00",
+      "kickoff": "2026-12-31T08:24:46+00:00",
       "schedule_status": "LIVE_NOW",
       "lifecycle_state": "LIVE",
       "card_status_normalized": "LIVE",
@@ -253,7 +255,7 @@
           "competition": "Australian A-League Men",
           "competition_id": "3906",
           "kickoff": "2026-12-31T08:00:00+00:00",
-          "kickoff_delta_minutes": -4.7,
+          "kickoff_delta_minutes": -24.8,
           "status_raw": "Scheduled",
           "status_code": "STATUS_SCHEDULED",
           "status": "UPCOMING",
@@ -280,6 +282,7 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
+        "kickoff: ours 2026-12-31T08:24, espn-header 2026-12-31T08:00 (-24.8 min)",
         "card says LIVE, authority says UPCOMING"
       ],
       "authority_agreement": "SINGLE",
@@ -301,7 +304,6 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "vk1817-fancode-mirror"
       ],
       "upstream_families": [
@@ -355,9 +357,9 @@
           "competition_id": "25844",
           "kickoff": "2026-12-31T08:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
+          "status_raw": "Play in progress",
+          "status_code": "33",
+          "status": "LIVE",
           "sport": "cricket",
           "round": "Match 18",
           "format": "Domestic Twenty20",
@@ -371,10 +373,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
+      "conflict_reasons": [
+        "authorities disagree: espn-header=UPCOMING, livescore=LIVE"
+      ],
+      "authority_agreement": "DISAGREE",
       "card_status_conflict": false,
-      "verdict": "VERIFIED",
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -415,7 +419,7 @@
           "competition_id": "128",
           "kickoff": "2026-12-31T08:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "5'",
+          "status_raw": "25'",
           "status_code": "2",
           "status": "UNKNOWN",
           "sport": "football",
