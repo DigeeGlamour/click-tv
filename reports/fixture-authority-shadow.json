@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:51:59.890487+00:00",
+  "generated_at": "2027-01-01T23:04:24.916459+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -58,7 +58,7 @@
       "state": "ok",
       "requests": 6,
       "requests_ok": 6,
-      "fixtures": 142,
+      "fixtures": 141,
       "unknown_statuses": [],
       "attempts": [
         {
@@ -83,7 +83,7 @@
           "sport": "football",
           "date": "2026-12-31",
           "result": "ok",
-          "fixtures": 11
+          "fixtures": 10
         },
         {
           "sport": "football",
@@ -125,11 +125,11 @@
       }
     },
     "matched_by_two_independent_authorities": 9,
-    "authority_agreements": 8,
-    "authority_disagreements": 1,
-    "card_status_conflicts": 0,
+    "authority_agreements": 9,
+    "authority_disagreements": 0,
+    "card_status_conflicts": 1,
     "conflict_reason_counts": {
-      "authorities disagree": 1
+      "card says LIVE, authority says FINISHED": 1
     },
     "identity_near_misses": 5,
     "independent_authority_count_distribution": {
@@ -192,7 +192,7 @@
       "competition": "English Premier League",
       "kickoff": "2027-01-01T20:00:00+00:00",
       "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "card_status_normalized": "LIVE",
       "sport_type": "football",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
@@ -220,18 +220,18 @@
           "competition_id": "700",
           "kickoff": "2027-01-01T20:00:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "64'",
-          "status_code": "STATUS_SECOND_HALF",
-          "status": "LIVE",
+          "status_raw": "FT",
+          "status_code": "STATUS_FULL_TIME",
+          "status": "FINISHED",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "64'",
-          "espn_status_description": "Second Half",
-          "espn_completed": false,
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "FT",
+          "espn_status_description": "Full Time",
+          "espn_completed": true,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:700~e:401879182~c:401879182"
         },
@@ -267,10 +267,10 @@
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [
-        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
+        "card says LIVE, authority says FINISHED"
       ],
-      "authority_agreement": "DISAGREE",
-      "card_status_conflict": false,
+      "authority_agreement": "AGREE",
+      "card_status_conflict": true,
       "verdict": "CONFLICT",
       "tab": "today_match"
     },
