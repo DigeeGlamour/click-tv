@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:25:09.270824+00:00",
+  "generated_at": "2027-01-01T06:44:51.882272+00:00",
   "today_match_count": 3,
   "upcoming_count": 32,
   "today_missing_logo": [],
@@ -8,10 +8,10 @@
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 65,
-  "provider_rejected": 146,
+  "provider_fixture": 63,
+  "provider_rejected": 148,
   "provider_rejected_reasons": {
-    "provider_dead_status": 27,
+    "provider_dead_status": 29,
     "status_neither_live_nor_upcoming": 1,
     "kickoff_missing_and_not_live": 60,
     "upcoming_kickoff_already_passed": 58
@@ -19,8 +19,8 @@
   "provider_rejected_by_source": {
     "sm-sports-data": {
       "kickoff_missing_and_not_live": 60,
-      "total": 87,
-      "provider_dead_status": 27
+      "total": 89,
+      "provider_dead_status": 29
     },
     "srhady-crichd-footy-live": {
       "upcoming_kickoff_already_passed": 5,
@@ -58,6 +58,15 @@
       "status": "UPCOMING",
       "reason": "upcoming_kickoff_already_passed",
       "start_time": "2026-09-22T19:00:00+00:00"
+    },
+    {
+      "name": "Auckland vs Adelaide United",
+      "competition": "A-League Men",
+      "sport": "football",
+      "source_id": "sm-sports-data",
+      "status": "ENDED",
+      "reason": "provider_dead_status",
+      "start_time": ""
     },
     {
       "name": "Azerbaijan vs Tajikistan",
@@ -571,30 +580,21 @@
       "status": "UPCOMING",
       "reason": "upcoming_kickoff_already_passed",
       "start_time": "2026-10-28T12:15:00+00:00"
-    },
-    {
-      "name": "Villarreal CF vs Real Sociedad",
-      "competition": "LALIGA 2026-27",
-      "sport": "football",
-      "source_id": "sm-fancode",
-      "status": "UPCOMING",
-      "reason": "upcoming_kickoff_already_passed",
-      "start_time": "2026-12-05T17:30:00+00:00"
     }
   ],
   "ambiguous_suppressed": 0,
   "unverified_suppressed": 0,
   "direct_channel_kept": 0,
   "direct_channel_unusable": 0,
-  "provider_rejected_fixtures_truncated": 29,
+  "provider_rejected_fixtures_truncated": 31,
   "streams_attached": 0,
-  "fixtures_with_stream": 2,
+  "fixtures_with_stream": 1,
   "pool_offered": 0,
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 65,
-    "discarded": 6,
+    "total": 63,
+    "discarded": 7,
     "examples": [
       {
         "name": "Day 1 1 Jan 2027",
@@ -613,8 +613,16 @@
         "evidence": "golf"
       },
       {
+        "name": "ATP 250 Brisbane International Presented by ANZ 2027 vs Brisbane",
+        "source": "drmlive-fancode-mirror",
+        "competition": "ATP 250 - Brisbane 2027",
+        "sport_type": "",
+        "reason": "tennis gazetteer",
+        "evidence": "tennis"
+      },
+      {
         "name": "BAY vs NY",
-        "source": "sportlive-fancode-backup, vk1817-fancode-mirror, drmlive-fan",
+        "source": "sportlive-fancode-backup, drmlive-fancode-mirror, vk1817-fan",
         "competition": "TGL Season 3",
         "sport_type": "",
         "reason": "golf gazetteer",
@@ -650,54 +658,74 @@
   "authority_status": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 1,
+    "live": 0,
     "recorded": 13,
-    "conflict": 0,
-    "unmatched": 21,
+    "conflict": 1,
+    "unmatched": 20,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
     "by_status": {
-      "UPCOMING": 13,
-      "LIVE": 1
+      "UPCOMING": 13
     },
     "by_confidence": {
-      "HIGH": 9,
-      "LOW": 5
+      "HIGH": 8,
+      "LOW": 5,
+      "CONFLICT": 1
     },
     "applied_fixtures": [],
-    "conflicts": []
+    "conflicts": [
+      {
+        "name": "Melbourne Renegades vs Sydney Sixers",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1545516); LiveScore livescore=Between innings (157, event 1832790)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      }
+    ]
   },
   "authority_status_carried": {
     "applied": 0,
     "pending_confirmation": 0,
-    "live": 1,
+    "live": 0,
     "recorded": 0,
-    "conflict": 0,
+    "conflict": 1,
     "unmatched": 2,
     "start_window": 0,
     "start_window_fixtures": [],
     "kickoff_corrected": 0,
     "kickoff_corrections": [],
-    "by_status": {
-      "LIVE": 1
-    },
+    "by_status": {},
     "by_confidence": {
-      "HIGH": 1
+      "CONFLICT": 1
     },
     "applied_fixtures": [],
-    "conflicts": []
+    "conflicts": [
+      {
+        "name": "Melbourne Renegades vs Sydney Sixers",
+        "reason": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1545516); LiveScore livescore=Between innings (157, event 1832790)",
+        "status": "",
+        "confidence": "CONFLICT",
+        "upstream_families": [
+          "ESPN",
+          "LiveScore"
+        ]
+      }
+    ]
   },
   "fixture_status_api": {
-    "asked": 1,
+    "asked": 2,
     "finished": 0,
     "unplayable": 0,
     "cache_hits": 0,
-    "no_verdict": 1
+    "no_verdict": 2
   },
   "live_protection": {
-    "carried_forward": 0,
+    "carried_forward": 1,
     "released_ended": 0,
     "released_ended_ids": [],
     "retired_terminal": [],
@@ -706,13 +734,15 @@
     "released_stale": 0,
     "released_unscheduled_expired": 0,
     "released_exhausted": 0,
-    "probe_alive": 0,
+    "probe_alive": 1,
     "probe_dead": 0,
     "probe_inconclusive": 0,
     "end_pending": 0,
     "released_confirmed": 0,
     "protected_playing": 0,
-    "lifecycle_states": {},
+    "lifecycle_states": {
+      "LIVE": 1
+    },
     "reconciled_into_canonical": 0,
     "reconciled_streams": 0,
     "reconciled_playing_kept_separate": 0
@@ -769,12 +799,12 @@
     "cache_hits": 16,
     "cached_entries": 2418,
     "provider": {
-      "requests": 11,
-      "hits": 9,
+      "requests": 10,
+      "hits": 8,
       "empty": 0,
       "rate_limited": 2,
       "errors": 0,
-      "skipped_rate_limited": 16,
+      "skipped_rate_limited": 17,
       "thesportsdb_key": "public_test_key"
     }
   },
@@ -794,22 +824,22 @@
   "competition_labels_clarified": [],
   "sport_filter": {
     "at_merge": {
-      "total": 35,
-      "published": 35,
+      "total": 34,
+      "published": 34,
       "rejected": 0,
       "quarantined": 0,
       "states": {
         "confirmed_cricket": 15,
-        "confirmed_football": 20
+        "confirmed_football": 19
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 2,
+          "total": 1,
           "cricket": 1,
-          "football": 1,
+          "football": 0,
           "quarantined": 0,
           "rejected": 0,
-          "published": 2
+          "published": 1
         },
         "srhady-willow-event": {
           "total": 11,
@@ -827,15 +857,15 @@
           "rejected": 0,
           "published": 29
         },
-        "vk1817-fancode-mirror": {
-          "total": 30,
-          "cricket": 11,
+        "drmlive-fancode-mirror": {
+          "total": 29,
+          "cricket": 10,
           "football": 19,
           "quarantined": 0,
           "rejected": 0,
-          "published": 30
+          "published": 29
         },
-        "drmlive-fancode-mirror": {
+        "vk1817-fancode-mirror": {
           "total": 29,
           "cricket": 10,
           "football": 19,
@@ -867,14 +897,6 @@
           "published": 2
         },
         "srhady-willow-event": {
-          "total": 1,
-          "cricket": 1,
-          "football": 0,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 1
-        },
-        "vk1817-fancode-mirror": {
           "total": 1,
           "cricket": 1,
           "football": 0,
@@ -913,7 +935,7 @@
           "rejected": 0,
           "published": 29
         },
-        "vk1817-fancode-mirror": {
+        "drmlive-fancode-mirror": {
           "total": 29,
           "cricket": 10,
           "football": 19,
@@ -921,7 +943,7 @@
           "rejected": 0,
           "published": 29
         },
-        "drmlive-fancode-mirror": {
+        "vk1817-fancode-mirror": {
           "total": 29,
           "cricket": 10,
           "football": 19,
@@ -939,7 +961,7 @@
   "sport_quarantined": [],
   "sport_leaks": [],
   "sport_never_dropped": {
-    "refused": 6,
+    "refused": 7,
     "wrongly_refused": [
       {
         "name": "Day 1 1 Jan 2027",
@@ -958,8 +980,8 @@
   "sport_pipeline": {
     "raw_events": 211,
     "cricket_kept": 15,
-    "football_kept": 20,
-    "other_discarded": 6,
+    "football_kept": 19,
+    "other_discarded": 7,
     "unresolved": 0,
     "today_final": 3,
     "upcoming_final": 32,
@@ -1018,13 +1040,13 @@
   "fixture_authority_shadow": {
     "shadow_only": true,
     "fixtures": 35,
-    "verified": 14,
+    "verified": 13,
     "partial_authority": 0,
     "unverified": 21,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_two_independent_authorities": 9,
-    "authority_agreements": 9,
-    "authority_disagreements": 0,
+    "authority_agreements": 8,
+    "authority_disagreements": 1,
     "card_status_conflicts": 0,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
@@ -1035,11 +1057,11 @@
       "kajju-sonyliv-backup"
     ],
     "published_fixtures": 35,
-    "fixtures_with_stream": 2,
-    "fixtures_playable_via_catalogue": 0,
-    "fixtures_with_fresh_stream": 2,
+    "fixtures_with_stream": 1,
+    "fixtures_playable_via_catalogue": 1,
+    "fixtures_with_fresh_stream": 1,
     "fixtures_with_carried_stream": 0,
-    "today_with_stream": 2,
+    "today_with_stream": 1,
     "upcoming_with_stream": 0,
     "streams_attached": 0,
     "state": "ok",
