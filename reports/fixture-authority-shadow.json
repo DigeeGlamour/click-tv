@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:04:23.793491+00:00",
+  "generated_at": "2027-01-01T13:24:24.537869+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,10 +12,10 @@
       "requests_ok": 6,
       "fixtures": 396,
       "unknown_statuses": [
-        "2|14'",
-        "2|3'",
-        "2|35'",
-        "2|4'"
+        "10|HT",
+        "2|23'",
+        "2|24'",
+        "2|34'"
       ],
       "attempts": [
         {
@@ -107,48 +107,46 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 8,
+    "today_match": 7,
     "upcoming": 29,
-    "fixtures": 37,
+    "fixtures": 36,
     "verdicts": {
-      "UNVERIFIED": 24,
-      "CONFLICT": 2,
+      "UNVERIFIED": 25,
       "VERIFIED": 11
     },
     "verified": 11,
     "partial_authority": 0,
-    "unverified": 24,
-    "conflict": 2,
+    "unverified": 25,
+    "conflict": 0,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 25,
-        "matched": 12
+        "matched": 11,
+        "unmatched": 25
       },
       "livescore": {
-        "unmatched": 26,
-        "matched": 11
+        "matched": 11,
+        "unmatched": 25
       }
     },
-    "matched_by_two_independent_authorities": 9,
-    "authority_agreements": 7,
-    "authority_disagreements": 1,
+    "matched_by_two_independent_authorities": 8,
+    "authority_agreements": 8,
+    "authority_disagreements": 0,
     "card_status_conflicts": 0,
     "conflict_reason_counts": {
-      "kickoff": 3,
-      "authorities disagree": 1
+      "kickoff": 3
     },
     "identity_near_misses": 10,
     "independent_authority_count_distribution": {
-      "0": 24,
-      "1": 4,
-      "2": 9
+      "0": 25,
+      "1": 3,
+      "2": 8
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "2|14'",
-        "2|3'",
-        "2|35'",
-        "2|4'"
+        "10|HT",
+        "2|23'",
+        "2|24'",
+        "2|34'"
       ],
       "espn-header": []
     }
@@ -237,6 +235,96 @@
   ],
   "fixtures": [
     {
+      "fixture_id": "provider:millwall-vs-wolve|championship|2027-01-01",
+      "card_id": "millwall-vs-wolve",
+      "name": "Millwall vs Wolve",
+      "competition": "EFL Championship",
+      "kickoff": "2027-01-01T13:24:24+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "kickoff_lifted",
+          "verified": false,
+          "event_id": "401879660",
+          "upstream_family": "ESPN",
+          "name": "Millwall vs Wolverhampton Wanderers",
+          "home": "Millwall",
+          "away": "Wolverhampton Wanderers",
+          "home_team_id": "391",
+          "away_team_id": "380",
+          "competition": "English League Championship",
+          "competition_id": "3914",
+          "kickoff": "2027-01-01T12:30:00+00:00",
+          "kickoff_delta_minutes": -54.4,
+          "status_raw": "35'",
+          "status_code": "STATUS_FIRST_HALF",
+          "status": "LIVE",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "35'",
+          "espn_status_description": "First Half",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3914~e:401879660~c:401879660"
+        },
+        "livescore": {
+          "result": "matched",
+          "matched_by": "kickoff_lifted",
+          "verified": false,
+          "event_id": "1802616",
+          "upstream_family": "LiveScore",
+          "name": "Millwall vs Wolves",
+          "home": "Millwall",
+          "away": "Wolves",
+          "home_team_id": "3006",
+          "away_team_id": "2985",
+          "competition": "Championship",
+          "competition_id": "70",
+          "kickoff": "2027-01-01T12:30:00+00:00",
+          "kickoff_delta_minutes": -54.4,
+          "status_raw": "HT",
+          "status_code": "10",
+          "status": "UNKNOWN",
+          "sport": "football",
+          "round": "25",
+          "format": "",
+          "gender": ""
+        }
+      },
+      "authority_upstreams": [],
+      "independent_authority_count": 0,
+      "near_miss_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "near_miss_count": 2,
+      "conflict_reasons": [
+        "kickoff: ours 2027-01-01T13:24, espn-header 2027-01-01T12:30 (-54.4 min)",
+        "kickoff: ours 2027-01-01T13:24, livescore 2027-01-01T12:30 (-54.4 min)"
+      ],
+      "authority_agreement": "NONE",
+      "card_status_conflict": false,
+      "verdict": "UNVERIFIED",
+      "tab": "today_match"
+    },
+    {
       "fixture_id": "provider:millwall-f-c-vs-wolverhampton-wanderers-f-c|efl championship 2026 27|2027-01-01",
       "card_id": "millwall-f-c-vs-wolverhampton-wanderers-f-c",
       "name": "Millwall F C vs Wolverhampton Wanderers F C",
@@ -271,96 +359,6 @@
       "authority_agreement": "NONE",
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
-      "tab": "today_match"
-    },
-    {
-      "fixture_id": "provider:millwall-vs-wolve|championship|2027-01-01",
-      "card_id": "millwall-vs-wolve",
-      "name": "Millwall vs Wolve",
-      "competition": "EFL Championship",
-      "kickoff": "2027-01-01T13:04:23+00:00",
-      "schedule_status": "LIVE_NOW",
-      "lifecycle_state": "LIVE",
-      "card_status_normalized": "LIVE",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401879660",
-          "upstream_family": "ESPN",
-          "name": "Millwall vs Wolverhampton Wanderers",
-          "home": "Millwall",
-          "away": "Wolverhampton Wanderers",
-          "home_team_id": "391",
-          "away_team_id": "380",
-          "competition": "English League Championship",
-          "competition_id": "3914",
-          "kickoff": "2027-01-01T12:30:00+00:00",
-          "kickoff_delta_minutes": -34.4,
-          "status_raw": "15'",
-          "status_code": "STATUS_FIRST_HALF",
-          "status": "LIVE",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "15'",
-          "espn_status_description": "First Half",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:3914~e:401879660~c:401879660"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1802616",
-          "upstream_family": "LiveScore",
-          "name": "Millwall vs Wolves",
-          "home": "Millwall",
-          "away": "Wolves",
-          "home_team_id": "3006",
-          "away_team_id": "2985",
-          "competition": "Championship",
-          "competition_id": "70",
-          "kickoff": "2027-01-01T12:30:00+00:00",
-          "kickoff_delta_minutes": -34.4,
-          "status_raw": "35'",
-          "status_code": "2",
-          "status": "UNKNOWN",
-          "sport": "football",
-          "round": "25",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [
-        "kickoff: ours 2027-01-01T13:04, espn-header 2027-01-01T12:30 (-34.4 min)",
-        "kickoff: ours 2027-01-01T13:04, livescore 2027-01-01T12:30 (-34.4 min)"
-      ],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -572,72 +570,6 @@
       "tab": "today_match"
     },
     {
-      "fixture_id": "provider:citizens-bank-vs-walton|bcb d3 trophy t20 2026 27|2027-01-01",
-      "card_id": "citizens-bank-vs-walton",
-      "name": "Citizens Bank vs Walton",
-      "competition": "BCB D3 Trophy T20 2026-27",
-      "kickoff": "2027-01-01T07:45:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "AWAITING_LINK",
-      "sport_type": "cricket",
-      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
-      "provider_identity": "",
-      "source_ids": [
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1568170",
-          "upstream_family": "ESPN",
-          "name": "Citizens Bank vs Walton",
-          "home": "Citizens Bank",
-          "away": "Walton",
-          "home_team_id": "1568153",
-          "away_team_id": "1568156",
-          "competition": "BCB D3 Trophy T20 2026/27",
-          "competition_id": "1568149",
-          "kickoff": "2027-01-01T07:45:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Result",
-          "status_code": "Result",
-          "status": "FINISHED",
-          "sport": "cricket",
-          "round": "14th Match",
-          "format": "T20",
-          "gender": "",
-          "espn_state": "post",
-          "espn_status": "post",
-          "espn_status_detail": "Final",
-          "espn_status_description": "Result",
-          "espn_completed": null,
-          "espn_end_date_raw": "2027-01-02T23:59:00Z",
-          "authority_uid": "s:200~e:1568170~c:1568170"
-        },
-        "livescore": {
-          "result": "unmatched"
-        }
-      },
-      "authority_upstreams": [
-        "ESPN"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "today_match"
-    },
-    {
       "fixture_id": "provider:brisbane-heat-vs-hobart-hurricanes|big bash league 2026 27 20th|2027-01-01",
       "card_id": "brisbane-heat-vs-hobart-hurricanes",
       "name": "Brisbane Heat vs Hobart Hurricanes",
@@ -674,17 +606,17 @@
           "competition_id": "8044",
           "kickoff": "2027-01-01T08:15:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Live",
-          "status_code": "Live",
-          "status": "LIVE",
+          "status_raw": "Result",
+          "status_code": "Result",
+          "status": "FINISHED",
           "sport": "cricket",
           "round": "20th Match (D/N)",
           "format": "T20",
           "gender": "",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "Live",
-          "espn_status_description": "Live",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "Final",
+          "espn_status_description": "Result",
           "espn_completed": null,
           "espn_end_date_raw": "2027-01-02T23:59:00Z",
           "authority_uid": "s:200~e:1545517~c:1545517"
@@ -720,12 +652,10 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [
-        "authorities disagree: espn-header=LIVE, livescore=FINISHED"
-      ],
-      "authority_agreement": "DISAGREE",
+      "conflict_reasons": [],
+      "authority_agreement": "AGREE",
       "card_status_conflict": false,
-      "verdict": "CONFLICT",
+      "verdict": "VERIFIED",
       "tab": "today_match"
     },
     {
@@ -1108,9 +1038,9 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "upstream_families": [
         "FanCode",
@@ -1276,9 +1206,9 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "upstream_families": [
         "FanCode",
@@ -1482,9 +1412,9 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "upstream_families": [
         "FanCode",
@@ -1983,9 +1913,9 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "upstream_families": [
         "FanCode",
@@ -2024,9 +1954,9 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "upstream_families": [
         "FanCode",
@@ -2320,9 +2250,9 @@
       "provider_identity": "",
       "source_ids": [
         "srhady-willow-event",
-        "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror"
+        "vk1817-fancode-mirror",
+        "sportlive-fancode-backup"
       ],
       "upstream_families": [
         "FanCode",
@@ -2346,6 +2276,73 @@
       "card_status_conflict": false,
       "verdict": "UNVERIFIED",
       "tab": "upcoming"
+    }
+  ],
+  "retired_or_unpublished": [
+    {
+      "fixture_id": "provider:citizens-bank-vs-walton|bcb d3 trophy t20 2026 27|2027-01-01",
+      "card_id": "citizens-bank-vs-walton",
+      "name": "Citizens Bank vs Walton",
+      "competition": "BCB D3 Trophy T20 2026-27",
+      "kickoff": "2027-01-01T07:45:00+00:00",
+      "schedule_status": "LINK_UPDATING",
+      "lifecycle_state": "END_PENDING",
+      "card_status_normalized": "AWAITING_LINK",
+      "sport_type": "cricket",
+      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
+      "provider_identity": "",
+      "source_ids": [
+        "vk1817-fancode-mirror"
+      ],
+      "upstream_families": [
+        "FanCode"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1568170",
+          "upstream_family": "ESPN",
+          "name": "Citizens Bank vs Walton",
+          "home": "Citizens Bank",
+          "away": "Walton",
+          "home_team_id": "1568153",
+          "away_team_id": "1568156",
+          "competition": "BCB D3 Trophy T20 2026/27",
+          "competition_id": "1568149",
+          "kickoff": "2027-01-01T07:45:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Result",
+          "status_code": "Result",
+          "status": "FINISHED",
+          "sport": "cricket",
+          "round": "14th Match",
+          "format": "T20",
+          "gender": "",
+          "espn_state": "post",
+          "espn_status": "post",
+          "espn_status_detail": "Final",
+          "espn_status_description": "Result",
+          "espn_completed": null,
+          "espn_end_date_raw": "2027-01-02T23:59:00Z",
+          "authority_uid": "s:200~e:1568170~c:1568170"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [
+        "ESPN"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": false,
+      "verdict": "VERIFIED"
     }
   ]
 }
