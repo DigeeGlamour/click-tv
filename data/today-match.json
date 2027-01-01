@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2027-01-01T19:04:30.990705+00:00",
+  "updated_at": "2027-01-01T19:24:32.828573+00:00",
   "count": 4,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -171,7 +171,7 @@
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 5,
+      "carried_forward_misses": 6,
       "carried_forward_reason": "still live: primary_playable, backup_playable",
       "carried_forward_first_missed_at": "2027-01-01T17:44:54.885125+00:00"
     },
@@ -414,7 +414,7 @@
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
       "event_type": "today_match",
-      "lifecycle_state": "LIVE",
+      "lifecycle_state": "END_PENDING",
       "playback_id": "ctv_a728d53c7382c88791a799075ed845f0",
       "protected_source": true,
       "requires_credentials": true,
@@ -423,13 +423,13 @@
         "query_parameters": [],
         "drm": true
       },
-      "lifecycle_reason": "still live: primary_playable, backup_playable",
+      "lifecycle_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
       "lifecycle_protections": [
         "primary_playable",
         "backup_playable"
       ],
-      "carried_forward_misses": 9,
-      "carried_forward_reason": "still live: primary_playable, backup_playable",
+      "carried_forward_misses": 10,
+      "carried_forward_reason": "no source lists this any more and its estimated end long passed - holding for the post-match grace",
       "carried_forward_first_missed_at": "2027-01-01T15:44:24.699284+00:00",
       "authority_near_misses": [
         {
@@ -454,12 +454,16 @@
           "kickoff_delta_minutes": -84.3,
           "status": "FINISHED"
         }
-      ]
+      ],
+      "end_pending": true,
+      "end_pending_confirmations": 10,
+      "ended_seen_at": "2027-01-01T19:24:28.275253+00:00",
+      "lifecycle_end_basis": "estimate"
     },
     {
       "id": "burnley-vs-sheffield-united",
       "name": "Burnley Vs Sheffield United",
-      "primary_stream_key": "9bec3bc31132d2a00567cff13817cae6e3b5e3a9631e82689daf8f3c484f01df",
+      "primary_stream_key": "20c88d6f180f275ec08106ad9927d47b19582a1f0a1cc3f239dbadef89906374",
       "sport_type": "football",
       "sport_type_derived": true,
       "logo": "https://img.sofascore.com/api/v1/team/6/image",
@@ -467,7 +471,7 @@
       "header_profile": "android_chrome",
       "proxy_mode": "proxy_only",
       "stream_type": "dash",
-      "requires_headers": true,
+      "requires_headers": false,
       "inherit_manifest_query": false,
       "verification_mode": "global",
       "verification_status": "verified_global",
@@ -516,7 +520,7 @@
           "header_profile": "android_chrome",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
-          "requires_headers": false,
+          "requires_headers": true,
           "inherit_manifest_query": false,
           "verification_mode": "global",
           "verification_status": "verified_global",
@@ -531,7 +535,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_0fcb774d9ea4cbba4f67107765b8e4d0",
+          "playback_id": "ctv_f8de50dc4103eb7921e2847a8f35906f",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -572,42 +576,6 @@
       ],
       "channels": [
         {
-          "id": "burnley-vs-sheffield-united--cbs-sports",
-          "name": "CBS SPORTS",
-          "normalized_name": "cbs-sports",
-          "logo": "https://img.sofascore.com/api/v1/team/6/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "burnley-vs-sheffield-united--cbs-sports--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "burnley-vs-sheffield-united--cbs-sports--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_4302ddc535a5db2c0f916d61",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_f8de50dc4103eb7921e2847a8f35906f",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
           "id": "burnley-vs-sheffield-united--paramount",
           "name": "PARAMOUNT+",
           "normalized_name": "paramount",
@@ -637,6 +605,42 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_0fcb774d9ea4cbba4f67107765b8e4d0",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "burnley-vs-sheffield-united--cbs-sports",
+          "name": "CBS SPORTS",
+          "normalized_name": "cbs-sports",
+          "logo": "https://img.sofascore.com/api/v1/team/6/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "burnley-vs-sheffield-united--cbs-sports--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "burnley-vs-sheffield-united--cbs-sports--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_4302ddc535a5db2c0f916d61",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_f8de50dc4103eb7921e2847a8f35906f",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -717,7 +721,7 @@
         }
       ],
       "channel_count": 4,
-      "default_channel_id": "burnley-vs-sheffield-united--cbs-sports",
+      "default_channel_id": "burnley-vs-sheffield-united--paramount",
       "channel_stats": {
         "streams_in": 4,
         "unresolved_channel_streams": 0,
@@ -745,7 +749,7 @@
       "resolution_height": 1080,
       "start_time": "2027-01-01T17:30:00+00:00",
       "start_at": "2027-01-01T17:30:00+00:00",
-      "end_time": "2027-01-01T20:04:21+00:00",
+      "end_time": "2027-01-01T20:24:22+00:00",
       "end_time_source": "assumed",
       "competition": "EFL Championship",
       "fixture_id": "provider:burnley-vs-sheffield-united|championship|2027-01-01",
@@ -760,25 +764,23 @@
       "sport_class": "confirmed_football",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "football",
-      "authority_end_status": "LIVE",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=HT (STATUS_HALFTIME, event 401879663)"
+        "ESPN espn-header=58' (STATUS_SECOND_HALF, event 401879663)",
+        "LiveScore livescore=FT (6, event 1802610)"
       ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "401879663"
-      },
-      "authority_status": "LIVE",
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=58' (STATUS_SECOND_HALF, event 401879663); LiveScore livescore=FT (6, event 1802610)",
       "event_type": "today_match",
       "lifecycle_state": "LIVE",
       "home_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/ql7nl31686893820.png",
       "away_badge_url": "https://r2.thesportsdb.com/images/media/team/badge/w7f8pj1672950689.png",
       "competition_from_source": "Championship",
-      "playback_id": "ctv_f8de50dc4103eb7921e2847a8f35906f",
+      "playback_id": "ctv_0fcb774d9ea4cbba4f67107765b8e4d0",
       "protected_source": true,
       "requires_credentials": true,
       "credential_hints": {
