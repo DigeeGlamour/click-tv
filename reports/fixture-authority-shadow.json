@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:04:34.644357+00:00",
+  "generated_at": "2027-01-01T03:24:31.797081+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -102,32 +102,36 @@
   },
   "authority_unavailable": [],
   "totals": {
-    "today_match": 0,
-    "upcoming": 34,
+    "today_match": 1,
+    "upcoming": 33,
     "fixtures": 34,
     "verdicts": {
+      "CONFLICT": 1,
       "UNVERIFIED": 19,
-      "VERIFIED": 15
+      "VERIFIED": 14
     },
-    "verified": 15,
+    "verified": 14,
     "partial_authority": 0,
     "unverified": 19,
-    "conflict": 0,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 23,
-        "matched": 11
+        "matched": 12,
+        "unmatched": 22
       },
       "livescore": {
-        "unmatched": 21,
-        "matched": 13
+        "unmatched": 22,
+        "matched": 12
       }
     },
     "matched_by_two_independent_authorities": 9,
     "authority_agreements": 9,
     "authority_disagreements": 0,
-    "card_status_conflicts": 0,
-    "conflict_reason_counts": {},
+    "card_status_conflicts": 1,
+    "conflict_reason_counts": {
+      "kickoff": 1,
+      "card says LIVE, authority says UPCOMING": 1
+    },
     "identity_near_misses": 10,
     "independent_authority_count_distribution": {
       "0": 19,
@@ -222,6 +226,75 @@
     }
   ],
   "fixtures": [
+    {
+      "fixture_id": "provider:auckland-vs-adelaide-united|a league men|2027-01-01",
+      "card_id": "auckland-vs-adelaide-united",
+      "name": "Auckland vs Adelaide United",
+      "competition": "A-League Men",
+      "kickoff": "2027-01-01T03:24:31+00:00",
+      "schedule_status": "LIVE_NOW",
+      "lifecycle_state": "LIVE",
+      "card_status_normalized": "LIVE",
+      "sport_type": "football",
+      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+      "provider_identity": "",
+      "source_ids": [
+        "sm-sports-data"
+      ],
+      "upstream_families": [
+        "SM-Aggregate"
+      ],
+      "independent_witness_count": 1,
+      "authorities": {
+        "espn-header": {
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401892109",
+          "upstream_family": "ESPN",
+          "name": "Auckland FC vs Adelaide United FC",
+          "home": "Auckland FC",
+          "away": "Adelaide United FC",
+          "home_team_id": "22344",
+          "away_team_id": "5321",
+          "competition": "Australian A-League Men",
+          "competition_id": "3906",
+          "kickoff": "2027-01-01T04:00:00+00:00",
+          "kickoff_delta_minutes": 35.5,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Thu, December 31st at 11:00 PM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:3906~e:401892109~c:401892109"
+        },
+        "livescore": {
+          "result": "unmatched"
+        }
+      },
+      "authority_upstreams": [
+        "ESPN"
+      ],
+      "independent_authority_count": 1,
+      "near_miss_upstreams": [],
+      "near_miss_count": 0,
+      "conflict_reasons": [
+        "kickoff: ours 2027-01-01T03:24, espn-header 2027-01-01T04:00 (+35.5 min)",
+        "card says LIVE, authority says UPCOMING"
+      ],
+      "authority_agreement": "SINGLE",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
+      "tab": "today_match"
+    },
     {
       "fixture_id": "provider:adelaide-strikers-vs-melbourne-renegades|big bash league 2026 27 26th|2027-01-06",
       "card_id": "adelaide-strikers-vs-melbourne-renegades",
@@ -433,67 +506,6 @@
       "near_miss_count": 0,
       "conflict_reasons": [],
       "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "upcoming"
-    },
-    {
-      "fixture_id": "provider:auckland-vs-adelaide-united|a league 2026 27|2027-01-01",
-      "card_id": "auckland-vs-adelaide-united",
-      "name": "Auckland vs Adelaide United",
-      "competition": "A-League 2026-27",
-      "kickoff": "2027-01-01T04:00:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sportlive-fancode-backup",
-        "vk1817-fancode-mirror",
-        "drmlive-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1843534",
-          "upstream_family": "LiveScore",
-          "name": "Auckland FC vs Adelaide United",
-          "home": "Auckland FC",
-          "away": "Adelaide United",
-          "home_team_id": "335031",
-          "away_team_id": "410",
-          "competition": "A-League",
-          "competition_id": "128",
-          "kickoff": "2027-01-01T04:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "11",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "LiveScore"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
       "verdict": "VERIFIED",
       "tab": "upcoming"
