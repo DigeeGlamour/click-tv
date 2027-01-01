@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2027-01-01T05:32:09.117580+00:00",
+  "updated_at": "2027-01-01T05:45:59.643751+00:00",
   "count": 3,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -71,17 +71,18 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
-      "authority_end_status": "",
-      "authority_end_confidence": "CONFLICT",
+      "authority_end_status": "UPCOMING",
+      "authority_end_confidence": "LOW",
       "authority_end_families": [
-        "ESPN",
-        "LiveScore"
+        "ESPN"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (Scheduled, event 1545516)",
-        "LiveScore livescore=Play in progress (33, event 1832790)"
+        "ESPN espn-header=Scheduled (Scheduled, event 1545516)"
       ],
-      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1545516); LiveScore livescore=Play in progress (33, event 1832790)",
+      "authority_independent_count": 1,
+      "authority_event_ids": {
+        "espn-header": "1545516"
+      },
       "allow_without_stream": true,
       "route_failed_while_live": true,
       "event_type": "today_match",
@@ -157,35 +158,6 @@
         },
         {
           "name": "Backup-3",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
-          "requires_headers": false,
-          "inherit_manifest_query": false,
-          "verification_mode": "global",
-          "verification_status": "verified_global",
-          "verification_badge": "Verified",
-          "verified": true,
-          "publish_allowed": true,
-          "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_6bccf5efe8843c51c2dc9d589001e51a",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
-        },
-        {
-          "name": "Backup-4",
           "header_profile": "android_tv",
           "proxy_mode": "proxy_only",
           "stream_type": "dash",
@@ -205,6 +177,35 @@
           "resolution": "FHD",
           "resolution_height": 1080,
           "playback_id": "ctv_2e63a040c7b6eedd52ea62f304ae59d3",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
+        },
+        {
+          "name": "Backup-4",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
+          "requires_headers": false,
+          "inherit_manifest_query": false,
+          "verification_mode": "global",
+          "verification_status": "verified_global",
+          "verification_badge": "Verified",
+          "verified": true,
+          "publish_allowed": true,
+          "source_id": "sm-sports-data",
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_6bccf5efe8843c51c2dc9d589001e51a",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -281,42 +282,6 @@
           ]
         },
         {
-          "id": "ren-vs-six--fancode",
-          "name": "FANCODE",
-          "normalized_name": "fancode",
-          "logo": "https://img.sofascore.com/api/v1/team/187761/image",
-          "name_confidence": "explicit",
-          "name_source": "channel_name",
-          "provider": "sm-sports-data",
-          "source_ids": [
-            "sm-sports-data"
-          ],
-          "primary_stream_id": "ren-vs-six--fancode--1",
-          "stream_count": 1,
-          "backup_count": 0,
-          "verified": true,
-          "verification_status": "verified_global",
-          "playback_types": [
-            "native"
-          ],
-          "renderer": "native",
-          "streams": [
-            {
-              "id": "ren-vs-six--fancode--1",
-              "role": "primary",
-              "playback_type": "native",
-              "variant_key": "sv_e36fef8847951e2d443483a2",
-              "provider": "sm-sports-data",
-              "verification_status": "verified_global",
-              "verified": true,
-              "playback_id": "ctv_6bccf5efe8843c51c2dc9d589001e51a",
-              "resolution": "FHD",
-              "resolution_height": 1080,
-              "stream_type": "dash"
-            }
-          ]
-        },
-        {
           "id": "ren-vs-six--willow",
           "name": "WILLOW",
           "normalized_name": "willow",
@@ -359,6 +324,42 @@
               "verification_status": "verified_global",
               "verified": true,
               "playback_id": "ctv_2a897f78bc3692f4514b1d8c6adc4bd3",
+              "resolution": "FHD",
+              "resolution_height": 1080,
+              "stream_type": "dash"
+            }
+          ]
+        },
+        {
+          "id": "ren-vs-six--fancode",
+          "name": "FANCODE",
+          "normalized_name": "fancode",
+          "logo": "https://img.sofascore.com/api/v1/team/187761/image",
+          "name_confidence": "explicit",
+          "name_source": "channel_name",
+          "provider": "sm-sports-data",
+          "source_ids": [
+            "sm-sports-data"
+          ],
+          "primary_stream_id": "ren-vs-six--fancode--1",
+          "stream_count": 1,
+          "backup_count": 0,
+          "verified": true,
+          "verification_status": "verified_global",
+          "playback_types": [
+            "native"
+          ],
+          "renderer": "native",
+          "streams": [
+            {
+              "id": "ren-vs-six--fancode--1",
+              "role": "primary",
+              "playback_type": "native",
+              "variant_key": "sv_e36fef8847951e2d443483a2",
+              "provider": "sm-sports-data",
+              "verification_status": "verified_global",
+              "verified": true,
+              "playback_id": "ctv_6bccf5efe8843c51c2dc9d589001e51a",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -531,9 +532,9 @@
       ],
       "resolution": "HD",
       "resolution_height": 720,
-      "start_time": "2027-01-01T05:31:58+00:00",
-      "start_at": "2027-01-01T05:31:58+00:00",
-      "end_time": "2027-01-01T09:31:58+00:00",
+      "start_time": "2027-01-01T05:45:52+00:00",
+      "start_at": "2027-01-01T05:45:52+00:00",
+      "end_time": "2027-01-01T09:45:52+00:00",
       "end_time_source": "sport",
       "competition": "Big Bash League",
       "fixture_id": "provider:ren-vs-six|big bash league|2027-01-01",
@@ -708,9 +709,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2027-01-01T05:31:58+00:00",
-      "start_at": "2027-01-01T05:31:58+00:00",
-      "end_time": "2027-01-01T08:01:58+00:00",
+      "start_time": "2027-01-01T05:45:52+00:00",
+      "start_at": "2027-01-01T05:45:52+00:00",
+      "end_time": "2027-01-01T08:15:52+00:00",
       "end_time_source": "sport",
       "competition": "A-League Men",
       "fixture_id": "provider:auckland-vs-adelaide-united|a league men|2027-01-01",
@@ -733,7 +734,7 @@
           "name": "Auckland FC vs Adelaide United FC",
           "competition": "Australian A-League Men",
           "kickoff": "2027-01-01T04:00:00+00:00",
-          "kickoff_delta_minutes": -92.0,
+          "kickoff_delta_minutes": -105.9,
           "status": "LIVE"
         }
       ],
