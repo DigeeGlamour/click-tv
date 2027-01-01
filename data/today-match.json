@@ -1,6 +1,6 @@
 {
   "type": "today_match",
-  "updated_at": "2027-01-01T05:45:59.643751+00:00",
+  "updated_at": "2027-01-01T06:04:32.229406+00:00",
   "count": 3,
   "filtered_stale": 0,
   "filtered_unplayable": 0,
@@ -71,18 +71,17 @@
       "sport_class": "confirmed_cricket",
       "sport_class_reason": "source sport field",
       "sport_class_evidence": "cricket",
-      "authority_end_status": "UPCOMING",
-      "authority_end_confidence": "LOW",
+      "authority_end_status": "",
+      "authority_end_confidence": "CONFLICT",
       "authority_end_families": [
-        "ESPN"
+        "ESPN",
+        "LiveScore"
       ],
       "authority_end_evidence": [
-        "ESPN espn-header=Scheduled (Scheduled, event 1545516)"
+        "ESPN espn-header=Scheduled (Scheduled, event 1545516)",
+        "LiveScore livescore=Play in progress (33, event 1832790)"
       ],
-      "authority_independent_count": 1,
-      "authority_event_ids": {
-        "espn-header": "1545516"
-      },
+      "authority_end_conflict": "independent authorities disagree: ESPN espn-header=Scheduled (Scheduled, event 1545516); LiveScore livescore=Play in progress (33, event 1832790)",
       "allow_without_stream": true,
       "route_failed_while_live": true,
       "event_type": "today_match",
@@ -139,10 +138,9 @@
         },
         {
           "name": "Backup-2",
-          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "header_profile": "android_tv",
-          "proxy_mode": "direct_first",
-          "stream_type": "hls",
+          "header_profile": "android_chrome",
+          "proxy_mode": "proxy_only",
+          "stream_type": "dash",
           "requires_headers": false,
           "inherit_manifest_query": false,
           "verification_mode": "global",
@@ -151,10 +149,21 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "sm-sports-data",
-          "host": "live.msnetworks.net",
-          "resolution": "HD",
-          "resolution_height": 720,
-          "playback_id": "ctv_5380f05ee263973b0ed512c675f12fe4"
+          "host": "otte.cache.aiv-cdn.net",
+          "drm": {
+            "type": "clearkey",
+            "protected": true
+          },
+          "resolution": "FHD",
+          "resolution_height": 1080,
+          "playback_id": "ctv_2a897f78bc3692f4514b1d8c6adc4bd3",
+          "protected_source": true,
+          "requires_credentials": true,
+          "credential_hints": {
+            "headers": [],
+            "query_parameters": [],
+            "drm": true
+          }
         },
         {
           "name": "Backup-3",
@@ -187,9 +196,10 @@
         },
         {
           "name": "Backup-4",
-          "header_profile": "android_chrome",
-          "proxy_mode": "proxy_only",
-          "stream_type": "dash",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "header_profile": "android_tv",
+          "proxy_mode": "direct_first",
+          "stream_type": "hls",
           "requires_headers": false,
           "inherit_manifest_query": false,
           "verification_mode": "global",
@@ -198,21 +208,10 @@
           "verified": true,
           "publish_allowed": true,
           "source_id": "sm-sports-data",
-          "host": "otte.cache.aiv-cdn.net",
-          "drm": {
-            "type": "clearkey",
-            "protected": true
-          },
-          "resolution": "FHD",
-          "resolution_height": 1080,
-          "playback_id": "ctv_6bccf5efe8843c51c2dc9d589001e51a",
-          "protected_source": true,
-          "requires_credentials": true,
-          "credential_hints": {
-            "headers": [],
-            "query_parameters": [],
-            "drm": true
-          }
+          "host": "live.msnetworks.net",
+          "resolution": "HD",
+          "resolution_height": 720,
+          "playback_id": "ctv_5380f05ee263973b0ed512c675f12fe4"
         },
         {
           "name": "Backup-5",
@@ -234,7 +233,7 @@
           },
           "resolution": "FHD",
           "resolution_height": 1080,
-          "playback_id": "ctv_2a897f78bc3692f4514b1d8c6adc4bd3",
+          "playback_id": "ctv_6bccf5efe8843c51c2dc9d589001e51a",
           "protected_source": true,
           "requires_credentials": true,
           "credential_hints": {
@@ -306,11 +305,11 @@
               "id": "ren-vs-six--willow--1",
               "role": "primary",
               "playback_type": "native",
-              "variant_key": "sv_45891c418b095a019f299988",
+              "variant_key": "sv_2fc63b2dcd747fde95c39b3c",
               "provider": "sm-sports-data",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_2e63a040c7b6eedd52ea62f304ae59d3",
+              "playback_id": "ctv_2a897f78bc3692f4514b1d8c6adc4bd3",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -319,11 +318,11 @@
               "id": "ren-vs-six--willow--2",
               "role": "backup",
               "playback_type": "native",
-              "variant_key": "sv_2fc63b2dcd747fde95c39b3c",
+              "variant_key": "sv_45891c418b095a019f299988",
               "provider": "sm-sports-data",
               "verification_status": "verified_global",
               "verified": true,
-              "playback_id": "ctv_2a897f78bc3692f4514b1d8c6adc4bd3",
+              "playback_id": "ctv_2e63a040c7b6eedd52ea62f304ae59d3",
               "resolution": "FHD",
               "resolution_height": 1080,
               "stream_type": "dash"
@@ -532,9 +531,9 @@
       ],
       "resolution": "HD",
       "resolution_height": 720,
-      "start_time": "2027-01-01T05:45:52+00:00",
-      "start_at": "2027-01-01T05:45:52+00:00",
-      "end_time": "2027-01-01T09:45:52+00:00",
+      "start_time": "2027-01-01T06:04:23+00:00",
+      "start_at": "2027-01-01T06:04:23+00:00",
+      "end_time": "2027-01-01T10:04:23+00:00",
       "end_time_source": "sport",
       "competition": "Big Bash League",
       "fixture_id": "provider:ren-vs-six|big bash league|2027-01-01",
@@ -709,9 +708,9 @@
       },
       "resolution": "FHD",
       "resolution_height": 1080,
-      "start_time": "2027-01-01T05:45:52+00:00",
-      "start_at": "2027-01-01T05:45:52+00:00",
-      "end_time": "2027-01-01T08:15:52+00:00",
+      "start_time": "2027-01-01T06:04:23+00:00",
+      "start_at": "2027-01-01T06:04:23+00:00",
+      "end_time": "2027-01-01T08:34:23+00:00",
       "end_time_source": "sport",
       "competition": "A-League Men",
       "fixture_id": "provider:auckland-vs-adelaide-united|a league men|2027-01-01",
@@ -734,8 +733,8 @@
           "name": "Auckland FC vs Adelaide United FC",
           "competition": "Australian A-League Men",
           "kickoff": "2027-01-01T04:00:00+00:00",
-          "kickoff_delta_minutes": -105.9,
-          "status": "LIVE"
+          "kickoff_delta_minutes": -124.4,
+          "status": "UPCOMING"
         }
       ],
       "event_type": "today_match",
