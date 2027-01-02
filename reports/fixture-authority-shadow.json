@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:04:24.497599+00:00",
+  "generated_at": "2027-01-02T07:24:16.192239+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,10 +12,10 @@
       "requests_ok": 6,
       "fixtures": 503,
       "unknown_statuses": [
-        "10|HT",
         "2|1'",
-        "2|4'",
-        "3|56'"
+        "2|24'",
+        "3|65'",
+        "3|76'"
       ],
       "attempts": [
         {
@@ -111,14 +111,15 @@
     "upcoming": 36,
     "fixtures": 37,
     "verdicts": {
-      "CONFLICT": 2,
+      "PARTIAL_AUTHORITY": 1,
       "UNVERIFIED": 16,
-      "VERIFIED": 19
+      "VERIFIED": 19,
+      "CONFLICT": 1
     },
     "verified": 19,
-    "partial_authority": 0,
+    "partial_authority": 1,
     "unverified": 16,
-    "conflict": 2,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
         "matched": 20,
@@ -132,9 +133,8 @@
     "matched_by_two_independent_authorities": 19,
     "authority_agreements": 18,
     "authority_disagreements": 0,
-    "card_status_conflicts": 1,
+    "card_status_conflicts": 0,
     "conflict_reason_counts": {
-      "card says UPCOMING, authority says LIVE": 1,
       "kickoff": 1
     },
     "identity_near_misses": 3,
@@ -145,10 +145,10 @@
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "10|HT",
         "2|1'",
-        "2|4'",
-        "3|56'"
+        "2|24'",
+        "3|65'",
+        "3|76'"
       ],
       "espn-header": []
     }
@@ -215,17 +215,17 @@
           "competition_id": "18992",
           "kickoff": "2027-01-02T05:50:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "34'",
-          "status_code": "STATUS_FIRST_HALF",
-          "status": "LIVE",
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "women",
-          "espn_state": "in",
-          "espn_status": "in",
-          "espn_status_detail": "34'",
-          "espn_status_description": "First Half",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Sat, January 1st at 12:50 AM EST",
+          "espn_status_description": "Scheduled",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:18992~e:401913208~c:401913208"
@@ -245,7 +245,7 @@
           "competition_id": "566",
           "kickoff": "2027-01-02T05:50:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "56'",
+          "status_raw": "76'",
           "status_code": "3",
           "status": "UNKNOWN",
           "sport": "football",
@@ -261,12 +261,10 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [
-        "card says UPCOMING, authority says LIVE"
-      ],
+      "conflict_reasons": [],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": true,
-      "verdict": "CONFLICT",
+      "card_status_conflict": false,
+      "verdict": "PARTIAL_AUTHORITY",
       "tab": "today_match"
     },
     {
@@ -276,7 +274,7 @@
       "competition": "Big Bash League",
       "kickoff": "2027-01-02T08:00:00+00:00",
       "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "STARTING",
+      "lifecycle_state": "LIVE",
       "card_status_normalized": "UPCOMING",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
@@ -2000,10 +1998,10 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
+        "srhady-willow-event",
         "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror",
-        "srhady-willow-event"
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2267,10 +2265,10 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
+        "srhady-willow-event",
         "sportlive-fancode-backup",
         "drmlive-fancode-mirror",
-        "vk1817-fancode-mirror",
-        "srhady-willow-event"
+        "vk1817-fancode-mirror"
       ],
       "upstream_families": [
         "FanCode",
@@ -2352,8 +2350,8 @@
       "name": "Sydney Thunder vs Perth Scorchers",
       "competition": "Big Bash League 2026-27 - 21st Match",
       "kickoff": "2027-01-02T08:15:00+00:00",
-      "schedule_status": "UPCOMING",
-      "lifecycle_state": "UPCOMING",
+      "schedule_status": "STARTING_SOON",
+      "lifecycle_state": "STARTING",
       "card_status_normalized": "UPCOMING",
       "sport_type": "cricket",
       "schedule_source_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
@@ -2708,73 +2706,6 @@
           "status": "UPCOMING",
           "sport": "football",
           "round": "11",
-          "format": "",
-          "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "LiveScore"
-      ],
-      "independent_authority_count": 1,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED"
-    },
-    {
-      "fixture_id": "provider:wellington-phoenix-vs-newcastle-jets|a league 2026 27|2027-01-02",
-      "card_id": "wellington-phoenix-vs-newcastle-jets",
-      "name": "Wellington Phoenix vs Newcastle Jets",
-      "competition": "A-League 2026-27",
-      "kickoff": "2027-01-02T04:00:00+00:00",
-      "schedule_status": "LINK_UPDATING",
-      "lifecycle_state": "END_PENDING",
-      "card_status_normalized": "AWAITING_LINK",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/refs/heads/main/pranav.json",
-      "provider_identity": "",
-      "source_ids": [
-        "vk1817-fancode-mirror"
-      ],
-      "upstream_families": [
-        "FanCode"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "unmatched",
-          "near_misses": [
-            {
-              "authority_name": "Wellington vs Otago",
-              "event_id": "1558100",
-              "agreed_side": "wellington phoenix",
-              "ours": "newcastle jets",
-              "theirs": "otago"
-            }
-          ]
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1843543",
-          "upstream_family": "LiveScore",
-          "name": "Wellington Phoenix vs Newcastle Jets",
-          "home": "Wellington Phoenix",
-          "away": "Newcastle Jets",
-          "home_team_id": "403",
-          "away_team_id": "348",
-          "competition": "A-League",
-          "competition_id": "128",
-          "kickoff": "2027-01-02T04:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "FT",
-          "status_code": "6",
-          "status": "FINISHED",
-          "sport": "football",
-          "round": "Regular Season",
           "format": "",
           "gender": ""
         }
