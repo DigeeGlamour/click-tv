@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T06:44:34.919932+00:00",
-  "today_match_count": 2,
+  "generated_at": "2027-01-02T07:04:38.369818+00:00",
+  "today_match_count": 1,
   "upcoming_count": 36,
   "today_missing_logo": [],
   "upcoming_missing_logo": [],
@@ -8,7 +8,7 @@
   "matched": 0,
   "corrected": 0,
   "catalogue": 0,
-  "provider_fixture": 115,
+  "provider_fixture": 116,
   "provider_rejected": 104,
   "provider_rejected_reasons": {
     "provider_dead_status": 41,
@@ -597,12 +597,12 @@
   "pool_attached": 0,
   "pool_unclaimed": 0,
   "sport_filter_early": {
-    "total": 115,
-    "discarded": 37,
+    "total": 116,
+    "discarded": 38,
     "examples": [
       {
         "name": "Day 2 2 Jan 2027",
-        "source": "drmlive-sonyliv-backup, sportlive-sonyliv-backup, sayanpal-s",
+        "source": "drmlive-sonyliv-backup, sayanpal-sonyliv-backup",
         "competition": "United Cup 2027",
         "sport_type": "",
         "reason": "tennis gazetteer",
@@ -809,6 +809,14 @@
         "evidence": "NHL"
       },
       {
+        "name": "Day 2 2 Jan 2027",
+        "source": "sportlive-sonyliv-backup",
+        "competition": "United Cup 2027",
+        "sport_type": "",
+        "reason": "tennis gazetteer",
+        "evidence": "tennis"
+      },
+      {
         "name": "TENNIS | EVENTO",
         "source": "sm-sports-data",
         "competition": "TENNIS | EVENTO",
@@ -953,7 +961,7 @@
         "authority_finished_seen_at": "2027-01-02T06:44:24.361979+00:00",
         "remove_after": "2027-01-02T07:04:24.361979+00:00",
         "was_playable": false,
-        "lifecycle_state_before": "STARTING"
+        "lifecycle_state_before": "END_PENDING"
       }
     ],
     "conflicts": []
@@ -966,10 +974,19 @@
     "no_verdict": 1
   },
   "live_protection": {
-    "carried_forward": 2,
-    "released_ended": 0,
-    "released_ended_ids": [],
-    "retired_terminal": [],
+    "carried_forward": 1,
+    "released_ended": 1,
+    "released_ended_ids": [
+      "wellington-phoenix-vs-newcastle-jets"
+    ],
+    "retired_terminal": [
+      {
+        "id": "wellington-phoenix-vs-newcastle-jets",
+        "name": "Wellington Phoenix vs Newcastle Jets",
+        "provenance": "feed_strong_end",
+        "reason": "authoritative finished status"
+      }
+    ],
     "released_listing_expired": 0,
     "released_dead_link": 0,
     "released_stale": 0,
@@ -978,11 +995,11 @@
     "probe_alive": 0,
     "probe_dead": 1,
     "probe_inconclusive": 0,
-    "end_pending": 1,
+    "end_pending": 0,
     "released_confirmed": 0,
     "protected_playing": 0,
     "lifecycle_states": {
-      "END_PENDING": 1,
+      "ENDED": 1,
       "LIVE": 1
     },
     "reconciled_into_canonical": 0,
@@ -990,15 +1007,15 @@
     "reconciled_playing_kept_separate": 0
   },
   "event_archive": {
-    "added": 0,
-    "total": 2832,
+    "added": 1,
+    "total": 2833,
     "refused": 0,
     "refused_names": [],
     "absence_only": 0,
     "absence_only_names": [],
     "absence_only_refused": 0,
     "never_archived_statuses": [],
-    "decided_this_scan": 0
+    "decided_this_scan": 1
   },
   "source_outage": {
     "sources_in_outage": [
@@ -1193,23 +1210,15 @@
       "leaks": []
     },
     "today_match": {
-      "total": 2,
-      "published": 2,
+      "total": 1,
+      "published": 1,
       "rejected": 0,
       "quarantined": 0,
       "states": {
-        "confirmed_football": 2
+        "confirmed_football": 1
       },
       "by_source": {
         "sm-sports-data": {
-          "total": 1,
-          "cricket": 0,
-          "football": 1,
-          "quarantined": 0,
-          "rejected": 0,
-          "published": 1
-        },
-        "vk1817-fancode-mirror": {
           "total": 1,
           "cricket": 0,
           "football": 1,
@@ -1282,30 +1291,36 @@
   "sport_quarantined": [],
   "sport_leaks": [],
   "sport_never_dropped": {
-    "refused": 40,
+    "refused": 41,
     "wrongly_refused": [
       {
         "name": "Day 2 2 Jan 2027",
-        "source": "drmlive-sonyliv-backup, sportlive-sonyliv-backup, sayanpal-s",
+        "source": "drmlive-sonyliv-backup, sayanpal-sonyliv-backup",
+        "refused_because": "tennis gazetteer",
+        "reads_as": "likely_football"
+      },
+      {
+        "name": "Day 2 2 Jan 2027",
+        "source": "sportlive-sonyliv-backup",
         "refused_because": "tennis gazetteer",
         "reads_as": "likely_football"
       }
     ]
   },
   "sport_pipeline": {
-    "raw_events": 219,
+    "raw_events": 220,
     "cricket_kept": 14,
     "football_kept": 23,
-    "other_discarded": 40,
+    "other_discarded": 41,
     "unresolved": 3,
-    "today_final": 2,
+    "today_final": 1,
     "upcoming_final": 36,
     "published_states": {
-      "confirmed_football": 24,
+      "confirmed_football": 23,
       "confirmed_cricket": 14
     },
     "other_sport_leak": 0,
-    "ball_sport_wrongly_refused": 1
+    "ball_sport_wrongly_refused": 2
   },
   "fixture_catalogue": {
     "state": "NO_FUTURE_FIXTURES",
@@ -1328,34 +1343,34 @@
     "dropped_fixtures": [],
     "dropped_fixtures_limit": 40,
     "published_retiring_by_basis": {
-      "provider_or_authority": 1,
+      "provider_or_authority": 0,
       "estimate": 0,
       "none": 1
     }
   },
   "fixture_stream_health": {
-    "fixtures": 48,
-    "published_fixtures": 38,
-    "fixtures_with_verified_stream": 8,
+    "fixtures": 47,
+    "published_fixtures": 37,
+    "fixtures_with_verified_stream": 7,
     "fixtures_with_zero_verified": 40,
-    "published_without_stream": 38,
+    "published_without_stream": 37,
     "fallback_available": 0,
-    "targeted_fixtures": 2,
-    "targeted_attempts": 14,
+    "targeted_fixtures": 1,
+    "targeted_attempts": 7,
     "fixtures_with_a_first_link_time": 0,
-    "candidate_routes": 29,
-    "verified_routes": 11,
-    "failed_routes": 18,
-    "fixtures_touched_by_a_route_failure": 12,
+    "candidate_routes": 27,
+    "verified_routes": 10,
+    "failed_routes": 17,
+    "fixtures_touched_by_a_route_failure": 11,
     "fixtures_left_with_nothing": 9,
     "distinct_failure_codes": 4,
-    "unrecognised_candidate_groups": 17,
-    "unrecognised_failed_routes": 25
+    "unrecognised_candidate_groups": 18,
+    "unrecognised_failed_routes": 27
   },
   "fixture_authority_shadow": {
     "shadow_only": true,
-    "fixtures": 38,
-    "verified": 20,
+    "fixtures": 37,
+    "verified": 19,
     "partial_authority": 0,
     "unverified": 16,
     "conflict": 2,
@@ -1365,14 +1380,14 @@
     "card_status_conflicts": 1,
     "authority_unavailable": [],
     "report": "reports/fixture-authority-shadow.json",
-    "not_published": 1
+    "not_published": 2
   },
   "stream_health": {
     "sources_in_outage": [
       "kajju-sonyliv-backup",
       "sayanpal-fancode-mirror"
     ],
-    "published_fixtures": 38,
+    "published_fixtures": 37,
     "fixtures_with_stream": 0,
     "fixtures_playable_via_catalogue": 0,
     "fixtures_with_fresh_stream": 0,
@@ -1382,7 +1397,7 @@
     "streams_attached": 0,
     "state": "degraded",
     "warnings": [
-      "no published fixture has a playable route: 38 card(s), 0 with a stream; source(s) that produced nothing this scan: kajju-sonyliv-backup, sayanpal-fancode-mirror"
+      "no published fixture has a playable route: 37 card(s), 0 with a stream; source(s) that produced nothing this scan: kajju-sonyliv-backup, sayanpal-fancode-mirror"
     ]
   },
   "fixtures_with_attached_stream": 0
