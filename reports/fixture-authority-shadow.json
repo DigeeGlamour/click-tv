@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:05:09.905726+00:00",
+  "generated_at": "2027-01-02T06:24:32.036831+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -12,8 +12,8 @@
       "requests_ok": 6,
       "fixtures": 503,
       "unknown_statuses": [
-        "2|14'",
-        "2|4'"
+        "2|23'",
+        "2|34'"
       ],
       "attempts": [
         {
@@ -106,45 +106,45 @@
   "authority_unavailable": [],
   "totals": {
     "today_match": 2,
-    "upcoming": 37,
-    "fixtures": 39,
+    "upcoming": 36,
+    "fixtures": 38,
     "verdicts": {
-      "VERIFIED": 21,
-      "PARTIAL_AUTHORITY": 1,
-      "UNVERIFIED": 16,
-      "CONFLICT": 1
+      "VERIFIED": 20,
+      "CONFLICT": 2,
+      "UNVERIFIED": 16
     },
-    "verified": 21,
-    "partial_authority": 1,
+    "verified": 20,
+    "partial_authority": 0,
     "unverified": 16,
-    "conflict": 1,
+    "conflict": 2,
     "matched_by_authority": {
       "espn-header": {
         "unmatched": 18,
-        "matched": 21
+        "matched": 20
       },
       "livescore": {
-        "matched": 22,
+        "matched": 21,
         "unmatched": 17
       }
     },
-    "matched_by_two_independent_authorities": 20,
-    "authority_agreements": 19,
+    "matched_by_two_independent_authorities": 19,
+    "authority_agreements": 18,
     "authority_disagreements": 0,
-    "card_status_conflicts": 0,
+    "card_status_conflicts": 1,
     "conflict_reason_counts": {
+      "card says UPCOMING, authority says LIVE": 1,
       "kickoff": 1
     },
     "identity_near_misses": 4,
     "independent_authority_count_distribution": {
       "0": 16,
       "1": 3,
-      "2": 20
+      "2": 19
     },
     "unknown_authority_statuses": {
       "livescore": [
-        "2|14'",
-        "2|4'"
+        "2|23'",
+        "2|34'"
       ],
       "espn-header": []
     }
@@ -287,17 +287,17 @@
           "competition_id": "18992",
           "kickoff": "2027-01-02T05:50:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
+          "status_raw": "1'",
+          "status_code": "STATUS_FIRST_HALF",
+          "status": "LIVE",
           "sport": "football",
           "round": "",
           "format": "",
           "gender": "women",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Sat, January 1st at 12:50 AM EST",
-          "espn_status_description": "Scheduled",
+          "espn_state": "in",
+          "espn_status": "in",
+          "espn_status_detail": "1'",
+          "espn_status_description": "First Half",
           "espn_completed": false,
           "espn_end_date_raw": "",
           "authority_uid": "s:600~l:18992~e:401913208~c:401913208"
@@ -317,7 +317,7 @@
           "competition_id": "566",
           "kickoff": "2027-01-02T05:50:00+00:00",
           "kickoff_delta_minutes": 0.0,
-          "status_raw": "14'",
+          "status_raw": "34'",
           "status_code": "2",
           "status": "UNKNOWN",
           "sport": "football",
@@ -333,10 +333,12 @@
       "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
+      "conflict_reasons": [
+        "card says UPCOMING, authority says LIVE"
+      ],
       "authority_agreement": "SINGLE",
-      "card_status_conflict": false,
-      "verdict": "PARTIAL_AUTHORITY",
+      "card_status_conflict": true,
+      "verdict": "CONFLICT",
       "tab": "today_match"
     },
     {
@@ -2070,8 +2072,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "srhady-willow-event",
         "sportlive-fancode-backup",
+        "srhady-willow-event",
         "vk1817-fancode-mirror",
         "drmlive-fancode-mirror"
       ],
@@ -2337,8 +2339,8 @@
       "provider_identity": "",
       "source_ids": [
         "sm-sports-data",
-        "srhady-willow-event",
         "sportlive-fancode-backup",
+        "srhady-willow-event",
         "vk1817-fancode-mirror",
         "drmlive-fancode-mirror"
       ],
@@ -2707,93 +2709,6 @@
           "round": "18",
           "format": "",
           "gender": ""
-        }
-      },
-      "authority_upstreams": [
-        "ESPN",
-        "LiveScore"
-      ],
-      "independent_authority_count": 2,
-      "near_miss_upstreams": [],
-      "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "AGREE",
-      "card_status_conflict": false,
-      "verdict": "VERIFIED",
-      "tab": "upcoming"
-    },
-    {
-      "fixture_id": "provider:western-sydney-wanderers-vs-adelaide-united|a league women|2027-01-02",
-      "card_id": "western-sydney-wanderers-vs-adelaide-united",
-      "name": "Western Sydney Wanderers Vs Adelaide United",
-      "competition": "A-League Women",
-      "kickoff": "2027-01-02T07:00:00+00:00",
-      "schedule_status": "STARTING_SOON",
-      "lifecycle_state": "STARTING",
-      "card_status_normalized": "UPCOMING",
-      "sport_type": "football",
-      "schedule_source_url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
-      "provider_identity": "",
-      "source_ids": [
-        "sm-sports-data"
-      ],
-      "upstream_families": [
-        "SM-Aggregate"
-      ],
-      "independent_witness_count": 1,
-      "authorities": {
-        "espn-header": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "401913206",
-          "upstream_family": "ESPN",
-          "name": "Western Sydney vs Adelaide United",
-          "home": "Western Sydney",
-          "away": "Adelaide United",
-          "home_team_id": "20283",
-          "away_team_id": "20286",
-          "competition": "Australian A-League Women",
-          "competition_id": "18992",
-          "kickoff": "2027-01-02T07:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "Scheduled",
-          "status_code": "STATUS_SCHEDULED",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "",
-          "format": "",
-          "gender": "women",
-          "espn_state": "pre",
-          "espn_status": "pre",
-          "espn_status_detail": "Sat, January 1st at 2:00 AM EST",
-          "espn_status_description": "Scheduled",
-          "espn_completed": false,
-          "espn_end_date_raw": "",
-          "authority_uid": "s:600~l:18992~e:401913206~c:401913206"
-        },
-        "livescore": {
-          "result": "matched",
-          "matched_by": "same_fixture",
-          "verified": true,
-          "event_id": "1884897",
-          "upstream_family": "LiveScore",
-          "name": "Western Sydney Wanderers FC W vs Adelaide United W",
-          "home": "Western Sydney Wanderers FC W",
-          "away": "Adelaide United W",
-          "home_team_id": "3643",
-          "away_team_id": "4606",
-          "competition": "A-League Women",
-          "competition_id": "566",
-          "kickoff": "2027-01-02T07:00:00+00:00",
-          "kickoff_delta_minutes": 0.0,
-          "status_raw": "NS",
-          "status_code": "1",
-          "status": "UPCOMING",
-          "sport": "football",
-          "round": "10",
-          "format": "",
-          "gender": "women"
         }
       },
       "authority_upstreams": [
