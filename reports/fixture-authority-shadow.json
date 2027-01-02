@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:44:42.148925+00:00",
+  "generated_at": "2027-01-02T00:07:00.230079+00:00",
   "note": "Shadow mode. Every verdict here is an observation: no card was added, removed, re-timed, re-badged or re-identified because of it, and no fixture_id changed. An authority that could not be read is INCONCLUSIVE - authority unavailable - which is never evidence that a fixture ended or never existed. A status that has not been seen in a real response is UNKNOWN rather than guessed; football half-time is the standing example.",
   "shadow_only": true,
   "authorities": {
@@ -10,15 +10,9 @@
       "state": "ok",
       "requests": 6,
       "requests_ok": 6,
-      "fixtures": 396,
+      "fixtures": 505,
       "unknown_statuses": [],
       "attempts": [
-        {
-          "sport": "cricket",
-          "date": "2026-12-31",
-          "result": "ok",
-          "fixtures": 1
-        },
         {
           "sport": "cricket",
           "date": "2027-01-01",
@@ -32,10 +26,10 @@
           "fixtures": 4
         },
         {
-          "sport": "football",
-          "date": "2026-12-31",
+          "sport": "cricket",
+          "date": "2027-01-03",
           "result": "ok",
-          "fixtures": 33
+          "fixtures": 7
         },
         {
           "sport": "football",
@@ -48,6 +42,12 @@
           "date": "2027-01-02",
           "result": "ok",
           "fixtures": 292
+        },
+        {
+          "sport": "football",
+          "date": "2027-01-03",
+          "result": "ok",
+          "fixtures": 136
         }
       ]
     },
@@ -57,16 +57,10 @@
       "shadow_only": true,
       "state": "ok",
       "requests": 6,
-      "requests_ok": 6,
-      "fixtures": 141,
+      "requests_ok": 5,
+      "fixtures": 164,
       "unknown_statuses": [],
       "attempts": [
-        {
-          "sport": "cricket",
-          "date": "2026-12-31",
-          "result": "ok",
-          "fixtures": 4
-        },
         {
           "sport": "cricket",
           "date": "2027-01-01",
@@ -80,10 +74,10 @@
           "fixtures": 12
         },
         {
-          "sport": "football",
-          "date": "2026-12-31",
-          "result": "ok",
-          "fixtures": 10
+          "sport": "cricket",
+          "date": "2027-01-03",
+          "result": "INCONCLUSIVE",
+          "reason": "http 502"
         },
         {
           "sport": "football",
@@ -96,6 +90,12 @@
           "date": "2027-01-02",
           "result": "ok",
           "fixtures": 67
+        },
+        {
+          "sport": "football",
+          "date": "2027-01-03",
+          "result": "ok",
+          "fixtures": 37
         }
       ]
     }
@@ -106,33 +106,36 @@
     "upcoming": 32,
     "fixtures": 32,
     "verdicts": {
-      "UNVERIFIED": 23,
-      "VERIFIED": 9
+      "UNVERIFIED": 16,
+      "VERIFIED": 15,
+      "CONFLICT": 1
     },
-    "verified": 9,
+    "verified": 15,
     "partial_authority": 0,
-    "unverified": 23,
-    "conflict": 0,
+    "unverified": 16,
+    "conflict": 1,
     "matched_by_authority": {
       "espn-header": {
-        "unmatched": 23,
-        "matched": 9
+        "unmatched": 20,
+        "matched": 12
       },
       "livescore": {
-        "unmatched": 24,
-        "matched": 8
+        "unmatched": 17,
+        "matched": 15
       }
     },
-    "matched_by_two_independent_authorities": 8,
-    "authority_agreements": 8,
+    "matched_by_two_independent_authorities": 11,
+    "authority_agreements": 11,
     "authority_disagreements": 0,
     "card_status_conflicts": 0,
-    "conflict_reason_counts": {},
-    "identity_near_misses": 5,
+    "conflict_reason_counts": {
+      "kickoff": 1
+    },
+    "identity_near_misses": 6,
     "independent_authority_count_distribution": {
-      "0": 23,
-      "1": 1,
-      "2": 8
+      "0": 16,
+      "1": 5,
+      "2": 11
     },
     "unknown_authority_statuses": {
       "livescore": [],
@@ -171,6 +174,14 @@
       "agreed_side": "rayo vallecano",
       "ours": "atletico de madrid",
       "theirs": "atletico madrid"
+    },
+    {
+      "fixture": "RC Celta vs Deportivo de La Coruna",
+      "authority": "livescore",
+      "authority_name": "Celta Vigo vs Deportivo A Coruna",
+      "agreed_side": "celta",
+      "ours": "deportivo de la coruna",
+      "theirs": "deportivo a coruna"
     },
     {
       "fixture": "Wellington Phoenix Vs Newcastle Jets",
@@ -369,17 +380,41 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1758329",
+          "upstream_family": "LiveScore",
+          "name": "Australia vs New Zealand",
+          "home": "Australia",
+          "away": "New Zealand",
+          "home_team_id": "86103",
+          "away_team_id": "86122",
+          "competition": "Australia v New Zealand",
+          "competition_id": "24906",
+          "kickoff": "2027-01-03T23:30:00+00:00",
+          "kickoff_delta_minutes": 30.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "4th Test",
+          "format": "Test",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
-      "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "conflict_reasons": [
+        "kickoff: ours 2027-01-03T23:00, livescore 2027-01-03T23:30 (+30.0 min)"
+      ],
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "CONFLICT",
       "tab": "upcoming"
     },
     {
@@ -632,17 +667,39 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1759961",
+          "upstream_family": "LiveScore",
+          "name": "India vs Zimbabwe",
+          "home": "India",
+          "away": "Zimbabwe",
+          "home_team_id": "86102",
+          "away_team_id": "86126",
+          "competition": "India v Zimbabwe ODI Series",
+          "competition_id": "24934",
+          "kickoff": "2027-01-03T08:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "1st ODI",
+          "format": "ODI",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -877,17 +934,39 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1843539",
+          "upstream_family": "LiveScore",
+          "name": "Melbourne Victory vs Perth Glory",
+          "home": "Melbourne Victory",
+          "away": "Perth Glory",
+          "home_team_id": "3628",
+          "away_team_id": "409",
+          "competition": "A-League",
+          "competition_id": "128",
+          "kickoff": "2027-01-03T06:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "11",
+          "format": "",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -1032,20 +1111,70 @@
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401882751",
+          "upstream_family": "ESPN",
+          "name": "Racing Santander vs Athletic Club",
+          "home": "Racing Santander",
+          "away": "Athletic Club",
+          "home_team_id": "87",
+          "away_team_id": "93",
+          "competition": "Spanish LALIGA",
+          "competition_id": "740",
+          "kickoff": "2027-01-03T17:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Sun, January 3rd at 12:30 PM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:740~e:401882751~c:401882751"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1810811",
+          "upstream_family": "LiveScore",
+          "name": "Racing Santander vs Athletic Club",
+          "home": "Racing Santander",
+          "away": "Athletic Club",
+          "home_team_id": "4508",
+          "away_team_id": "3408",
+          "competition": "LaLiga",
+          "competition_id": "75",
+          "kickoff": "2027-01-03T17:30:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "18",
+          "format": "",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "AGREE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -1170,7 +1299,16 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "unmatched",
+          "near_misses": [
+            {
+              "authority_name": "Celta Vigo vs Deportivo A Coruna",
+              "event_id": "1810815",
+              "agreed_side": "celta",
+              "ours": "deportivo de la coruna",
+              "theirs": "deportivo a coruna"
+            }
+          ]
         }
       },
       "authority_upstreams": [],
@@ -1334,20 +1472,70 @@
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401882749",
+          "upstream_family": "ESPN",
+          "name": "Real Madrid vs Getafe",
+          "home": "Real Madrid",
+          "away": "Getafe",
+          "home_team_id": "86",
+          "away_team_id": "2922",
+          "competition": "Spanish LALIGA",
+          "competition_id": "740",
+          "kickoff": "2027-01-03T15:15:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Sun, January 3rd at 10:15 AM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:740~e:401882749~c:401882749"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1810812",
+          "upstream_family": "LiveScore",
+          "name": "Real Madrid vs Getafe",
+          "home": "Real Madrid",
+          "away": "Getafe",
+          "home_team_id": "4009",
+          "away_team_id": "3379",
+          "competition": "LaLiga",
+          "competition_id": "75",
+          "kickoff": "2027-01-03T15:15:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "18",
+          "format": "",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "AGREE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -1554,17 +1742,39 @@
           "result": "unmatched"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1832785",
+          "upstream_family": "LiveScore",
+          "name": "Sydney Sixers vs Adelaide Strikers",
+          "home": "Sydney Sixers",
+          "away": "Adelaide Strikers",
+          "home_team_id": "86315",
+          "away_team_id": "86316",
+          "competition": "Big Bash League",
+          "competition_id": "25844",
+          "kickoff": "2027-01-03T08:15:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "cricket",
+          "round": "Match 22",
+          "format": "Domestic Twenty20",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "LiveScore"
+      ],
+      "independent_authority_count": 1,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "SINGLE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
@@ -1720,20 +1930,70 @@
       "independent_witness_count": 1,
       "authorities": {
         "espn-header": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "401882747",
+          "upstream_family": "ESPN",
+          "name": "Villarreal vs Sevilla",
+          "home": "Villarreal",
+          "away": "Sevilla",
+          "home_team_id": "102",
+          "away_team_id": "243",
+          "competition": "Spanish LALIGA",
+          "competition_id": "740",
+          "kickoff": "2027-01-03T13:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "Scheduled",
+          "status_code": "STATUS_SCHEDULED",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "",
+          "format": "",
+          "gender": "",
+          "espn_state": "pre",
+          "espn_status": "pre",
+          "espn_status_detail": "Sun, January 3rd at 8:00 AM EST",
+          "espn_status_description": "Scheduled",
+          "espn_completed": false,
+          "espn_end_date_raw": "",
+          "authority_uid": "s:600~l:740~e:401882747~c:401882747"
         },
         "livescore": {
-          "result": "unmatched"
+          "result": "matched",
+          "matched_by": "same_fixture",
+          "verified": true,
+          "event_id": "1810813",
+          "upstream_family": "LiveScore",
+          "name": "Villarreal vs Sevilla",
+          "home": "Villarreal",
+          "away": "Sevilla",
+          "home_team_id": "3608",
+          "away_team_id": "12634",
+          "competition": "LaLiga",
+          "competition_id": "75",
+          "kickoff": "2027-01-03T13:00:00+00:00",
+          "kickoff_delta_minutes": 0.0,
+          "status_raw": "NS",
+          "status_code": "1",
+          "status": "UPCOMING",
+          "sport": "football",
+          "round": "18",
+          "format": "",
+          "gender": ""
         }
       },
-      "authority_upstreams": [],
-      "independent_authority_count": 0,
+      "authority_upstreams": [
+        "ESPN",
+        "LiveScore"
+      ],
+      "independent_authority_count": 2,
       "near_miss_upstreams": [],
       "near_miss_count": 0,
       "conflict_reasons": [],
-      "authority_agreement": "NONE",
+      "authority_agreement": "AGREE",
       "card_status_conflict": false,
-      "verdict": "UNVERIFIED",
+      "verdict": "VERIFIED",
       "tab": "upcoming"
     },
     {
